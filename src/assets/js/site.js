@@ -132,7 +132,28 @@
       apply();
     });
     bar.addEventListener('change', apply);
+    // A reference from the corpus map may point to a card hidden by this filter.
+    function revealCard(hash) {
+      var card = document.getElementById(hash.slice(1));
+      if (!card || !card.hidden || !items.includes(card)) return;
+      current = 'all';
+      flags.forEach(function (f) {
+        if (f.type === 'checkbox') f.checked = false;
+        else f.setAttribute('aria-pressed', 'false');
+      });
+      apply();
+      return card;
+    }
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest('a[href^="#"]');
+      if (a) revealCard(a.hash);
+    });
+    addEventListener('hashchange', function () {
+      var card = revealCard(location.hash);
+      if (card) card.scrollIntoView();
+    });
     apply();
+    revealCard(location.hash);
   });
 
   // ----- копирование в буфер -----
@@ -199,6 +220,7 @@
     var items = $$(itemSel, area);
     var groups = q.dataset.searchGroup ? $$(q.dataset.searchGroup, area) : [];
     var headSel = q.dataset.searchHead;
+    var more = $$('details[data-search-more]', area);
     var empty = q.dataset.empty ? document.querySelector(q.dataset.empty) : null;
     var hint = q.dataset.searchHint ? document.querySelector(q.dataset.searchHint) : null;
     var idle = hint ? hint.textContent : '';
@@ -232,6 +254,18 @@
           n = n.nextElementSibling;
         }
         h.hidden = active && !any;
+      });
+      // Temporarily reveal matches inside collapsed shelves, then restore the reader's choices.
+      more.forEach(function (details) {
+        if (active) {
+          if (!details.hasAttribute('data-was-open')) details.dataset.wasOpen = String(details.open);
+          details.hidden = !details.querySelector(itemSel + ':not([hidden])');
+          details.open = !details.hidden;
+        } else if (details.hasAttribute('data-was-open')) {
+          details.hidden = false;
+          details.open = details.dataset.wasOpen === 'true';
+          delete details.dataset.wasOpen;
+        }
       });
       groups.forEach(function (g) {
         var found = g.querySelectorAll(itemSel + ':not([hidden])').length;

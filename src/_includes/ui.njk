@@ -32,6 +32,13 @@
 </svg>
 {%- endmacro %}
 
+{#- Гравюры из одного листа. Положение рисунка и оттенок бумаги определяет ключ раздела. -#}
+{% macro emblem(key) -%}
+<span class="emblem emblem--{{ key }}" aria-hidden="true">
+  <span><img src="{{ 'art/sections.webp' | asset }}" width="1024" height="768" alt=""{% if nav == "home" %} fetchpriority="low"{% endif %}></span>
+</span>
+{%- endmacro %}
+
 {% macro crumbs(items) -%}
 <nav class="crumbs" aria-label="Вы здесь"><ol>
       {%- for c in items %}<li>{% if c.href %}<a href="{{ c.href }}">{{ c.label | safe }}</a>{% elif loop.last %}<span aria-current="page">{{ c.label | safe }}</span>{% else %}<span>{{ c.label | safe }}</span>{% endif %}</li>{% endfor -%}

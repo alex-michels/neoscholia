@@ -26,7 +26,7 @@ styles: ["home"]
 <section class="section editions" aria-labelledby="pub-h">
   {{ ui.sectionHead("Опубликованные тексты", "", "pub-h", { href: "library.html", label: "Вся библиотека " + ui.icon("arrow") }) }}
   <div class="grid grid--3">
-    {%- for c in publications %}{% if c.ladder == "text" and c.home != false %}
+    {%- for c in publications | homeEditions %}
     <a class="edition{% if c.art %} edition--{{ c.art }}{% endif %}" href="{{ c.href }}">
       {%- if c.art %}
       <img src="{{ ('art/' + c.art + '.webp') | asset }}" alt="" decoding="async">
@@ -38,7 +38,7 @@ styles: ["home"]
         {%- if c.textKey and audio[c.textKey] %}<span class="audio">{{ ui.icon("audio") }}<span class="sr-only">Есть аудиоверсия</span></span>{% endif %}
       </span>
     </a>
-    {%- endif %}{% endfor %}
+    {%- endfor %}
   </div>
   <p class="hint">Переводы подготовлены с помощью ИИ. Версию, <a href="method.html#statuses">статус проверки</a> и журнал рецензий вы найдёте на странице текста.</p>
 </section>
@@ -47,8 +47,17 @@ styles: ["home"]
   {{ ui.sectionHead("Разделы библиотеки", "", "sec-h") }}
   <div class="directory">
     {%- for s in sections %}
-    <a href="{{ s.href }}"><b>{{ s.title }}</b>{{ ui.icon("arrow") }}<span>{{ s.scope }}</span></a>
+    <a href="{{ s.href }}">
+      {{ ui.emblem(s.key) }}
+      <span class="dir-copy"><b>{{ s.title }}</b><span>{{ s.scope }}</span></span>
+      {{ ui.icon("arrow") }}
+    </a>
     {%- endfor %}
+    <a href="library.html#q">
+      {{ ui.emblem("book") }}
+      <span class="dir-copy"><b>Поиск по библиотеке</b><span>Найти текст по автору, названию или разделу.</span></span>
+      {{ ui.icon("search") }}
+    </a>
   </div>
 </section>
 

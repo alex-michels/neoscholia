@@ -107,3 +107,23 @@
   .cat td:nth-child(3)::before, .cat td:nth-child(4)::before { font-family: var(--font-label); font-size: var(--fs-xs); letter-spacing: var(--track); color: var(--ink-soft); }
   .cat .chip { white-space: normal; }
 }
+
+.catalogue-title { margin-bottom: var(--s4); display: flex; align-items: center; gap: var(--s5); --emblem-size: clamp(5rem, 8.5vw, 7rem); }
+.catalogue-title h1 { min-width: 0; overflow-wrap: anywhere; hyphens: auto; }
+.records .record:target { outline: 2px solid var(--rubric); outline-offset: 3px; }
+.source-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--s4) var(--s7);
+}
+.source-list li { border-top: 1px solid var(--rule); padding-top: var(--s3); overflow-wrap: anywhere; }
+.source-list a { font-weight: 700; }
+.source-list li > span { display: block; font-size: var(--fs-md); color: var(--ink-soft); margin-top: var(--s1); }
+@media (max-width: 740px) {
+  .catalogue-title { gap: var(--s3); --emblem-size: clamp(3.75rem, 17vw, 5rem); }
+  .catalogue-title h1 { font-size: clamp(1.75rem, 6.8vw, 2.4rem); }
+  .source-list { grid-template-columns: minmax(0, 1fr); }
+}

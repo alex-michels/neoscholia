@@ -75,19 +75,32 @@
 
 /* Остальные разделы */
 .directory, .feature { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 var(--s7); }
+.directory { --emblem-size: clamp(5rem, 7.6vw, 6.5rem); }
 .directory a {
   display: grid;
-  grid-template-columns: 1fr auto;
+  grid-template-columns: auto minmax(0, 1fr) auto;
   align-items: center;
-  gap: var(--s1) var(--s3);
+  gap: var(--s4);
   border-top: 1px solid var(--rule);
-  padding-block: var(--s4);
+  padding-block: var(--s5);
   color: var(--ink);
   text-decoration: none;
 }
-.directory b { font: var(--fs-h3)/1.25 var(--font-display); }
+.directory b { display: block; margin-bottom: var(--s1); font: var(--fs-h3)/1.25 var(--font-display); }
 .directory .icon { width: 1em; }
-.directory span { color: var(--ink-soft); font-size: var(--fs-md); }
+.dir-copy { min-width: 0; overflow-wrap: anywhere; }
+.dir-copy > span { display: block; color: var(--ink-soft); font-size: var(--fs-md); line-height: 1.4; }
+@media (max-width: 1020px) {
+  .directory { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 640px) {
+  .directory { --emblem-size: clamp(3.75rem, 17vw, 5rem); }
+  .directory a { align-items: start; gap: var(--s3); padding-block: var(--s4); }
+  .directory b { font-size: var(--fs-h4); }
+  .directory .icon { margin-top: .25rem; }
+  .dir-copy > span { font-size: var(--fs-sm); }
+}
+@media print { .directory a { grid-template-columns: 1fr auto; } }
 .directory a:hover { color: var(--rubric); }
 .feature { border-left: 2px solid var(--rubric); padding-left: var(--s5); }
 .feature + .feature { margin-top: var(--s6); }

@@ -42,6 +42,10 @@
   {%- endif -%}
 {%- endfor -%}
 
+{%- if s.sources.length -%}
+  {%- set _ = outline.push({ href: "#sources-h", label: "Издания и источники" }) -%}
+{%- endif -%}
+
 {#- Справка «метка — текст»: под вступлением или в правой колонке. -#}
 {%- macro factsBox(items) %}
 <dl class="facts">
@@ -64,7 +68,7 @@
 
 {#- Запись каталога. Опубликованный текст (есть href) занимает всю ширину: слева описание, справа строки «Основа», «Зачем»… -#}
 {%- macro record(c, groups) %}
-<article class="record{% if c.flag %} record--flag{% endif %}{% if c.href %} record--wide{% endif %}" data-g="{{ c.group }}" data-nowhere="{{ 1 if c.nowhere else 0 }}">
+<article{% if c.id %} id="{{ c.id }}"{% endif %} class="record{% if c.flag %} record--flag{% endif %}{% if c.href %} record--wide{% endif %}" data-g="{{ c.group }}" data-nowhere="{{ 1 if c.nowhere else 0 }}">
           {%- if c.href %}
           <div class="record-main">
           {%- endif %}
@@ -90,7 +94,10 @@
 {%- endmacro %}
 
 <header class="page-head">
-      <h1 id="h1">{{ s.h1 | greek | safe }}</h1>
+      <div class="catalogue-title">
+        {{ ui.emblem(section) }}
+        <h1 id="h1">{{ s.h1 | greek | safe }}</h1>
+      </div>
       {{ ui.toc(outline, "В этом разделе") }}
       <div class="page-head--split">
         <div>
@@ -100,13 +107,13 @@
         {%- if s.editor %}
         <p class="editor">{{ s.editor | safe }}</p>
         {%- endif %}
-        {%- if s.facts and not s.factsAside %}
+        {%- if s.facts and not s.factsAside and s.figure %}
         {{ factsBox(s.facts) }}
         {%- endif %}
         </div>
         {%- if s.figure %}
         {% include s.figure %}
-        {%- elif s.factsAside %}
+        {%- elif s.facts %}
         {{ factsBox(s.facts) }}
         {%- endif %}
       </div>
@@ -206,3 +213,17 @@
     </section>
     {%- endif %}
     {%- endfor %}
+
+    {% if s.sources.length %}
+    <section class="section" aria-labelledby="sources-h">
+      {{ ui.sectionHead("Издания и источники", "", "sources-h") }}
+      <ul class="source-list">
+        {%- for source in s.sources %}
+        <li{% if source.id %} id="{{ source.id }}"{% endif %}>
+          <a href="{{ source.href | escape }}">{{ source.title | escape | greek | safe }}</a>
+          {% if source.note %}<span>{{ source.note | escape | greek | safe }}</span>{% endif %}
+        </li>
+        {%- endfor %}
+      </ul>
+    </section>
+    {% endif %}

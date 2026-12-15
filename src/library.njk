@@ -4,14 +4,28 @@ description: "Все разделы библиотеки Neoscholia: первы�
 nav: "library"
 permalink: "library.html"
 styles: ["library"]
-mock: "У опубликованных переводов указана версия. Остальные тексты готовятся к публикации или рассматриваются как кандидаты."
+mock: "У опубликованных переводов указана версия. В каталогах также есть тексты в работе, кандидаты на перевод и издания для сравнения."
 ---
-{#- Полки собираются из src/_data/sections.yaml: раздел, его описание и тексты на полке. -#}
+{#- Источники полок — sections.yaml и каталоги разделов. -#}
 {%- import "ui.njk" as ui with context -%}
 {%- set links = [] -%}
 {%- for s in sections -%}
   {%- set _ = links.push({ href: "#" + s.key, label: s.title }) -%}
 {%- endfor -%}
+{% macro shelfGroup(s, g) %}
+  {% if g.label %}<h4 class="subhead overline">{{ g.label }}</h4>{% endif %}
+  <ul class="texts">
+    {%- for t in g.items %}
+    <li data-keywords="{{ s.title | escape }} {{ g.label | escape }} {{ t.keywords | escape }}{% if t.published %} опубликовано{% endif %}">
+      <div>
+        {% if t.href %}<a href="{{ t.href }}">{{ t.title | greek | safe }}</a>{% else %}{{ t.title | greek | safe }}{% endif %}
+        {% if t.note %}<span class="info">{{ t.note }}</span>{% endif %}
+      </div>
+      <span class="chip{% if t.published %} chip--status{% endif %}">{{ t.status | fill(collections.all) }}</span>
+    </li>
+    {%- endfor %}
+  </ul>
+{% endmacro %}
 <header class="page-head page-head--split">
       <div>
         <h1 id="lib-h">Библиотека</h1>
@@ -21,7 +35,7 @@ mock: "У опубликованных переводов указана вер�
         <label class="sr-only" for="q">Поиск по библиотеке</label>
         <input class="field" id="q" type="search" placeholder="Автор, название или раздел" autocomplete="off" aria-describedby="hint" aria-controls="collections"
           data-search="#collections" data-search-item=".texts li" data-search-group=".shelf" data-search-head=".subhead" data-empty="#empty" data-search-hint="#hint">
-        <p class="hint" id="hint" role="status">Например, Пиндар, Эол или гармоника</p>
+        <p class="hint" id="hint" role="status">Например, Пиндар, Гален или перипл</p>
       </form>
     </header>
 
@@ -32,37 +46,27 @@ mock: "У опубликованных переводов указана вер�
         {%- for s in sections %}
         <article class="shelf" id="{{ s.key }}" aria-labelledby="{{ s.key }}-h">
           <header>
-            <h3 id="{{ s.key }}-h"><a href="{{ s.href }}">{{ s.title }}</a></h3>
-            <a class="more" href="{{ s.href }}" aria-label="Весь раздел «{{ s.title }}»">{{ s.more }}</a>
-          </header>
-          <p class="scope">{{ s.scope }}</p>
-          {%- for g in s.shelf %}
-          {%- if g.label %}
-          <h4 class="subhead overline">{{ g.label }}</h4>
-          {%- endif %}
-          <ul class="texts">
-            {%- for t in g.items %}
-            <li data-keywords="{{ s.title }} {{ g.label }}{% if t.published %} опубликовано{% endif %}">
+            <a class="shelf-head" href="{{ s.href }}" aria-labelledby="{{ s.key }}-h {{ s.key }}-more">
+              {{ ui.emblem(s.key) }}
               <div>
-                {% if t.href %}<a href="{{ t.href }}">{{ t.title | greek | safe }}</a>{% else %}{{ t.title | greek | safe }}{% endif %}
-                {% if t.note %}<span class="info">{{ t.note }}</span>{% endif %}
+                <h3 id="{{ s.key }}-h">{{ s.title }}</h3>
+                <p class="scope">{{ s.scope }}</p>
               </div>
-              <span class="chip{% if t.published %} chip--status{% endif %}">{{ t.status | fill(collections.all) }}</span>
-            </li>
-            {%- endfor %}
-          </ul>
-          {%- endfor %}
+              <span class="more" id="{{ s.key }}-more">{{ s.more or "Весь раздел →" }}</span>
+            </a>
+          </header>
+          {%- set groups = s | libraryShelf(catalogue) %}
+          {%- if s.shelf or groups.length == 1 %}
+            {% for g in groups %}{{ shelfGroup(s, g) }}{% endfor %}
+          {%- else %}
+            {{ shelfGroup(s, groups[0]) }}
+            <details class="shelf-rest" data-search-more>
+              <summary>Ещё в разделе «{{ s.title }}»</summary>
+              {% for g in groups %}{% if not loop.first %}{{ shelfGroup(s, g) }}{% endif %}{% endfor %}
+            </details>
+          {%- endif %}
         </article>
         {%- endfor %}
         <p class="empty" id="empty" hidden>Попробуйте другое название или имя автора. Если вы ищете упоминания в текстах, откройте <a href="indexes.html">указатели</a>.</p>
       </div>
-    </section>
-
-    <section class="section future" aria-labelledby="future-h">
-      {{ ui.sectionHead("Будущие разделы", "Новый раздел открывается, когда в нём готов первый проверенный текст.", "future-h") }}
-      <ul class="grid grid--3">
-        <li><b>Наука и медицина</b>Гален, «О простых лекарствах»</li>
-        <li><b>География</b>Стефан Византийский</li>
-        <li><b>Хронография</b>Зонара, Дион Кассий</li>
-      </ul>
     </section>

@@ -336,3 +336,56 @@ a.card span { font-size: var(--fs-sm); color: var(--ink-soft); }
    Всё, что переключатель прятал бы, показано сразу; элементы управления, которые без скриптов не работают, скрыты. */
 :root:not([data-view]) [data-when][hidden] { display: block !important; }
 :root:not([data-view]) :is(.site-search, .theme-toggle, .toolbar, .filters, .seg-ctl, .listen, [data-copy], form[role="search"], .hint[role="status"], .fig-body) { display: none; }
+
+/* Лист гравюр 4 × 3. Нумерация с нуля, по умолчанию открытая книга. */
+.emblem {
+  --x: 3;
+  --y: 2;
+  --paper: light-dark(#eee7d9, #372f26);
+  display: grid;
+  place-items: center;
+  width: var(--emblem-size, 6rem);
+  aspect-ratio: 1;
+  background: var(--paper);
+  border-radius: var(--radius);
+  isolation: isolate;
+  flex: none;
+}
+.emblem > span {
+  position: relative;
+  width: 80%;
+  aspect-ratio: 1;
+  overflow: hidden;
+  mix-blend-mode: multiply;
+}
+.emblem img {
+  position: absolute;
+  width: 400%;
+  max-width: none;
+  height: 300%;
+  left: calc(-100% * var(--x));
+  top: calc(-100% * var(--y));
+}
+.emblem--alexander    { --x: 0; --y: 0; }
+.emblem--scholia      { --x: 1; --y: 0; }
+.emblem--music        { --x: 2; --y: 0; }
+.emblem--astronomy    { --x: 3; --y: 0; }
+.emblem--magic        { --x: 0; --y: 1; }
+.emblem--lexicography { --x: 1; --y: 1; }
+.emblem--love         { --x: 2; --y: 1; }
+.emblem--education    { --x: 3; --y: 1; }
+.emblem--science      { --x: 0; --y: 2; }
+.emblem--geography    { --x: 1; --y: 2; }
+.emblem--chronography { --x: 2; --y: 2; }
+
+.emblem--alexander, .emblem--love, .emblem--chronography { --paper: light-dark(#f5e5d9, #422e26); }
+.emblem--scholia, .emblem--geography { --paper: light-dark(#e2edf0, #21343f); }
+.emblem--music, .emblem--science { --paper: light-dark(#e7ecdd, #2b3725); }
+.emblem--magic, .emblem--astronomy { --paper: light-dark(#ebe6ef, #342c3e); }
+:root[data-theme="dark"] .emblem > span { mix-blend-mode: screen; filter: invert(1); opacity: .84; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .emblem > span { mix-blend-mode: screen; filter: invert(1); opacity: .84; }
+}
+@media print {
+  .emblem { display: none; }
+}

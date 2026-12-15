@@ -139,6 +139,35 @@ export default function (eleventyConfig) {
     .map((p) => ({ ...p.data.card, href: p.url.replace(/^\//, ""), version: p.data.version, updated: p.data.updated,
       ladder: p.data.ladder, status: p.data.status, textKey: p.data.textKey }))
     .sort((a, b) => (a.order || 99) - (b.order || 99)));
+  // Three featured translations, independent of the total number of publications.
+  eleventyConfig.addFilter("homeEditions", cards =>
+    cards.filter(c => c.ladder === "text" && c.home !== false).slice(0, 3));
+  // Sections can keep an editorial selection or build their shelf directly from the catalogue.
+  eleventyConfig.addFilter("libraryShelf", (section, catalogue) => {
+    if (section.shelf) return section.shelf;
+    const cat = catalogue[section.key]?.catalogue;
+    if (!cat?.items?.length) throw new Error(section.key + ": нет ни полки, ни каталога");
+    const groups = new Map(cat.groups.map(g => [g.key, { label: g.label, items: [] }]));
+    for (const c of cat.items) {
+      const group = groups.get(c.group);
+      if (!group || !c.id || !c.shelfTitle) throw new Error(section.key + ": проверьте group, id и shelfTitle у «" + c.title + "»");
+      group.items.push({
+        title: c.shelfTitle, href: c.href || section.href + "#" + c.id,
+        status: c.shelfStatus || (c.href ? "опубликовано" : c.plan || "кандидат"), published: Boolean(c.href),
+        keywords: [c.orig, c.title, c.keywords].filter(Boolean).join(" ").replace(/<[^>]+>/g, " "),
+      });
+    }
+    // Keep the first title of each theme visible. All other titles remain searchable.
+    const preview = { items: [] };
+    const rest = [];
+    for (const { label, items } of groups.values()) {
+      if (!items.length) continue;
+      const [first, ...others] = items;
+      preview.items.push({ ...first, note: label });
+      if (others.length) rest.push({ label, items: others });
+    }
+    return [preview, ...rest];
+  });
   eleventyConfig.addWatchTarget("research/studies/");
   // Mark ladder steps up to the current status as done.
   eleventyConfig.addFilter("ladderSteps", (steps, status) => {
