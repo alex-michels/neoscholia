@@ -6,12 +6,24 @@
       catalogue — каталог текстов раздела с фильтрами;
       closing   — «Уже есть на русском» и, если есть, «Исследования раздела»;
       { include, title, note, id } — особый блок раздела из src/_includes/sections/.
-    Опубликованные тексты раздела показываются сами — по полю card страницы текста.
+    Опубликованные тексты раздела показываются по полю card страницы текста, исследования — по studyLists.sections.
     Греческие слова в данных получают lang="grc" сами (фильтр greek); в особых блоках их размечают вручную. -#}
 {%- import "ui.njk" as ui with context -%}
+{%- import "study-list.njk" as works with context -%}
 {%- set s = catalogue[section] -%}
 {%- set pages = collections.all -%}
-{%- set published = pages | publishedCards | inSection(page.url | replace("/", "")) -%}
+{%- set href = page.url | replace("/", "", 1) -%}
+{%- set published = pages | publishedCards | inSection(href) -%}
+{%- set research = [] -%}
+{%- for item in works.items -%}
+  {%- for key in [item.section].concat(item.related or []) -%}
+    {%- if studyLists.sections[key].href == href -%}
+      {%- set _ = research.push(item) -%}
+    {%- endif -%}
+  {%- endfor -%}
+{%- endfor -%}
+{%- set research = (s.studies.items or []).concat(research) -%}
+{%- set researchTitle = s.studies.title or "Исследования раздела" -%}
 
 {#- Оглавление повторяет порядок блоков из YAML. -#}
 {%- set outline = [] -%}
@@ -21,8 +33,8 @@
 {%- for b in s.blocks -%}
   {%- if b == "closing" -%}
     {%- set _ = outline.push({ href: "#ex-h", label: s.exists.title }) -%}
-    {%- if s.studies -%}
-      {%- set _ = outline.push({ href: "#st-h", label: s.studies.title }) -%}
+    {%- if research.length -%}
+      {%- set _ = outline.push({ href: "#st-h", label: researchTitle }) -%}
     {%- endif -%}
   {%- else -%}
     {%- set block = b if b.include else s[b] -%}
@@ -163,21 +175,24 @@
     </section>
     {%- elif b == "closing" %}
 
-    <section class="section{% if s.studies %} split{% endif %}"{% if s.studies %} aria-label="Что уже переведено и исследования"{% else %} aria-labelledby="ex-h"{% endif %}>
+    <section class="section{% if research.length %} split{% endif %}"{% if research.length %} aria-label="Что уже переведено и исследования"{% else %} aria-labelledby="ex-h"{% endif %}>
       <div>
         {{ ui.sectionHead(s.exists.title | greek, s.exists.note | greek, "ex-h") }}
-        <ul class="exists{% if not s.studies %} exists--cols{% endif %}">
+        <ul class="exists{% if not research.length %} exists--cols{% endif %}">
           {%- for e in s.exists.items %}
           <li><span>{{ e[0] | greek | safe }}</span><span>{{ e[1] | greek | safe }}</span></li>
           {%- endfor %}
         </ul>
       </div>
-      {%- if s.studies %}
+      {%- if research.length %}
       <div>
-        {{ ui.sectionHead(s.studies.title | greek, "", "st-h") }}
+        {{ ui.sectionHead(researchTitle | greek, "", "st-h", { href: "studies.html#list-h", label: "Все исследования" }) }}
         <ul class="linklist">
-          {%- for x in s.studies.items %}
-          <li><b>{{ x.title | greek | safe }}</b><span>{{ x.note | greek | safe }}</span></li>
+          {%- for x in research %}
+          <li>
+            <b>{% if x.url %}<a href="{{ x.url }}">{{ x.title | greek | safe }}</a>{% else %}{{ x.title | greek | safe }}{% endif %}</b>
+            <span>{% if x.note %}{{ x.note | greek | safe }}{% else %}{{ works.status(x) }}{% endif %}{% if x.dossier %} · <a href="{{ x.dossier }}">Досье источников</a>{% endif %}</span>
+          </li>
           {%- endfor %}
         </ul>
       </div>

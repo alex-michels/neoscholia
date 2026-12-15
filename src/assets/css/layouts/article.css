@@ -199,3 +199,10 @@
   .text .sn-ref { color: var(--ink); background: none; }
   .fig, .verse, .sch { break-inside: avoid; }
 }
+
+/* В досье нет выносных примечаний. */
+.text.dossier { --col: var(--measure); }
+.dossier h3, .dossier h4 { margin: var(--s6) 0 var(--s3); }
+.dossier pre { white-space: pre-wrap; }
+.dossier :is(ul, ol) { padding-inline-start: 1.4em; }
+.dossier .table { font-size: var(--fs-sm); }

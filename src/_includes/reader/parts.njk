@@ -1,20 +1,22 @@
-{#- Детали страницы чтения (тип reader) — общие для текстов из данных (text-body.njk) и страниц схолий (odyssey-10.njk).
+{#- Детали единого шаблона чтения text-body.njk (тип reader).
     Подключение:  {% import "reader/parts.njk" as rd with context %}
     Стили — assets/css/layouts/reader.css, поведение — assets/js/reader.js и общий assets/js/site.js.
 
-    rd.head(title, sub, badge, ladder, status, note, has)   шапка: заголовок, служебная строка (тело вызова — её <span>),
+    rd.head(title, sub, badge, ladder, status, note, links) шапка: заголовок, служебная строка (тело вызова — её <span>),
                                                             помета «первый перевод», блок статуса, ссылки по странице;
-                                                            has — какие блоки есть на странице: { about, process, versions }
-    rd.toolbar(items, label)                                панель чтения: переход к главе, показ, язык, новые схолии;
-                                                            items — список { href, label, group }: group открывает <optgroup>
+                                                            links — разделы публикации { id, label }
+    rd.toolbar(items, links)                                панель чтения: переход к главе, показ, язык, новые схолии;
+                                                            items — список { id, label, group }: group открывает <optgroup>
     rd.segment(id, notes)                                   сегмент (глава, схолия) с полем примечаний; тело вызова — колонка текста;
                                                             notes — { both: [{ n | id + mark, ru, en, tag }], tagEn } или { ru: [...], en: [...] } с полем text
     rd.segHead(id, level, ref, lemma)                       шапка сегмента: номер-заголовок со ссылкой на себя; тело вызова — чипы, кнопки
     rd.chips(main, more, flag)                              чипы сегмента: main — { text, href } (страницы издания), more — список строк, flag — помета киноварью
     rd.part(lang, orig, ru, en, sigla, label)               оригинал и два перевода; sigla и label — подпись части схолии
+    rd.chapter(t, c)                                        глава с уже расставленными или концевыми ссылками на примечания
+    rd.listen(c, audio)                                     озвучка при совпадении текста с манифестом
     rd.disclosure(summary, items)                           раскрывающийся список (аппарат издания)
     rd.reviewLog(summary, entries)                          журнал рецензии; запись — { role | step, who, text, mqm, pending, items: [{ grc, was, verdict }] }
-    rd.textFoot(cite, versions, licenses, ai, sep)          подвал текста: цитирование и версии, источник и лицензии, роль ИИ
+    rd.textFoot(cite, versions, licenses, ai)               подвал текста: цитирование и версии, источник и лицензии, роль ИИ
     rd.grc(html)                                            строка из данных (это HTML) с размеченным греческим: lang="grc" -#}
 {%- import "ui.njk" as ui with context -%}
 
@@ -22,7 +24,7 @@
 {{ html | greek | safe }}
 {%- endmacro %}
 
-{% macro head(title, sub, badge, ladder, status, note, has) -%}
+{% macro head(title, sub, badge, ladder, status, note, links) -%}
 <header class="page-head page-head--split publication">
     <div>
       <p class="kicker">Оригинал и перевод</p>
@@ -36,35 +38,35 @@
       {%- endif %}
       <nav class="actions" aria-label="На странице">
         <a class="btn btn--primary" href="#text">Читать текст <span aria-hidden="true">↓</span></a>
-        {%- if has.about %}
-        <a href="#about">О тексте</a>
-        {%- endif %}
-        {%- if has.process %}
-        <a href="#process">Как сделан перевод</a>
-        {%- endif %}
-        {%- if has.versions %}
-        <a href="#versions">Версии</a>
-        {%- endif %}
-        <a href="#cite">Как цитировать</a>
+        {%- for link in links %}
+        <a href="#{{ link.id }}">{{ link.label }}</a>
+        {%- endfor %}
       </nav>
     </div>
     {{ ui.status(ladder, status, note) }}
   </header>
 {%- endmacro %}
 
-{% macro toolbar(items, label="Перейти к части текста") -%}
+{% macro toolbar(items, links) -%}
 <div class="toolbar reader-tools" role="group" aria-label="Режим чтения">
-      <select class="jump" data-jump aria-label="{{ label }}">
+      <select class="jump" data-jump aria-label="Перейти к разделу или фрагменту текста">
         <option value="" selected disabled>Перейти</option>
         <option value="#text">К тексту</option>
         <option value="#top">В начало страницы</option>
+        <optgroup label="О публикации">
+          {%- for link in links %}
+          <option value="#{{ link.id }}">{{ link.label }}</option>
+          {%- endfor %}
+          <option value="#lic-h">Источник и лицензии</option>
+          <option value="#ai-h">Роль ИИ</option>
+        </optgroup>
         {%- set grouped = false %}
         {%- for i in items %}
         {%- if i.group %}
         {% if grouped %}</optgroup>{% endif %}<optgroup label="{{ i.group }}">
         {%- set grouped = true %}
         {%- endif %}
-        <option value="{{ i.href }}">{{ i.label }}</option>
+        <option value="#{{ i.id }}">{{ i.label }}</option>
         {%- endfor %}
         {% if grouped %}</optgroup>{% endif %}
       </select>
@@ -132,6 +134,25 @@
             </div>
 {%- endmacro %}
 
+{% macro chapter(t, c) -%}
+{%- if t.inlineNotes -%}
+{{ part(t.origLang, c.orig or c.latin, c.ru, c.en) }}
+{%- else -%}
+{%- set ru %}{{ c.ru | safe }}{% for n in c.notes %}<sup class="n"><a href="#n{{ n.n }}">{{ n.n }}</a></sup>{% endfor %}{% endset -%}
+{%- set en %}{{ c.en | safe }}{% for n in c.notes %}<sup class="n"><a href="#n{{ n.n }}-en">{{ n.n }}</a></sup>{% endfor %}{% endset -%}
+{{ part(t.origLang, c.orig or c.latin, ru, en) }}
+{%- endif -%}
+{%- endmacro %}
+
+{% macro listen(c, audio) -%}
+{%- for lang in ["ru", "en"] %}
+{%- set a = audio[lang][c.chapter] if audio[lang] else none %}
+{%- if a and a.hash == (c[lang] | textHash) %}
+<button type="button" class="btn btn--ghost btn--sm listen" data-lang="{{ lang }}"{% if lang == "en" %} lang="en"{% endif %} data-src="{{ page.url | rootPrefix }}audio/{{ textKey }}/{{ a.url.split('/') | last }}" data-fallback="{{ a.url }}" aria-pressed="false" aria-label="{{ 'Слушать перевод главы ' if lang == 'ru' else 'Listen to the translation of chapter ' }}{{ c.chapter }}">{{ 'Слушать' if lang == 'ru' else 'Listen' }} <span class="dur">{{ (a.seconds / 60) | round(0, "ceil") }} {{ 'мин' if lang == 'ru' else 'min' }}</span></button>
+{%- endif %}
+{%- endfor -%}
+{%- endmacro %}
+
 {% macro disclosure(summary, items) -%}
 {%- if items and items.length %}
 <details class="disclosure">
@@ -145,32 +166,16 @@
 {%- endif %}
 {%- endmacro %}
 
-{#- В данных встречаются два вида записи: role или step — название шага; pending — строка с текстом ожидания
-    или просто отметка true при обычном text. -#}
 {% macro reviewLog(summary, entries) -%}
 {%- if entries and entries.length %}
 <details class="disclosure">
             <summary>{{ grc(summary) }}</summary>
-            <ol class="log">
-              {%- for e in entries %}
-              <li><span class="who"><b>{{ e.role if e.role else e.step }}</b> {{ e.who }}</span><span{% if e.pending %} class="pending"{% endif %}>
-                {%- if e.mqm %}<span class="mqm">{{ e.mqm }}</span><br>{% endif -%}
-                {{ grc((e.pending if e.pending is string else e.text)) }}
-                {%- if e.items %}
-                <ul>
-                  {%- for it in e.items %}
-                  <li><b lang="grc">{{ it.grc }}</b> — {{ grc(it.was) }}. Итог — {{ grc(it.verdict) }}.</li>
-                  {%- endfor %}
-                </ul>
-                {%- endif -%}
-              </span></li>
-              {%- endfor %}
-            </ol>
+            {{ ui.reviewEntries(entries) }}
           </details>
 {%- endif %}
 {%- endmacro %}
 
-{% macro textFoot(cite, versions, licenses, ai, sep=". ") -%}
+{% macro textFoot(cite, versions, licenses, ai) -%}
 <footer class="text-foot">
       <section aria-labelledby="cite">
         <h2 class="overline" id="cite">Как цитировать</h2>
@@ -179,7 +184,7 @@
         <h2 class="overline" id="versions">Версии</h2>
         <ul class="versions">
           {%- for v in versions %}
-          <li><b>{{ v.version }}</b> · {{ v.date }}{{ sep }}{{ grc(v.text) }}</li>
+          <li><b>{{ v.version }}</b> · <time datetime="{{ v.date | isoDate }}">{{ v.date }}</time>. {{ grc(v.text) }}</li>
           {%- endfor %}
         </ul>
         {%- endif %}

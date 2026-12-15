@@ -94,7 +94,9 @@
    "grc": []
   },
   "exclude": [
-   "Александр Михельс"
+   "Александр Михельс",
+   "Александр[а-я]* Афродисийск",
+   "Alexander of Aphrodisias"
   ]
  },
  {
@@ -291,7 +293,11 @@
    ],
    "grc": []
   },
-  "exclude": []
+  "exclude": [],
+  "exclude_pages": [
+   "synopsis-musicae",
+   "synopsis-musicae-latin"
+  ]
  },
  {
   "id": "cleitus",
@@ -340,6 +346,9 @@
   "exclude": [
    "Птолемей, «Альмагест»",
    "Птолемея нельзя"
+  ],
+  "only_pages": [
+   "zacher-1"
   ]
  },
  {
@@ -460,6 +469,9 @@
    "Атталом Родосским",
    "Атталу, чем к Гиппарху",
    "Атталом: Lightfoot"
+  ],
+  "only_pages": [
+   "zacher-1"
   ]
  },
  {
@@ -971,7 +983,9 @@
    ],
    "grc": []
   },
-  "exclude": []
+  "exclude": [
+   "Liber de quatuor"
+  ]
  },
  {
   "id": "hercules",
@@ -1081,7 +1095,11 @@
    ],
    "grc": []
   },
-  "exclude": []
+  "exclude": [],
+  "exclude_pages": [
+   "synopsis-musicae",
+   "synopsis-musicae-latin"
+  ]
  },
  {
   "id": "vulcan",
@@ -1995,7 +2013,9 @@
    ],
    "grc": []
   },
-  "exclude": []
+  "exclude": [
+   "Musici scriptores Graeci"
+  ]
  },
  {
   "id": "romans",
@@ -2849,5 +2869,75 @@
    ]
   },
   "exclude": []
+ },
+ {
+  "id": "pythagoreans",
+  "ru": "Пифагорейцы",
+  "en": "Pythagoreans",
+  "orig": "Πυθαγόρειοι",
+  "kind": "other",
+  "gloss_ru": "последователи Пифагора",
+  "gloss_en": "followers of Pythagoras",
+  "wikidata": "",
+  "pleiades": "",
+  "patterns": {
+   "ru": [
+    "[Пп]ифагорейц"
+   ],
+   "en": [
+    "Pythagoreans"
+   ],
+   "la": [],
+   "grc": []
+  },
+  "exclude": []
+ },
+ {
+  "id": "christ",
+  "ru": "Христос",
+  "en": "Christ",
+  "orig": "Χριστός",
+  "kind": "god",
+  "gloss_ru": "упомянут в связи с Посланием к Ефесянам",
+  "gloss_en": "mentioned in connection with the Epistle to the Ephesians",
+  "wikidata": "",
+  "pleiades": "",
+  "patterns": {
+   "ru": [
+    "Христ(?:ос|[ауе]|ом|ов[а-я]*)\\b"
+   ],
+   "en": [
+    "Christ\\b"
+   ],
+   "la": [],
+   "grc": []
+  },
+  "exclude": []
+ },
+ {
+  "id": "god",
+  "ru": "Бог",
+  "en": "God",
+  "orig": "θεός",
+  "kind": "god",
+  "gloss_ru": "в «Синопсисе музыки» с Богом сопоставляется гармония вселенной",
+  "gloss_en": "compared with the harmony of the universe in the Synopsis of Music",
+  "wikidata": "",
+  "pleiades": "",
+  "patterns": {
+   "ru": [
+    "Бог(?:а|у|ом|е)?\\b"
+   ],
+   "en": [
+    "God\\b"
+   ],
+   "la": [],
+   "grc": []
+  },
+  "exclude": [],
+  "only_pages": [
+   "synopsis-musicae",
+   "synopsis-musicae-latin"
+  ]
  }
 ]

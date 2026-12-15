@@ -1,6 +1,6 @@
 /* Neoscholia — страница чтения (тип reader): оригинал и перевод идут в основной колонке
    (только перевод / параллельно / только оригинал), новые схолии стоят на поле, как в кодексе.
-   Разметка — reader/parts.njk (страницы из text-body.njk и страницы схолий), поведение — reader.js и site.js.
+   Разметка — text-body.njk и reader/, поведение — reader.js и site.js.
 
    Состояние чтения лежит на <html>: data-view = translation | parallel | original, data-tr = ru | en,
    data-notes = on | off. Атрибуты ставит скрипт в <head>; без скриптов их нет, и тогда действует вид
@@ -45,7 +45,7 @@
   .reader-tools { position: static; }
 }
 
-/* ---------- вводная панель: «О тексте» или стихи, к которым относятся схолии ---------- */
+/* ---------- введение и стихи, к которым относятся схолии ---------- */
 .intro, .verses { margin-block: var(--s6); padding: clamp(1rem, 3vw, 2rem); }
 .intro { display: grid; grid-template-columns: minmax(8rem, 1fr) minmax(0, var(--measure)) 1fr; gap: 0 var(--s4); }
 .intro > h2 { margin-top: .35rem; color: var(--rubric); }
@@ -57,8 +57,8 @@
 .intro.is-folded:not(.is-open) .fold { -webkit-mask-image: linear-gradient(to bottom, var(--ink) calc(100% - 5rem), transparent); mask-image: linear-gradient(to bottom, var(--ink) calc(100% - 5rem), transparent); }
 .fold-more { margin-top: var(--s3); }
 
-.verses-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--s4) var(--s7); }
-.verses ol { list-style: none; padding: 0; display: block; font-size: inherit; counter-reset: v; }
+.verses .verses-grid { gap: var(--s4) var(--s7); }
+.verses ol { list-style: none; padding: 0; display: block; font-size: inherit; white-space: normal; counter-reset: v; }
 .verses li { display: grid; grid-template-columns: 1.6rem minmax(0, 1fr); gap: var(--s2); align-items: baseline; }
 .verses li::before { counter-increment: v; content: counter(v); font-family: var(--font-label); font-size: var(--fs-xs); color: var(--ink-soft); text-align: right; font-variant-numeric: lining-nums tabular-nums; }
 .verses [lang="grc"] li { font-size: var(--fs-lg); }
@@ -168,7 +168,7 @@ sup.n::before { content: "\2060"; }  /* соединитель слов: зна�
 /* колонка параллельного текста не должна быть теснее сорока знаков: на планшете оригинал стоит над переводом */
 @media (max-width: 900px) {
   .intro { display: block; }
-  .part, .verses-grid { grid-template-columns: minmax(0, 1fr); }
+  .part { grid-template-columns: minmax(0, 1fr); }
   :root:not([data-view="translation"]):not([data-view="original"]) .tr-text { border-left: 2px solid var(--rubric); padding-left: var(--s4); }
   .text-foot { grid-template-columns: minmax(0, 1fr); }
 }

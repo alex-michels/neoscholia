@@ -1,110 +1,151 @@
-"""Build the site indexes (authors, works and passages, places, names and myths).
-
-The gazetteer lives in research/indexes/ (one JSON file per index, made with model help and reviewed):
-  names.json, places.json, authors.json — entries with name forms, glosses, Wikidata/Pleiades ids and
-  regular-expression patterns for every form of the name;
-  works.json — works with their author and the passages cited (loci), each with the place where it is cited.
-This script finds every mention of every entry in the texts of the library, checks that the cited anchors
-exist, and writes src/_data/indexes.json for the page indexes.html. Run it again after a text changes:
-  python scripts/build-indexes.py            # build
-  python scripts/build-indexes.py --check-ids  # also compare Wikidata labels and Pleiades titles (network)
-"""
+"""Build the four cross-publication indexes. See research/indexes/README.md."""
+import hashlib
 import html
 import json
 import re
+import subprocess
 import sys
 import urllib.request
 from pathlib import Path
 
 sys.stdout.reconfigure(encoding="utf-8")
+sys.stderr.reconfigure(encoding="utf-8")
 ROOT = Path(__file__).resolve().parents[1]
 GAZ = ROOT / "research" / "indexes"
 OUT = ROOT / "src" / "_data" / "indexes.json"
 
-TEXTS = {  # page → short name used in the index
-    "zacher-1": "Эпитома Цахера, кн. I",
-    "odyssey-10": "Схолии к «Одиссее» X",
-    "study-laestrygonians": "«Пергам против Александрии?»",
-}
+
+def read(path):
+    return json.loads(path.read_text(encoding="utf-8-sig"))
+
+
+def load(name):
+    return read(GAZ / f"{name}.json")
+
+
+def corpus():
+    command = "import {corpus} from './lib/publications.js'; console.log(JSON.stringify(corpus()))"
+    return json.loads(subprocess.check_output(
+        ["node", "--input-type=module", "-e", command], cwd=ROOT, encoding="utf-8"))
+
+
+PAGES = corpus()
+PDF = load("dissertation")
+SOURCES = [{"id": Path(p["href"]).stem, "label": p["label"], "href": p["href"], "type": p["type"],
+            "version": p.get("version", "")} for p in PAGES] + [PDF["source"]]
+TEXTS = {p["id"]: p["label"] for p in SOURCES}
+HREFS = {p["id"]: p["href"] for p in SOURCES}
 
 
 def strip(s):
-    return html.unescape(re.sub(r"<[^>]+>", " ", s))
+    # Ignore markup, URL components and Markdown link targets.
+    return html.unescape(re.sub(r"<[^>]+>|\]\([^)]+\)|https?://\S+", " ", s or ""))
 
 
-# ---------- text units: (page, anchor, label, [strings]) ----------
-def units():
-    out = []
-    z = json.loads((ROOT / "src/_data/texts/zacher-1.json").read_text(encoding="utf-8"))
-    for c in z["chapters"]:
-        out.append(("zacher-1", f"c{c['chapter']}", f"I.{c['chapter']}", [c["latin"], c["ru"], c["en"]]))
-        for n in c["notes"]:
-            out.append(("zacher-1", f"n{n['n']}", f"прим. {n['n']}", [n["ru"], n["en"]]))
+def reader_units(p):
+    """The same two data formats as text-body.njk. A bilingual note is one reference."""
+    base = ROOT / "src/_data"
+    filename = p["key"] + ".json"
+    is_scholia = (base / "scholia" / filename).exists()
+    data = read(base / ("scholia" if is_scholia else "texts") / filename)
+    t = p.get("edition", data)
+    yield "text", "текст", [t["title"], t.get("subtitle"), t.get("source")]
+    if t.get("intro_ru"):
+        yield "about", "введение", [t["intro_ru"], t.get("intro_en")]
+    if is_scholia:
+        verses = [v[k] for v in data["homer"] for k in ("grc", "ru", "en")]
+        yield "homer-h", t["verseTitle"].split(" — ")[0], [t["verseSource"], t["verseTitle"], *verses]
+        for s in data["scholia"]:
+            yield s["id"], s["ref"], [s["lemma"], *(part[k] for part in s["parts"] for k in ("grc", "ru", "en"))]
+            for n in s["notes"]:
+                yield n["id"], f"прим. {n['mark']}", [n["ru"], n["en"]]
+    else:
+        for c in data["chapters"]:
+            h = c.get("heading") or {}
+            yield "c" + str(c["chapter"]), t.get("refPrefix", "") + str(c["chapter"]), [
+                h.get("ru"), h.get("en"), c.get("orig", c.get("latin")), c["ru"], c["en"]]
+            notes = {n["n"]: [n["ru"], n["en"]] for n in c.get("notes", [])}
+            for lang in ("ru", "en"):
+                for n in c.get("notes_" + lang, []):
+                    notes.setdefault(n["n"], []).append(n["text"])
+            for num, texts in notes.items():
+                yield f"n{num}", f"прим. {num}", texts
+    if t.get("bibliography"):
+        yield "bibliography", "литература", [item[k] for item in t["bibliography"] for k in ("ru", "en")]
+    if t.get("process"):
+        yield "process", "подготовка текста", [t["process"]["text"]]
 
-    o = json.loads((ROOT / "src/_data/scholia/odyssey-10.json").read_text(encoding="utf-8"))
-    out.append(("odyssey-10", "homer-h", "Од. 10.1–4", [strip(v[k]) for v in o["homer"] for k in ("grc", "ru", "en")]))
-    for s in o["scholia"]:
-        out.append(("odyssey-10", s["id"], s["ref"], [strip(p[k]) for p in s["parts"] for k in ("grc", "ru", "en")]))
-        for n in s["notes"]:
-            out.append(("odyssey-10", n["id"], f"прим. {n['mark']}", [strip(n["ru"]), strip(n["en"])]))
 
-    a = (ROOT / "research/studies/laestrygonians/article.md").read_text(encoding="utf-8")
-    notes = dict(re.findall(r"^\[\^(\d+)\]:\s*(.+)$", a, re.M))
-    body = re.sub(r"^\[\^\d+\]:.*$", "", a, flags=re.M)
-    secs = {}
-    for part in re.split(r"^## ", body, flags=re.M)[1:]:
-        title, _, text = part.partition("\n")
-        secs[title.strip()] = text
-    out.append(("study-laestrygonians", "abstract", "аннотация",
-                [v for k, v in secs.items() if k.startswith(("Аннотация", "Abstract"))]))
-    for k, v in secs.items():
-        m = re.match(r"(\d+)\.\s", k)
+def article_units(p):
+    path = ROOT / "research/studies" / p["key"] / "article.md"
+    source = path.read_text(encoding="utf-8")
+    notes = re.findall(r"^\[\^(\d+)\]:\s*(.+)$", source, re.M)
+    body = re.sub(r"^\[\^\d+\]:.*$", "", source, flags=re.M)
+    sections = [part.partition("\n") for part in re.split(r"^## ", body, flags=re.M)[1:]]
+    abstracts = [v for k, _, v in sections if k.startswith(("Аннотация", "Abstract"))]
+    if abstracts:
+        yield "abstract", "аннотация", abstracts
+    for title, _, text in sections:
+        m = re.match(r"(\d+)\.\s", title)
         if m:
-            out.append(("study-laestrygonians", f"s{m.group(1)}", f"§ {m.group(1)}", [k, v]))
-        elif k.startswith("Приложение"):
-            for i, block in enumerate(re.split(r"^### ", v, flags=re.M)[1:], 1):
+            yield f"s{m[1]}", f"§ {m[1]}", [title, text]
+        elif title.startswith("Приложение"):
+            intro, *blocks = re.split(r"^### ", text, flags=re.M)
+            yield "appx", "приложение", [title, intro]
+            for i, block in enumerate(blocks, 1):
                 parts = block.split("\n", 1)[0].split(" · ")
                 greek_lemma = len(parts) > 1 and re.search(r"[Ͱ-Ͽἀ-῿]", parts[1])
                 head = parts[0] + (" " + parts[1] if greek_lemma else "")
-                out.append(("study-laestrygonians", f"appx-{i}", f"приложение, {head}", [block]))
-    for n, t in notes.items():
-        out.append(("study-laestrygonians", f"n{n}", f"прим. {n}", [t]))
-    return out
+                yield f"appx-{i}", f"приложение, {head}", [block]
+        elif title.startswith("Литература"):
+            yield "refs", "литература", [text]
+    for n, t in notes:
+        yield f"n{n}", f"прим. {n}", [t]
+
+
+def dossier_units(p):
+    for part in p["sections"]:
+        yield part["id"], "§ " + part["number"], [part["name"], part["body"]]
+
+
+def units():
+    readers = {"article": article_units, "reader": reader_units, "dossier": dossier_units}
+    return [(Path(p["href"]).stem, anchor, label, [strip(x) for x in strings])
+            for p in PAGES for anchor, label, strings in readers[p["type"]](p)]
 
 
 def compile_entry(e):
     pats = [p for lang in ("ru", "en", "la", "grc") for p in e.get("patterns", {}).get(lang, []) if p]
-    rx = [re.compile(r"(?<![\w])(?:" + p + ")") for p in pats]
-    ex = [re.compile(p) for p in e.get("exclude", []) if p]
-    return rx, ex
+    # Group alternatives so the regex engine only scans a passage once per entry.
+    rx = re.compile("|".join(pats)) if pats else None
+    return rx, [re.compile(p) for p in e.get("exclude", []) if p]
 
 
 def find_refs(e, unit_list):
     rx, ex = compile_entry(e)
+    if not rx:
+        return []
     refs = []
     for page, anchor, label, strings in unit_list:
-        text = " \n ".join(strings)
-        hit = False
-        for r in rx:
-            for m in r.finditer(text):
-                around = text[max(0, m.start() - 40): m.end() + 40]
-                if not any(x.search(around) for x in ex):
-                    hit = True
-                    break
-            if hit:
+        if page not in e.get("only_pages", TEXTS) or page in e.get("exclude_pages", []):
+            continue
+        text = strings if isinstance(strings, str) else " \n ".join(strings)
+        for m in rx.finditer(text):
+            if m.start() and (text[m.start() - 1].isalnum() or text[m.start() - 1] == "_"):
+                continue
+            around = text[max(0, m.start() - 40): m.end() + 40]
+            if not any(x.search(around) for x in ex):
+                refs.append({"page": page, "anchor": anchor, "label": label})
                 break
-        if hit:
-            refs.append({"page": page, "anchor": anchor, "label": label})
     return refs
 
 
 def group(refs):
-    """refs → [{text, links:[{href,label}]}] in the order of TEXTS."""
     out = []
     for page, name in TEXTS.items():
-        links = [{"href": f"{r['page']}.html#{r['anchor']}", "label": r["label"]} for r in refs if r["page"] == page]
+        links = [{"href": f"{HREFS[page]}#{r['anchor']}", "label": r["label"]} for r in refs if r["page"] == page]
         if links:
-            out.append({"text": name, "links": links})
+            out.append({"id": page, "text": name, "links": links})
     return out
 
 
@@ -112,29 +153,70 @@ def sort_key(s):
     return s.lower().replace("ё", "е").lstrip("«(„")
 
 
-def load(name):
-    p = GAZ / f"{name}.json"
-    return json.loads(p.read_text(encoding="utf-8")) if p.exists() else []
+def locus_key(s):
+    return [int(x) if x.isdigit() else x for x in re.split(r"(\d+)", s)]
+
+
+def pdf_refs(section, entry_id):
+    """Intervals are inclusive and use PDF page numbers, including covers."""
+    previous = 0
+    refs = []
+    for span in PDF["pages"].get(section, {}).get(entry_id, []):
+        limits = str(span).split("-")
+        start, end = int(limits[0]), int(limits[-1])
+        if len(limits) > 2 or not previous < start <= end <= PDF["page_count"]:
+            raise ValueError(f"{section}/{entry_id}: неверный диапазон страниц PDF {span}")
+        previous = end
+        refs.append({"page": PDF["source"]["id"], "anchor": f"page={start}", "label": "–".join(limits)})
+    return refs
+
+
+def dictionary(key):
+    entries = load(key) + PDF["entries"].get(key, [])
+    if key == "works":
+        by_id = {w["id"]: w for w in entries}
+        for item in load("dossiers"):
+            if item["id"] in by_id:
+                by_id[item["id"]]["loci"].extend(item["loci"])
+            else:
+                entries.append(item)
+    ids = {e["id"] for e in entries}
+    if len(ids) != len(entries):
+        raise ValueError(f"{key}: повторяется идентификатор")
+    missing = PDF["pages"].get(key, {}).keys() - ids
+    if missing:
+        raise ValueError(f"{key}: нет статей для ссылок на PDF {missing}")
+    for e in entries:
+        for scope in ("only_pages", "exclude_pages"):
+            if set(e.get(scope, [])) - TEXTS.keys():
+                raise ValueError(f"{key}/{e['id']}: неизвестная публикация в {scope}")
+    return entries
 
 
 def main():
-    unit_list = units()
+    if len(SOURCES) != len(TEXTS):
+        raise ValueError("Повторяющийся адрес публикации")
+    if hashlib.sha256((ROOT / PDF["file"]).read_bytes()).hexdigest() != PDF["sha256"]:
+        raise ValueError("PDF изменился. Проверьте пагинацию в research/indexes/dissertation.json.")
+    unit_list = [(p, a, l, " \n ".join(strings)) for p, a, l, strings in units()]
     anchors = {(p, a): label for p, a, label, _ in unit_list}
+    if len(anchors) != len(unit_list):
+        raise ValueError("Повторяющийся якорь в публикации")
     problems = []
     sections = {}
 
     for key, title in (("names", "Имена и мифы"), ("places", "Места"), ("authors", "Авторы")):
         entries = []
-        for e in load(key):
-            refs = find_refs(e, unit_list)
+        for e in dictionary(key):
+            refs = find_refs(e, unit_list) + pdf_refs(key, e["id"])
             if not refs and key != "authors":  # an author may be cited without being named; see below
-                problems.append(f"{key}: {e['id']} ({e['ru']}) — no mentions found")
+                print(f"Пропуск {key}: {e['id']} ({e['ru']}) — нет упоминаний")
                 continue
             entries.append({k: e.get(k, "") for k in ("id", "ru", "en", "orig", "kind", "gloss_ru", "wikidata", "pleiades")}
                            | {"refs": group(refs), "n": len(refs)})
         sections[key] = {"title": title, "entries": sorted(entries, key=lambda x: sort_key(x["ru"]))}
 
-    works = load("works")
+    works = dictionary("works")
     authors = {a["id"]: a for a in sections["authors"]["entries"]}
     wentries = []
     for w in works:
@@ -144,21 +226,35 @@ def main():
                 problems.append(f"works: {w['id']} {l['locus']} — anchor {l['page']}#{l['anchor']} not found")
                 continue
             loci.setdefault(l["locus"], []).append({"page": l["page"], "anchor": l["anchor"], "label": anchors[(l["page"], l["anchor"])]})
+        pdf = pdf_refs("works", w["id"])
+        if pdf:
+            loci.setdefault("", []).extend(pdf)
+        if w.get("author_id") not in (None, "", "anon") and w["author_id"] not in authors:
+            problems.append(f"works: {w['id']} — неизвестный автор {w['author_id']}")
         if not loci:
-            problems.append(f"works: {w['id']} ({w['ru']}) — no passages")
+            problems.append(f"works: {w['id']} ({w['ru']}) — не указаны места")
             continue
-        def locus_key(s):
-            return [int(x) if x.isdigit() else x for x in re.split(r"(\d+)", s)]
         a = authors.get(w.get("author_id", ""))
         wentries.append({"id": w["id"], "ru": w["ru"], "en": w.get("en", ""), "orig": w.get("orig", ""), "abbr": w.get("abbr", ""),
                          "wikidata": w.get("wikidata", ""), "author": a["ru"] if a else "", "author_id": a["id"] if a else "",
                          "loci": [{"locus": k, "refs": group(v)} for k, v in sorted(loci.items(), key=lambda kv: locus_key(kv[0]))],
                          "n": sum(len(v) for v in loci.values())})
-    sections["works"] = {"title": "Произведения", "entries": sorted(wentries, key=lambda x: (sort_key(x["author"] or "яя"), sort_key(x["ru"])))}
+    sections["works"] = {"title": "Произведения", "entries": sorted(wentries, key=lambda x: (sort_key(x["author"] or x["ru"]), sort_key(x["ru"])))}
+    # A source filter also keeps authors cited only through a work and hides unrelated passages.
+    for sec in sections.values():
+        for entry in sec["entries"]:
+            ids = set()
+            for item in entry.get("loci", [entry]):
+                item["sources"] = " ".join(r["id"] for r in item["refs"])
+                ids.update(item["sources"].split())
+            entry["sources"] = " ".join(sorted(ids))
     for a in sections["authors"]["entries"]:
-        a["works"] = [{"id": w["id"], "ru": w["ru"]} for w in sections["works"]["entries"] if w["author_id"] == a["id"]]
+        a["works"] = [{k: w[k] for k in ("id", "ru", "sources")} for w in sections["works"]["entries"] if w["author_id"] == a["id"]]
+        cited_in = {p for w in a["works"] for p in w["sources"].split()}
+        a["work_sources"] = " ".join(sorted(cited_in))
+        a["sources"] = " ".join(sorted(cited_in.union(a["sources"].split())))
     for a in [a for a in sections["authors"]["entries"] if not a["refs"] and not a["works"]]:
-        problems.append(f"authors: {a['id']} ({a['ru']}) — neither mentioned nor cited")
+        print(f"Пропуск authors: {a['id']} ({a['ru']}) — в публикациях нет упоминаний или цитат")
     sections["authors"]["entries"] = [a for a in sections["authors"]["entries"] if a["refs"] or a["works"]]
 
     order = ["authors", "works", "places", "names"]
@@ -174,10 +270,27 @@ def main():
             if ch not in letters:
                 letters.append(ch)
         s["letters"] = letters
-    OUT.write_text(json.dumps({"order": order, "sections": sections}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
+    coverage = {s["id"]: 0 for s in SOURCES}
+    for sec in sections.values():
+        for entry in sec["entries"]:
+            for item in entry.get("loci", [entry]):
+                for ref in item["refs"]:
+                    coverage[ref["id"]] += len(ref["links"])
+    for s in SOURCES:
+        s["count"] = coverage[s["id"]]
+        if not s["count"]:
+            problems.append(f"{s['id']}: публикация не представлена в указателях")
     print({k: sections[k]["count"] for k in order})
-    for p in problems:
-        print("!", p)
+    print(coverage)
+    if problems:
+        raise SystemExit("\n".join(problems))
+    output = {"sources": SOURCES, "order": order, "sections": sections}
+    data = json.dumps(output, ensure_ascii=False, indent=1) + "\n"
+    if "--check" in sys.argv:
+        if not OUT.exists() or OUT.read_text(encoding="utf-8") != data:
+            raise SystemExit("Указатели устарели. Запустите python scripts/build-indexes.py")
+    else:
+        OUT.write_text(data, encoding="utf-8", newline="\n")
 
     if "--check-ids" in sys.argv:
         check_ids(sections)

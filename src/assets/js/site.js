@@ -116,7 +116,7 @@
     function apply() {
       var shown = 0;
       items.forEach(function (it) {
-        var ok = (current === 'all' || it.dataset.g === current) &&
+        var ok = (current === 'all' || (it.dataset.g || '').split(/\s+/).includes(current)) &&
           flags.every(function (f) { return !on(f) || it.dataset[f.dataset.flag] === (f.dataset.flagValue || '1'); });
         it.hidden = !ok; if (ok) shown++;
       });
@@ -191,6 +191,7 @@
   // дополнительные слова в data-keywords (например, название раздела);
   // data-search-group — контейнеры, которые прячутся целиком, если в них ничего не найдено;
   // data-search-head — подзаголовки: прячутся, если до следующего подзаголовка нет видимых элементов;
+  // data-search-source — выбор публикации. data-sources перечисляет её идентификатор у записей и ссылок.
   // data-empty="#элемент" показывается, когда ничего не найдено; data-search-hint="#элемент" — строка с числом найденного.
   $$('input[data-search]').forEach(function (q) {
     var area = document.querySelector(q.dataset.search); if (!area) return;
@@ -203,29 +204,63 @@
     var idle = hint ? hint.textContent : '';
     function text(el) { var t = q.dataset.searchText ? el.querySelector(q.dataset.searchText) : null; return norm((t || el).textContent + ' ' + (el.dataset.keywords || '')); }
     var labels = items.map(text);
+    var source = q.dataset.searchSource && document.querySelector(q.dataset.searchSource);
+    var sources = source ? $$('[data-sources]', area) : [];
+    function matchesSource(el) {
+      return !source || !source.value || el.dataset.sources.split(' ').includes(source.value);
+    }
+    function updateSource() {
+      sources.forEach(function (el) { el.hidden = !matchesSource(el); });
+      q.dispatchEvent(new Event('input'));
+    }
+    if (source) {
+      source.hidden = false;
+      source.addEventListener('change', updateSource);
+    }
     q.addEventListener('input', function () {
       var term = norm(q.value.trim()), total = 0;
-      items.forEach(function (it, i) { var hit = !term || labels[i].includes(term); it.hidden = !hit; if (hit) total++; });
+      var active = !!(term || (source && source.value));
+      items.forEach(function (it, i) {
+        var hit = (!term || labels[i].includes(term)) && matchesSource(it);
+        it.hidden = !hit;
+        if (hit) total++;
+      });
       if (headSel) $$(headSel, area).forEach(function (h) {
         var n = h.nextElementSibling, any = false;
         while (n && !n.matches(headSel)) {
           if (n.matches(itemSel) ? !n.hidden : !!n.querySelector(itemSel + ':not([hidden])')) any = true;
           n = n.nextElementSibling;
         }
-        h.hidden = !!term && !any;
+        h.hidden = active && !any;
       });
-      groups.forEach(function (g) { g.hidden = !!term && !g.querySelector(itemSel + ':not([hidden])'); });
-      if (empty) empty.hidden = !term || total > 0;
-      if (hint) hint.textContent = term ? (total ? 'Найдено: ' + total : 'Совпадений нет') : idle;
+      groups.forEach(function (g) {
+        var found = g.querySelectorAll(itemSel + ':not([hidden])').length;
+        g.hidden = active && !found;
+        var counter = g.id && document.querySelector('[data-count="' + g.id + '"]');
+        if (counter) {
+          counter.textContent = found;
+          counter.parentElement.hidden = g.hidden;
+        }
+        if (source) $$('[data-letter]', g).forEach(function (link) {
+          link.hidden = document.getElementById(link.dataset.letter).hidden;
+        });
+      });
+      if (empty) empty.hidden = !active || total > 0;
+      if (hint) hint.textContent = active ? (total ? 'Найдено: ' + total : 'Совпадений нет') : idle;
     });
-    if (q.value) q.dispatchEvent(new Event('input'));
+    if (source && source.value) updateSource();
+    else if (q.value) q.dispatchEvent(new Event('input'));
     if (location.hash === '#' + q.id) q.focus({ preventScroll: true });
     if (q.form) q.form.addEventListener('submit', function (e) { e.preventDefault(); });
     // ссылка внутри списка ведёт к записи, которую поиск скрыл: поиск сбрасывается, и переход срабатывает
     document.addEventListener('click', function (e) {
-      var a = e.target.closest('a[href^="#"]'); if (!a || !q.value) return;
+      var a = e.target.closest('a[href^="#"]'); if (!a || !(q.value || (source && source.value))) return;
       var t = document.getElementById(decodeURIComponent(a.getAttribute('href').slice(1)));
-      if (t && area.contains(t) && !t.getClientRects().length) { q.value = ''; q.dispatchEvent(new Event('input')); }
+      if (t && area.contains(t) && !t.getClientRects().length) {
+        q.value = '';
+        if (source) source.value = '';
+        updateSource();
+      }
     });
   });
 })();

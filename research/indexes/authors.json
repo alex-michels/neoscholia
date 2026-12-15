@@ -311,8 +311,7 @@
   "pleiades": "",
   "patterns": {
    "ru": [
-    "Аттал(?:ом|у)\\b",
-    "Аттал\\w* Родосск"
+    "Аттал(?:а|у|ом|е)?(?![а-яё])"
    ],
    "en": [
     "Attalus of Rhodes"
@@ -321,10 +320,14 @@
     "Attal\\w* Rhod"
    ],
    "grc": [
-    "Ἄτταλ\\w* ὁ Ῥόδι"
+    "Ἄτταλ"
    ]
   },
-  "exclude": []
+  "exclude": [],
+  "only_pages": [
+   "study-laestrygonians",
+   "laestrygonians-dossier"
+  ]
  },
  {
   "id": "herodicus",
@@ -587,7 +590,8 @@
   "pleiades": "",
   "patterns": {
    "ru": [
-    "Цицерон"
+    "Цицерон",
+    "цицероновская пара"
    ],
    "en": [
     "Cicero",
@@ -656,6 +660,9 @@
    "Птолемей, впоследствии",
    "Ptolemaeus, qui",
    "Ptolemy, who"
+  ],
+  "exclude_pages": [
+   "zacher-1"
   ]
  },
  {
@@ -1304,6 +1311,1288 @@
    ],
    "en": [
     "Pseudo-Apollodor"
+   ],
+   "la": [],
+   "grc": []
+  },
+  "exclude": []
+ },
+ {
+  "id": "anonymus-heiberg",
+  "ru": "Аноним Гейберга",
+  "en": "Anonymus Heiberg",
+  "orig": "",
+  "kind": "author",
+  "gloss_ru": "составитель «Четверокнижия» 1008 года, в которое входит «Точный синопсис музыки»",
+  "gloss_en": "compiler of the Quadrivium of 1008, which includes A Precise Synopsis of Music",
+  "wikidata": "",
+  "pleiades": "",
+  "patterns": {
+   "ru": [
+    "Аноним(?:а|у|ом|е)? Гейберга",
+    "анонимного «Четверокнижия»"
+   ],
+   "en": [
+    "Anonymus Heiberg",
+    "anonymous Quadrivium"
+   ],
+   "la": [],
+   "grc": []
+  },
+  "exclude": []
+ },
+ {
+  "id": "michael-psellos",
+  "ru": "Михаил Пселл",
+  "en": "Michael Psellos",
+  "orig": "Μιχαὴλ Ψελλός",
+  "kind": "author",
+  "gloss_ru": "византийский автор, которому печатные издания XVI века приписывали «Синопсис музыки»",
+  "gloss_en": "Byzantine writer to whom the sixteenth-century editions attributed the Synopsis of Music",
+  "wikidata": "",
+  "pleiades": "",
+  "patterns": {
+   "ru": [
+    "Пселл"
+   ],
+   "en": [
+    "Psell(?:os|us|i)\\b"
+   ],
+   "la": [],
+   "grc": []
+  },
+  "exclude": []
+ },
+ {
+  "id": "john-zonaras",
+  "ru": "Иоанн Зонара",
+  "en": "John Zonaras",
+  "orig": "Ἰωάννης Ζωναρᾶς",
+  "kind": "author",
+  "gloss_ru": "византийский автор, цитировавший «Синопсис музыки»",
+  "gloss_en": "Byzantine author who quoted the Synopsis of Music",
+  "wikidata": "",
+  "pleiades": "",
+  "patterns": {
+   "ru": [
+    "Зонар"
+   ],
+   "en": [
+    "Zonaras"
+   ],
+   "la": [],
+   "grc": []
+  },
+  "exclude": []
+ },
+ {
+  "id": "michael-italikos",
+  "ru": "Михаил Италик",
+  "en": "Michael Italikos",
+  "orig": "Μιχαὴλ Ἰταλικός",
+  "kind": "author",
+  "gloss_ru": "византийский автор, цитировавший «Синопсис музыки»",
+  "gloss_en": "Byzantine author who quoted the Synopsis of Music",
+  "wikidata": "",
+  "pleiades": "",
+  "patterns": {
+   "ru": [
+    "Михаил[а-я]* Италик"
+   ],
+   "en": [
+    "Michael Italikos"
+   ],
+   "la": [],
+   "grc": []
+  },
+  "exclude": []
+ },
+ {
+  "id": "manuel-bryennios",
+  "ru": "Мануил Вриенний",
+  "en": "Manuel Bryennios",
+  "orig": "Μανουὴλ Βρυέννιος",
+  "kind": "author",
+  "gloss_ru": "византийский автор, цитировавший «Синопсис музыки»",
+  "gloss_en": "Byzantine author who quoted the Synopsis of Music",
+  "wikidata": "",
+  "pleiades": "",
+  "patterns": {
+   "ru": [
+    "Вриенн"
+   ],
+   "en": [
+    "Bryennios"
+   ],
+   "la": [],
+   "grc": []
+  },
+  "exclude": []
+ },
+ {
+  "id": "joseph-rhakendytes",
+  "ru": "Иосиф Ракендит",
+  "en": "Joseph Rhakendytes",
+  "orig": "Ἰωσὴφ Ῥακενδύτης",
+  "kind": "author",
+  "gloss_ru": "составитель энциклопедии XIV века, включивший в неё «Синопсис музыки»",
+  "gloss_en": "compiler of a fourteenth-century encyclopaedia that incorporates the Synopsis of Music",
+  "wikidata": "",
+  "pleiades": "",
+  "patterns": {
+   "ru": [
+    "Ракендит"
+   ],
+   "en": [
+    "Rhakendytes"
+   ],
+   "la": [],
+   "grc": []
+  },
+  "exclude": []
+ },
+ {
+  "id": "xylander",
+  "ru": "Гвильельм Ксиландр",
+  "en": "Guilielmus Xylander",
+  "orig": "Guilielmus Xylander",
+  "kind": "author",
+  "gloss_ru": "переводчик «Синопсиса музыки» на латынь, издание 1556 года",
+  "gloss_en": "Latin translator of the Synopsis of Music in the 1556 edition",
+  "wikidata": "",
+  "pleiades": "",
+  "patterns": {
+   "ru": [
+    "Ксиландр"
+   ],
+   "en": [
+    "Xylander"
+   ],
+   "la": [
+    "Xylandr"
+   ],
+   "grc": []
+  },
+  "exclude": []
+ },
+ {
+  "id": "vinet",
+  "ru": "Эли Вине",
+  "en": "Élie Vinet",
+  "orig": "Elias Vinetus",
+  "kind": "author",
+  "gloss_ru": "переводчик «Синопсиса музыки» на латынь, издание 1591 года",
+  "gloss_en": "Latin translator of the Synopsis of Music in the 1591 printing",
+  "wikidata": "",
+  "pleiades": "",
+  "patterns": {
+   "ru": [
+    "Вине\\b"
+   ],
+   "en": [
+    "Vinet\\b"
+   ],
+   "la": [
+    "Vinetus"
+   ],
+   "grc": []
+  },
+  "exclude": []
+ },
+ {
+  "id": "theon-smyrna",
+  "ru": "Теон Смирнский",
+  "en": "Theon of Smyrna",
+  "orig": "Θέων ὁ Σμυρναῖος",
+  "kind": "author",
+  "gloss_ru": "автор математического руководства к чтению Платона, один из источников «Синопсиса музыки»",
+  "gloss_en": "author of a mathematical guide to Plato, a source of the Synopsis of Music",
+  "wikidata": "",
+  "pleiades": "",
+  "patterns": {
+   "ru": [
+    "[ТФ]еон(?:а|у|ом|е)?\\b"
+   ],
+   "en": [
+    "Theon\\b"
+   ],
+   "la": [
+    "Theonis\\b"
+   ],
+   "grc": []
+  },
+  "exclude": []
+ },
+ {
+  "id": "thrasyllus",
+  "ru": "Фрасилл",
+  "en": "Thrasyllus",
+  "orig": "Θράσυλλος",
+  "kind": "author",
+  "gloss_ru": "теоретик музыки, чьи определения приводит Теон Смирнский",
+  "gloss_en": "music theorist whose definitions are quoted by Theon of Smyrna",
+  "wikidata": "",
+  "pleiades": "",
+  "patterns": {
+   "ru": [
+    "Фрасилл"
+   ],
+   "en": [
+    "Thras[yi]ll(?:us|os)"
+   ],
+   "la": [],
+   "grc": []
+  },
+  "exclude": []
+ },
+ {
+  "id": "adrastus",
+  "ru": "Адраст",
+  "en": "Adrastus",
+  "orig": "Ἄδραστος",
+  "kind": "author",
+  "gloss_ru": "источник Теона Смирнского по вопросам гармоники",
+  "gloss_en": "a source of Theon of Smyrna on harmonics",
+  "wikidata": "",
+  "pleiades": "",
+  "patterns": {
+   "ru": [
+    "Адраст"
+   ],
+   "en": [
+    "Adrast(?:us|os)"
+   ],
+   "la": [],
+   "grc": []
+  },
+  "exclude": []
+ },
+ {
+  "id": "nicomachus",
+  "ru": "Никомах из Герасы",
+  "en": "Nicomachus of Gerasa",
+  "orig": "Νικόμαχος",
+  "kind": "author",
+  "gloss_ru": "автор «Введения в арифметику» и «Руководства по гармонике»",
+  "gloss_en": "author of the Introduction to Arithmetic and the Manual of Harmonics",
+  "wikidata": "",
+  "pleiades": "",
+  "patterns": {
+   "ru": [
+    "Никомах"
+   ],
+   "en": [
+    "Nicomachus"
+   ],
+   "la": [
+    "Nicomachi\\b"
+   ],
+   "grc": []
+  },
+  "exclude": []
+ },
+ {
+  "id": "cleonides",
+  "ru": "Клеонид",
+  "en": "Cleonides",
+  "orig": "Κλεονείδης",
+  "kind": "author",
+  "gloss_ru": "автор «Введения в гармонику»",
+  "gloss_en": "author of the Introduction to Harmonics",
+  "wikidata": "",
+  "pleiades": "",
+  "patterns": {
+   "ru": [
+    "Клеонид"
+   ],
+   "en": [
+    "Cleonides"
+   ],
+   "la": [],
+   "grc": []
+  },
+  "exclude": []
+ },
+ {
+  "id": "aristoxenus",
+  "ru": "Аристоксен",
+  "en": "Aristoxenus",
+  "orig": "Ἀριστόξενος",
+  "kind": "author",
+  "gloss_ru": "автор «Элементов гармоники»",
+  "gloss_en": "author of the Elements of Harmonics",
+  "wikidata": "",
+  "pleiades": "",
+  "patterns": {
+   "ru": [
+    "Аристоксен(?:а|у|ом|е|ов[а-я]*)?\\b"
+   ],
+   "en": [
+    "Aristoxen(?:us|os)"
+   ],
+   "la": [
+    "Aristoxeni\\b"
+   ],
+   "grc": [
+    "Ἀριστόξεν"
+   ]
+  },
+  "exclude": []
+ },
+ {
+  "id": "gaudentius",
+  "ru": "Гауденций",
+  "en": "Gaudentius",
+  "orig": "Γαυδέντιος",
+  "kind": "author",
+  "gloss_ru": "автор «Гармонического введения»",
+  "gloss_en": "author of the Harmonic Introduction",
+  "wikidata": "",
+  "pleiades": "",
+  "patterns": {
+   "ru": [
+    "Гауденци"
+   ],
+   "en": [
+    "Gaudentius"
+   ],
+   "la": [],
+   "grc": []
+  },
+  "exclude": []
+ },
+ {
+  "id": "boethius",
+  "ru": "Боэций",
+  "en": "Boethius",
+  "orig": "Boethius",
+  "kind": "author",
+  "gloss_ru": "автор «Основ музыки», переводчик «Топики» Аристотеля",
+  "gloss_en": "author of the Fundamentals of Music and translator of Aristotle’s Topics",
+  "wikidata": "",
+  "pleiades": "",
+  "patterns": {
+   "ru": [
+    "Боэци"
+   ],
+   "en": [
+    "Boethius"
+   ],
+   "la": [
+    "Boet(?:h)?ii\\b"
+   ],
+   "grc": []
+  },
+  "exclude": []
+ },
+ {
+  "id": "euclid",
+  "ru": "Евклид",
+  "en": "Euclid",
+  "orig": "Εὐκλείδης",
+  "kind": "author",
+  "gloss_ru": "автор «Начал». Под его именем передаётся «Деление канона»",
+  "gloss_en": "author of the Elements. The Division of the Canon is transmitted under his name",
+  "wikidata": "",
+  "pleiades": "",
+  "patterns": {
+   "ru": [
+    "Евклид"
+   ],
+   "en": [
+    "Euclid\\b"
+   ],
+   "la": [
+    "Euclides\\b"
+   ],
+   "grc": []
+  },
+  "exclude": []
+ },
+ {
+  "id": "porphyry",
+  "ru": "Порфирий",
+  "en": "Porphyry",
+  "orig": "Πορφύριος",
+  "kind": "author",
+  "gloss_ru": "комментатор «Гармоники» Птолемея",
+  "gloss_en": "commentator on Ptolemy’s Harmonics",
+  "wikidata": "",
+  "pleiades": "",
+  "patterns": {
+   "ru": [
+    "Порфири"
+   ],
+   "en": [
+    "Porphyry"
+   ],
+   "la": [],
+   "grc": []
+  },
+  "exclude": []
+ },
+ {
+  "id": "bacchius",
+  "ru": "Вакхий",
+  "en": "Bacchius",
+  "orig": "Βάκχειος",
+  "kind": "author",
+  "gloss_ru": "автор «Введения в музыкальное искусство»",
+  "gloss_en": "author of the Introduction to the Art of Music",
+  "wikidata": "",
+  "pleiades": "",
+  "patterns": {
+   "ru": [
+    "Вакхи"
+   ],
+   "en": [
+    "Bacchius"
+   ],
+   "la": [],
+   "grc": []
+  },
+  "exclude": []
+ },
+ {
+  "id": "damascius",
+  "ru": "Дамаский",
+  "en": "Damascius",
+  "orig": "Δαμάσκιος",
+  "kind": "author",
+  "gloss_ru": "философ, цитируемый в примечании о понятии системы",
+  "gloss_en": "philosopher cited in the note on the meaning of system",
+  "wikidata": "",
+  "pleiades": "",
+  "patterns": {
+   "ru": [
+    "Дамаски[йяюе]\\b"
+   ],
+   "en": [
+    "Damascius"
+   ],
+   "la": [],
+   "grc": []
+  },
+  "exclude": []
+ },
+ {
+  "id": "lucian",
+  "ru": "Лукиан",
+  "en": "Lucian",
+  "orig": "Λουκιανός",
+  "kind": "author",
+  "gloss_ru": "автор «Продажи жизней» и «Нигрина»",
+  "gloss_en": "author of the Sale of Lives and Nigrinus",
+  "wikidata": "",
+  "pleiades": "",
+  "patterns": {
+   "ru": [
+    "Лукиан"
+   ],
+   "en": [
+    "Lucian\\b"
+   ],
+   "la": [],
+   "grc": []
+  },
+  "exclude": []
+ },
+ {
+  "id": "alexander-aphrodisias",
+  "ru": "Александр Афродисийский",
+  "en": "Alexander of Aphrodisias",
+  "orig": "Ἀλέξανδρος ὁ Ἀφροδισιεύς",
+  "kind": "author",
+  "gloss_ru": "философ, цитируемый в примечании о смешении тел",
+  "gloss_en": "philosopher cited in a note on the blending of bodies",
+  "wikidata": "",
+  "pleiades": "",
+  "patterns": {
+   "ru": [
+    "Александр[а-я]* Афродисийск"
+   ],
+   "en": [
+    "Alexander of Aphrodisias"
+   ],
+   "la": [],
+   "grc": []
+  },
+  "exclude": []
+ },
+ {
+  "id": "hermogenes",
+  "ru": "Гермоген",
+  "en": "Hermogenes",
+  "orig": "Ἑρμογένης",
+  "kind": "author",
+  "gloss_ru": "ритор, упомянутый в примечаниях к «Синопсису музыки»",
+  "gloss_en": "rhetorician mentioned in the notes to the Synopsis of Music",
+  "wikidata": "",
+  "pleiades": "",
+  "patterns": {
+   "ru": [
+    "Гермоген"
+   ],
+   "en": [
+    "Hermogenes"
+   ],
+   "la": [],
+   "grc": []
+  },
+  "exclude": []
+ },
+ {
+  "id": "iamblichus",
+  "ru": "Ямвлих",
+  "en": "Iamblichus",
+  "orig": "Ἰάμβλιχος",
+  "kind": "author",
+  "gloss_ru": "философ, цитируемый в примечании о слиянии",
+  "gloss_en": "philosopher cited in a note on blending",
+  "wikidata": "",
+  "pleiades": "",
+  "patterns": {
+   "ru": [
+    "Ямвлих"
+   ],
+   "en": [
+    "Iamblichus"
+   ],
+   "la": [
+    "Iamblichi"
+   ],
+   "grc": []
+  },
+  "exclude": []
+ },
+ {
+  "id": "dionysius-halicarnassus",
+  "ru": "Дионисий Галикарнасский",
+  "en": "Dionysius of Halicarnassus",
+  "orig": "Διονύσιος ὁ Ἁλικαρνασσεύς",
+  "kind": "author",
+  "gloss_ru": "ритор, цитируемый в примечании о слиянии звуков",
+  "gloss_en": "rhetorician cited in a note on the blending of sounds",
+  "wikidata": "",
+  "pleiades": "",
+  "patterns": {
+   "ru": [
+    "Диониси[а-я]* Галикарнасск"
+   ],
+   "en": [
+    "Dionysius of Halicarnassus"
+   ],
+   "la": [],
+   "grc": []
+  },
+  "exclude": []
+ },
+ {
+  "id": "gregory-nazianzus",
+  "ru": "Григорий Богослов",
+  "en": "Gregory of Nazianzus",
+  "orig": "Γρηγόριος ὁ Θεολόγος",
+  "kind": "author",
+  "gloss_ru": "христианский автор, упомянутый в примечаниях к «Синопсису музыки»",
+  "gloss_en": "Christian author mentioned in the notes to the Synopsis of Music",
+  "wikidata": "",
+  "pleiades": "",
+  "patterns": {
+   "ru": [
+    "Григори[а-я]* Богослов"
+   ],
+   "en": [
+    "Gregory (?:of Nazianzus|the Theologian)"
+   ],
+   "la": [],
+   "grc": []
+  },
+  "exclude": []
+ },
+ {
+  "id": "hippocrates",
+  "ru": "Гиппократ",
+  "en": "Hippocrates",
+  "orig": "Ἱπποκράτης",
+  "kind": "author",
+  "gloss_ru": "под его именем цитируются «Эпидемии»",
+  "gloss_en": "the Epidemics are cited under his name",
+  "wikidata": "",
+  "pleiades": "",
+  "patterns": {
+   "ru": [
+    "Гиппократ"
+   ],
+   "en": [
+    "Hippocrates"
+   ],
+   "la": [],
+   "grc": []
+  },
+  "exclude": []
+ },
+ {
+  "id": "diogenes-laertius",
+  "ru": "Диоген Лаэртский",
+  "en": "Diogenes Laertius",
+  "orig": "Διογένης Λαέρτιος",
+  "kind": "author",
+  "gloss_ru": "автор жизнеописаний философов",
+  "gloss_en": "author of the Lives of Eminent Philosophers",
+  "wikidata": "",
+  "pleiades": "",
+  "patterns": {
+   "ru": [
+    "Диоген[а-я]* Лаэртск"
+   ],
+   "en": [
+    "Diogenes Laertius"
+   ],
+   "la": [],
+   "grc": []
+  },
+  "exclude": []
+ },
+ {
+  "id": "olympiodorus",
+  "ru": "Олимпиодор",
+  "en": "Olympiodorus",
+  "orig": "Ὀλυμπιόδωρος",
+  "kind": "author",
+  "gloss_ru": "комментатор «Метеорологики» Аристотеля",
+  "gloss_en": "commentator on Aristotle’s Meteorology",
+  "wikidata": "",
+  "pleiades": "",
+  "patterns": {
+   "ru": [
+    "Олимпиодор"
+   ],
+   "en": [
+    "Olympiodorus"
+   ],
+   "la": [],
+   "grc": []
+  },
+  "exclude": []
+ },
+ {
+  "id": "themistius",
+  "ru": "Фемистий",
+  "en": "Themistius",
+  "orig": "Θεμίστιος",
+  "kind": "author",
+  "gloss_ru": "автор парафраза «Второй аналитики» Аристотеля",
+  "gloss_en": "author of a paraphrase of Aristotle’s Posterior Analytics",
+  "wikidata": "",
+  "pleiades": "",
+  "patterns": {
+   "ru": [
+    "Фемисти[йяюе]\\b"
+   ],
+   "en": [
+    "Themistius"
+   ],
+   "la": [],
+   "grc": []
+  },
+  "exclude": []
+ },
+ {
+  "id": "simplicius",
+  "ru": "Симпликий",
+  "en": "Simplicius",
+  "orig": "Σιμπλίκιος",
+  "kind": "author",
+  "gloss_ru": "комментатор трактата Аристотеля «О небе»",
+  "gloss_en": "commentator on Aristotle’s On the Heavens",
+  "wikidata": "",
+  "pleiades": "",
+  "patterns": {
+   "ru": [
+    "Симплики[йяюе]\\b"
+   ],
+   "en": [
+    "Simplicius"
+   ],
+   "la": [],
+   "grc": []
+  },
+  "exclude": []
+ },
+ {
+  "id": "anonymus-bellermann",
+  "ru": "Аноним Беллермана",
+  "en": "Anonymus Bellermann",
+  "orig": "Anonymus Bellermanni",
+  "kind": "author",
+  "gloss_ru": "условное имя анонимного автора фрагментов о музыке",
+  "gloss_en": "conventional name of an anonymous writer on music",
+  "wikidata": "",
+  "pleiades": "",
+  "patterns": {
+   "ru": [
+    "Аноним[а-я]* Беллермана"
+   ],
+   "en": [
+    "(?:Anonymus Bellermann|Bellermann’s Anonymous)"
+   ],
+   "la": [],
+   "grc": []
+  },
+  "exclude": []
+ },
+ {
+  "id": "oppian",
+  "ru": "Оппиан",
+  "en": "Oppian",
+  "orig": "Ὀππιανός",
+  "kind": "author",
+  "gloss_ru": "поэт, цитируемый в примечании о соответствии имени и действия",
+  "gloss_en": "poet cited in a note on names derived from actions",
+  "wikidata": "",
+  "pleiades": "",
+  "patterns": {
+   "ru": [
+    "Оппиан"
+   ],
+   "en": [
+    "Oppian"
+   ],
+   "la": [],
+   "grc": []
+  },
+  "exclude": []
+ },
+ {
+  "id": "pythagoras",
+  "ru": "Пифагор",
+  "en": "Pythagoras",
+  "orig": "Πυθαγόρας",
+  "kind": "author",
+  "gloss_ru": "философ, которому приписывали открытие числовых отношений консонансов",
+  "gloss_en": "philosopher credited with the discovery of the numerical ratios of consonances",
+  "wikidata": "",
+  "pleiades": "",
+  "patterns": {
+   "ru": [
+    "Пифагор(?:а|у|ом|е)?\\b"
+   ],
+   "en": [
+    "Pythagoras\\b"
+   ],
+   "la": [],
+   "grc": []
+  },
+  "exclude": []
+ },
+ {
+  "id": "pseudo-aristotle",
+  "ru": "Псевдо-Аристотель",
+  "en": "Pseudo-Aristotle",
+  "orig": "",
+  "kind": "author",
+  "gloss_ru": "условное обозначение автора «Проблем», приписанных Аристотелю",
+  "gloss_en": "conventional designation for the author of the Problems attributed to Aristotle",
+  "wikidata": "",
+  "pleiades": "",
+  "patterns": {
+   "ru": [
+    "(?:Псевдо-|\\[)Аристотел"
+   ],
+   "en": [
+    "(?:Pseudo-|\\[)Aristotle"
+   ],
+   "la": [],
+   "grc": []
+  },
+  "exclude": []
+ },
+ {
+  "id": "aristotle-author",
+  "ru": "Аристотель",
+  "en": "Aristotle",
+  "orig": "Ἀριστοτέλης",
+  "kind": "author",
+  "gloss_ru": "философ, автор «Аналитик», «Категорий» и «Метафизики»",
+  "gloss_en": "philosopher, author of the Analytics, Categories and Metaphysics",
+  "wikidata": "Q868",
+  "pleiades": "",
+  "patterns": {
+   "ru": [
+    "(?<!\\[)(?<!Псевдо-)Аристотел(?:ь|я|ю|ем|е)\\b"
+   ],
+   "en": [
+    "(?<!\\[)(?<!Pseudo-)Aristotle\\b"
+   ],
+   "la": [],
+   "grc": []
+  },
+  "exclude": [],
+  "only_pages": [
+   "synopsis-musicae",
+   "synopsis-musicae-latin"
+  ]
+ },
+ {
+  "id": "euryphamus",
+  "ru": "Еврифам",
+  "en": "Euryphamus",
+  "orig": "Εὐρύφαμος",
+  "kind": "author",
+  "gloss_ru": "автор, которого цитирует Стобей",
+  "gloss_en": "author quoted by Stobaeus",
+  "wikidata": "",
+  "pleiades": "",
+  "patterns": {
+   "ru": [
+    "Еврифам"
+   ],
+   "en": [
+    "Euryphamus"
+   ],
+   "la": [],
+   "grc": []
+  },
+  "exclude": []
+ },
+ {
+  "id": "stobaeus",
+  "ru": "Стобей",
+  "en": "Stobaeus",
+  "orig": "Στοβαῖος",
+  "kind": "author",
+  "gloss_ru": "составитель антологии, сохранившей отрывок Еврифама",
+  "gloss_en": "compiler of an anthology preserving a passage of Euryphamus",
+  "wikidata": "",
+  "pleiades": "",
+  "patterns": {
+   "ru": [
+    "Стобе[йяюе]"
+   ],
+   "en": [
+    "Stobaeus"
+   ],
+   "la": [],
+   "grc": []
+  },
+  "exclude": []
+ },
+ {
+  "id": "cratinus",
+  "ru": "Кратин",
+  "en": "Cratinus",
+  "orig": "Κρατῖνος",
+  "kind": "author",
+  "gloss_ru": "комедиограф, цитируемый в примечании об песне при выходе хора",
+  "gloss_en": "comic poet cited in the note on the exit song",
+  "wikidata": "",
+  "pleiades": "",
+  "patterns": {
+   "ru": [
+    "Кратин(?:а|у|ом|е)?\\b"
+   ],
+   "en": [
+    "Cratinus"
+   ],
+   "la": [],
+   "grc": []
+  },
+  "exclude": []
+ },
+ {
+  "id": "lucretius",
+  "ru": "Лукреций",
+  "en": "Lucretius",
+  "orig": "Lucretius",
+  "kind": "author",
+  "gloss_ru": "автор поэмы «О природе вещей»",
+  "gloss_en": "author of On the Nature of Things",
+  "wikidata": "",
+  "pleiades": "",
+  "patterns": {
+   "ru": [
+    "Лукреци"
+   ],
+   "en": [
+    "Lucretius"
+   ],
+   "la": [],
+   "grc": []
+  },
+  "exclude": []
+ },
+ {
+  "id": "vitruvius",
+  "ru": "Витрувий",
+  "en": "Vitruvius",
+  "orig": "Vitruvius",
+  "kind": "author",
+  "gloss_ru": "римский автор, цитируемый в связи с понятием соразмерности",
+  "gloss_en": "Roman author cited on the concept of proportion",
+  "wikidata": "",
+  "pleiades": "",
+  "patterns": {
+   "ru": [
+    "Витруви"
+   ],
+   "en": [
+    "Vitruvius"
+   ],
+   "la": [],
+   "grc": []
+  },
+  "exclude": []
+ },
+ {
+  "id": "plautus",
+  "ru": "Плавт",
+  "en": "Plautus",
+  "orig": "Plautus",
+  "kind": "author",
+  "gloss_ru": "римский комедиограф",
+  "gloss_en": "Roman comic playwright",
+  "wikidata": "",
+  "pleiades": "",
+  "patterns": {
+   "ru": [
+    "Плавт"
+   ],
+   "en": [
+    "Plautus"
+   ],
+   "la": [],
+   "grc": []
+  },
+  "exclude": []
+ },
+ {
+  "id": "tacitus",
+  "ru": "Тацит",
+  "en": "Tacitus",
+  "orig": "Tacitus",
+  "kind": "author",
+  "gloss_ru": "римский историк",
+  "gloss_en": "Roman historian",
+  "wikidata": "",
+  "pleiades": "",
+  "patterns": {
+   "ru": [
+    "Тацит"
+   ],
+   "en": [
+    "Tacitus"
+   ],
+   "la": [],
+   "grc": []
+  },
+  "exclude": []
+ },
+ {
+  "id": "quintilian",
+  "ru": "Квинтилиан",
+  "en": "Quintilian",
+  "orig": "Quintilianus",
+  "kind": "author",
+  "gloss_ru": "римский ритор, цитируемый при разборе латинской музыкальной лексики",
+  "gloss_en": "Roman rhetorician cited on Latin musical terminology",
+  "wikidata": "",
+  "pleiades": "",
+  "patterns": {
+   "ru": [
+    "(?<!Аристид )Квинтилиан"
+   ],
+   "en": [
+    "(?<!Aristides )Quintilian\\b"
+   ],
+   "la": [],
+   "grc": []
+  },
+  "exclude": []
+ },
+ {
+  "id": "aristides-quintilianus",
+  "ru": "Аристид Квинтилиан",
+  "en": "Aristides Quintilianus",
+  "orig": "Ἀριστείδης Κοϊντιλιανός",
+  "kind": "author",
+  "gloss_ru": "греческий теоретик музыки",
+  "gloss_en": "Greek music theorist",
+  "wikidata": "",
+  "pleiades": "",
+  "patterns": {
+   "ru": [
+    "Аристид Квинтилиан"
+   ],
+   "en": [
+    "Aristides Quintilian"
+   ],
+   "la": [],
+   "grc": []
+  },
+  "exclude": []
+ },
+ {
+  "id": "apuleius",
+  "ru": "Апулей",
+  "en": "Apuleius",
+  "orig": "Apuleius",
+  "kind": "author",
+  "gloss_ru": "латинский писатель, упомянутый в примечании о слове beatitas",
+  "gloss_en": "Latin writer mentioned in the note on beatitas",
+  "wikidata": "",
+  "pleiades": "",
+  "patterns": {
+   "ru": [
+    "Апуле[йяюе]"
+   ],
+   "en": [
+    "Apuleius"
+   ],
+   "la": [],
+   "grc": []
+  },
+  "exclude": []
+ },
+ {
+  "id": "arnobius",
+  "ru": "Арнобий",
+  "en": "Arnobius",
+  "orig": "Arnobius",
+  "kind": "author",
+  "gloss_ru": "латинский автор, цитируемый в примечаниях к переводу Ксиландра",
+  "gloss_en": "Latin writer cited in the notes to Xylander’s translation",
+  "wikidata": "",
+  "pleiades": "",
+  "patterns": {
+   "ru": [
+    "Арноби"
+   ],
+   "en": [
+    "Arnobius"
+   ],
+   "la": [],
+   "grc": []
+  },
+  "exclude": []
+ },
+ {
+  "id": "augustine",
+  "ru": "Августин",
+  "en": "Augustine",
+  "orig": "Augustinus",
+  "kind": "author",
+  "gloss_ru": "латинский автор, передававший греческое ἁρμονία словом coaptatio",
+  "gloss_en": "Latin author who rendered Greek ἁρμονία as coaptatio",
+  "wikidata": "",
+  "pleiades": "",
+  "patterns": {
+   "ru": [
+    "Августин"
+   ],
+   "en": [
+    "Augustine"
+   ],
+   "la": [],
+   "grc": []
+  },
+  "exclude": []
+ },
+ {
+  "id": "columella",
+  "ru": "Колумелла",
+  "en": "Columella",
+  "orig": "Columella",
+  "kind": "author",
+  "gloss_ru": "римский автор, упомянутый в примечании о слове nomenclatio",
+  "gloss_en": "Roman author mentioned in the note on nomenclatio",
+  "wikidata": "",
+  "pleiades": "",
+  "patterns": {
+   "ru": [
+    "Колумелл"
+   ],
+   "en": [
+    "Columella"
+   ],
+   "la": [],
+   "grc": []
+  },
+  "exclude": []
+ },
+ {
+  "id": "macrobius",
+  "ru": "Макробий",
+  "en": "Macrobius",
+  "orig": "Macrobius",
+  "kind": "author",
+  "gloss_ru": "латинский автор, упомянутый в примечаниях о словах beatitas и auctio",
+  "gloss_en": "Latin writer cited in notes on beatitas and auctio",
+  "wikidata": "",
+  "pleiades": "",
+  "patterns": {
+   "ru": [
+    "Макроби"
+   ],
+   "en": [
+    "Macrobius"
+   ],
+   "la": [],
+   "grc": []
+  },
+  "exclude": []
+ },
+ {
+  "id": "ornithoparchus",
+  "ru": "Орнитопарх",
+  "en": "Ornithoparchus",
+  "orig": "Ornithoparchus",
+  "kind": "author",
+  "gloss_ru": "теоретик музыки XVI века, цитируемый в примечании о слове tactus",
+  "gloss_en": "sixteenth-century music theorist cited on the term tactus",
+  "wikidata": "",
+  "pleiades": "",
+  "patterns": {
+   "ru": [
+    "Орнитопарх"
+   ],
+   "en": [
+    "Ornithoparch"
+   ],
+   "la": [],
+   "grc": []
+  },
+  "exclude": []
+ },
+ {
+  "id": "ovid",
+  "ru": "Овидий",
+  "en": "Ovid",
+  "orig": "Ovidius",
+  "kind": "author",
+  "gloss_ru": "римский поэт",
+  "gloss_en": "Roman poet",
+  "wikidata": "",
+  "pleiades": "",
+  "patterns": {
+   "ru": [
+    "Овиди[йяюе]"
+   ],
+   "en": [
+    "Ovid\\b"
+   ],
+   "la": [],
+   "grc": []
+  },
+  "exclude": []
+ },
+ {
+  "id": "seneca",
+  "ru": "Сенека",
+  "en": "Seneca",
+  "orig": "Seneca",
+  "kind": "author",
+  "gloss_ru": "латинский автор, цитируемый в примечаниях к переводу Ксиландра",
+  "gloss_en": "Latin author cited in the notes to Xylander’s translation",
+  "wikidata": "",
+  "pleiades": "",
+  "patterns": {
+   "ru": [
+    "Сенек[аиуеой]"
+   ],
+   "en": [
+    "Seneca"
+   ],
+   "la": [],
+   "grc": []
+  },
+  "exclude": []
+ },
+ {
+  "id": "mizler",
+  "ru": "Лоренц Кристоф Мицлер",
+  "en": "Lorenz Christoph Mizler",
+  "orig": "Lorenz Christoph Mizler",
+  "kind": "author",
+  "gloss_ru": "переводчик «Синопсиса музыки» на немецкий язык в 1746 году",
+  "gloss_en": "German translator of the Synopsis of Music in 1746",
+  "wikidata": "",
+  "pleiades": "",
+  "patterns": {
+   "ru": [
+    "Мицлер"
+   ],
+   "en": [
+    "Mizler"
+   ],
+   "la": [],
+   "grc": []
+  },
+  "exclude": []
+ },
+ {
+  "id": "alypius",
+  "ru": "Алипий",
+  "en": "Alypius",
+  "orig": "Ἀλύπιος",
+  "kind": "author",
+  "gloss_ru": "теоретик музыки, упомянутый в заглавии собрания Яна",
+  "gloss_en": "music theorist named in the title of Jan’s collection",
+  "wikidata": "",
+  "pleiades": "",
+  "patterns": {
+   "ru": [
+    "Алипи[йяюе]\\b"
+   ],
+   "en": [
+    "Alypius"
+   ],
+   "la": [],
+   "grc": []
+  },
+  "exclude": []
+ },
+ {
+  "id": "julius-pollux",
+  "ru": "Юлий Поллукс",
+  "en": "Julius Pollux",
+  "orig": "Ἰούλιος Πολυδεύκης",
+  "kind": "author",
+  "gloss_ru": "лексикограф, автор «Ономастикона»",
+  "gloss_en": "lexicographer, author of the Onomasticon",
+  "wikidata": "",
+  "pleiades": "",
+  "patterns": {
+   "ru": [
+    "Поллукс"
+   ],
+   "en": [
+    "Pollux"
+   ],
+   "la": [],
+   "grc": []
+  },
+  "exclude": [],
+  "only_pages": [
+   "synopsis-musicae",
+   "synopsis-musicae-latin"
+  ]
+ },
+ {
+  "id": "alard",
+  "ru": "Л. Алард",
+  "en": "L. Alard",
+  "orig": "L. Alard",
+  "kind": "author",
+  "gloss_ru": "переводчик «Синопсиса музыки» на латынь, издание 1636 года",
+  "gloss_en": "Latin translator of the Synopsis of Music, 1636 edition",
+  "wikidata": "",
+  "pleiades": "",
+  "patterns": {
+   "ru": [
+    "Алард"
+   ],
+   "en": [
+    "Alard"
    ],
    "la": [],
    "grc": []

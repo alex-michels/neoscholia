@@ -30,6 +30,7 @@ jobs:
           node-version: 24
           cache: npm
       - run: npm ci
+      - run: python3 scripts/build-indexes.py --check
       - run: npm run build
       # the voiced chapters, copied from the GitHub releases into the site (served as audio/mpeg; not in git)
       - run: npm run audio

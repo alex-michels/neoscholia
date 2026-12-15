@@ -1,0 +1,194 @@
+{#- Статья. Основной текст берётся из Markdown, редакционные материалы из _data/articles/<articleKey>.yaml.
+    Вместо блоков <!-- web:ИМЯ --> подключаются фрагменты study/<articleKey>-ИМЯ.njk. -#}
+{%- import "ui.njk" as ui with context -%}
+{%- set dossierPage = dossier | replace(".md", ".html") if dossier else "" -%}
+{%- set links = {"dossier.md": dossierPage} if dossierPage else {} -%}
+{%- set art = ("research/studies/" + articleKey + "/article.md") | article(links) -%}
+{%- set details = articles[articleKey] or {} -%}
+{%- set appx = details.appendix or {} -%}
+{%- set process = details.process -%}
+
+{%- macro head(id, over, title) -%}
+<h2 id="{{ id }}"><span class="no">{{ over }}<span class="sr-only">.</span></span> {{ title | safe }}</h2>
+{%- endmacro -%}
+
+{%- macro grc(html) -%}
+{{ html | greek | safe }}
+{%- endmacro -%}
+
+{#- В оглавление и панель действий попадают только доступные разделы. -#}
+{%- set hasAbstract = art.abstractRu or art.abstractEn -%}
+{%- set hasAppendix = art.appendixIntro or art.appendix.length -%}
+{%- set formats = [] -%}
+{%- for fmt in [{ value: "gost", label: "ГОСТ" }, { value: "chicago", label: "Chicago" }, { value: "bibtex", label: "BibTeX" }] -%}
+  {%- if cite[fmt.value] %}{% set _ = formats.push(fmt) %}{% endif -%}
+{%- endfor -%}
+{%- set contents = [{ href: "#top", label: "В начало страницы" }] -%}
+{%- if hasAbstract %}{% set _ = contents.push({ href: "#abstract", label: "Аннотация" }) %}{% endif -%}
+{%- set contents = contents.concat(art.toc) -%}
+{%- if hasAppendix %}{% set _ = contents.push({ href: "#appx", label: appx.toc or "Приложение" }) %}{% endif -%}
+{%- if process %}{% set _ = contents.push({ href: "#process", label: "Как сделана работа" }) %}{% endif -%}
+{%- if details.review.length %}{% set _ = contents.push({ href: "#review", label: "Рецензия и версии" }) %}
+{%- elif versions.length %}{% set _ = contents.push({ href: "#versions", label: "История версий" }) %}{% endif -%}
+{%- if art.refs %}{% set _ = contents.push({ href: "#refs", label: "Литература" }) %}{% endif -%}
+{%- if formats.length %}{% set _ = contents.push({ href: "#cite", label: "Как цитировать" }) %}{% endif -%}
+
+<header class="page-head page-head--split publication">
+  <div>
+    <p class="kicker">{{ details.kicker or "Исследование" }}{% for st in ladders[ladder].steps | ladderSteps(status) %}{% if st.current %} · {{ st.label }}{% endif %}{% endfor %}</p>
+    <h1>{{ card.title or title }}</h1>
+    {% if details.subtitle %}<p class="sub">{{ details.subtitle }}</p>{% endif %}
+    <div class="byline"><b>{{ details.byline or (authors or site.authors) | join(", ") }}</b></div>
+    <ul class="meta">
+      <li>Версия <b>{{ version }}</b> · <time datetime="{{ updated | isoDate }}">{{ updated }}</time></li>
+      {%- for item in details.meta %}
+      <li>{{ item.label }} <b>{{ item.value }}</b></li>
+      {%- endfor %}
+    </ul>
+    <nav class="actions" aria-label="Материалы статьи">
+      <a class="btn btn--primary" href="{{ art.toc[0].href }}">Читать статью <span aria-hidden="true">↓</span></a>
+      {% if dossierPage %}<a href="{{ dossierPage }}">Досье источников</a>{% endif %}
+      {% if hasAppendix %}<a href="#appx">{{ appx.action or "Приложение" }}</a>{% endif %}
+      {% if formats.length %}<a href="#cite">Как цитировать</a>{% endif %}
+    </nav>
+  </div>
+  {{ ui.status(ladder, status, mock) }}
+</header>
+
+<div class="with-toc">
+  {{ ui.toc(contents) }}
+
+  <article class="text">
+    {% if hasAbstract %}
+    <section class="abstract panel" id="abstract" aria-labelledby="abs-h">
+      <div class="abstract-head">
+        <h2 class="overline" id="abs-h">Аннотация</h2>
+        {% if art.abstractRu and art.abstractEn %}
+        {{ ui.switch("#abstract", [{ value: "ru", label: "RU" }, { value: "en", label: "EN" }], "Язык аннотации") }}
+        {% endif %}
+      </div>
+      {% if art.abstractRu %}<div data-when="ru">{{ grc(art.abstractRu) }}</div>{% endif %}
+      {% if art.abstractEn %}<div data-when="en" lang="en"{% if art.abstractRu %} hidden{% endif %}>{{ grc(art.abstractEn) }}</div>{% endif %}
+    </section>
+    {% endif %}
+
+    {% if details.based %}<p class="based">{{ grc(details.based) }}</p>{% endif %}
+
+    {%- for ch in art.body %}
+      {%- if ch.block %}
+      {% include "study/" + articleKey + "-" + ch.block + ".njk" %}
+      {%- else %}
+      {{ grc(ch.html) }}
+      {%- endif %}
+    {%- endfor %}
+
+    {% if hasAppendix %}
+    {{ head("appx", "Приложение", appx.title or art.appendixTitle or "Текст и перевод") }}
+    {{ grc(art.appendixIntro) }}
+    {% if art.appendix.length %}
+      <section class="appx wide" id="appx-body" aria-label="{{ appx.label or 'Текст и перевод' }}">
+        <div class="toolbar">
+          <div class="group"><span aria-hidden="true">Показ</span>{{ ui.viewControl(appx.control or "Режим показа") }}</div>
+        </div>
+
+        {%- for x in art.appendix %}
+        <div class="sch" id="appx-{{ loop.index }}">
+          <div class="sch-head">
+            <span class="sch-ref">{{ x.ref | greek | safe }}</span>
+            {%- if x.lemma %}
+            <span class="lemma" lang="grc">{{ x.lemma }}</span>
+            {%- endif %}
+            {%- for c in x.chips %}
+            <span class="chip chip--{{ 'accent' if c.who else 'ink' }}">{{ c.text }}</span>
+            {%- endfor %}
+          </div>
+          <div class="pair">
+            <p class="g" lang="grc">{{ x.greek | safe }}</p>
+            <p class="t">{{ grc(x.tr) }}</p>
+          </div>
+          {%- for n in x.notes %}
+          <p class="app-note"><b>Примечание.</b> {{ grc(n) }}</p>
+          {%- endfor %}
+          {%- if x.crit %}
+          <p class="app-crit">{{ grc(x.crit) }}</p>
+          {%- endif %}
+        </div>
+        {%- endfor %}
+      </section>
+    {% endif %}
+    {% endif %}
+
+    {% if process %}
+    {{ head("process", "О работе", "Как сделана эта статья") }}
+    {% if process.intro %}<p>{{ grc(process.intro) }}</p>{% endif %}
+    {% if process.cards.length %}
+    <div class="grid grid--3 wide">
+      {%- for item in process.cards %}
+      <div class="panel">
+        <h3>{{ item.title }}{% if item.badge %} <span class="chip{% if not item.pending %} chip--status{% endif %}">{{ item.badge }}</span>{% endif %}</h3>
+        <ul>
+          {%- for line in item.items %}
+          <li>{{ grc(line) }}</li>
+          {%- endfor %}
+        </ul>
+      </div>
+      {%- endfor %}
+    </div>
+    {% endif %}
+    {% if process.stats.length %}<div class="wide">{{ ui.stats(process.stats, "Итоги проверки") }}</div>{% endif %}
+    {% if process.checks.length %}
+    <h3>Что проверить до окончательной версии</h3>
+    <ol>
+      {%- for line in process.checks %}
+      <li>{{ grc(line) }}</li>
+      {%- endfor %}
+    </ol>
+    {% endif %}
+    {% endif %}
+
+    {% if details.review.length %}
+    {{ head("review", "Рецензия", "Открытая рецензия и версии") }}
+    {{ ui.reviewEntries(details.review) }}
+    {% endif %}
+    {% if versions.length %}
+      {% call ui.tableWrap("История версий", "wide") %}
+        <table id="versions" class="table">
+          <caption>История версий</caption>
+          <thead><tr><th scope="col">Версия</th><th scope="col" class="num">Дата</th><th scope="col">Что изменилось</th></tr></thead>
+          <tbody>
+            {%- for v in versions %}
+            <tr><th scope="row">{{ v.version }}</th><td class="num"><time datetime="{{ v.date | isoDate }}">{{ v.date }}</time></td><td>{{ grc(v.text) }}</td></tr>
+            {%- endfor %}
+          </tbody>
+        </table>
+      {% endcall %}
+    {% endif %}
+
+    {% if art.refs %}
+    <section class="refs" id="refs" aria-labelledby="refs-h">
+      {{ head("refs-h", "Литература", "Источники и исследования") }}
+      {{ grc(art.refs) }}
+    </section>
+    {% endif %}
+
+    {% if formats.length %}
+    {{ head("cite", "Цитирование", "Как цитировать") }}
+    <div class="cite wide" id="cite-box">
+      {% if formats.length > 1 %}{{ ui.switch("#cite-box", formats, "Формат ссылки") }}{% endif %}
+      {%- for fmt in formats %}
+      <pre data-when="{{ fmt.value }}"{% if fmt.value == "chicago" %} lang="en"{% endif %}{% if not loop.first %} hidden{% endif %}>{{ cite[fmt.value] | replace("{version}", version) }}</pre>
+      {%- endfor %}
+      <button type="button" class="btn btn--sm" data-copy="#cite-box" aria-live="polite">Скопировать</button>
+    </div>
+    {% endif %}
+
+    {% if details.related.length %}
+    {{ head("related-h", "Рядом", "Связанные материалы") }}
+    <div class="grid grid--3 wide">
+      {%- for item in details.related %}
+      <a class="card" href="{{ item.href }}"><small>{{ item.label }}</small> <b>{{ item.title }}</b></a>
+      {%- endfor %}
+    </div>
+    {% endif %}
+  </article>
+</div>

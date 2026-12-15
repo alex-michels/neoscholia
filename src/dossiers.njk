@@ -1,0 +1,30 @@
+---
+pagination:
+  data: dossiers
+  size: 1
+  alias: dossier
+permalink: "{{ dossier.href }}"
+eleventyComputed:
+  title: "{{ dossier.title }}"
+  description: "{{ dossier.label }}"
+  pageType: "article"
+nav: studies
+crumbs:
+  - { label: "Исследования", href: "studies.html" }
+  - { label: "Досье источников" }
+---
+{% import "ui.njk" as ui with context %}
+{% set rendered = dossier | renderDossier(site) %}
+<header class="page-head publication">
+  <h1>{{ dossier.title | escape | greek | safe }}</h1>
+  <nav class="actions" aria-label="Материалы исследования">
+    <a class="btn btn--primary" href="{{ dossier.article }}">К статье</a>
+    <a href="{{ dossier.download }}" download>Скачать досье в Markdown</a>
+  </nav>
+</header>
+<div class="with-toc">
+  {{ ui.toc(rendered.toc) }}
+  <article class="text dossier">
+    {{ rendered.html | greek | safe }}
+  </article>
+</div>

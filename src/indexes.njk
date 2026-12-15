@@ -4,7 +4,7 @@ description: "Сквозные указатели по всем текстам �
 nav: "indexes"
 permalink: "indexes.html"
 styles: ["indexes"]
-mock: "<b>До проверки редактором.</b> Модели помогли составить словарь имён. Упоминания найдены автоматически, идентификаторы сверены с Wikidata и Pleiades."
+mock: "<b>До проверки редактором.</b> Словарь составлен с помощью моделей. Автоматический поиск может пропускать редкие формы и путать тёзок."
 ---
 {#- Указатели собираются из src/_data/indexes.json (его пишет scripts/build-indexes.py; руками не правится).
     Якоря, на которые ссылаются другие страницы: #<указатель>, #<указатель>-<буква>, #<указатель>-<id статьи>.
@@ -17,36 +17,50 @@ mock: "<b>До проверки редактором.</b> Модели помо�
 
 {#- Места упоминания: «Текст: ссылка, ссылка». -#}
 {%- macro mentions(refs) -%}
-{%- for r in refs %}<span class="where">{{ r.text }}:{% for x in r.links %} <a href="{{ x.href }}">{{ gr(x.label) }}</a>{% if not loop.last %},{% endif %}{% endfor %}</span>{% endfor -%}
+{%- for r in refs %}<span class="where" data-sources="{{ r.id }}">{{ r.text }} ·{% for x in r.links %} <a href="{{ x.href }}">{{ gr(x.label) }}</a>{% if not loop.last %},{% endif %}{% endfor %}</span>{% endfor -%}
 {%- endmacro -%}
 
 <header class="page-head page-head--split">
       <div>
         <h1 id="ix-h">Указатели</h1>
-        <p class="lede">Кто и что упоминается в текстах библиотеки. По каждой ссылке можно перейти к нужной главе, схолии, разделу или примечанию.</p>
+        <p class="lede">Имена, места и источники в переводах и исследованиях. Ссылки ведут к главам, схолиям, примечаниям и страницам диссертации.</p>
       </div>
       <form role="search">
         <label class="sr-only" for="ix-q">Поиск по указателям</label>
         <input class="field" id="ix-q" type="search" placeholder="Имя, место или произведение" autocomplete="off" aria-controls="ix-all" aria-describedby="ix-hint"
-          data-search="#ix-all" data-search-item=".entry" data-search-text=".term" data-search-head=".letter" data-search-group=".ix" data-empty="#ix-empty" data-search-hint="#ix-hint">
+          data-search="#ix-all" data-search-source="#ix-source" data-search-item=".entry" data-search-text=".term" data-search-head=".letter" data-search-group=".ix" data-empty="#ix-empty" data-search-hint="#ix-hint">
+        <label class="sr-only" for="ix-source">Публикация</label>
+        <select class="field" id="ix-source" aria-controls="ix-all" hidden>
+          <option value="">Все публикации</option>
+          {% for s in indexes.sources %}<option value="{{ s.id }}">{{ s.label }}</option>{% endfor %}
+        </select>
         <p class="hint" id="ix-hint" role="status">Греческие имена можно вводить без надстрочных знаков</p>
       </form>
     </header>
     <nav class="actions" aria-label="Указатели">
       {%- for k in indexes.order %}
-      <a class="btn" href="#{{ k }}">{{ indexes.sections[k].title }} <span>{{ indexes.sections[k].count }}</span></a>
+      <a class="btn" href="#{{ k }}">{{ indexes.sections[k].title }} <span data-count="{{ k }}">{{ indexes.sections[k].count }}</span></a>
       {%- endfor %}
     </nav>
+
+    <details class="ix-scope">
+      <summary>Какие материалы учтены</summary>
+      <ul>
+        {% for s in indexes.sources %}
+        <li><a href="{{ s.href }}">{{ s.label }}</a>{% if s.version %}, версия {{ s.version }}{% endif %} · ссылок — {{ s.count }}</li>
+        {% endfor %}
+      </ul>
+      <p>Оригинал и переводы одного фрагмента учитываются вместе. Произведения расположены по имени автора, анонимные тексты по заглавию. Для каждого источника отмечены разобранные в публикациях места. Планы работ и служебные журналы не учитываются.</p>
+      <p>Для диссертации выбраны основные имена, места и источники. Номера соответствуют страницам файла PDF с учётом титульных листов. Ссылка открывает начало диапазона.</p>
+    </details>
 
     <div id="ix-all">
     {%- for k in indexes.order %}
     {%- set sec = indexes.sections[k] %}
-    {#- seen: буква получает якорь один раз, даже если в указателе она встречается дважды. #}
-    {%- set seen = [] %}
     <section class="section ix" id="{{ k }}" aria-labelledby="{{ k }}-h">
       <header class="ix-head">
         <h2 id="{{ k }}-h">{{ sec.title }}</h2>
-        <nav class="letters" aria-label="{{ sec.title }} по алфавиту">{% for l in sec.letters %}<a href="#{{ k }}-{{ l }}" aria-label="{{ sec.title }}: {{ l }}">{{ l }}</a>{% endfor %}</nav>
+        <nav class="letters" aria-label="{{ sec.title }} по алфавиту">{% for l in sec.letters %}<a href="#{{ k }}-{{ l }}" data-letter="{{ k }}-{{ l }}" aria-label="{{ sec.title }}: {{ l }}">{{ l }}</a>{% endfor %}</nav>
         <a class="ix-back" href="#ix-h">К началу указателей ↑</a>
       </header>
       <div class="entries">
@@ -55,14 +69,13 @@ mock: "<b>До проверки редактором.</b> Модели помо�
         {%- if not loop.first %}
         </dl>
         {%- endif %}
-        <div class="letter"{% if e.letter not in seen %} id="{{ k }}-{{ e.letter }}"{% endif %}>
+        <div class="letter" id="{{ k }}-{{ e.letter }}">
           <h3>{{ e.letter }}</h3>
           <a class="ix-back" href="#{{ k }}">К алфавиту ↑</a>
         </div>
-        {%- set _ = seen.push(e.letter) %}
         <dl>
         {%- endif %}
-          <div class="entry" id="{{ k }}-{{ e.id }}">
+          <div class="entry" id="{{ k }}-{{ e.id }}" data-keywords="{{ e.en | escape }}" data-sources="{{ e.sources }}">
             <dt><span class="term">
               {%- if k == "works" %}{% if e.author %}<a class="auth" href="#authors-{{ e.author_id }}">{{ e.author }}</a>, {% endif %}<b>{{ gr(e.ru) }}</b>{% if e.abbr %} <span class="abbr">({{ gr(e.abbr) }})</span>{% endif %}
               {%- else %}<b>{{ gr(e.ru) }}</b>{% endif %}
@@ -74,10 +87,10 @@ mock: "<b>До проверки редактором.</b> Модели помо�
             <dd>
               {%- if e.gloss_ru %}<span class="gloss">{{ gr(e.gloss_ru) }}</span>{% endif %}
               {%- if k == "works" %}
-              <ul class="loci">{% for l in e.loci %}<li><span class="locus">{{ gr(l.locus or "в целом") }}</span>{{ mentions(l.refs) }}</li>{% endfor %}</ul>
+              <ul class="loci">{% for l in e.loci %}<li data-sources="{{ l.sources }}"><span class="locus">{{ gr(l.locus or "в целом") }}</span>{{ mentions(l.refs) }}</li>{% endfor %}</ul>
               {%- else %}
               {{- mentions(e.refs) }}
-              {%- if e.works and e.works.length %}<span class="where">Произведения:{% for w in e.works %} <a href="#works-{{ w.id }}">{{ gr(w.ru) }}</a>{% if not loop.last %};{% endif %}{% endfor %}</span>{% endif %}
+              {%- if e.works and e.works.length %}<span class="where" data-sources="{{ e.work_sources }}">Произведения ·{% for w in e.works %} <a href="#works-{{ w.id }}" data-sources="{{ w.sources }}">{{ gr(w.ru) }}</a>{% endfor %}</span>{% endif %}
               {%- endif %}
             </dd>
           </div>

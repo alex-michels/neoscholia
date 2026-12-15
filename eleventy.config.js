@@ -6,6 +6,8 @@ import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 import { load as loadYaml } from "js-yaml";
 import { renderArticle } from "./lib/article.js";
+import { corpus } from "./lib/publications.js";
+import { renderDossier } from "./lib/dossier.js";
 
 /** One git invocation for all page footers. The first occurrence is the newest change. */
 function pageDates() {
@@ -71,8 +73,12 @@ export default function (eleventyConfig) {
 
   eleventyConfig.addPassthroughCopy({ "src/assets": "assets" });
   // Research dossiers published next to their articles.
-  eleventyConfig.addPassthroughCopy({ "research/studies/laestrygonians/dossier.md": "laestrygonians-dossier.md" });
-  eleventyConfig.addPassthroughCopy({ "research/dissertation/mikhaylov-2015-entgrenzung-und-begrenzung-alexanders.pdf": "docs/mikhaylov-2015-dissertation.pdf" });
+  const dossiers = () => corpus().filter(p => p.type === "dossier");
+  eleventyConfig.addGlobalData("dossiers", dossiers);
+  eleventyConfig.addFilter("renderDossier", renderDossier);
+  for (const d of dossiers()) eleventyConfig.addPassthroughCopy({ [d.path]: d.download });
+  const pdf = JSON.parse(readFileSync("research/indexes/dissertation.json", "utf8"));
+  eleventyConfig.addPassthroughCopy({ [pdf.file]: pdf.source.href });
 
   // "../" prefixes so that shared links and assets work from pages in subfolders.
   eleventyConfig.addFilter("rootPrefix", (url) => "../".repeat(Math.max(0, String(url || "/").split("/").length - 2)));

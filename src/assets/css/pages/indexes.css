@@ -2,6 +2,14 @@
 .actions { margin: 0 0 var(--s6); }
 .actions .btn span { color: var(--ink-soft); font-size: .9em; font-variant-numeric: lining-nums; }
 
+#ix-source { width: 100%; min-width: 0; margin-top: var(--s2); padding-inline: 1rem; text-overflow: ellipsis; background-image: none; }
+.ix-scope { max-width: var(--measure); color: var(--ink-soft); font-size: var(--fs-sm); }
+.ix-scope summary { color: var(--rubric); font-family: var(--font-label); }
+.ix-scope ul { padding-inline-start: 1.25em; }
+.ix-scope p { margin-block: var(--s2); }
+.entry dd, .entry dt { min-width: 0; overflow-wrap: anywhere; }
+.entry .where a + a[data-sources] { margin-left: var(--s2); }
+
 .ix { display: grid; grid-template-columns: minmax(15rem, 1fr) minmax(0, 3fr); gap: var(--s7); align-items: start; }
 .ix-head { display: grid; gap: var(--s4); justify-items: start; }
 .letters { display: flex; flex-wrap: wrap; gap: var(--s1); }

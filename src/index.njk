@@ -26,7 +26,7 @@ styles: ["home"]
 <section class="section editions" aria-labelledby="pub-h">
   {{ ui.sectionHead("Опубликованные тексты", "", "pub-h", { href: "library.html", label: "Вся библиотека " + ui.icon("arrow") }) }}
   <div class="grid grid--3">
-    {%- for c in publications %}{% if c.ladder == "text" %}
+    {%- for c in publications %}{% if c.ladder == "text" and c.home != false %}
     <a class="edition{% if c.art %} edition--{{ c.art }}{% endif %}" href="{{ c.href }}">
       {%- if c.art %}
       <img src="{{ ('art/' + c.art + '.webp') | asset }}" alt="" decoding="async">

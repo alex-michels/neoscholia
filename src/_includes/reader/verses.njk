@@ -1,0 +1,14 @@
+{#- Стихи, к которым относятся схолии. Они подчиняются тем же настройкам показа и языка, что и основной текст. -#}
+<section class="panel verses" aria-labelledby="homer-h">
+      <h2 class="overline" id="homer-h">{{ t.verseTitle }}</h2>
+      <div class="part verses-grid">
+        {%- for lang in ["grc", "ru", "en"] %}
+        <ol class="{{ 'orig-text' if lang == 'grc' else 'tr-text' }}" lang="{{ lang }}"{% if lang != "grc" %} data-lang="{{ lang }}"{% endif %}>
+          {%- for v in d.homer %}
+          <li><span>{{ v[lang] | safe }}</span></li>
+          {%- endfor %}
+        </ol>
+        {%- endfor %}
+      </div>
+      <p class="verses-src">{{ t.verseSource }}</p>
+    </section>

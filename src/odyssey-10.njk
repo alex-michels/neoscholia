@@ -3,6 +3,8 @@ title: "Схолии к «Одиссее» X"
 nav: "library"
 permalink: "odyssey-10.html"
 pageType: "reader"
+textKey: "odyssey-10"
+indexLabel: "Схолии к «Одиссее» X"
 ladder: "text"
 status: "models"
 version: "0.2"
@@ -21,6 +23,33 @@ card:
   sectionHref: "scholia.html"
   title: "Схолии к «Одиссее», песнь X, ст. 1–4"
   summary: "Остров Эола: все схолии к первым четырём стихам песни по изданию Диндорфа, сверенные по сканам. Один перевод, сведённый из двух независимых, 17 новых схолий на полях и открытый журнал рецензии."
+# Метаданные издания. Стихи и схолии хранятся в _data/scholia/<textKey>.json.
+edition:
+  title: "Схолии к «Одиссее». Песнь X"
+  subtitle: "Остров Эола: стихи 1–4"
+  source: "Dindorf, Scholia Graeca in Homeri Odysseam II, Oxford 1855, с. 443–446"
+  doi: "появится при публикации"
+  origLang: grc
+  pagesLabel: Dindorf
+  apparatusLabel: Аппарат Диндорфа
+  verseTitle: "Гомер, «Одиссея» 10.1–4 — к этим стихам относятся схолии"
+  verseSource: "Текст Гомера — по изданию A. T. Murray (Loeb, 1919)."
+  intro_ru: >-
+    <p>Под каждым стихом — все схолии, которые печатает Диндорф, в его порядке. Над каждой частью — сиглы рукописей и строки издания. Перевод леммы (слов Гомера, к которым относится схолия) стоит в начале перевода, перед квадратной скобкой; в квадратных скобках — слова, добавленные переводчиком.</p>
+  intro_en: >-
+    <p>Each verse is followed by all the scholia printed by Dindorf, in his order. Each part gives the manuscript sigla and line numbers of the edition. The translation opens with the lemma (the words of Homer on which the scholiast comments), followed by a closing square bracket. Words in square brackets are supplied by the translator.</p>
+  process:
+    text: >-
+      <p>Греческий текст сверен со сканами издания Диндорфа. Два перевода с греческого выполнены независимо и сведены в один. Под каждой группой схолий можно раскрыть аппарат Диндорфа и журнал рецензии. В журнале приведены разбор расхождений и принятые решения.</p>
+    open:
+      - "Редактор ещё не вычитал перевод."
+      - "Сиглы даны по Диндорфу. Сверка с изданием Понтани не проводилась."
+  cite: "Схолии к «Одиссее», песнь X, ст. 1–4 / пер. и комм. Александр Михельс. Версия {version}. Neoscholia, 2026. DOI: [появится при публикации]."
+  licenses: |-
+    <p>Греческий текст: Scholia Graeca in Homeri Odysseam, ed. W. Dindorf, t. II (Oxford, 1855), по сканам <a href="https://archive.org/details/scholiagraeodyss02homeuoft">Internet Archive</a>; Гомер — Homer, The Odyssey, ed. A. T. Murray (Loeb, 1919). Оба издания — общественное достояние. Чтения издания Понтани обсуждаются в комментарии, его текст не воспроизводится.</p>
+    <p>Перевод и комментарий — CC BY-NC-SA 4.0. Журнал рецензии — CC0. Черновики, сверка и арбитраж лежат в <a href="{repo}/tree/{branch}/research/texts/odyssey-scholia">репозитории</a>.</p>
+  ai: >-
+    <p>Первый перевод и новые схолии подготовила модель Claude Opus 5.5 (Anthropic). Независимый перевод с греческого сделала модель другого семейства — GPT-6 Astra (OpenAI, Codex), не видя первого. Сверку текста по сканам и арбитраж выполнили агенты Claude: публикуется один перевод, существенные расхождения вынесены в примечания, остальные разобраны в журнале. Системы ИИ не являются авторами; за текст отвечает редактор, статус его проверки указан вверху страницы.</p>
 versions:
   - version: "0.2"
     date: "25.10.2026"
@@ -34,68 +63,4 @@ versions:
     text: "Первый черновик страницы."
 mock: "<b>Версия {version:odyssey-10}.</b> Греческий текст сверен по сканам издания Диндорфа. Перевод сведён из двух независимых — Claude (Anthropic) и GPT-6 Astra (OpenAI) — и проверен моделями; редактор его ещё не читал. Сиглы даны по Диндорфу; с изданием Понтани текст не сверялся."
 ---
-{#- Страница схолий: данные — src/_data/scholia/odyssey-10.json (стихи Гомера, схолии по частям, аппарат, примечания, журнал).
-    Общие детали (шапка, панель чтения, сегмент, журнал, подвал) — в reader/parts.njk, как у текстов из text-body.njk. -#}
-{%- import "ui.njk" as ui with context -%}
-{%- import "reader/parts.njk" as rd with context -%}
-{%- set d = scholia["odyssey-10"] -%}
-{%- set jump = [] -%}
-{%- for s in d.scholia %}{% set _ = jump.push({ href: "#" ~ s.id, label: s.ref }) %}{% endfor -%}
-
-{% call rd.head("Схолии к «Одиссее». Песнь X", "Остров Эола: стихи 1–4", "", ladder, status, mock, { versions: versions }) %}
-        <span>Основа текста: <b>Dindorf, Scholia Graeca in Homeri Odysseam II, Oxford 1855, с. 443–446</b></span>
-        <span>Версия <b>{{ version }}</b> · {{ updated }}</span>
-        <span>DOI: <b>появится при публикации</b></span>
-      {% endcall %}
-
-    {{ rd.toolbar(jump, "Перейти к схолии") }}
-
-    <section class="panel verses" aria-labelledby="homer-h">
-      <h2 class="overline" id="homer-h">Гомер, «Одиссея» 10.1–4 — к этим стихам относятся схолии</h2>
-      <div class="verses-grid">
-        <ol lang="grc">
-          {%- for v in d.homer %}
-          <li><span>{{ v.grc | safe }}</span></li>
-          {%- endfor %}
-        </ol>
-        <div>
-          {%- for lang in ["ru", "en"] %}
-          <ol data-lang="{{ lang }}"{% if lang == "en" %} lang="en"{% endif %}>
-            {%- for v in d.homer %}
-            <li><span>{{ v[lang] | safe }}</span></li>
-            {%- endfor %}
-          </ol>
-          {%- endfor %}
-        </div>
-      </div>
-      <p class="verses-src">Текст Гомера — по изданию A. T. Murray (Loeb, 1919).</p>
-    </section>
-
-    <section class="section" aria-labelledby="text">
-      {{ ui.sectionHead("Схолии", "Под каждым стихом — все схолии, которые печатает Диндорф, в его порядке. Над каждой частью — сиглы рукописей и строки издания. Перевод леммы (слов Гомера, к которым относится схолия) стоит в начале перевода, перед квадратной скобкой; в квадратных скобках — слова, добавленные переводчиком.", "text") }}
-      {%- for s in d.scholia %}
-
-      {% call rd.segment(s.id, { both: s.notes, tagEn: "divergence" }) %}
-          {%- call rd.segHead(s.id, 3, s.ref, s.lemma) %}
-            {{- rd.chips({ text: "Dindorf " ~ s.dindorf, href: s.scan }, s.chips, s.late) }}
-          {%- endcall %}
-          <div class="body">
-            {%- for p in s.parts %}
-            {{ rd.part("grc", p.grc, p.ru, p.en, p.sigla, p.label) }}
-            {%- endfor %}
-          </div>
-          {{- rd.disclosure("Аппарат Диндорфа", s.apparatus) }}
-          {{- rd.reviewLog("Журнал рецензии к " ~ s.ref, s.log) }}
-      {%- endcall %}
-      {%- endfor %}
-    </section>
-
-    {%- set licenses %}
-        <p>Греческий текст: Scholia Graeca in Homeri Odysseam, ed. W. Dindorf, t. II (Oxford, 1855), по сканам <a href="https://archive.org/details/scholiagraeodyss02homeuoft">Internet Archive</a>; Гомер — Homer, The Odyssey, ed. A. T. Murray (Loeb, 1919). Оба издания — общественное достояние. Чтения издания Понтани обсуждаются в комментарии, его текст не воспроизводится.</p>
-        <p>Перевод и комментарий — CC BY-NC-SA 4.0. Журнал рецензии — CC0. Черновики, сверка и арбитраж лежат в <a href="{{ site.repo }}/tree/main/research/texts/odyssey-scholia">репозитории</a>.</p>
-    {%- endset %}
-    {%- set ai %}
-        <p>Первый перевод и новые схолии подготовила модель Claude Opus 5.5 (Anthropic). Независимый перевод с греческого сделала модель другого семейства — GPT-6 Astra (OpenAI, Codex), не видя первого. Сверку текста по сканам и арбитраж выполнили агенты Claude: публикуется один перевод, существенные расхождения вынесены в примечания, остальные разобраны в журнале. Системы ИИ не являются авторами; за текст отвечает редактор, статус его проверки указан вверху страницы.</p>
-    {%- endset %}
-
-    {{ rd.textFoot("Схолии к «Одиссее», песнь X, ст. 1–4 / пер. и комм. Александр Михельс. Версия " ~ version ~ ". Neoscholia, 2026. DOI: [появится при публикации].", versions, licenses, ai, " — ") }}
+{% include "text-body.njk" %}

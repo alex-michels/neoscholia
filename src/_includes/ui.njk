@@ -99,6 +99,28 @@
         </article>
 {%- endmacro %}
 
+{#- Записи журнала переводов и исследований. Внешний блок и заголовок задаёт публикация. -#}
+{% macro reviewEntries(entries) -%}
+<ol class="log">
+  {%- for e in entries %}
+  <li>
+    <span class="who"><b>{{ e.role or e.step }}</b> {{ e.who }}</span>
+    <div{% if e.pending %} class="pending"{% endif %}>
+      {%- if e.mqm %}<span class="mqm">{{ e.mqm }}</span><br>{% endif -%}
+      {{ (e.pending if e.pending is string else e.text) | greek | safe }}
+      {%- if e.items %}
+      <ul>
+        {%- for it in e.items %}
+        <li><b lang="grc">{{ it.grc }}</b> — {{ it.was | greek | safe }}. Итог — {{ it.verdict | greek | safe }}.</li>
+        {%- endfor %}
+      </ul>
+      {%- endif %}
+    </div>
+  </li>
+  {%- endfor %}
+</ol>
+{%- endmacro %}
+
 {% macro viewControl(label="Режим показа") -%}
 <div class="seg-ctl" data-pref="view" role="group" aria-label="{{ label }}">
           <button type="button" data-value="translation" aria-pressed="false">Перевод</button>

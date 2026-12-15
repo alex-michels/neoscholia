@@ -2287,5 +2287,159 @@
    ]
   },
   "exclude": []
+ },
+ {
+  "id": "basel",
+  "ru": "Базель",
+  "en": "Basel",
+  "orig": "Basel",
+  "kind": "city",
+  "gloss_ru": "место издания «Синопсиса музыки» с латинским переводом Ксиландра в 1556 году",
+  "gloss_en": "place of publication of the 1556 edition of the Synopsis of Music with Xylander’s Latin translation",
+  "wikidata": "",
+  "pleiades": "",
+  "patterns": {
+   "ru": [
+    "Базел"
+   ],
+   "en": [
+    "Basel"
+   ],
+   "la": [],
+   "grc": []
+  },
+  "exclude": []
+ },
+ {
+  "id": "tournon",
+  "ru": "Турнон",
+  "en": "Tournon",
+  "orig": "Tournon",
+  "kind": "city",
+  "gloss_ru": "место издания латинского перевода Вине в 1591 году",
+  "gloss_en": "place of publication of the 1591 printing of Vinet’s Latin translation",
+  "wikidata": "",
+  "pleiades": "",
+  "patterns": {
+   "ru": [
+    "Турнон"
+   ],
+   "en": [
+    "Tournon"
+   ],
+   "la": [],
+   "grc": []
+  },
+  "exclude": []
+ },
+ {
+  "id": "smyrna",
+  "ru": "Смирна",
+  "en": "Smyrna",
+  "orig": "Σμύρνα",
+  "kind": "city",
+  "gloss_ru": "город, по которому назван Теон Смирнский",
+  "gloss_en": "city from which Theon of Smyrna took his name",
+  "wikidata": "",
+  "pleiades": "",
+  "patterns": {
+   "ru": [
+    "Смирн"
+   ],
+   "en": [
+    "Smyrna"
+   ],
+   "la": [],
+   "grc": []
+  },
+  "exclude": []
+ },
+ {
+  "id": "gerasa",
+  "ru": "Гераса",
+  "en": "Gerasa",
+  "orig": "Γέρασα",
+  "kind": "city",
+  "gloss_ru": "город, по которому назван Никомах из Герасы",
+  "gloss_en": "city from which Nicomachus of Gerasa took his name",
+  "wikidata": "",
+  "pleiades": "",
+  "patterns": {
+   "ru": [
+    "Гера(?:с[ыаеу]|зск)"
+   ],
+   "en": [
+    "Gerasa"
+   ],
+   "la": [],
+   "grc": []
+  },
+  "exclude": []
+ },
+ {
+  "id": "aphrodisias",
+  "ru": "Афродисиада",
+  "en": "Aphrodisias",
+  "orig": "Ἀφροδισιάς",
+  "kind": "city",
+  "gloss_ru": "город, по которому назван Александр Афродисийский",
+  "gloss_en": "city from which Alexander of Aphrodisias took his name",
+  "wikidata": "",
+  "pleiades": "",
+  "patterns": {
+   "ru": [
+    "Афродисийск"
+   ],
+   "en": [
+    "Aphrodisias"
+   ],
+   "la": [],
+   "grc": []
+  },
+  "exclude": []
+ },
+ {
+  "id": "halicarnassus",
+  "ru": "Галикарнас",
+  "en": "Halicarnassus",
+  "orig": "Ἁλικαρνασσός",
+  "kind": "city",
+  "gloss_ru": "город, по которому назван Дионисий Галикарнасский",
+  "gloss_en": "city from which Dionysius of Halicarnassus took his name",
+  "wikidata": "",
+  "pleiades": "",
+  "patterns": {
+   "ru": [
+    "Галикарнас"
+   ],
+   "en": [
+    "Halicarnassus"
+   ],
+   "la": [],
+   "grc": []
+  },
+  "exclude": []
+ },
+ {
+  "id": "nazianzus",
+  "ru": "Назианз",
+  "en": "Nazianzus",
+  "orig": "Ναζιανζός",
+  "kind": "city",
+  "gloss_ru": "город, по которому Григория Богослова называют Григорием Назианзином",
+  "gloss_en": "city named in the epithet of Gregory of Nazianzus",
+  "wikidata": "",
+  "pleiades": "",
+  "patterns": {
+   "ru": [
+    "Назианз"
+   ],
+   "en": [
+    "Nazianzus"
+   ],
+   "la": [],
+   "grc": []
+  },
+  "exclude": []
  }
 ]

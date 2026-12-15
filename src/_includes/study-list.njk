@@ -1,0 +1,30 @@
+{#- Общий список для «Исследований» и разделов библиотеки.
+    У опубликованных статей заголовок, ссылка, статус и версия всегда берутся со страницы.
+    study.section — основной раздел из studyLists.sections, related — дополнительные разделы.
+    Черновые темы остаются в studies.yaml, при выходе статьи запись плана снимается. -#}
+{%- set articles = [] -%}
+{%- for p in collections.all -%}
+  {%- set d = p.data -%}
+  {%- if d.pageType == "article" and d.card and d.version -%}
+    {%- set study = d.study or {} -%}
+    {%- set _ = articles.push({
+      url: p.url | replace("/", "", 1),
+      dossier: d.dossier | replace(".md", ".html") if d.dossier else "",
+      title: d.card.title, summary: study.summary or d.card.summary, basis: study.basis,
+      section: study.section, related: study.related, kind: study.kind or "text",
+      state: d.status, version: d.version, date: d.updated | isoDate
+    }) -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- set articles = articles | sort(true, false, "date") -%}
+{%- set items = articles.concat(studies) -%}
+
+{%- macro status(item) -%}
+  {%- if item.version -%}
+    {%- for step in ladders.study.steps | ladderSteps(item.state) -%}
+      {%- if step.current %}{{ step.label | lower }} {{ item.version }}{% endif -%}
+    {%- endfor -%}
+  {%- else -%}
+    {{ (item.pill or studyLists.states[item.state]) | fill(collections.all) }}
+  {%- endif -%}
+{%- endmacro -%}
