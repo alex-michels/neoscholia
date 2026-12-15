@@ -4,7 +4,7 @@ description: "Сквозные указатели по всем текстам �
 nav: "indexes"
 permalink: "indexes.html"
 styles: ["indexes"]
-mock: "<b>Первая версия указателей.</b> Словарь имён составлен с помощью моделей; идентификаторы сверены с Wikidata и Pleiades, упоминания найдены автоматически по формам имён. Редактор указатели ещё не просматривал."
+mock: "<b>До проверки редактором.</b> Модели помогли составить словарь имён. Упоминания найдены автоматически, идентификаторы сверены с Wikidata и Pleiades."
 ---
 {#- Указатели собираются из src/_data/indexes.json (его пишет scripts/build-indexes.py; руками не правится).
     Якоря, на которые ссылаются другие страницы: #<указатель>, #<указатель>-<буква>, #<указатель>-<id статьи>.
@@ -20,20 +20,23 @@ mock: "<b>Первая версия указателей.</b> Словарь и�
 {%- for r in refs %}<span class="where">{{ r.text }}:{% for x in r.links %} <a href="{{ x.href }}">{{ gr(x.label) }}</a>{% if not loop.last %},{% endif %}{% endfor %}</span>{% endfor -%}
 {%- endmacro -%}
 
-<header class="page-head">
-      <h1 id="ix-h">Указатели</h1>
-      <p class="lede">Сквозные указатели по всем текстам библиотеки, как в конце научной книги: кто и что упомянуто и где именно. Каждая ссылка ведёт к главе, схолии, разделу или примечанию.</p>
-      <nav class="actions" aria-label="Указатели">
-        {%- for k in indexes.order %}
-        <a class="btn" href="#{{ k }}">{{ indexes.sections[k].title }} <span>{{ indexes.sections[k].count }}</span></a>
-        {%- endfor %}
-      </nav>
+<header class="page-head page-head--split">
+      <div>
+        <h1 id="ix-h">Указатели</h1>
+        <p class="lede">Кто и что упоминается в текстах библиотеки. По каждой ссылке можно перейти к нужной главе, схолии, разделу или примечанию.</p>
+      </div>
       <form role="search">
-        <label class="sr-only" for="ix-q">Найти</label>
-        <input class="field" id="ix-q" type="search" placeholder="Имя, место, произведение…" autocomplete="off"
-          data-search="#ix-all" data-search-item=".entry" data-search-text="dt" data-search-head=".letter" data-search-group=".ix" data-empty="#ix-empty">
+        <label class="sr-only" for="ix-q">Поиск по указателям</label>
+        <input class="field" id="ix-q" type="search" placeholder="Имя, место или произведение" autocomplete="off" aria-controls="ix-all" aria-describedby="ix-hint"
+          data-search="#ix-all" data-search-item=".entry" data-search-text=".term" data-search-head=".letter" data-search-group=".ix" data-empty="#ix-empty" data-search-hint="#ix-hint">
+        <p class="hint" id="ix-hint" role="status">Греческие имена можно вводить без надстрочных знаков</p>
       </form>
     </header>
+    <nav class="actions" aria-label="Указатели">
+      {%- for k in indexes.order %}
+      <a class="btn" href="#{{ k }}">{{ indexes.sections[k].title }} <span>{{ indexes.sections[k].count }}</span></a>
+      {%- endfor %}
+    </nav>
 
     <div id="ix-all">
     {%- for k in indexes.order %}
@@ -41,26 +44,31 @@ mock: "<b>Первая версия указателей.</b> Словарь и�
     {#- seen: буква получает якорь один раз, даже если в указателе она встречается дважды. #}
     {%- set seen = [] %}
     <section class="section ix" id="{{ k }}" aria-labelledby="{{ k }}-h">
-      <div class="section-head">
+      <header class="ix-head">
         <h2 id="{{ k }}-h">{{ sec.title }}</h2>
-        <p class="letters">{% for l in sec.letters %}<a href="#{{ k }}-{{ l }}" aria-label="{{ sec.title }}: {{ l }}">{{ l }}</a>{% endfor %}</p>
-      </div>
+        <nav class="letters" aria-label="{{ sec.title }} по алфавиту">{% for l in sec.letters %}<a href="#{{ k }}-{{ l }}" aria-label="{{ sec.title }}: {{ l }}">{{ l }}</a>{% endfor %}</nav>
+        <a class="ix-back" href="#ix-h">К началу указателей ↑</a>
+      </header>
       <div class="entries">
       {%- for e in sec.entries %}
         {%- if loop.first or e.letter != sec.entries[loop.index0 - 1].letter %}
         {%- if not loop.first %}
         </dl>
         {%- endif %}
-        <h3 class="letter"{% if e.letter not in seen %} id="{{ k }}-{{ e.letter }}"{% endif %}>{{ e.letter }}</h3>
+        <div class="letter"{% if e.letter not in seen %} id="{{ k }}-{{ e.letter }}"{% endif %}>
+          <h3>{{ e.letter }}</h3>
+          <a class="ix-back" href="#{{ k }}">К алфавиту ↑</a>
+        </div>
         {%- set _ = seen.push(e.letter) %}
         <dl>
         {%- endif %}
           <div class="entry" id="{{ k }}-{{ e.id }}">
-            <dt>
+            <dt><span class="term">
               {%- if k == "works" %}{% if e.author %}<a class="auth" href="#authors-{{ e.author_id }}">{{ e.author }}</a>, {% endif %}<b>{{ gr(e.ru) }}</b>{% if e.abbr %} <span class="abbr">({{ gr(e.abbr) }})</span>{% endif %}
               {%- else %}<b>{{ gr(e.ru) }}</b>{% endif %}
               {%- if e.orig %} <span class="orig"{% if latin.test(e.orig) %} lang="la"{% endif %}>{{ gr(e.orig) }}</span>{% endif %}
-              {%- if e.wikidata %} <a class="chip ext" href="https://www.wikidata.org/wiki/{{ e.wikidata }}" title="Wikidata {{ e.wikidata }}">WD</a>{% endif %}
+            </span>
+              {%- if e.wikidata %} <a class="chip ext" href="https://www.wikidata.org/wiki/{{ e.wikidata }}" title="Wikidata {{ e.wikidata }}">Wikidata</a>{% endif %}
               {%- if e.pleiades %} <a class="chip ext" href="https://pleiades.stoa.org/places/{{ e.pleiades }}" title="Pleiades {{ e.pleiades }}">Pleiades</a>{% endif %}
             </dt>
             <dd>
@@ -79,4 +87,4 @@ mock: "<b>Первая версия указателей.</b> Словарь и�
     </section>
     {%- endfor %}
     </div>
-    <p class="empty" id="ix-empty" role="status" hidden>Ничего не найдено.</p>
+    <p class="empty" id="ix-empty" hidden>Введите часть имени или попробуйте поиск по названию в <a href="library.html#q">библиотеке</a>.</p>

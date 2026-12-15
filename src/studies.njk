@@ -4,7 +4,7 @@ description: "Исследования Neoscholia: работы, которые 
 nav: "studies"
 permalink: "studies.html"
 styles: ["studies"]
-mock: "<b>Макет страницы.</b> Перечислены работы, которые вырастают из первых переводов библиотеки. Первая статья вышла как препринт; «в работе» — те, что связаны с пилотными текстами."
+mock: "<b>Макет страницы.</b> Первая статья вышла как препринт. Пометка «в работе» означает, что исследование связано с пилотным текстом."
 ---
 {#- Список работ — из src/_data/studies.yaml; названия разделов, видов и состояний — из src/_data/studyLists.yaml.
     Фильтры работают через общий скрипт (site.js): кнопки data-f — раздел, data-flag — «только в работе». -#}
@@ -19,89 +19,103 @@ mock: "<b>Макет страницы.</b> Перечислены работы, 
 {%- endmacro -%}
 
 <header class="page-head page-head--split">
-      <div>
-        <h1 id="h1">Исследования</h1>
-        <p>Первый перевод открывает текст, который почти никто не читал целиком. Из него вырастают вопросы: откуда сведения, как устроена традиция, что меняет новая находка. Здесь собраны работы, которые мы пишем на материале переводов библиотеки.</p>
-        <p>Статьи публикуются здесь: от досье источников и препринта до окончательной версии. Вся история правок открыта.</p>
+  <div>
+    <h1 id="h1">Исследования</h1>
+    <p class="lede">Мы изучаем тексты, которые впервые перевели для библиотеки, и проверяем методы их перевода.</p>
+    <p>У каждой статьи открыта история правок от досье источников и препринта до окончательной версии.</p>
+    <nav class="meta label" aria-label="На этой странице">
+      <a href="#list-h">Список работ</a>
+      <a href="#dissertation">Диссертация</a>
+      <a href="#tr-h">Направления</a>
+    </nav>
+  </div>
+  {#- На первом плане — первая работа со ссылкой из studies.yaml. -#}
+  {%- set feature = studies | where("url") | first %}
+  {%- if feature %}
+  <aside class="panel featured-study" aria-labelledby="featured-h">
+    <p class="kicker">{{ studyLists.sections[feature.section].label }} · {{ (feature.pill or studyLists.states[feature.state]) | fill(collections.all) }}</p>
+    <h2 id="featured-h">{{ feature.title | greek | safe }}</h2>
+    <a class="btn btn--primary" href="{{ feature.url }}">Читать работу <span aria-hidden="true">→</span></a>
+  </aside>
+  {%- endif %}
+</header>
+
+<section class="section" aria-labelledby="list-h">
+  {{ ui.sectionHead("Работы", "Под описанием каждой работы указаны тексты, на которых она основана.", "list-h") }}
+  <div class="filters" role="group" aria-label="Фильтр работ" data-filter="#list" data-filter-hint="#study-count" data-empty="#empty">
+    <button type="button" data-f="all" aria-pressed="true">Все разделы</button>
+    {%- for key, sec in studyLists.sections %}
+    <button type="button" data-f="{{ key }}" aria-pressed="false">{{ sec.label }}</button>
+    {%- endfor %}
+    <label><input type="checkbox" data-flag="st" data-flag-value="work"> Только «в работе»</label>
+  </div>
+  <p class="hint label" role="status" id="study-count"></p>
+  <ol class="study-list" id="list">
+    {%- for s in studies %}
+    {%- set sec = studyLists.sections[s.section] %}
+    <li class="record record--soft study" data-g="{{ s.section }}" data-st="{{ s.state }}">
+      <div class="where label"><a href="{{ sec.href }}">{{ sec.label }}</a><span>{{ studyLists.kinds[s.kind] }}</span></div>
+      <div class="what">
+        <h3>{% if s.url %}<a href="{{ s.url }}">{{ s.title | greek | safe }}</a>{% else %}{{ s.title | greek | safe }}{% endif %}</h3>
+        <p>{{ s.summary | fill(collections.all) | greek | safe }}</p>
+        <p class="info">{{ s.basis | fill(collections.all) | greek | safe }}</p>
       </div>
-      <aside class="panel" aria-labelledby="rules-h">
-        <h2 class="overline" id="rules-h">Как связаны перевод и статья</h2>
-        <ol>
-          <li>Перевод публикуется в библиотеке с версией и DOI.</li>
-          <li>Статья ссылается на эту версию и добавляет то, чего нет в переводе: анализ, новые выводы.</li>
-          <li>Роль ИИ раскрыта на странице статьи; цитаты сверены человеком.</li>
-        </ol>
-      </aside>
-    </header>
+      <p class="state"><span class="chip{% if s.state == 'work' %} chip--status{% endif %}">{{ (s.pill or studyLists.states[s.state]) | fill(collections.all) }}</span></p>
+    </li>
+    {%- endfor %}
+  </ol>
+  <p class="empty" id="empty" role="status" hidden>По этому фильтру работ нет.</p>
+</section>
 
-    <section class="section" aria-labelledby="tr-h">
-      {{ ui.sectionHead("Три направления", "", "tr-h") }}
-      <div class="grid grid--3">
-        <div class="record"><h3>Статьи по текстам</h3><p>Исторические и филологические работы о том, что сообщают впервые переведённые тексты.</p><p class="info label">{{ planned(byKind.text | length) }}</p></div>
-        <div class="record"><h3>Методология</h3><p>Как модели переводят древние языки, где ошибаются и что ловит перекрёстная проверка.</p><p class="info label">{{ planned(byKind.method | length) }}</p></div>
-        <div class="record"><h3>Данные</h3><p>Открытый корпус: оригиналы, переводы, журналы рецензии — для тех, кто хочет проверить или продолжить.</p><p class="info label">{{ planned(byKind.data | length) }}</p></div>
-      </div>
-    </section>
+<section class="section" id="dissertation" aria-labelledby="diss-h">
+  {{ ui.sectionHead("Диссертация", "Исследование, из которого вырос раздел «Роман об Александре».", "diss-h", { href: "docs/mikhaylov-2015-dissertation.pdf", label: "Открыть PDF · 5 МБ" }) }}
+  <article class="record record--soft study">
+    <div class="where label"><a href="alexander.html">Роман об Александре</a><span>диссертация</span></div>
+    <div class="what">
+      <h3><a href="docs/mikhaylov-2015-dissertation.pdf" lang="de">Entgrenzung und Begrenzung Alexanders des Großen: äußere Grenzen im griechischen Alexanderroman, dem Schāhnāmeh und in der altrussischen Aleksandrija</a></h3>
+      <p>Александр Михельс (Михайлов). Диссертация на степень доктора философии (Dr. phil.), Кильский университет имени Кристиана Альбрехта. Научный руководитель — проф. Йозеф Визехёфер, второй рецензент — проф. Людвиг Штайндорф. Защищена 13 ноября 2015 г., опубликована в открытом доступе в 2020 г. На немецком языке.</p>
+      <p>Три независимые версии романа — греческий «Роман об Александре» Псевдо-Каллисфена, древнерусская Хронографическая Александрия и новоперсидский эпос об Искандаре в «Шахнаме» Фирдоуси — сопоставлены по одному вопросу: где проходят границы Александра. Первая часть — Александр, выходящий за пределы: властитель мира, его пространства, отношения с богами, удача, поиск бессмертия. Вторая — Александр, которого пределы останавливают: убийство Нектанеба, преграды за водой, во тьме, в высоте и глубине, утрата божественности и граница во времени.</p>
+      <p class="info">379 с. · <a href="https://nbn-resolving.org/urn:nbn:de:gbv:8-mods-2020-00496-0">оригинал в репозитории Кильского университета (MACAU)</a> · лицензия <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a></p>
+    </div>
+    <p class="state"><span class="chip">опубликована</span></p>
+  </article>
+</section>
 
-    <section class="section" aria-labelledby="list-h">
-      {{ ui.sectionHead("Работы", "Каждая работа опирается на конкретные тексты библиотеки — они указаны под описанием.", "list-h") }}
-      <div class="filters" role="group" aria-label="Фильтр работ" data-filter="#list" data-empty="#empty">
-        <button type="button" data-f="all" aria-pressed="true">Все разделы</button>
-        {%- for key, sec in studyLists.sections %}
-        <button type="button" data-f="{{ key }}" aria-pressed="false">{{ sec.label }}</button>
-        {%- endfor %}
-        <span class="sep" aria-hidden="true"></span>
-        <button type="button" data-flag="st" data-flag-value="work" aria-pressed="false">Только «в работе»</button>
-      </div>
+<section class="section" aria-labelledby="tr-h">
+  {{ ui.sectionHead("Три направления", "Первый перевод открывает текст, который почти никто не читал целиком. Из него вырастают вопросы: откуда сведения, как устроена традиция, что меняет новая находка.", "tr-h") }}
+  <div class="grid grid--3">
+    <div class="record"><h3>Статьи по текстам</h3><p>Исторические и филологические работы о том, что сообщают впервые переведённые тексты.</p><p class="info label">{{ planned(byKind.text | length) }}</p></div>
+    <div class="record"><h3>Методология</h3><p>Как модели переводят древние языки, где ошибаются и что ловит перекрёстная проверка.</p><p class="info label">{{ planned(byKind.method | length) }}</p></div>
+    <div class="record"><h3>Данные</h3><p>Открытый корпус: оригиналы, переводы, журналы рецензии — для тех, кто хочет проверить или продолжить.</p><p class="info label">{{ planned(byKind.data | length) }}</p></div>
+  </div>
+</section>
 
-      <ol class="study-list" id="list">
-        {%- for s in studies %}
-        {%- set sec = studyLists.sections[s.section] %}
-        <li class="record record--soft study" data-g="{{ s.section }}" data-st="{{ s.state }}">
-          <div class="where label"><a href="{{ sec.href }}">{{ sec.label }}</a><span>{{ studyLists.kinds[s.kind] }}</span></div>
-          <div class="what">
-            <h3>{% if s.url %}<a href="{{ s.url }}">{{ s.title | greek | safe }}</a>{% else %}{{ s.title | greek | safe }}{% endif %}</h3>
-            <p>{{ s.summary | fill(collections.all) | greek | safe }}</p>
-            <p class="info">{{ s.basis | fill(collections.all) | greek | safe }}</p>
-          </div>
-          <p class="state"><span class="chip{% if s.state == 'work' %} chip--status{% endif %}">{{ (s.pill or studyLists.states[s.state]) | fill(collections.all) }}</span></p>
-        </li>
-        {%- endfor %}
-      </ol>
-      <p class="empty" id="empty" role="status" hidden>По этому фильтру работ нет.</p>
-    </section>
+<section class="section" aria-labelledby="rules-h">
+  {{ ui.sectionHead("Как связаны перевод и статья", "", "rules-h", { href: "method.html", label: "Метод перевода" }) }}
+  <ol class="steps study-steps">
+    <li><b>Перевод</b><span>Перевод публикуется в библиотеке с версией и DOI.</span></li>
+    <li><b>Исследование</b><span>Статья ссылается на эту версию и добавляет то, чего нет в переводе: анализ, новые выводы.</span></li>
+    <li><b>Проверка</b><span>Роль ИИ раскрыта на странице статьи; цитаты сверены человеком.</span></li>
+  </ol>
+</section>
 
-    <section class="section" id="dissertation" aria-labelledby="diss-h">
-      {{ ui.sectionHead("Диссертация", "Исследование, из которого вырос раздел «Роман об Александре».", "diss-h") }}
-      <article class="record record--soft study">
-        <div class="where label"><a href="alexander.html">Роман об Александре</a><span>диссертация</span></div>
-        <div class="what">
-          <h3><a href="docs/mikhaylov-2015-dissertation.pdf" lang="de">Entgrenzung und Begrenzung Alexanders des Großen: äußere Grenzen im griechischen Alexanderroman, dem Schāhnāmeh und in der altrussischen Aleksandrija</a></h3>
-          <p>Александр Михельс (Михайлов). Диссертация на степень доктора философии (Dr. phil.), Кильский университет имени Кристиана Альбрехта. Научный руководитель — проф. Йозеф Визехёфер, второй рецензент — проф. Людвиг Штайндорф. Защищена 13 ноября 2015 г., опубликована в открытом доступе в 2020 г. На немецком языке.</p>
-          <p>Три независимые версии романа — греческий «Роман об Александре» Псевдо-Каллисфена, древнерусская Хронографическая Александрия и новоперсидский эпос об Искандаре в «Шахнаме» Фирдоуси — сопоставлены по одному вопросу: где проходят границы Александра. Первая часть — Александр, выходящий за пределы: властитель мира, его пространства, отношения с богами, удача, поиск бессмертия. Вторая — Александр, которого пределы останавливают: убийство Нектанеба, преграды за водой, во тьме, в высоте и глубине, утрата божественности и граница во времени.</p>
-          <p class="info"><a href="docs/mikhaylov-2015-dissertation.pdf">PDF, 379 с., 5 МБ</a> · <a href="https://nbn-resolving.org/urn:nbn:de:gbv:8-mods-2020-00496-0">оригинал в репозитории Кильского университета (MACAU)</a> · лицензия <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a></p>
-        </div>
-        <p class="state"><span class="chip">опубликована</span></p>
-      </article>
-    </section>
-
-    <section class="section" aria-labelledby="more-h">
-      <h2 class="sr-only" id="more-h">Ежегодник, данные и сотрудничество</h2>
-      <div class="grid grid--3">
-        <div class="card">
-          <h3>«Neoscholia. Труды»</h3>
-          <p>Ежегодный сборник: статьи и избранные проверенные переводы с введениями. Выходит с ISBN, каждая статья — с DOI.</p>
-          <p class="card-note">Первый выпуск планируется после того, как в библиотеке будут подписанные редактором тексты.</p>
-        </div>
-        <div class="card">
-          <h3>Открытые данные</h3>
-          <p>Оригиналы, переводы и журналы рецензии в формате TEI, с версиями. Журналы рецензии — без условий использования (CC0).</p>
-          <p class="card-note">Архив данных откроется вместе с первой подписанной версией.</p>
-        </div>
-        <div class="card">
-          <h3>Пишите с нами</h3>
-          <p>Мы ищем соавторов: филологов-классиков, византинистов, востоковедов (особенно для сирийских, арабских и армянских текстов) и исследователей перевода с помощью ИИ.</p>
-          <p class="card-note">Ссылаясь на наши переводы, указывайте версию: <a href="method.html#cite">как цитировать</a>.</p>
-        </div>
-      </div>
-    </section>
+<section class="section" aria-labelledby="more-h">
+  {{ ui.sectionHead("Ежегодник, данные и сотрудничество", "", "more-h") }}
+  <div class="grid grid--3">
+    <div class="card">
+      <h3>«Neoscholia. Труды»</h3>
+      <p>Ежегодный сборник: статьи и избранные проверенные переводы с введениями. Выходит с ISBN, каждая статья — с DOI.</p>
+      <p class="card-note">Первый выпуск планируется после того, как в библиотеке будут подписанные редактором тексты.</p>
+    </div>
+    <div class="card">
+      <h3>Открытые данные</h3>
+      <p>Оригиналы, переводы и журналы рецензии в формате TEI, с версиями. Журналы рецензии — без условий использования (CC0).</p>
+      <p class="card-note">Архив данных откроется вместе с первой подписанной версией.</p>
+    </div>
+    <div class="card">
+      <h3>Пишите с нами</h3>
+      <p>Мы ищем соавторов: филологов-классиков, византинистов, востоковедов (особенно для сирийских, арабских и армянских текстов) и исследователей перевода с помощью ИИ.</p>
+      <p class="card-note">Ссылаясь на наши переводы, указывайте версию: <a href="method.html#cite">как цитировать</a>.</p>
+    </div>
+  </div>
+</section>

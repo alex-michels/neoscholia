@@ -1,44 +1,84 @@
-/* Страница «Метод» — справочный документ: слева оглавление, справа главы.
-   Каркас (.with-toc, .toc), раздел (.section), сетки, таблицы, цифры, панели и карточки — из components.css.
-   Здесь только своё: ритм глав, принципы, нумерованный путь перевода, карточки ступеней статуса. */
-
-/* ---------- главы ---------- */
-/* первую главу сверху отделяет линия каркаса .with-toc, своя ей не нужна; сплошной текст держит ширину строки */
+/* Ширина строки в главе ограничена, врезки и таблицы занимают всю колонку. */
 .chapters { min-width: 0; }
 .chapters > .section:first-child { border-top: 0; padding-top: 0; }
 .chapters > .section:last-child { padding-bottom: 0; }
 .chapters h2 { margin-bottom: var(--s4); }
 .chapters > .section > p, .chapters > .section > .panel { max-width: var(--measure); }
 .chapters .panel + p { margin-top: var(--s4); }
-/* таблицы «название — пояснение»: название не переносится, пока хватает места */
-.chapters .table tbody th { white-space: nowrap; }
+.chapters .table tbody th { width: 30%; }
 
-/* ---------- принципы: пункты с киноварной линией слева ---------- */
-.principles { row-gap: var(--s4); }
-.principles > div { border-left: 2px solid var(--rubric); padding-left: var(--s3); }
-.principles h3 { font-size: var(--fs-h4); margin-bottom: var(--s1); }
+/* Принципы. */
+.principles > div { border-top: 1px solid var(--rule); padding-top: var(--s4); }
+.principles h3 { font-size: var(--fs-h4); margin-bottom: var(--s2); }
 .principles p { font-size: var(--fs-md); color: var(--ink-soft); max-width: var(--measure); }
 
-/* ---------- путь перевода: шаги с крупным номером слева (счёт с нуля) ---------- */
-.pipe { list-style: none; margin: var(--s5) 0 0; padding: 0; counter-reset: pipe -1; }
-.pipe > li { counter-increment: pipe; display: grid; grid-template-columns: 3rem minmax(0, 1fr); gap: var(--s4); padding-block: var(--s4); border-top: 1px solid var(--rule); }
-.pipe > li:first-child { border-top: 0; padding-top: 0; }
-.pipe > li:last-child { padding-bottom: 0; }
-.pipe > li::before { content: counter(pipe); font-family: var(--font-display); font-size: var(--fs-h2); line-height: 1; color: var(--rubric); text-align: right; font-variant-numeric: lining-nums; }
-.pipe h3 { margin-bottom: var(--s1); }
+/* От исходного текста до публикации. */
+.pipe { margin: var(--s6) 0 0; padding: 0; list-style: none; counter-reset: pipe -1; }
+.pipe li {
+  counter-increment: pipe;
+  position: relative;
+  padding-left: calc(var(--s7) + var(--s4));
+  padding-bottom: var(--s6);
+}
+.pipe li:last-child { padding-bottom: 0; }
+.pipe li::before {
+  content: counter(pipe);
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: var(--s7);
+  height: var(--s7);
+  display: grid;
+  place-items: center;
+  font: var(--fs-h4)/1 var(--font-display);
+  font-variant-numeric: lining-nums;
+  color: var(--rubric);
+  background: var(--wash);
+  border-radius: 50%;
+}
+.pipe li:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  top: calc(var(--s7) + var(--s2));
+  left: calc(var(--s7) / 2);
+  bottom: var(--s2);
+  border-left: 1px solid var(--rule);
+}
+.pipe h3 { margin-bottom: var(--s2); }
 .pipe p { margin-bottom: var(--s2); max-width: var(--measure); }
-/* кто делает шаг и что получается */
-.pipe .out, .pipe .who { font-family: var(--font-label); font-size: var(--fs-sm); letter-spacing: var(--track); color: var(--ink-soft); }
+.pipe .out, .pipe .who {
+  font-family: var(--font-label);
+  font-size: var(--fs-sm);
+  color: var(--ink-soft);
+}
 .pipe .out { color: var(--lapis); }
 
-/* ---------- ступени статуса: пять карточек с номером (общая лестница .ladder — другой компонент) ---------- */
-.status-steps { list-style: none; margin: 0; padding: 0; gap: var(--s3); }
-.status-steps .card { padding-inline: var(--s3); }
-.status-steps .chip { align-self: flex-start; }
-.status-steps h3 { hyphens: auto; overflow-wrap: break-word; }
-.status-steps .card p { font-size: var(--fs-sm); }
+/* Статусы и подсказки для читателя. */
+.status-steps { list-style: none; margin: var(--s5) 0 0; padding: 0; }
+.status-steps li {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) minmax(0, 2fr);
+  align-items: baseline;
+  gap: var(--s2) var(--s4);
+  border-top: 1px solid var(--rule);
+  padding-block: var(--s4);
+  font-size: var(--fs-md);
+}
+.status-steps h3 { font-size: var(--fs-h4); }
+.status-steps p { margin: 0; }
+.status-steps p + p { margin-top: var(--s1); color: var(--ink-soft); }
 
 @media (max-width: 640px) {
-  .chapters .table tbody th { white-space: normal; }
-  .pipe > li { grid-template-columns: 2rem minmax(0, 1fr); gap: var(--s3); }
+  .status-steps li { grid-template-columns: auto minmax(0, 1fr); gap: var(--s2); }
+  .status-steps div { grid-column: 1 / -1; }
+  .chapters .stats { grid-template-columns: minmax(0, 1fr); }
+  .chapters .stats > * + * { border-left: 0; border-top: 1px solid var(--rule); }
+  .chapters .table { overflow-wrap: anywhere; }
+  .pipe li { padding-left: var(--s7); }
+  .pipe li::before { width: var(--s6); height: var(--s6); }
+  .pipe li:not(:last-child)::after { left: calc(var(--s6) / 2); top: calc(var(--s6) + var(--s2)); }
+}
+@media print {
+  .chapters .section { break-inside: auto; }
+  .status-steps li, .pipe li { break-inside: avoid; }
 }

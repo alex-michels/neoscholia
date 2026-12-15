@@ -1,77 +1,106 @@
 ---
-title: "Neoscholia — новые схолии к непереведённой античности"
-nav: "home"
-permalink: "index.html"
+title: "Neoscholia — первые переводы античных текстов"
+nav: home
+permalink: index.html
 styles: ["home"]
-mock: "<b>Макет главной страницы.</b> Опубликованы книга I эпитомы Цахера (версия {version:zacher-1}, с озвучкой), препринт о Кратете ({version:study-laestrygonians}), схолии к «Одиссее» X, ст. 1–4 ({version:odyssey-10}) и анонимный «Синопсис Музыки» ({version:synopsis-musicae}); остальные тексты в библиотеке помечены как готовящиеся."
 ---
-{#- Главная: тезис и образец перевода → опубликованное → разделы библиотеки → последние изменения → метод → указатели.
-    Карточки опубликованного собираются из поля card страниц, разделы — из src/_data/sections.yaml,
-    лента изменений — из историй версий и src/_data/news.yaml, статусы — из src/_data/ladders.yaml. -#}
 {%- import "ui.njk" as ui with context -%}
-<header class="page-head page-head--split hero">
-      <div>
-        <h1 id="hero-h">Библиотека <em>первых</em> переводов античных текстов</h1>
-        <p class="lede">Тексты, которые до сих пор не переводились на русский и английский: схолии, комментарии, романы, трактаты. Каждый перевод выходит с оригиналом, комментарием и открытым журналом рецензии; за текст отвечает названный редактор.</p>
-        <p class="actions"><a class="btn btn--primary" href="library.html">Открыть библиотеку</a><a class="btn btn--ghost" href="studies.html">Исследования</a></p>
-      </div>
+{%- set publications = collections.all | publishedCards -%}
+<header class="hero">
+  <img class="hero-art" alt="" width="1460" height="812" fetchpriority="high"
+    src="{{ 'art/aegean.avif' | asset }}"
+    srcset="{{ 'art/aegean-small.avif' | asset }} 810w, {{ 'art/aegean.avif' | asset }} 1460w"
+    sizes="(max-width: 640px) 100vw, 61vw">
+  <div class="hero-copy">
+    <p class="kicker">Открытая библиотека</p>
+    <h1 id="hero-h">Первые переводы<br> античных текстов</h1>
+    <p class="intro">Античные и византийские тексты на русском и&nbsp;английском языках. С&nbsp;оригиналом, комментариями и&nbsp;открытыми рецензиями.</p>
+    <p class="actions">
+      <a class="btn btn--primary" href="library.html">Открыть библиотеку {{ ui.icon("arrow") }}</a>
+      <a class="btn btn--ghost" href="studies.html">{{ ui.icon("book") }} Исследования</a>
+    </p>
+  </div>
+</header>
 
-      {#- Образец: оригинал, перевод и новая схолия из опубликованной главы. Номер версии берётся со страницы текста. #}
-      <aside class="panel specimen" aria-label="Образец: эпитома Юлия Валерия, кн. I, гл. 14">
-        <p class="label"><span>Эпитома Юлия Валерия I.14 · Zacher 1867, с. 18–20</span><span>версия {{ "zacher-1" | pageVersion(collections.all) }}</span></p>
-        <p class="orig" lang="la">Quippe nescius quae te impenderent humi, nunc resupinus iacens rimare ea quae sunt coeli.</p>
-        <p>Ведь, не ведая, что грозит тебе на земле, теперь, лёжа навзничь, исследуй то, что на небе.</p>
-        <p class="note"><b>26</b> Александр — Нектанебу, которого он столкнул в ров. Насмешки «лёжа навзничь» нет у Юлия Валерия: это добавление эпитоматора. <a href="zacher-1.html#c14">Открыть главу</a></p>
-      </aside>
-    </header>
+{# Все опубликованные переводы и статьи берутся из card в шапке соответствующей страницы. #}
+<section class="section editions" aria-labelledby="pub-h">
+  {{ ui.sectionHead("Опубликованные тексты", "", "pub-h", { href: "library.html", label: "Вся библиотека " + ui.icon("arrow") }) }}
+  <div class="grid grid--3">
+    {%- for c in publications %}{% if c.ladder == "text" %}
+    <a class="edition{% if c.art %} edition--{{ c.art }}{% endif %}" href="{{ c.href }}">
+      {%- if c.art %}
+      <img src="{{ ('art/' + c.art + '.webp') | asset }}" alt="" decoding="async">
+      {%- endif %}
+      <span class="genre">{{ c.section }}</span>
+      <h3>{{ c.shortTitle or c.title }}</h3>
+      {%- if c.detail %}<span class="detail">{{ c.detail }}</span>{% endif %}
+      <span class="read">Читать {{ ui.icon("arrow") }}
+        {%- if c.textKey and audio[c.textKey] %}<span class="audio">{{ ui.icon("audio") }}<span class="sr-only">Есть аудиоверсия</span></span>{% endif %}
+      </span>
+    </a>
+    {%- endif %}{% endfor %}
+  </div>
+  <p class="hint">Переводы подготовлены с помощью ИИ. Версию, <a href="method.html#statuses">статус проверки</a> и журнал рецензий вы найдёте на странице текста.</p>
+</section>
 
-    <section class="section" aria-labelledby="pub-h">
-      {{ ui.sectionHead("Опубликовано", "Каждый текст выходит версиями; статус показывает, насколько на него можно опираться.", "pub-h") }}
-      <div class="grid grid--3">
-        {%- for c in collections.all | publishedCards %}
-        {{ ui.pubCard(c) }}
-        {%- endfor %}
-      </div>
-    </section>
+<section class="section" aria-labelledby="sec-h">
+  {{ ui.sectionHead("Разделы библиотеки", "", "sec-h") }}
+  <div class="directory">
+    {%- for s in sections %}
+    <a href="{{ s.href }}"><b>{{ s.title }}</b>{{ ui.icon("arrow") }}<span>{{ s.scope }}</span></a>
+    {%- endfor %}
+  </div>
+</section>
 
-    <section class="section" aria-labelledby="sec-h">
-      {{ ui.sectionHead("Разделы библиотеки", "Разделы растут вместе с библиотекой.", "sec-h") }}
-      <div class="grid grid--4">
-        {%- for s in sections %}
-        <a class="card" href="{{ s.href }}"><b>{{ s.title }}</b><span>{{ s.scope }}</span></a>
-        {%- endfor %}
-      </div>
-    </section>
+<section class="section" aria-labelledby="studies-h">
+  {{ ui.sectionHead("Исследования", "", "studies-h", { href: "studies.html", label: "Все исследования " + ui.icon("arrow") }) }}
+  {%- for c in publications %}{% if c.ladder == "study" %}
+  <article class="feature">
+    <div>
+      <p class="kicker">{{ c.section }}</p>
+      <h3><a href="{{ c.href }}">{{ c.title }}</a></h3>
+    </div>
+    <div>
+      <p>{{ c.summary }}</p>
+      <div class="card-meta">{{ ui.statusChip(c.ladder, c.status) }} Версия {{ c.version }} · <time datetime="{{ c.updated | isoDate }}">{{ c.updated }}</time></div>
+    </div>
+  </article>
+  {%- endif %}{% endfor %}
+</section>
 
-    <section class="section" aria-labelledby="chg-h">
-      {{ ui.sectionHead("Последние изменения", "", "chg-h", { href: "changes.html", label: "Вся история изменений →" }) }}
-      <ol class="feed">
-        {%- for x in (collections.all | changeFeed(texts, news)).slice(0, 4) %}
-        <li><time datetime="{{ x.date | isoDate }}">{{ x.date }}</time><span>{% if x.version %}<a href="{{ x.href }}">{{ x.title }}</a> — версия {{ x.version }}: {{ x.text | greek | safe }}{% else %}{{ x.text | greek | safe }}{% endif %}</span></li>
-        {%- endfor %}
-      </ol>
-    </section>
+<section class="section" id="method" aria-labelledby="method-h">
+  {{ ui.sectionHead("Как мы переводим", "", "method-h", { href: "method.html", label: "Метод и статусы " + ui.icon("arrow") }) }}
+  <div class="split split--even">
+    <ol class="process">
+      <li><b>Источник</b>Сверяем оригинал со сканами издания и делим текст на главы или схолии.</li>
+      <li><b>Перевод и рецензия</b>Несколько языковых моделей независимо переводят текст. Мы сопоставляем варианты, разбираем расхождения и публикуем журнал рецензий.</li>
+      <li><b>Редакторская проверка</b>Филолог проверяет спорные места и выборку остальных. До его подписи у перевода стоит предварительный статус.</li>
+    </ol>
+    <aside class="specimen" aria-label="Образец перевода с комментарием">
+      <p class="kicker">Эпитома Юлия Валерия · I.14</p>
+      <p lang="la">Quippe nescius quae te impenderent humi, nunc resupinus iacens rimare ea quae sunt coeli.</p>
+      <p>Ведь, не ведая, что грозит тебе на земле, теперь, лёжа навзничь, исследуй то, что на небе.</p>
+      <p class="note"><b>26</b> Александр — Нектанебу, которого он столкнул в ров. Насмешки «лёжа навзничь» нет у Юлия Валерия: это добавление эпитоматора.</p>
+      <a href="zacher-1.html#c14">Открыть главу {{ ui.icon("arrow") }}</a>
+    </aside>
+  </div>
+</section>
 
-    <section class="section" id="method" aria-labelledby="method-h">
-      {{ ui.sectionHead("Как мы переводим", "Модели разных семейств независимо переводят текст и рецензируют переводы, арбитраж сводит варианты, редактор подписывает. Каждый шаг виден на странице текста.", "method-h") }}
-      <ol class="steps">
-        <li><b>Источник</b><span>Текст издания в общественном достоянии, сверенный с печатью по сканам и разбитый на главы или схолии.</span></li>
-        <li><b>Черновики</b><span>Не меньше двух независимых переводов на русский и английский от моделей разных семейств, по одному глоссарию; второй делается только по оригиналу, без доступа к первому. Плюс новые схолии — комментарий на полях.</span></li>
-        <li><b>Арбитраж и рецензия</b><span>Арбитраж сводит переводы в один; существенные расхождения уходят в примечания. Модели того же и другого семейства (Claude, GPT) рецензируют результат и эти расхождения; каждое замечание принимается или отклоняется с обоснованием, спорное сверяется с изданиями.</span></li>
-        <li><b>Редактор</b><span>Филолог проверяет спорные места и выборку остальных и подписывает версию.</span></li>
-        <li><b>Публикация</b><span>Версия с оригиналом, журналом рецензии и историей правок; DOI — после подписи редактора.</span></li>
-      </ol>
-      {#- Статусы текста: перечень ступеней из ladders.yaml. #}
-      {{ ui.ladder("text") }}
-      <p class="hint"><a href="method.html#statuses">Подробнее о методе и статусах</a></p>
-    </section>
+<section class="section" aria-labelledby="idx-h">
+  {{ ui.sectionHead("Указатели", "Имена, произведения и места со ссылками на Wikidata и Pleiades.", "idx-h") }}
+  <div class="grid grid--4">
+    {%- for k in indexes.order %}
+    {%- set ix = indexes.sections[k] %}
+    <a class="card" href="indexes.html#{{ k }}"><b>{{ ix.title }} · {{ ix.count }}</b><span>{{ ix.sample | escape | greek | safe }}</span></a>
+    {%- endfor %}
+  </div>
+</section>
 
-    <section class="section" aria-labelledby="idx-h">
-      {{ ui.sectionHead("Указатели", "Сквозные указатели по всем текстам библиотеки, со ссылками на Wikidata и Pleiades.", "idx-h") }}
-      <div class="grid grid--4">
-        {%- for k in indexes.order %}
-        {%- set ix = indexes.sections[k] %}
-        <a class="card" href="indexes.html#{{ k }}"><b>{{ ix.title }}</b><span>{{ ix.count }} · {{ ix.sample | escape | greek | safe }}</span></a>
-        {%- endfor %}
-      </div>
-    </section>
+<section class="section" aria-labelledby="chg-h">
+  {{ ui.sectionHead("Последние изменения", "", "chg-h", { href: "changes.html", label: "Вся история " + ui.icon("arrow") }) }}
+  <ol class="feed">
+    {%- for x in (collections.all | changeFeed(texts, news)).slice(0, 4) %}
+    <li><time datetime="{{ x.date | isoDate }}">{{ x.date }}</time><span>{% if x.version %}<a href="{{ x.href }}">{{ x.title }}</a> — версия {{ x.version }}: {{ x.text | greek | safe }}{% else %}{{ x.text | greek | safe }}{% endif %}</span></li>
+    {%- endfor %}
+  </ol>
+</section>

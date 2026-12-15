@@ -7,7 +7,6 @@ import { join } from "node:path";
 const FAMILIES = [
   { pkg: "forum", css: ["400.css"] },
   { pkg: "gentium-book-plus", css: ["400.css", "400-italic.css", "700.css"] },
-  { pkg: "alegreya-sans-sc", css: ["500.css", "700.css"] },
 ];
 const OUT = "src/assets/fonts";
 

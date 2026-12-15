@@ -3,30 +3,26 @@
 // Output: site/ — plain HTML with relative links; works on any host, in a subfolder, or opened from disk.
 import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
+import { readFileSync } from "node:fs";
 import { load as loadYaml } from "js-yaml";
 import { renderArticle } from "./lib/article.js";
 
-const gitCache = new Map();
-
-/** Last commit that touched a source file: { date: "дд.мм.гггг", subject } or null. */
-function lastChange(inputPath) {
-  const file = String(inputPath || "").replace(/^\.\//, "");
-  if (!file) return null;
-  if (!gitCache.has(file)) {
-    let value = null;
-    try {
-      const out = execFileSync("git", ["log", "-1", "--format=%cs%x09%s", "--", file], { encoding: "utf8", stdio: ["ignore", "pipe", "ignore"] }).trim();
-      if (out) {
-        const [iso, subject] = out.split("\t");
-        const [y, m, d] = iso.split("-");
-        value = { date: `${d}.${m}.${y}`, subject };
-      }
-    } catch {
-      value = null; // not a git checkout, or git is unavailable
+/** One git invocation for all page footers. The first occurrence is the newest change. */
+function pageDates() {
+  const dates = new Map();
+  try {
+    const history = execFileSync("git", [
+      "-c", "core.quotepath=false", "log", "--format=@%cs", "--name-only", "--", "src/*.njk", "src/*.md",
+    ], { encoding: "utf8", stdio: ["ignore", "pipe", "ignore"] });
+    let date;
+    for (const line of history.split(/\r?\n/)) {
+      if (line.startsWith("@")) date = line.slice(1).split("-").reverse().join(".");
+      else if (line && !dates.has(line)) dates.set(line, date);
     }
-    gitCache.set(file, value);
+  } catch {
+    // Source archives and local previews may not have a Git checkout.
   }
-  return gitCache.get(file);
+  return dates;
 }
 
 /** Current versions of the published pages: { "zacher-1": "0.3", … } — page file name → front matter "version". */
@@ -62,9 +58,16 @@ function markGreek(html) {
 export default function (eleventyConfig) {
   eleventyConfig.addDataExtension("yaml,yml", (contents) => loadYaml(contents));
   eleventyConfig.addGlobalData("layout", "layouts/base.njk");
-  // Build stamp appended to CSS and JS links: GitHub Pages lets browsers cache files for 10 minutes,
-  // and a fresh page with a stale script breaks (e.g. the audio buttons had no handler).
-  eleventyConfig.addGlobalData("build", Date.now().toString(36));
+  // Only invalidate cached assets whose contents actually changed.
+  const assetUrls = new Map();
+  eleventyConfig.on("eleventy.before", () => assetUrls.clear());
+  eleventyConfig.addFilter("asset", (path) => {
+    if (!assetUrls.has(path)) {
+      const digest = createHash("sha256").update(readFileSync(`src/assets/${path}`)).digest("hex").slice(0, 10);
+      assetUrls.set(path, `assets/${path}?v=${digest}`);
+    }
+    return assetUrls.get(path);
+  });
 
   eleventyConfig.addPassthroughCopy({ "src/assets": "assets" });
   // Research dossiers published next to their articles.
@@ -74,7 +77,8 @@ export default function (eleventyConfig) {
   // "../" prefixes so that shared links and assets work from pages in subfolders.
   eleventyConfig.addFilter("rootPrefix", (url) => "../".repeat(Math.max(0, String(url || "/").split("/").length - 2)));
   eleventyConfig.addFilter("repoPath", (inputPath) => String(inputPath || "").replace(/^\.\//, ""));
-  eleventyConfig.addFilter("lastChange", lastChange);
+  const dates = pageDates();
+  eleventyConfig.addFilter("lastChange", (path) => dates.get(path.replace(/^\.\//, "")));
   // Full address of a page for <link rel="canonical"> and share tags; the home page is the site root.
   eleventyConfig.addFilter("absUrl", (url, base) => String(base || "").replace(/\/+$/, "") + (url === "/index.html" ? "/" : String(url || "/")));
   // "25.10.2026" → "2026-10-25" (for <time datetime> and bibliographic meta tags).

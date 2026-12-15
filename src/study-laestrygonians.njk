@@ -53,7 +53,7 @@ versions:
     at: "2026-10-25T14:10"
     short: "первый препринт, подготовлен агентами Claude Opus 5.5"
     text: "Первый препринт, подготовлен агентами Claude Opus 5.5 (Anthropic, режим Ultracode): текст, перевод схолий к 10.82–86, расчёты, досье источников; правки после проверки фактчекером и рецензентом."
-mock: "<b>Макет страницы статьи.</b> Содержание настоящее. Версия 0.1 подготовлена агентами Claude Opus 5.5 (режим Ultracode); версия 0.2 учитывает рецензию GPT-6.1 Sol (OpenAI), версия 0.3 — рецензию GPT-6 Astra (OpenAI); в версии 0.4 перевод схолий в приложении сведён с независимым переводом GPT-6 Astra. Автор текст ещё не вычитал. Греческий текст схолий дан по Диндорфу (1855), без сверки с изданием Понтани."
+mock: "<b>Автор ещё не вычитал препринт.</b> Версию 0.1 подготовили агенты Claude Opus 5.5 (режим Ultracode). Версия 0.2 учитывает рецензию GPT-6.1 Sol (OpenAI), версия 0.3 — рецензию GPT-6 Astra (OpenAI). В версии 0.4 перевод схолий в приложении сведён с независимым переводом GPT-6 Astra. Греческий текст схолий дан по Диндорфу (1855), без сверки с изданием Понтани."
 ---
 {#- Страница статьи. Текст (аннотации, разделы, приложение, литература) берётся из research/studies/<статья>/article.md
     и размечается в lib/article.js; блоки <!-- web:ИМЯ --> заменяются файлами _includes/study/laestrygonians-ИМЯ.njk.
@@ -72,7 +72,7 @@ mock: "<b>Макет страницы статьи.</b> Содержание н�
 {%- endmacro -%}
 
 {#- оглавление: нумерованные разделы — из статьи, остальное — блоки этой страницы -#}
-{%- set contents = [{ href: "#abstract", label: "Аннотация" }].concat(art.toc, [
+{%- set contents = [{ href: "#top", label: "В начало страницы" }, { href: "#abstract", label: "Аннотация" }].concat(art.toc, [
   { href: "#appx", label: "Приложение: схолии" },
   { href: "#process", label: "Как сделана работа" },
   { href: "#review", label: "Рецензия и версии" },
@@ -80,25 +80,27 @@ mock: "<b>Макет страницы статьи.</b> Содержание н�
   { href: "#cite", label: "Как цитировать" }
 ]) -%}
 
-<header class="page-head">
+<header class="page-head page-head--split publication">
+    <div>
       <p class="kicker">Статья по тексту · Схолии · Препринт</p>
-      <h1>Пергам против Александрии? Кратет, Аристарх и «короткие ночи» лестригонов</h1>
+      <h1>{{ card.title }}</h1>
       <p class="sub">Схолии к «Одиссее» 10.86 и спор о том, где странствовал Одиссей</p>
       <div class="byline"><b>Александр Михельс, PhD</b></div>
       <ul class="meta">
         <li>Версия <b>{{ version }}</b> · <time datetime="{{ updated | isoDate }}">{{ updated }}</time></li>
-        <li>DOI: <b>после депонирования в Zenodo</b></li>
+        <li>DOI и PDF <b>после депонирования в Zenodo</b></li>
         <li>Лицензия препринта: <b>CC BY 4.0</b></li>
         <li>Чтение: <b>около 25 минут</b></li>
       </ul>
-      {{ ui.status("study", status, mock) }}
-      <div class="actions">
-        <a class="btn" href="laestrygonians-dossier.md">Досье источников</a>
-        <a class="btn" href="#appx">Перевод схолий</a>
-        <a class="btn" href="#cite">Как цитировать</a>
-        <span class="btn" aria-disabled="true" title="Появится вместе с DOI">PDF — после DOI</span>
-      </div>
-    </header>
+      <nav class="actions" aria-label="Материалы статьи">
+        <a class="btn btn--primary" href="{{ art.toc[0].href }}">Читать статью <span aria-hidden="true">↓</span></a>
+        <a href="laestrygonians-dossier.md">Досье источников</a>
+        <a href="#appx">Перевод схолий</a>
+        <a href="#cite">Как цитировать</a>
+      </nav>
+    </div>
+    {{ ui.status(ladder, status, mock) }}
+  </header>
 
     <div class="with-toc">
       {{ ui.toc(contents) }}

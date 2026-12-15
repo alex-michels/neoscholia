@@ -1,46 +1,83 @@
-/* Страница «О проекте». Блоки собраны из общих компонентов (шапка, раздел, сетки, карточки, записи, панели);
-   здесь только своё: карточка с названием проекта, списки «делаем / не делаем», «для кого», дорожная карта,
-   «как помочь» и частые вопросы. */
+/* Значение названия проекта. */
+.etymology { align-self: center; padding: var(--s5) var(--s6); font-size: var(--fs-md); }
+.etymology .term { font-size: var(--fs-display); color: var(--rubric); line-height: var(--lh-tight); margin: 0; }
+.etymology .gloss { font-size: var(--fs-lg); padding-bottom: var(--s4); border-bottom: 1px solid var(--rule); }
+.page-head .meta a { padding-block: var(--s1); }
 
-/* ---------- шапка: выделенное слово в лиде и карточка с названием проекта ---------- */
-.page-head .lede em { font-style: normal; color: var(--rubric); }
-.name { align-self: end; }
-.name p { margin: var(--s2) 0 0; font-size: var(--fs-md); }
-.name .w { margin: 0; font-family: var(--font-display); font-size: var(--fs-h2); line-height: var(--lh-tight); }
-.name .w span { color: var(--rubric); }
-.name .g { color: var(--ink-soft); }
-
-/* ---------- блоки из двух колонок с подзаголовками: «делаем / не делаем», «основатель / независимость» ---------- */
-.dodont h3, .duo h3 { margin-bottom: var(--s2); }
-/* списки «делаем / не делаем» со своими знаками */
+/* Принципы работы и аудитория. */
+.dodont h3, .duo h3 { margin-bottom: var(--s3); }
 .dodont ul { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s2); }
-.dodont li { position: relative; padding-left: 1.2rem; }
-.dodont li::before { position: absolute; left: 0; }
-.dodont .yes li::before { content: "✦"; top: .3em; font-size: var(--fs-xs); line-height: 1; color: var(--lapis); }
-.dodont .no li::before { content: "—"; color: var(--rubric); }
-
-/* ---------- «для кого»: пять коротких пунктов с линией слева ---------- */
+.dodont li { position: relative; padding-left: var(--s5); }
+.dodont li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: .8em;
+  width: .65em;
+  border-bottom: 2px solid var(--rubric);
+}
+.dodont .yes li::before {
+  top: .55em;
+  height: .36em;
+  border-color: var(--lapis);
+  border-left: 2px solid var(--lapis);
+  transform: rotate(-45deg);
+}
 .aud { margin: 0; }
-.aud > div { border-left: 2px solid var(--rule); padding-left: var(--s3); }
 .aud dt { font-family: var(--font-display); font-size: var(--fs-h4); line-height: var(--lh-snug); }
-.aud dd { margin: 0; font-size: var(--fs-sm); color: var(--ink-soft); }
+.aud dd { margin: var(--s1) 0 0; font-size: var(--fs-md); color: var(--ink-soft); }
 
-/* ---------- дорожная карта: этапы — общие записи .record, внутри — список дел ---------- */
+/* Дорожная карта. Текущий этап выделен цветом и заливкой точки. */
 .road { list-style: none; margin: 0; padding: 0; }
-.road .record--now .record-head { color: var(--rubric); }
-.road ul { margin: 0; padding-left: 1.1rem; display: grid; gap: var(--s1); font-size: var(--fs-md); }
+.road p {
+  display: flex;
+  align-items: center;
+  gap: var(--s2);
+  margin-bottom: var(--s3);
+  font: 500 var(--fs-sm)/var(--lh-snug) var(--font-label);
+  color: var(--ink-soft);
+}
+.road p::before { content: ""; width: .7em; height: .7em; border: 1px solid; border-radius: 50%; }
+.road p::after { content: ""; height: 1px; background: var(--rule); flex: 1; }
+.road [aria-current] p { color: var(--rubric); }
+.road [aria-current] p::before { background: currentColor; }
+.road ul {
+  margin: var(--s2) 0 0;
+  padding-left: var(--s4);
+  display: grid;
+  gap: var(--s1);
+  font-size: var(--fs-md);
+}
+.road li::marker { color: var(--ink-soft); }
 
-/* ---------- «как помочь» и строка о связи с редакцией ---------- */
 .help h3 { font-size: var(--fs-h4); margin-bottom: var(--s1); }
-.help p { font-size: var(--fs-md); }
-.contact { margin-top: var(--s5); }
+.help p { font-size: var(--fs-md); color: var(--ink-soft); }
+.contact { margin-top: var(--s5); font-size: var(--fs-md); }
 
-/* ---------- частые вопросы: раскрывающиеся строки со знаком «+» справа ---------- */
-.faq { max-width: var(--measure); }
-.faq details { border-top: 1px solid var(--rule); padding-block: var(--s3); }
-.faq details:last-child { border-bottom: 1px solid var(--rule); }
-.faq summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; gap: var(--s4); font-family: var(--font-display); font-size: var(--fs-h4); line-height: var(--lh-snug); }
+/* Ответы открываются без сценариев. Весь вопрос служит кнопкой. */
+.questions { display: grid; grid-template-columns: 1fr 2fr; gap: var(--gap); }
+.faq details + details { border-top: 1px solid var(--rule); }
+.faq summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--s4);
+  padding-block: var(--s4);
+  list-style: none;
+  cursor: pointer;
+  font: var(--fs-h4)/var(--lh-snug) var(--font-display);
+}
 .faq summary::-webkit-details-marker { display: none; }
-.faq summary::after { content: "+"; font-family: var(--font-label); color: var(--rubric); }
-.faq details[open] summary::after { content: "−"; }
-.faq details p { margin: var(--s2) 0 0; }
+.faq summary:hover, .faq details[open] summary { color: var(--rubric); }
+.faq summary::after { content: "+" / ""; font-family: var(--font-label); color: var(--rubric); }
+.faq details[open] summary::after { content: "−" / ""; }
+.faq p { max-width: var(--measure); margin: 0 0 var(--s5); }
+
+@media (max-width: 900px) {
+  .questions { grid-template-columns: minmax(0, 1fr); gap: var(--s2); }
+  .etymology { padding: var(--s5); }
+}
+@media (max-width: 640px) {
+  .page-head .meta { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .aud > div { display: grid; grid-template-columns: 2fr 3fr; align-items: baseline; gap: var(--s3); }
+}

@@ -17,6 +17,21 @@
     ui.tableWrap(label, cls)               {% call ui.tableWrap("Подпись") %}<table class="table">…</table>{% endcall %}
     ui.dot(kind)                           отметка в карте корпуса: none | part | ru (с текстом для чтения с экрана) -#}
 
+{#- Пиктограммы в тексте наследуют цвет и размер, подпись задаётся на ссылке или кнопке. -#}
+{% macro icon(name) -%}
+<svg class="icon i-{{ name }}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+  {%- if name == "arrow" %}<path d="M3 12h17m-7-7 7 7-7 7"/>
+  {%- elif name == "search" %}<circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/>
+  {%- elif name == "moon" %}<path d="M20.8 14.2A9.1 9.1 0 1 1 9.8 3.1a8.6 8.6 0 0 0 11 11.1Z"/>
+  {%- elif name == "sun" %}<circle cx="12" cy="12" r="4.25"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/>
+  {%- elif name == "menu" %}<path d="M3 6h18M3 12h18M3 18h18"/>
+  {%- elif name == "close" %}<path d="m5 5 14 14m0-14L5 19"/>
+  {%- elif name == "audio" %}<path d="M3 15v-3a9 9 0 0 1 18 0v3"/><rect x="3" y="12" width="5" height="9" rx="2"/><rect x="16" y="12" width="5" height="9" rx="2"/>
+  {%- elif name == "book" %}<path d="M12 6Q8 3 2 4v15q6-1 10 2 4-3 10-2V4q-6-1-10 2v15"/>
+  {%- endif %}
+</svg>
+{%- endmacro %}
+
 {% macro crumbs(items) -%}
 <nav class="crumbs" aria-label="Вы здесь"><ol>
       {%- for c in items %}<li>{% if c.href %}<a href="{{ c.href }}">{{ c.label | safe }}</a>{% elif loop.last %}<span aria-current="page">{{ c.label | safe }}</span>{% else %}<span>{{ c.label | safe }}</span>{% endif %}</li>{% endfor -%}
@@ -51,9 +66,18 @@
 
 {% macro status(key, status, note) -%}
 <div class="status">
-      {{ ladder(key, status) }}
-      {%- for st in ladders[key].steps | ladderSteps(status) %}{% if st.current and st.rely %}
-      <p><b>{{ st.label }}.</b> {{ st.rely }} <a href="{{ ladders[key].more.href }}">{{ ladders[key].more.label }}</a></p>
+      {%- set track = ladders[key] -%}
+      {%- for st in track.steps | ladderSteps(status) %}{% if st.current %}
+      <details>
+        <summary>
+          <span>{{ st.short or st.label }}</span>
+          <span class="step-number">{{ loop.index }} из {{ loop.length }}</span>
+        </summary>
+        {{ ladder(key, status) }}
+      </details>
+      {%- if st.rely %}
+      <p>{{ st.rely }} <a href="{{ track.more.href }}">{{ track.more.label }}</a></p>
+      {%- endif %}
       {%- endif %}{% endfor %}
       {%- if note %}
       <p>{{ note | fill(collections.all) | safe }}</p>
@@ -62,7 +86,7 @@
 {%- endmacro %}
 
 {% macro statusChip(key, status) -%}
-{%- for st in ladders[key].steps | ladderSteps(status) %}{% if st.current %}<span class="chip chip--status">{{ st.label }}</span>{% endif %}{% endfor -%}
+{%- for st in ladders[key].steps | ladderSteps(status) %}{% if st.current %}<span class="chip chip--status">{{ st.short or st.label }}</span>{% endif %}{% endfor -%}
 {%- endmacro %}
 
 {#- Карточка опубликованного текста или статьи: c — запись из фильтра publishedCards (поле card страницы). -#}

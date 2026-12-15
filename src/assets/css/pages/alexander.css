@@ -2,12 +2,12 @@
    alexander-syn.njk; сама таблица, её прокрутка и списки с отметками — общие (.table-wrap, .table, .marked). */
 
 /* карта традиции: века (строки) × ветви (столбцы) */
-.tradition { min-width: 46rem; table-layout: fixed; }
+.tradition { min-width: 58rem; table-layout: fixed; }
 .tradition th:first-child { width: 8rem; }
-.tradition tbody th { font-family: var(--font-display); font-size: var(--fs-h4); line-height: var(--lh-snug); white-space: nowrap; }
+.tradition tbody th { font-family: var(--font-display); font-size: var(--fs-h4); line-height: var(--lh-snug); }
 
 /* синопсис по эпизодам: эпизоды (строки) × редакции (столбцы); .tbd — ещё не размечено */
-.syn { min-width: 44rem; }
+.syn { min-width: 47rem; }
 .syn tbody th { min-width: 9rem; }
 .syn .tbd { color: var(--ink-soft); font-style: italic; }
 
@@ -16,6 +16,8 @@
 
 @media (max-width: 640px) {
   .tradition th:first-child { width: 5.5rem; }
-  .tradition tbody th { white-space: normal; }
   .syn tbody th { min-width: 8rem; }
+}
+@media print {
+  .tradition th:first-child, .syn th:first-child { position: static; width: auto; min-width: 0; }
 }

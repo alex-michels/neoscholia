@@ -3,8 +3,8 @@
    Рамка и подпись рисунка — общий .figure; каталог-таблица — в layouts/catalogue.css. */
 
 /* ---------- схема листа: схолии сверху и снизу, в середине — стихи и схолии на внешнем поле ---------- */
-.folio-page { display: grid; gap: var(--s2); padding: var(--s3); background: var(--leaf); border: 1px solid var(--rule); line-height: 1.35; }
-.sch { margin: 0; font-size: var(--fs-xs); color: var(--ink-soft); }
+.folio-page { display: grid; gap: var(--s2); padding: var(--s3); background: var(--leaf); border: 1px solid var(--rule); border-radius: var(--radius); line-height: 1.4; }
+.sch { margin: 0; font-size: var(--fs-sm); color: var(--ink-soft); }
 .sch b { color: var(--rubric); font-weight: 400; }
 /* стихи и поле стоят рядом, пока хватает ширины; в узком рисунке поле переносится под стихи */
 .folio-body { display: flex; flex-wrap: wrap; gap: var(--s2) var(--s4); padding-block: var(--s2); border-block: 1px solid var(--rule); }
@@ -21,9 +21,9 @@
 .fol-legend li { display: flex; align-items: baseline; }
 .fol-legend .marker { flex: none; }
 
-/* ---------- слои схолий: колонки с чертой слева; у «комментария четырёх» черта киноварная ---------- */
-.layer { border-left: 2px solid var(--rule); padding-left: var(--s3); min-width: 0; }
-.layer.four { border-left-color: var(--rubric); }
+/* ---------- слои схолий: у «комментария четырёх» черта киноварная ---------- */
+.layer { border-top: 1px solid var(--rule); padding-top: var(--s3); min-width: 0; }
+.layer.four { border-top-color: var(--rubric); }
 .layer h3 { font-size: var(--fs-h4); }
 .layer .what { font-family: var(--font-label); font-size: var(--fs-xs); letter-spacing: var(--track); color: var(--ink-soft); margin: 0 0 var(--s1); }
 .layer p { margin: 0; font-size: var(--fs-md); }
@@ -37,7 +37,7 @@
 .strip > :first-child, .strip .rowlab { position: sticky; left: 0; z-index: 1; padding-left: var(--s4); background: var(--panel); }
 .strip .rowlab { display: flex; align-items: center; font-family: var(--font-label); font-size: var(--fs-sm); letter-spacing: var(--track); color: var(--ink-soft); }
 .strip .num { font-family: var(--font-label); font-size: var(--fs-xs); color: var(--ink-soft); text-align: center; font-variant-numeric: lining-nums tabular-nums; }
-.cell { display: grid; place-items: center; height: 2rem; border: 1px solid var(--rule); background: var(--leaf); font-family: var(--font-label); font-size: var(--fs-xs); font-style: normal; font-variant-numeric: lining-nums; }
+.cell { display: grid; place-items: center; height: 2rem; border: 1px solid var(--rule); border-radius: .3rem; background: var(--leaf); font-family: var(--font-label); font-size: var(--fs-xs); font-style: normal; font-variant-numeric: lining-nums; }
 .cell.is-draft { background: var(--lapis); border-color: var(--lapis); color: var(--leaf); }
 .cell.is-plan { border: 2px solid var(--lapis); color: var(--lapis); }
 .cell.is-en { background: var(--wash); color: var(--ink-soft); }

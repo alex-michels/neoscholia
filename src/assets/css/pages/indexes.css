@@ -1,29 +1,62 @@
-/* Страница «Указатели»: как указатель в конце научной книги — имя, форма на языке оригинала, пояснение,
-   затем места упоминания. Шапка, кнопки, поле поиска и чипы — общие; здесь только строка букв и статьи указателя. */
+/* Одна колонка статей сохраняет порядок чтения при поиске и переходах по буквам. */
+.actions { margin: 0 0 var(--s6); }
+.actions .btn span { color: var(--ink-soft); font-size: .9em; font-variant-numeric: lining-nums; }
 
-/* шапка: число статей на кнопке указателя, поле поиска под кнопками */
-.page-head .btn span { color: var(--ink-soft); font-size: .85em; font-variant-numeric: lining-nums; }
-
-/* строка букв под заголовком указателя: квадраты не меньше 32 пикселей, чтобы попадать пальцем */
-.ix .letters { display: flex; flex-wrap: wrap; gap: var(--s1); max-width: none; margin-top: var(--s2); }
-.letters a { display: grid; place-items: center; min-width: 2rem; height: 2rem; font-family: var(--font-label); color: var(--ink); text-decoration: none; background: var(--panel); border: 1px solid var(--rule); }
-.letters a:hover { border-color: var(--rule-strong); }
-
-/* статьи в две колонки; буква-рубрика не отрывается от первой статьи */
-.entries { columns: 2 26rem; column-gap: var(--s7); }
-.entries dl { margin: 0; }
-.letter { color: var(--rubric); margin: var(--s4) 0 var(--s1); break-after: avoid; }
+.ix { display: grid; grid-template-columns: minmax(15rem, 1fr) minmax(0, 3fr); gap: var(--s7); align-items: start; }
+.ix-head { display: grid; gap: var(--s4); justify-items: start; }
+.letters { display: flex; flex-wrap: wrap; gap: var(--s1); }
+.letters a {
+  display: grid;
+  place-items: center;
+  min-width: 2.25rem;
+  height: 2.25rem;
+  font: 500 var(--fs-sm)/1 var(--font-label);
+  color: var(--ink);
+  text-decoration: none;
+  background: var(--panel);
+  border: 1px solid var(--rule);
+  border-radius: .5rem;
+}
+.letters a:hover { color: var(--rubric); border-color: currentColor; }
+.ix-back { font: var(--fs-sm)/1.5 var(--font-label); }
+.letter { display: flex; align-items: center; justify-content: space-between; margin-top: var(--s6); break-after: avoid; }
+.letter h3 { color: var(--rubric); font-size: var(--fs-h2); }
 .letter:first-child { margin-top: 0; }
-.entry { break-inside: avoid; padding-block: var(--s2); border-bottom: 1px dashed var(--rule); }
-.entry:target { background: var(--panel); box-shadow: -3px 0 0 var(--rubric); }
-.entry .orig { color: var(--ink-soft); font-style: italic; }   /* латинская форма — курсивом, греческая остаётся прямой */
+@media (min-width: 901px) and (min-height: 540px) {
+  .ix-head { position: sticky; top: calc(var(--sticky-top) + 1rem); }
+  .letter .ix-back { display: none; }
+}
+
+.entries dl { margin: 0; }
+.entry {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+  gap: var(--s1) var(--gap);
+  align-items: baseline;
+  padding-block: var(--s4);
+  border-bottom: 1px solid var(--rule);
+  break-inside: avoid;
+}
+.entry:target { background: var(--wash); box-shadow: -.6rem 0 var(--wash), -.8rem 0 var(--rubric); }
+.entry .orig { color: var(--ink-soft); font-style: italic; }
 .entry .abbr { color: var(--ink-soft); font-size: .92em; }
 .entry .auth { color: var(--ink); }
-.entry .ext { line-height: 1.6; vertical-align: .08em; }       /* ссылки на Wikidata и Pleiades: высота 24 пикселя */
-.entry dd { margin: var(--s1) 0 0; font-size: var(--fs-sm); display: grid; gap: .15rem; }
+.entry .ext { line-height: 1.6; vertical-align: .08em; }
+.entry dd { margin: 0; font-size: var(--fs-md); display: grid; gap: var(--s1); }
 .entry .gloss, .entry .where { color: var(--ink-soft); }
-/* ссылка на место в тексте: область нажатия не меньше 24 px, вид строки не меняется */
-.entry dd a { padding: .1rem .3rem; margin-inline: -.3rem; }
-.loci { list-style: none; margin: 0; padding: 0; display: grid; gap: .15rem; }
+.entry dd a { display: inline-block; min-height: 1.5rem; min-width: 1.5rem; text-align: center; }
+.loci { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s1); }
 .loci .locus { font-weight: 700; font-variant-numeric: lining-nums tabular-nums; margin-right: var(--s2); }
-.loci .where + .where { margin-left: var(--s3); }   /* одно место упомянуто в двух текстах */
+.loci .where + .where { margin-left: var(--s3); }
+
+@media (max-width: 900px) {
+  .ix { grid-template-columns: minmax(0, 1fr); gap: var(--s5); }
+}
+@media (max-width: 640px) {
+  .entry { grid-template-columns: minmax(0, 1fr); }
+}
+@media print {
+  .ix { display: block; }
+  .ix-head { position: static; }
+  .letters, .ix-back, .actions { display: none; }
+}

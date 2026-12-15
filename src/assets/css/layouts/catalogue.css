@@ -6,8 +6,22 @@
    Общие компоненты (шапка страницы, раздел, карточка, запись каталога, чипы, фильтры, таблица, рисунок) — в components.css;
    особые рисунки и блоки отдельных разделов — в pages/ (alexander, scholia, music, sections). */
 
+/* Оглавление перед вступлением. На узком экране остаётся общий сворачиваемый список. */
+@media (min-width: 1201px) {
+  .page-head .toc { position: static; max-height: none; margin-block: var(--s4) var(--s6); }
+  .page-head .toc summary { display: none; }
+  .page-head .toc ol { display: flex; flex-wrap: wrap; gap: var(--s1) var(--s5); }
+  .page-head .toc a { border: 0; padding: .35rem 0; color: var(--lapis); text-decoration: underline; text-decoration-color: var(--rule-strong); }
+  .page-head .toc a:hover { color: var(--rubric); }
+}
+.page-head .figure, .page-head .facts { min-width: 0; }
+.page-head .figure figcaption b { display: block; font: var(--fs-h4)/1.3 var(--font-display); margin-bottom: var(--s1); }
+.page-head .editor { padding-top: var(--s3); border-top: 1px solid var(--rule); }
+.page-head .facts > div + div { border-top: 1px solid var(--rule); padding-top: var(--s3); }
+.page-head .facts dt { color: var(--rubric); font-weight: 600; margin-bottom: var(--s1); }
+
 /* ---------- опубликованные тексты раздела ---------- */
-.published { display: grid; grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr)); gap: var(--gap); }
+.published { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(18rem, 100%), 1fr)); gap: var(--gap); }
 /* единственная публикация занимает всю ширину: слева раздел, заголовок и статус, справа описание */
 .published .card:only-child { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr); grid-template-rows: auto auto 1fr; gap: var(--s2) var(--s7); }
 .published .card:only-child > * { grid-column: 1; }
@@ -19,25 +33,35 @@
 .corpus caption { padding: 0; border: 0; }
 .corpus th:first-child { width: 12rem; }
 .corpus tbody th { font-family: var(--font-display); font-size: var(--fs-h4); line-height: var(--lh-snug); }
+.corpus tbody th:target { box-shadow: inset 3px 0 var(--rubric); color: var(--rubric); }
 .corpus .have { color: var(--ink-soft); }
+.corpus .gap { background: var(--panel); }
 .corpus .closed { color: var(--ink-soft); font-style: italic; margin: 0; }
 .corpus .tag { display: none; }
 /* списки с отметками в карте корпуса и в таблице традиции */
-.marked { list-style: none; margin: 0; padding: 0; display: grid; gap: .35rem; }
-.marked li { display: grid; grid-template-columns: .9rem minmax(0, 1fr); gap: .35rem; align-items: baseline; }
+.marked { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s2); line-height: 1.45; }
+.marked li { display: grid; grid-template-columns: .75rem minmax(0, 1fr); gap: .35rem; align-items: baseline; overflow-wrap: anywhere; }
 .marked small { color: var(--ink-soft); }
 
 /* ---------- каталог: записи в две колонки ---------- */
-.records { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s6) var(--gap); align-items: start; }
+.records .record { overflow-wrap: anywhere; }
+.records .record-head { align-items: baseline; }
+.records .record-head > :first-child { color: var(--ink); font-weight: 600; }
+.records .plan { color: var(--rubric); }
+.records .coauth { color: var(--ink-soft); }
+.records .info { font-family: var(--font-label); }
+.records dl { border-top: 1px solid var(--rule); padding-top: var(--s3); margin-top: var(--s2); font-size: var(--fs-md); }
+.records dt { font: var(--fs-sm)/1.6 var(--font-label); }
 /* опубликованный текст — во всю ширину: описание слева, строки «Основа», «Зачем» справа */
 .record--wide { grid-column: 1 / -1; flex-direction: row; align-items: flex-start; gap: var(--gap); }
 .record--wide > * { flex: 1 1 0; min-width: 0; }
-.record--wide > dl { margin-top: 0; }
+@media (min-width: 901px) {
+  .records .record--wide > dl { margin-top: 0; padding: 0 0 0 var(--s5); border-top: none; border-left: 1px solid var(--rule); }
+}
 .record-main { display: flex; flex-direction: column; gap: var(--s2); }
 
 /* ---------- каталог таблицей (схолии) ---------- */
-.cat { min-width: 46rem; }
-.cat td:first-child { font-family: var(--font-display); font-size: var(--fs-lg); white-space: nowrap; }
+.cat td:first-child { font-family: var(--font-display); font-size: var(--fs-lg); line-height: var(--lh-snug); }
 .cat td:nth-child(2) a { color: var(--ink); text-decoration-color: var(--rule-strong); }
 .cat td:nth-child(2) a:hover { color: var(--rubric); }
 .cat .unit { color: var(--ink-soft); font-size: var(--fs-sm); display: block; }
@@ -49,32 +73,28 @@
 .exists--cols li { break-inside: avoid; margin-bottom: var(--s2); }
 
 /* ---------- связанные тексты других разделов ---------- */
-.related { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s5) var(--gap); }
-.related li { border-top: 3px solid var(--ink); padding-top: var(--s3); display: grid; gap: .35rem; align-content: start; }
-.related a { font-size: var(--fs-lg); line-height: 1.35; }
-.related li > span { font-size: var(--fs-sm); color: var(--ink-soft); }
+.related { list-style: none; margin: 0; padding: 0; }
+.related li { border-top: 1px solid var(--rule); padding-top: var(--s3); display: grid; gap: var(--s2); align-content: start; }
+.related a { font: var(--fs-h4)/1.35 var(--font-display); }
+.related li > span { font-size: var(--fs-md); color: var(--ink-soft); }
 
 @media (max-width: 900px) {
-  .records, .related { grid-template-columns: minmax(0, 1fr); }
   .exists--cols { columns: 1; }
   .published .card:only-child { grid-template-columns: minmax(0, 1fr); grid-template-rows: none; }
   .published .card:only-child > h3 + p { grid-column: 1; grid-row: auto; }
   .record--wide { flex-direction: column; gap: var(--s2); }
-  .record--wide > dl { margin-top: var(--s1); }
+  .record--wide > * { width: 100%; }
   /* карта корпуса складывается в столбик: тема, под ней две подписанные ячейки */
   .corpus, .corpus tbody, .corpus tr, .corpus th, .corpus th:first-child, .corpus td { display: block; width: auto; }
   .corpus thead { display: none; }
-  .corpus tbody th { border-bottom: 0; padding-bottom: .2rem; }
+  .corpus tbody th { border-bottom: 0; }
   .corpus th + td, .corpus td + td { border-left: 0; }
-  .corpus .have { border-bottom: 0; padding-block: .2rem; }
-  .corpus .tag { display: block; font-family: var(--font-label); font-size: var(--fs-xs); letter-spacing: var(--track); color: var(--ink-soft); margin-bottom: .2rem; }
-}
-@media (max-width: 640px) {
+  .corpus .have { border-bottom: 0; }
+  .corpus .tag { display: block; font: 600 var(--fs-xs)/1.4 var(--font-label); color: var(--ink-soft); margin-bottom: var(--s2); }
   /* каталог-таблица складывается в карточки: к кому и статус, корпус с изданием, затем RU и EN с подписями */
-  .cat { min-width: 0; }
   .cat thead { display: none; }
   .cat, .cat tbody, .cat td { display: block; }
-  .cat tr { display: grid; grid-template-columns: 7.5rem minmax(0, 1fr) auto; grid-template-areas: "who who st" "unit unit unit" "ru en en"; gap: var(--s1) var(--s4); padding: var(--s3) .75rem; border-bottom: 1px solid var(--rule); }
+  .cat tr { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-areas: "who st" "unit unit" "ru en"; gap: var(--s2) var(--s3); padding: var(--s4); border-bottom: 1px solid var(--rule); }
   .cat tbody tr:last-child { border-bottom: 0; }
   .cat td { padding: 0; border: 0; }
   .cat td:nth-child(1) { grid-area: who; white-space: normal; }
@@ -85,4 +105,5 @@
   .cat td:nth-child(3)::before { content: "RU: "; }
   .cat td:nth-child(4)::before { content: "EN: "; }
   .cat td:nth-child(3)::before, .cat td:nth-child(4)::before { font-family: var(--font-label); font-size: var(--fs-xs); letter-spacing: var(--track); color: var(--ink-soft); }
+  .cat .chip { white-space: normal; }
 }

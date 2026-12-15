@@ -18,16 +18,16 @@ crumbs:
     </header>
 
     <section class="section" aria-labelledby="sg-colour">
-      {{ ui.sectionHead("Цвет", "Десять цветов на обе темы. Киноварь — леммы, акценты и «нет перевода»; лазурь — ссылки и статусы.", "sg-colour") }}
+      {{ ui.sectionHead("Цвет", "Киноварь выделяет важные слова и действия. Лазурь обозначает ссылки и статусы проверки. Переключите тему в шапке, чтобы увидеть вторую палитру.", "sg-colour") }}
       <div class="sg-swatches">
-        {%- for c in [["papyrus", "фон страницы"], ["leaf", "лист"], ["panel", "панель"], ["wash", "подложка"], ["rule", "линия"], ["rule-strong", "граница поля ввода"], ["ink-soft", "второстепенный текст"], ["ink", "текст"], ["rubric", "киноварь"], ["lapis", "лазурь"]] %}
+        {%- for c in [["papyrus", "подвал"], ["leaf", "фон страницы"], ["panel", "панель"], ["wash", "подложка"], ["rule", "линия"], ["rule-strong", "граница поля ввода"], ["ink-soft", "второстепенный текст"], ["ink", "текст"], ["rubric", "киноварь"], ["lapis", "лазурь"], ["accent", "основная кнопка"]] %}
         <div class="sg-swatch"><i style="background: var(--{{ c[0] }})"></i><b>--{{ c[0] }}</b><span>{{ c[1] }}</span></div>
         {%- endfor %}
       </div>
     </section>
 
     <section class="section" aria-labelledby="sg-type">
-      {{ ui.sectionHead("Шрифты и кегли", "Три гарнитуры и одна шкала кеглей; новые размеры в стили не добавляются.", "sg-type") }}
+      {{ ui.sectionHead("Шрифты и кегли", "Заголовки набраны шрифтом Forum, основной текст и древнегреческий — Gentium Book Plus. Меню и элементы управления используют системный шрифт.", "sg-type") }}
       <div class="sg-type">
         <div><span class="chip">--fs-display</span><p style="font: var(--fs-display)/1.05 var(--font-display)">Библиотека первых переводов</p></div>
         <div><span class="chip">--fs-h1 · h1</span><p style="font: var(--fs-h1)/1.1 var(--font-display)">Схолии к «Одиссее». Песнь X</p></div>
@@ -38,7 +38,7 @@ crumbs:
         <div><span class="chip">--fs-base</span><p>Основной текст: Gentium Book Plus. <span lang="grc">Αἰολίην δ’ ἐς νῆσον ἀφικόμεθ’· ἔνθα δ’ ἔναιεν</span> — политонический греческий тем же шрифтом.</p></div>
         <div><span class="chip">--fs-md</span><p style="font-size: var(--fs-md)">Второстепенный текст, таблицы, элементы управления.</p></div>
         <div><span class="chip">--fs-sm</span><p style="font-size: var(--fs-sm)">Примечания на полях, подписи, служебные строки.</p></div>
-        <div><span class="chip">--fs-xs · .label</span><p class="label" style="font-size: var(--fs-xs)">Метки и чипы: Alegreya Sans SC</p></div>
+        <div><span class="chip">--fs-xs · .label</span><p class="label" style="font-size: var(--fs-xs)">Метки и чипы · system-ui</p></div>
         <div><span class="chip">--fs-num</span><p class="sg-num">1 · 50 · 0,6</p></div>
         <div><span class="chip">.overline</span><p class="overline">Надзаголовок блока</p></div>
         <div><span class="chip">.kicker</span><p class="kicker">Статья по тексту · Схолии · Препринт</p></div>
@@ -157,7 +157,7 @@ crumbs:
           <p class="overline">.feed — лента изменений</p>
           <ol class="feed">
             <li><time>01.11.2026</time><span>Анонимный «Синопсис Музыки» — версия 0.2</span></li>
-            <li><span class="kind">новое</span><span>Новый раздел библиотеки</span></li>
+            <li><span><span class="chip chip--accent">новое</span></span><span>Новый раздел библиотеки</span></li>
           </ol>
           <p class="overline" style="margin-top: var(--s5)">.exists — что уже есть по-русски</p>
           <ul class="exists">

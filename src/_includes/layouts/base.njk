@@ -32,8 +32,8 @@
 <meta name="robots" content="noindex">
 {%- endif %}
 <meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#e7dcc4" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#17130e" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#fcfaf5" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1c1c1a" media="(prefers-color-scheme: dark)">
 <link rel="canonical" href="{{ page.url | absUrl(site.url) }}">
 <meta property="og:site_name" content="{{ site.name }}">
 <meta property="og:type" content="{{ 'article' if version else 'website' }}">
@@ -55,21 +55,44 @@
 <meta name="DC.date" content="{{ updated | isoDate }}">
 <meta name="DC.hasVersion" content="{{ version }}">
 {%- endif %}
-<link rel="icon" href="{{ root }}assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="{{ root }}{{ 'favicon.svg' | asset }}" type="image/svg+xml">
 {#- До первой отрисовки: тема (?theme=light|dark в адресе или выбор читателя, иначе как в системе) и режим чтения
     (?view=…&tr=… в адресе или выбор читателя; на узком экране по умолчанию показан только перевод). #}
-<script>(function(){var d=document.documentElement,p=new URLSearchParams(location.search),g=function(k){try{return localStorage.getItem(k)}catch(e){return null}};var t=p.get("theme")||g("neoscholia-theme");if(t==="light"||t==="dark"){d.dataset.theme=t;[].forEach.call(document.querySelectorAll('meta[name="theme-color"]'),function(m){m.removeAttribute("media");m.content=t==="dark"?"#17130e":"#e7dcc4"})}var r={};try{r=JSON.parse(g("neoscholia-reader")||"{}")}catch(e){}var v=p.get("view")||r.view||(matchMedia("(max-width: 640px)").matches?"translation":"parallel");d.dataset.view=/^(translation|parallel|original)$/.test(v)?v:"parallel";d.dataset.tr=(p.get("tr")||r.lang)==="en"?"en":"ru";d.dataset.notes=r.notes===false?"off":"on"})();</script>
+<script>
+(() => {
+  const page = document.documentElement.dataset;
+  const query = new URLSearchParams(location.search);
+  function saved(key) {
+    try { return localStorage.getItem(key); } catch { return null; }
+  }
+
+  const theme = query.get("theme") || saved("neoscholia-theme");
+  if (theme === "light" || theme === "dark") {
+    page.theme = theme;
+    const colors = document.querySelectorAll('meta[name="theme-color"]');
+    const chosen = colors[theme === "dark" ? 1 : 0].content;
+    colors.forEach(meta => { meta.removeAttribute("media"); meta.content = chosen; });
+  }
+
+  let reader = {};
+  try { reader = JSON.parse(saved("neoscholia-reader")) || {}; } catch {}
+  const initial = matchMedia("(max-width: 640px)").matches ? "translation" : "parallel";
+  const view = query.get("view") || reader.view;
+  page.view = ["translation", "parallel", "original"].includes(view) ? view : initial;
+  page.tr = (query.get("tr") || reader.lang) === "en" ? "en" : "ru";
+  page.notes = reader.notes === false ? "off" : "on";
+})();
+</script>
 <link rel="preload" href="{{ root }}assets/fonts/gentium-book-plus/gentium-book-plus-cyrillic-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="{{ root }}assets/fonts/forum/forum-cyrillic-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="{{ root }}assets/fonts/alegreya-sans-sc/alegreya-sans-sc-cyrillic-500-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="{{ root }}assets/fonts/fonts.css?v={{ build }}">
-<link rel="stylesheet" href="{{ root }}assets/css/base.css?v={{ build }}">
-<link rel="stylesheet" href="{{ root }}assets/css/components.css?v={{ build }}">
+<link rel="stylesheet" href="{{ root }}{{ "fonts/fonts.css" | asset }}">
+<link rel="stylesheet" href="{{ root }}{{ "css/base.css" | asset }}">
+<link rel="stylesheet" href="{{ root }}{{ "css/components.css" | asset }}">
 {%- if pageType %}
-<link rel="stylesheet" href="{{ root }}assets/css/layouts/{{ pageType }}.css?v={{ build }}">
+<link rel="stylesheet" href="{{ root }}{{ ("css/layouts/" + pageType + ".css") | asset }}">
 {%- endif %}
 {%- for s in styles %}
-<link rel="stylesheet" href="{{ root }}assets/css/pages/{{ s }}.css?v={{ build }}">
+<link rel="stylesheet" href="{{ root }}{{ ("css/pages/" + s + ".css") | asset }}">
 {%- endfor %}
 </head>
 <body>
@@ -88,14 +111,14 @@
   </main>
   {% include "footer.njk" %}
 </div>
-<script src="{{ root }}assets/js/site.js?v={{ build }}"></script>
+<script src="{{ root }}{{ "js/site.js" | asset }}" onerror="document.documentElement.removeAttribute('data-view')"></script>
 {#- Скрипт типа страницы раскрывает то, что стили этого типа сворачивают (вступление, примечания). Если он не
     загрузился, класс no-layout-js на <html> отменяет сворачивание — содержимое остаётся доступным. #}
 {%- if pageType == "reader" or pageType == "article" %}
-<script src="{{ root }}assets/js/{{ pageType }}.js?v={{ build }}" onerror="document.documentElement.classList.add('no-layout-js')"></script>
+<script src="{{ root }}{{ ("js/" + pageType + ".js") | asset }}" onerror="document.documentElement.classList.add('no-layout-js')"></script>
 {%- endif %}
 {%- for s in scripts %}{% if s != pageType %}
-<script src="{{ root }}assets/js/{{ s }}.js?v={{ build }}"></script>
+<script src="{{ root }}{{ ("js/" + s + ".js") | asset }}"></script>
 {%- endif %}{% endfor %}
 {#- Счётчик посещений GoatCounter: без cookies и персональных данных. Включается кодом сайта в site.json (goatcounter); localhost не считается. -#}
 {%- if site.goatcounter %}

@@ -11,14 +11,27 @@
   function $$(sel, ctx) { return Array.prototype.slice.call((ctx || document).querySelectorAll(sel)); }
   function lang() { return root.dataset.tr === 'en' ? 'en' : 'ru'; }
   function button(cls) { var b = document.createElement('button'); b.type = 'button'; b.className = 'btn btn--sm ' + cls; return b; }
+  // Отступ якорей и запоминание позиции учитывают перенос настроек на вторую строку.
+  var tools = document.querySelector('.reader-tools'), inset = 0;
+  function measureTools() {
+    var style = getComputedStyle(tools);
+    inset = style.position === 'sticky' ? tools.offsetHeight + (parseFloat(style.top) || 0) : 0;
+    root.style.setProperty('--sticky-h', inset + 'px');
+  }
+  if (tools) {
+    measureTools();
+    if ('ResizeObserver' in window) new ResizeObserver(measureTools).observe(tools);
+    window.addEventListener('resize', measureTools);
+  }
   // прокрутка к элементу; instant — без плавного хода: там, где место на странице только что сдвинулось
   function show(el, instant) { try { el.scrollIntoView(instant ? { behavior: 'instant' } : undefined); } catch (e) { el.scrollIntoView(); } }
   // после сворачивания возвращает начало блока на экран, если оно ушло вверх, под панель чтения
-  function backTo(el) { if (el.getBoundingClientRect().top < 60) show(el, true); }
+  function backTo(el) { if (el.getBoundingClientRect().top < inset) show(el, true); }
 
   // ----- введение: свёрнуто, пока читатель не раскроет -----
   var folds = $$('[data-fold]').map(function (box) {
     var x = { box: box, body: box.querySelector('.fold'), btn: button('fold-more'), open: false };
+    if (x.body && x.body.id) x.btn.setAttribute('aria-controls', x.body.id);
     x.btn.addEventListener('click', function () { setFold(x, !x.open); if (!x.open) backTo(box); });
     return x;
   }).filter(function (x) { return x.body; });
@@ -73,7 +86,7 @@
   var kept = null, arriving = false;
   function places() {
     var x = document.querySelector('main').getBoundingClientRect().left + 24, list = [], last = null;
-    for (var y = 70; y < window.innerHeight && list.length < 6; y += 40) {
+    for (var y = inset + 8; y < window.innerHeight && list.length < 6; y += 40) {
       var hit = document.elementFromPoint(x, y);
       var el = hit && hit.closest('.note, .orig-text, .tr-text, .part-label, .seg-head, .intro');
       if (el && el !== last) { list.push({ el: el, top: el.getBoundingClientRect().top }); last = el; }
@@ -95,7 +108,7 @@
   // Сначала блоки, начало которых было на экране: блок, начавшийся выше, меняет высоту и сдвинул бы текст под собой.
   function still(list) {
     var found = null, i;
-    for (i = 0; i < list.length && !found; i++) if (list[i].top >= 50) found = alive(list[i]);
+    for (i = 0; i < list.length && !found; i++) if (list[i].top >= inset) found = alive(list[i]);
     for (i = 0; i < list.length && !found; i++) found = alive(list[i]);
     return found;
   }
@@ -201,14 +214,13 @@
   var jump = document.querySelector('select[data-jump]');
   if (jump && 'IntersectionObserver' in window) {
     var quiet = 0, here = {}, above = $$('.page-head, .intro, .verses');
-    $$('option', jump).forEach(function (o) { if (o.value.charAt(0) === '#') here[o.value.slice(1)] = o.value; });
+    $$('option', jump).forEach(function (o) { if (o.value.charAt(0) === '#' && o.value !== '#top') here[o.value.slice(1)] = o.value; });
     // пока страница едет к выбранной главе, список не трогаем
     jump.addEventListener('change', function () { quiet = Date.now() + 1500; });
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (e) {
         // шапка и вводная панель стоят выше текста: там список показывает свой первый пункт
-        var value = here[e.target.id] || (above.indexOf(e.target) > -1 && jump.options[0].value);
-        if (e.isIntersecting && value && Date.now() > quiet) jump.value = value;
+        if (e.isIntersecting && Date.now() > quiet) jump.value = here[e.target.id] || '';
       });
     }, { rootMargin: '-15% 0px -70% 0px' });
     Object.keys(here).forEach(function (id) { var t = document.getElementById(id); if (t) io.observe(t); });
@@ -221,26 +233,40 @@
   var listen = $$('button.listen');
   if (listen.length) {
     var player = new Audio(), current = null, spoken = lang();
+    var error = document.createElement('span');
+    error.className = 'listen-error';
+    error.setAttribute('role', 'status');
     player.preload = 'none';
     var stopped = function () { if (current) { current.setAttribute('aria-pressed', 'false'); current.classList.remove('playing'); } current = null; };
     var start = function (b, src) {
-      player.src = src;
+      error.remove();
+      current = b;
+      b.classList.add('playing');
+      b.setAttribute('aria-pressed', 'true');
+      if (src) player.src = src;
       player.play().catch(function () {
-        if (current === b && b.dataset.fallback && src !== b.dataset.fallback) start(b, b.dataset.fallback);
-        else if (current === b) stopped();
+        if (current !== b || !b.classList.contains('playing')) return;
+        if (src && b.dataset.fallback && src !== b.dataset.fallback) return start(b, b.dataset.fallback);
+        stopped();
+        error.textContent = lang() === 'en' ? 'Audio unavailable. Please try again later.' : 'Запись недоступна. Попробуйте позже.';
+        error.lang = lang();
+        b.after(error);
       });
     };
     player.addEventListener('ended', stopped);
-    player.addEventListener('pause', function () { if (current && player.ended === false && player.currentTime > 0 && player.paused) current.classList.remove('playing'); });
+    player.addEventListener('pause', function () {
+      if (!current || !player.paused || player.error) return;
+      current.classList.remove('playing');
+      current.setAttribute('aria-pressed', 'false');
+    });
     listen.forEach(function (b) {
       b.addEventListener('click', function () {
         if (current === b) {
-          if (player.paused) { player.play(); b.classList.add('playing'); b.setAttribute('aria-pressed', 'true'); }
-          else { player.pause(); b.setAttribute('aria-pressed', 'false'); }
+          if (player.paused) start(b);
+          else { b.classList.remove('playing'); b.setAttribute('aria-pressed', 'false'); player.pause(); }
           return;
         }
         stopped();
-        current = b; b.classList.add('playing'); b.setAttribute('aria-pressed', 'true');
         start(b, b.dataset.src);
       });
     });
@@ -248,6 +274,7 @@
     document.addEventListener('neoscholia:reader', function () {
       if (lang() === spoken) return;
       spoken = lang();
+      error.remove();
       if (current) { player.pause(); stopped(); }
     });
   }

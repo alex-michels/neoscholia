@@ -33,6 +33,6 @@
   {%- set change = page.inputPath | lastChange %}
   <div class="colophon">
     <span>© 2026 Neoscholia</span>
-    <span>{% if change %}Страница изменена {{ change.date }} · <a href="{{ site.repo }}/commits/{{ site.branch }}/{{ page.inputPath | repoPath }}">история правок</a>{% else %}Правки страницы ещё не опубликованы{% endif %}</span>
+    <span>{% if change %}Страница изменена {{ change }} · <a href="{{ site.repo }}/commits/{{ site.branch }}/{{ page.inputPath | repoPath }}">история правок</a>{% else %}Правки страницы ещё не опубликованы{% endif %}</span>
     <span><a href="{{ root }}styleguide.html">Оформление</a> · <a href="{{ site.repo }}">Исходный код и тексты</a></span>
   </div>

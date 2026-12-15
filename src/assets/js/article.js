@@ -6,13 +6,31 @@
 //                только выделяет своё примечание. На узком (≤ 900px) примечание скрыто и открывается под строкой
 //                по нажатию на номер. Ссылка на #nN (например, из указателей) сама открывает нужное примечание.
 (function () {
+  // На узком экране оглавление раскрывается поверх статьи.
+  var contents = document.querySelector('.toc details');
+  var compact = matchMedia('(max-width: 1200px)');
+  if (contents) {
+    function dismiss(event) {
+      if (compact.matches && contents.open && !contents.contains(event.target)) contents.open = false;
+    }
+    document.addEventListener('pointerdown', dismiss);
+    document.addEventListener('focusin', dismiss);
+    contents.addEventListener('keydown', function (event) {
+      if (event.key !== 'Escape' || !compact.matches || !contents.open) return;
+      contents.open = false;
+      contents.querySelector('summary').focus();
+    });
+  }
+
   var narrow = matchMedia('(max-width: 900px)');
   var refs = Array.prototype.slice.call(document.querySelectorAll('.sn-ref[aria-controls]'));
   function noteOf(btn) { return document.getElementById(btn.getAttribute('aria-controls')); }
-  // aria-expanded говорит, видно ли примечание: на широком экране — всегда, на узком — только открытое
+  // На широком экране кнопка выделяет уже видимое примечание, на узком раскрывает его.
   function sync(btn) {
     var note = noteOf(btn);
-    if (note) btn.setAttribute('aria-expanded', String(!narrow.matches || note.classList.contains('open')));
+    if (!note) return;
+    btn.removeAttribute(narrow.matches ? 'aria-pressed' : 'aria-expanded');
+    btn.setAttribute(narrow.matches ? 'aria-expanded' : 'aria-pressed', String(note.classList.contains('open')));
   }
   function setOpen(btn, open) {
     var note = noteOf(btn); if (!note) return;

@@ -4,19 +4,36 @@
    Разметку текста из article.md создаёт lib/article.js, примечания открывает assets/js/article.js.
    Здесь только то, чего нет в общих компонентах; рисунок отдельной статьи — в pages/<страница>.css. */
 
-.page-head { padding-bottom: var(--s5); }
+.publication h1 { font-size: clamp(2rem, 1.25rem + 2.4vw, 3.25rem); }
+.publication .byline { margin-block: var(--s4) var(--s2); }
+.publication .meta { margin-top: 0; }
 
 /* ---------- колонка текста и поле примечаний ---------- */
 /* --col — ширина строки: не шире --measure и так, чтобы справа уместилось поле примечаний */
-.text { min-width: 0; --margin-gap: 2rem; --col: min(var(--measure), 100% - var(--margin-gap) - var(--margin-w)); }
+.text {
+  min-width: 0;
+  --margin-gap: var(--s6);
+  --col: min(var(--measure), 100% - var(--margin-gap) - var(--margin-w));
+  overflow-wrap: anywhere;
+}
 .text > * { max-width: var(--col); }
 .text > .wide { max-width: calc(var(--measure) + var(--margin-gap) + var(--margin-w)); clear: both; }
-.text > p, .text > ul, .text > ol { hyphens: auto; }
+.text > p, .text > ul, .text > ol { hyphens: auto; line-height: 1.7; }
 .text [lang="grc"] { hyphens: manual; }
 
 /* заголовки разделов: строка над заголовком (номер, «Приложение») и название */
-.text h2:not(.overline) { margin: var(--s7) 0 var(--s3); }
-.text .no { display: block; font-family: var(--font-label); font-size: var(--fs-md); line-height: var(--lh-snug); letter-spacing: var(--track); color: var(--rubric); font-variant-numeric: lining-nums; }
+.text h2:not(.overline) { margin: var(--s8) 0 var(--s4); }
+.text .no {
+  display: flex;
+  align-items: center;
+  gap: var(--s3);
+  margin-bottom: var(--s2);
+  font: 600 var(--fs-sm)/1.4 var(--font-label);
+  letter-spacing: var(--track);
+  color: var(--rubric);
+  font-variant-numeric: lining-nums;
+}
+.text .no::after { content: ""; height: 1px; background: var(--rule); flex: 1; }
 .text > h3 { margin: var(--s5) 0 var(--s2); }
 
 /* списки в тексте (без класса) — блочные, а не сетки: элемент сетки создаёт свой контекст форматирования,
@@ -27,36 +44,45 @@
 .text > .grid { margin-block: var(--s4) var(--s5); }
 /* таблица из article.md знает число своих колонок (--cols): на узком экране колонки не сжимаются, таблица прокручивается */
 .text .table { min-width: calc(var(--cols, 0) * 10rem); }
+@media screen { .text .table thead th { overflow-wrap: normal; hyphens: manual; } }
 /* при прокрутке широкой таблицы первый столбец (подписи строк) остаётся на месте */
 .text .table th:first-child, .text .table td:first-child { position: sticky; left: 0; z-index: 1; box-shadow: 1px 0 0 var(--rule); }
 .text .table td:first-child { background: var(--leaf); }
 .panel h3 .chip { vertical-align: middle; white-space: nowrap; }
 
 /* ---------- примечания: номер в тексте (кнопка .sn-ref) и сразу за ним текст примечания (.sn) ---------- */
-.sn-ref { position: relative; top: -.45em; vertical-align: baseline; font: 700 var(--fs-xs)/1 var(--font-label); font-variant-numeric: lining-nums;
-  border: 0; background: none; color: var(--rubric); padding: 0 .15em; margin: 0; }
+.sn-ref { position: relative; top: -.45em; vertical-align: baseline; font: 600 var(--fs-xs)/1 var(--font-label); font-variant-numeric: lining-nums;
+  border: 0; border-radius: .25rem; background: none; color: var(--rubric); padding: .1em .25em; margin: 0; }
 /* область нажатия шире самой цифры: не меньше 24 × 24 px */
 .sn-ref::after { content: ""; position: absolute; inset: -.45rem -.5rem; }
-.sn { float: right; clear: right; width: var(--margin-w); margin: .2rem calc(-1 * (var(--margin-w) + var(--margin-gap))) var(--s3) 0;
-  font: var(--fs-sm)/1.45 var(--font-text); letter-spacing: normal; text-align: left; color: var(--ink-soft); hyphens: auto; }
-.sn-n { font-family: var(--font-label); font-weight: 700; color: var(--rubric); margin-right: .3rem; font-variant-numeric: lining-nums; }
-.sn.open, .sn:target, .sn-ref:hover + .sn, .sn-ref:focus-visible + .sn { color: var(--ink); }
+.sn { float: right; clear: right; width: var(--margin-w); margin: .2rem calc(-1 * (var(--margin-w) + var(--margin-gap))) var(--s4) 0;
+  font: var(--fs-sm)/1.55 var(--font-text); letter-spacing: normal; text-align: left; color: var(--ink-soft); hyphens: auto; }
+.sn-n { font: 600 var(--fs-xs)/1 var(--font-label); color: var(--rubric); margin-right: .3rem; font-variant-numeric: lining-nums; }
+.sn.open, .sn:target, .sn-ref:hover + .sn, .sn-ref:focus-visible + .sn {
+  color: var(--ink);
+  background: var(--wash);
+  border-radius: .25rem;
+  box-shadow: 0 0 0 .4rem var(--wash);
+}
+.sn-ref:is([aria-pressed="true"], :hover, :focus-visible) { background: var(--rubric); color: var(--leaf); }
 
 /* ---------- аннотация (панель с переключателем языка), строка «опирается на перевод» ---------- */
-.abstract { margin-bottom: var(--s5); }
+.abstract { margin-bottom: var(--s5); padding: clamp(1rem, 2.5vw, 2rem); }
 .abstract-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--s2) var(--s4); margin-bottom: var(--s3); }
 .abstract-head .overline { margin: 0; }
 .abstract p { font-size: var(--fs-md); margin-bottom: var(--s3); }
+.abstract [data-when] > p:first-child { font-size: var(--fs-base); }
+.abstract li::marker { color: var(--rubric); }
 .abstract ul, .abstract ol { margin-bottom: var(--s3); }
 .abstract [data-when] > :last-child { margin-bottom: 0; }
-.based { border-left: 3px solid var(--lapis); padding: .2rem 0 .2rem var(--s4); font-size: var(--fs-md); color: var(--ink-soft); margin-bottom: var(--s5); }
+.based { border-left: 2px solid var(--lapis); padding: .2rem 0 .2rem var(--s4); font-size: var(--fs-md); color: var(--ink-soft); margin-bottom: var(--s5); }
 .based b { color: var(--ink); font-weight: 400; }
 
 /* ---------- цитаты: греческий текст и перевод под ним ---------- */
-.text blockquote { margin: var(--s4) 0 var(--s5); padding-left: 1.1rem; border-left: 2px solid var(--rule-strong); }
+.text blockquote { margin: var(--s5) 0; padding-left: var(--s4); border-left: 2px solid var(--rubric); }
 .text blockquote p { margin: 0; }
 .text blockquote.grc { font-size: var(--fs-lg); }
-.text blockquote.grc + blockquote.tr { margin-top: calc(-1 * var(--s2)); }
+.text blockquote.grc + blockquote.tr { margin-top: calc(-1 * var(--s3)); border-color: var(--rule); }
 .text blockquote.tr p::before { content: "— "; color: var(--ink-soft); }
 
 /* ---------- стихи: оригинал и перевод в две колонки, номера стихов слева ---------- */
@@ -70,33 +96,34 @@
 .verse figcaption { grid-column: 1 / -1; margin: var(--s2) 0 0; }
 
 /* ---------- рисунок с управлением: слева чертёж, справа ползунок, кнопки и показания; подпись — под рисунком ---------- */
-.fig-body { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: var(--s4) var(--s5); align-items: start; }
+.fig-body { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: var(--s4) var(--s5); align-items: center; }
 .fig svg { display: block; width: 100%; height: auto; max-width: 30rem; }
 .fig figcaption { margin: var(--s4) 0 0; padding-top: var(--s3); border-top: 1px solid var(--rule); }
 .fig figcaption b { font-weight: 700; }
 .ctl label { display: block; font-family: var(--font-label); font-size: var(--fs-sm); letter-spacing: var(--track); color: var(--ink-soft); margin-bottom: var(--s1); }
-.ctl input[type="range"] { width: 100%; min-height: 1.75rem; accent-color: var(--rubric); }
+.ctl input[type="range"] { width: 100%; margin: 0; min-height: 2.5rem; accent-color: var(--rubric); cursor: pointer; }
 /* кнопки готовых значений: вид общих кнопок .filters, на панели — светлее */
 .presets { margin: var(--s3) 0 var(--s4); }
-.presets button { background: var(--leaf); }
-.readout { margin: 0; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: var(--s2) var(--s4); font-size: var(--fs-sm); }
-.readout dt { color: var(--ink-soft); }
+.presets button { background: var(--leaf); font-size: var(--fs-xs); }
+.readout { margin: 0; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: var(--s2) var(--s4); font-size: var(--fs-md); }
+.readout dt { color: var(--ink-soft); font: var(--fs-xs)/1.5 var(--font-label); }
 .readout dd { margin: 0; font-variant-numeric: lining-nums tabular-nums; }
-.place-note { margin: var(--s3) 0 0; padding: var(--s2) var(--s3); min-height: 3.2rem; font-size: var(--fs-sm); background: var(--leaf); border: 1px solid var(--rule); }
+.place-note { margin: var(--s4) 0 0; padding: var(--s3) var(--s4); min-height: 3.2rem; font-size: var(--fs-md); background: var(--leaf); border-radius: .5rem; }
 
 /* ---------- приложение: тексты источников с переводом; оригинал слева, перевод справа ---------- */
 /* режим показа — общий с читалкой: data-view на <html> (translation | parallel | original), его ставит site.js */
-.appx { margin-top: var(--s4); --sticky-h: 3rem; }
-.sch { padding-block: var(--s4); border-bottom: 1px solid var(--rule); }
+.appx { margin-top: var(--s4); --sticky-h: calc(var(--toc-h, 0px) + 4rem); }
+.appx .toolbar { top: calc(var(--sticky-top) + var(--toc-h, 0px)); }
+.sch { padding-block: var(--s5); border-bottom: 1px solid var(--rule); }
 .sch-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--s1) var(--s3); margin-bottom: var(--s2); }
-.sch-ref { font-family: var(--font-label); font-size: var(--fs-sm); letter-spacing: var(--track); color: var(--ink-soft); font-variant-numeric: lining-nums tabular-nums; }
+.sch-ref { font: 600 var(--fs-sm)/1.4 var(--font-label); color: var(--rubric); font-variant-numeric: lining-nums tabular-nums; }
 .pair { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--s2) var(--s6); }
-.pair p { margin: 0; hyphens: manual; }
+.pair p { margin: 0; hyphens: manual; line-height: 1.65; }
 .pair .g { font-size: var(--fs-lg); }
 :root[data-view="translation"] .pair, :root[data-view="original"] .pair { grid-template-columns: minmax(0, 1fr); max-width: var(--measure); }
 :root[data-view="translation"] .pair .g, :root[data-view="original"] .pair .t { display: none; }
 .app-crit { font-size: var(--fs-sm); color: var(--ink-soft); margin: var(--s2) 0 0; }
-.app-note { font-size: var(--fs-sm); margin: var(--s2) 0 0; padding: var(--s2) var(--s3); background: var(--panel); border-left: 2px solid var(--rubric); }
+.app-note { font-size: var(--fs-md); margin: var(--s3) 0 0; padding: var(--s3) var(--s4); background: var(--panel); border-left: 2px solid var(--rubric); }
 
 /* ---------- литература с пометами о проверке ---------- */
 .refs .overline { margin-top: var(--s5); }
@@ -104,6 +131,43 @@
 .refs li { overflow-wrap: break-word; }
 .refs > p { font-size: var(--fs-sm); color: var(--ink-soft); }
 
+/* На узких экранах оглавление открывается над статьёй и не сдвигает её текст. */
+@media screen and (max-width: 1200px) and (min-height: 341px) {
+  :root[data-view] .with-toc {
+    display: block;
+    --toc-h: 3rem;
+    --sticky-h: var(--toc-h);
+  }
+  :root[data-view] .with-toc .toc {
+    position: sticky;
+    top: var(--sticky-top);
+    z-index: 6;
+    height: var(--toc-h);
+    overflow: visible;
+    background: var(--panel);
+    box-shadow: 0 0 0 .45rem var(--leaf);
+  }
+  :root[data-view] .toc summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: calc(var(--toc-h) - 2px);
+  }
+  :root[data-view] .toc details > ol {
+    position: absolute;
+    inset: 100% -1px auto;
+    max-height: 65vh;
+    max-height: 65dvh;
+    overflow: auto;
+    overscroll-behavior: contain;
+    background: var(--panel);
+    border: 1px solid var(--rule);
+    border-radius: 0 0 .65rem .65rem;
+    padding: var(--s3);
+    box-shadow: 0 .7rem 1rem #0001;
+  }
+}
+@media (max-height: 480px) { .toc ol { columns: 1; } }
 @media (max-width: 900px) {
   .text { --col: var(--measure); }
   .text > .wide { max-width: none; }
@@ -115,6 +179,7 @@
   /* колонка параллельного текста не теснее сорока знаков: на планшете оригинал стоит над переводом */
   .verse { grid-template-columns: minmax(0, 1fr); row-gap: var(--s4); }
   .pair { grid-template-columns: minmax(0, 1fr); max-width: var(--measure); }
+  :root[data-view="parallel"] .pair .t { border-left: 2px solid var(--rubric); padding-left: var(--s4); }
 }
 /* пока номер не нажат, примечание на узком экране скрыто; без скриптов (на <html> нет data-view) и в печати видны все */
 @media screen and (max-width: 900px) {
@@ -122,8 +187,15 @@
 }
 @media (max-width: 640px) {
   .text .table th:first-child, .text .table td:first-child { max-width: 9rem; }
+  .appx .group, .appx .seg-ctl { width: 100%; }
+  .appx .seg-ctl button, .cite .seg-ctl button { padding-inline: .35rem; font-size: var(--fs-xs); flex: 1; }
 }
 @media print {
+  .with-toc { display: block; }
+  .publication .actions { display: none; }
   .text > *, .text > .wide { max-width: none; }
-  .sn { float: none; display: block; width: auto; margin: var(--s1) 0 var(--s2) var(--s4); }
+  .abstract, .text > .section { break-inside: auto; }
+  .text .sn { float: none; display: block; width: auto; margin: var(--s1) 0 var(--s2) var(--s4); background: none; box-shadow: none; }
+  .text .sn-ref { color: var(--ink); background: none; }
+  .fig, .verse, .sch { break-inside: avoid; }
 }

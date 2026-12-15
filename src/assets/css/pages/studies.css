@@ -1,15 +1,38 @@
-/* Страница «Исследования»: строка списка работ. Сама строка — общая «запись» (.record);
-   здесь только её раскладка в три колонки: раздел и вид работы | название, описание, основа | состояние. */
+/* Исследования. На первом плане — работа, которую уже можно прочитать. */
+.featured-study { align-self: center; padding: var(--s5); }
+.featured-study h2 { font-size: var(--fs-h3); margin: var(--s3) 0 var(--s5); }
+.page-head .meta a { padding-block: var(--s1); }
+.study-steps { --cols: 3; }
+.filters { margin-bottom: var(--s3); }
+#study-count { margin: 0 0 var(--s3); }
+
+/* Раздел и вид работы | название, описание, основа | состояние. */
 .study-list { list-style: none; margin: 0; padding: 0; }
-.study { display: grid; grid-template-columns: 10rem minmax(0, 1fr) auto; align-items: baseline; gap: var(--s2) var(--s5); padding-bottom: var(--s5); }
-.study .where { display: grid; justify-items: start; font-size: var(--fs-xs); color: var(--ink-soft); }
-.study .where a { color: inherit; padding-block: .1rem; }   /* высота ссылки — 24 пикселя */
-.study .what { display: grid; gap: var(--s2); min-width: 0; }
-.study .what p { max-width: var(--measure); }
+.study {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 3.5fr) minmax(0, 1fr);
+  align-items: baseline;
+  gap: var(--s3) var(--gap);
+  padding-block: var(--s5);
+}
+.study:last-child { padding-bottom: 0; }
+.study .where {
+  display: grid;
+  justify-items: start;
+  font-size: var(--fs-sm);
+  color: var(--ink-soft);
+}
+.study .where a { padding-block: var(--s1); }
+.study .what { display: grid; gap: var(--s3); max-width: var(--measure); }
+.study .what h3 { overflow-wrap: anywhere; }
 .study .state { justify-self: end; }
 
 @media (max-width: 900px) {
-  .study { grid-template-columns: minmax(0, 1fr); }
+  .study { grid-template-columns: minmax(0, 1fr) fit-content(40%); }
   .study .where { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 var(--s3); }
+  .study .what { grid-row: 2; grid-column: 1 / -1; }
+}
+@media (max-width: 640px) {
+  .study { grid-template-columns: minmax(0, 1fr); gap: var(--s2); }
   .study .state { justify-self: start; }
 }

@@ -4,51 +4,65 @@ description: "Все разделы библиотеки Neoscholia: первы�
 nav: "library"
 permalink: "library.html"
 styles: ["library"]
-mock: "<b>Макет страницы.</b> Перечни текстов — из исследования проекта. Опубликованы книга I эпитомы Цахера ({version:zacher-1}), схолии к «Одиссее» X, ст. 1–4 ({version:odyssey-10}) и анонимный «Синопсис Музыки» ({version:synopsis-musicae}); остальные тексты помечены как готовящиеся или кандидаты."
+mock: "У опубликованных переводов указана версия. Остальные тексты готовятся к публикации или рассматриваются как кандидаты."
 ---
 {#- Полки собираются из src/_data/sections.yaml: раздел, его описание и тексты на полке. -#}
 {%- import "ui.njk" as ui with context -%}
-<header class="page-head">
-      <h1 id="lib-h">Библиотека</h1>
-      <p class="lede">Первые переводы античных и византийских текстов на русский и английский — с оригиналом, новыми схолиями на полях и открытым журналом рецензии.</p>
+{%- set links = [] -%}
+{%- for s in sections -%}
+  {%- set _ = links.push({ href: "#" + s.key, label: s.title }) -%}
+{%- endfor -%}
+<header class="page-head page-head--split">
+      <div>
+        <h1 id="lib-h">Библиотека</h1>
+        <p class="lede">Античные и византийские тексты в переводе на русский и английский. Читайте их рядом с оригиналом, комментариями и открытыми рецензиями.</p>
+      </div>
       <form role="search">
         <label class="sr-only" for="q">Поиск по библиотеке</label>
-        <input class="field" id="q" type="search" placeholder="Автор, текст или тема: Пиндар, Эол, гармоника…" autocomplete="off" aria-describedby="hint"
+        <input class="field" id="q" type="search" placeholder="Автор, название или раздел" autocomplete="off" aria-describedby="hint" aria-controls="collections"
           data-search="#collections" data-search-item=".texts li" data-search-group=".shelf" data-search-head=".subhead" data-empty="#empty" data-search-hint="#hint">
+        <p class="hint" id="hint" role="status">Например, Пиндар, Эол или гармоника</p>
       </form>
-      <p class="hint" id="hint" role="status">Поиск сразу фильтрует разделы ниже.</p>
     </header>
 
-    <section class="section" id="collections" aria-labelledby="col-h">
-      {{ ui.sectionHead("Разделы", "Разделы растут вместе с библиотекой. Новый раздел открывается, когда в нём готов первый проверенный текст.", "col-h") }}
-
-      <div class="grid grid--3 shelves">
+    <section class="with-toc" id="collections" aria-labelledby="col-h">
+      <h2 class="sr-only" id="col-h">Разделы библиотеки</h2>
+      {{ ui.toc(links, "Разделы") }}
+      <div class="shelves">
         {%- for s in sections %}
-        <article class="record shelf">
-          <h3><a href="{{ s.href }}" id="{{ s.key }}">{{ s.title }}</a></h3>
+        <article class="shelf" id="{{ s.key }}" aria-labelledby="{{ s.key }}-h">
+          <header>
+            <h3 id="{{ s.key }}-h"><a href="{{ s.href }}">{{ s.title }}</a></h3>
+            <a class="more" href="{{ s.href }}" aria-label="Весь раздел «{{ s.title }}»">{{ s.more }}</a>
+          </header>
           <p class="scope">{{ s.scope }}</p>
           {%- for g in s.shelf %}
           {%- if g.label %}
-          <div class="subhead overline">{{ g.label }}</div>
+          <h4 class="subhead overline">{{ g.label }}</h4>
           {%- endif %}
           <ul class="texts">
             {%- for t in g.items %}
-            <li data-keywords="{{ s.title }}">{% if t.href %}<a class="t" href="{{ t.href }}">{{ t.title | greek | safe }}</a>{% else %}<span class="t">{{ t.title | greek | safe }}</span>{% endif %}
-              <span class="info"><span class="chip{% if t.published %} chip--status{% endif %}">{{ t.status | fill(collections.all) }}</span>{{ t.note }}</span></li>
+            <li data-keywords="{{ s.title }} {{ g.label }}{% if t.published %} опубликовано{% endif %}">
+              <div>
+                {% if t.href %}<a href="{{ t.href }}">{{ t.title | greek | safe }}</a>{% else %}{{ t.title | greek | safe }}{% endif %}
+                {% if t.note %}<span class="info">{{ t.note }}</span>{% endif %}
+              </div>
+              <span class="chip{% if t.published %} chip--status{% endif %}">{{ t.status | fill(collections.all) }}</span>
+            </li>
             {%- endfor %}
           </ul>
           {%- endfor %}
-          <a class="more" href="{{ s.href }}">{{ s.more }}</a>
         </article>
         {%- endfor %}
+        <p class="empty" id="empty" hidden>Попробуйте другое название или имя автора. Если вы ищете упоминания в текстах, откройте <a href="indexes.html">указатели</a>.</p>
       </div>
+    </section>
 
-      <p class="empty" id="empty" role="status" hidden>Ничего не найдено. Попробуйте имя автора или название произведения.</p>
-
-      <div class="future">
-        <span class="label">Скоро</span>
-        <span class="f">Наука и медицина — Гален, «О простых лекарствах»</span>
-        <span class="f">География — Стефан Византийский</span>
-        <span class="f">Хронография — Зонара, Дион Кассий</span>
-      </div>
+    <section class="section future" aria-labelledby="future-h">
+      {{ ui.sectionHead("Будущие разделы", "Новый раздел открывается, когда в нём готов первый проверенный текст.", "future-h") }}
+      <ul class="grid grid--3">
+        <li><b>Наука и медицина</b>Гален, «О простых лекарствах»</li>
+        <li><b>География</b>Стефан Византийский</li>
+        <li><b>Хронография</b>Зонара, Дион Кассий</li>
+      </ul>
     </section>

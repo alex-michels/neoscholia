@@ -11,6 +11,24 @@
 {%- import "ui.njk" as ui with context -%}
 {%- set s = catalogue[section] -%}
 {%- set pages = collections.all -%}
+{%- set published = pages | publishedCards | inSection(page.url | replace("/", "")) -%}
+
+{#- Оглавление повторяет порядок блоков из YAML. -#}
+{%- set outline = [] -%}
+{%- if published.length -%}
+  {%- set _ = outline.push({ href: "#pub-h", label: "Опубликовано" }) -%}
+{%- endif -%}
+{%- for b in s.blocks -%}
+  {%- if b == "closing" -%}
+    {%- set _ = outline.push({ href: "#ex-h", label: s.exists.title }) -%}
+    {%- if s.studies -%}
+      {%- set _ = outline.push({ href: "#st-h", label: s.studies.title }) -%}
+    {%- endif -%}
+  {%- else -%}
+    {%- set block = b if b.include else s[b] -%}
+    {%- set _ = outline.push({ href: "#" + block.id, label: block.title | greek }) -%}
+  {%- endif -%}
+{%- endfor -%}
 
 {#- Справка «метка — текст»: под вступлением или в правой колонке. -#}
 {%- macro factsBox(items) %}
@@ -59,11 +77,13 @@
         </article>
 {%- endmacro %}
 
-<header class="page-head page-head--split">
-      <div>
-        <h1 id="h1">{{ s.h1 | greek | safe }}</h1>
+<header class="page-head">
+      <h1 id="h1">{{ s.h1 | greek | safe }}</h1>
+      {{ ui.toc(outline, "В этом разделе") }}
+      <div class="page-head--split">
+        <div>
         {%- for p in s.intro %}
-        <p>{{ p | fill(pages) | greek | safe }}</p>
+        <p{% if loop.first %} class="lede"{% endif %}>{{ p | fill(pages) | greek | safe }}</p>
         {%- endfor %}
         {%- if s.editor %}
         <p class="editor">{{ s.editor | safe }}</p>
@@ -71,19 +91,19 @@
         {%- if s.facts and not s.factsAside %}
         {{ factsBox(s.facts) }}
         {%- endif %}
+        </div>
+        {%- if s.figure %}
+        {% include s.figure %}
+        {%- elif s.factsAside %}
+        {{ factsBox(s.facts) }}
+        {%- endif %}
       </div>
-      {%- if s.figure %}
-      {% include s.figure %}
-      {%- elif s.factsAside %}
-      {{ factsBox(s.facts) }}
-      {%- endif %}
     </header>
 
-    {%- set published = pages | publishedCards | inSection(page.url | replace("/", "")) %}
     {%- if published.length %}
 
     <section class="section" aria-labelledby="pub-h">
-      {{ ui.sectionHead("Опубликовано в разделе", "Эти тексты уже можно читать; статус показывает, насколько на них можно опираться.", "pub-h") }}
+      {{ ui.sectionHead("Опубликовано в разделе", "", "pub-h", { href: "method.html#statuses", label: "Что значат статусы →" }) }}
       <div class="published">
         {%- for c in published %}
         {{ ui.pubCard(c) }}
@@ -97,7 +117,7 @@
 
     <section class="section" aria-labelledby="{{ s.related.id }}">
       {{ ui.sectionHead(s.related.title | greek, s.related.note | greek, s.related.id) }}
-      <ul class="related">
+      <ul class="grid grid--3 related">
         {%- for r in s.related.items %}
         <li><a href="{{ r.href }}">{{ r.title | greek | safe }}</a><span>{{ r.text | greek | safe }}</span></li>
         {%- endfor %}
@@ -134,7 +154,7 @@
     <section class="section" aria-labelledby="{{ cat.id }}">
       {{ ui.sectionHead(cat.title | greek, cat.note | greek, cat.id) }}
       {{ ui.filters("#cards", [{ key: "all", label: cat.all }].concat(cat.groups), flag, cat.filterLabel, "#empty") }}
-      <div class="records" id="cards">
+      <div class="grid grid--2 records" id="cards">
         {%- for c in cat.items %}
         {{ record(c, cat.groups) }}
         {%- endfor %}

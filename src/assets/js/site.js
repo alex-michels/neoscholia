@@ -11,6 +11,7 @@
 //   Фильтры         <div class="filters" data-filter="#список" data-empty="#пусто"> с кнопками data-f="группа" и
 //                   флажками data-flag="имя" (чекбокс или кнопка); у элементов списка — data-g="группа" и data-имя="1";
 //                   data-flag-value="значение" у флажка — если отбирать нужно не по "1".
+//                   data-filter-hint="#счётчик" — строка с числом показанных записей.
 //   Копирование     <button data-copy="#элемент"> кладёт текст элемента в буфер обмена.
 //   Оглавление      <nav class="toc" data-spy> подсвечивает раздел, который сейчас на экране; на узком экране сворачивается.
 //   Переход         <select data-jump> с адресами #якорей в значениях.
@@ -22,6 +23,23 @@
   function norm(s) { return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ς/g, 'σ'); }
   function pressed(buttons, test) { buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(!!test(b))); }); }
 
+  // Ссылки видны без JS. С ним меню сворачивается на узком экране.
+  var menu = document.querySelector('.menu-toggle');
+  if (menu) {
+    function setMenu(open) { menu.setAttribute('aria-expanded', String(open)); }
+    menu.addEventListener('click', function () { setMenu(menu.getAttribute('aria-expanded') !== 'true'); });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && menu.getAttribute('aria-expanded') === 'true') {
+        setMenu(false);
+        menu.focus();
+      }
+    });
+    document.addEventListener('click', function (e) {
+      if (!e.target.closest('.site') || e.target.closest('.site a')) setMenu(false);
+    });
+    matchMedia('(max-width: 900px)').addEventListener('change', function () { setMenu(false); });
+  }
+
   // ----- тема -----
   $$('[data-theme-toggle]').forEach(function (btn) {
     btn.addEventListener('click', function () {
@@ -29,7 +47,7 @@
       root.dataset.theme = dark ? 'light' : 'dark';
       try { localStorage.setItem('neoscholia-theme', root.dataset.theme); } catch (e) {}
       // цвет панели браузера на телефоне — по выбранной теме, а не по системной
-      $$('meta[name="theme-color"]').forEach(function (m) { m.removeAttribute('media'); m.content = dark ? '#e7dcc4' : '#17130e'; });
+      $$('meta[name="theme-color"]').forEach(function (m) { m.removeAttribute('media'); m.content = getComputedStyle(root).backgroundColor; });
     });
   });
 
@@ -91,6 +109,7 @@
     var target = document.querySelector(bar.dataset.filter); if (!target) return;
     var items = $$('[data-g]', target);
     var empty = bar.dataset.empty ? document.querySelector(bar.dataset.empty) : null;
+    var hint = bar.dataset.filterHint ? document.querySelector(bar.dataset.filterHint) : null;
     var flags = $$('[data-flag]', bar);
     var current = 'all';
     function on(el) { return el.type === 'checkbox' ? el.checked : el.getAttribute('aria-pressed') === 'true'; }
@@ -102,6 +121,7 @@
         it.hidden = !ok; if (ok) shown++;
       });
       if (empty) empty.hidden = shown > 0;
+      if (hint) hint.textContent = 'Показано ' + shown + ' из ' + items.length;
       pressed($$('button[data-f]', bar), function (b) { return b.dataset.f === current; });
     }
     bar.addEventListener('click', function (e) {
@@ -146,10 +166,13 @@
     function spy() {
       ticking = false;
       var line = innerHeight * 0.25, cur = null;
-      targets.forEach(function (x) { if (x.el.getBoundingClientRect().top <= line) cur = x; });
+      targets.forEach(function (x) { if (x.el.getClientRects().length && x.el.getBoundingClientRect().top <= line) cur = x; });
       links.forEach(function (a) { if (cur && a === cur.a) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
     }
     addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(spy); } }, { passive: true });
+    document.addEventListener('input', function (e) {
+      if (e.target.matches('[data-search]')) requestAnimationFrame(spy);
+    });
     spy();
   });
 
@@ -179,9 +202,10 @@
     var hint = q.dataset.searchHint ? document.querySelector(q.dataset.searchHint) : null;
     var idle = hint ? hint.textContent : '';
     function text(el) { var t = q.dataset.searchText ? el.querySelector(q.dataset.searchText) : null; return norm((t || el).textContent + ' ' + (el.dataset.keywords || '')); }
+    var labels = items.map(text);
     q.addEventListener('input', function () {
       var term = norm(q.value.trim()), total = 0;
-      items.forEach(function (it) { var hit = !term || text(it).indexOf(term) > -1; it.hidden = !hit; if (hit) total++; });
+      items.forEach(function (it, i) { var hit = !term || labels[i].includes(term); it.hidden = !hit; if (hit) total++; });
       if (headSel) $$(headSel, area).forEach(function (h) {
         var n = h.nextElementSibling, any = false;
         while (n && !n.matches(headSel)) {
@@ -194,6 +218,8 @@
       if (empty) empty.hidden = !term || total > 0;
       if (hint) hint.textContent = term ? (total ? 'Найдено: ' + total : 'Совпадений нет') : idle;
     });
+    if (q.value) q.dispatchEvent(new Event('input'));
+    if (location.hash === '#' + q.id) q.focus({ preventScroll: true });
     if (q.form) q.form.addEventListener('submit', function (e) { e.preventDefault(); });
     // ссылка внутри списка ведёт к записи, которую поиск скрыл: поиск сбрасывается, и переход срабатывает
     document.addEventListener('click', function (e) {

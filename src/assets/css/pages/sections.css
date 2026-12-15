@@ -3,24 +3,34 @@
    Рамка и подпись рисунка — общий .figure. */
 
 /* ---------- семь светил: греческое имя (.g) | бог и планета (.n) | перевод имени (.r); Солнце — киноварью ---------- */
-.planets { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 6.5rem minmax(min-content, 1fr) auto; }
-.planets li { display: contents; }
-.planets span { padding: .22rem .3rem; border-bottom: 1px solid var(--rule); }
+.planets { list-style: none; margin: 0; padding: 0; container-type: inline-size; }
+.planets li {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr 1fr;
+  align-items: baseline;
+  gap: 0 var(--s2);
+  padding-block: .4rem;
+  border-bottom: 1px solid var(--rule);
+}
 .planets .n { font-size: var(--fs-md); }
 .planets .r { color: var(--ink-soft); font-size: var(--fs-sm); text-align: right; }
 .planets .sun .g, .planets .sun .n { color: var(--rubric); }
+@container (max-width: 22rem) {
+  .planets li { grid-template-columns: 1fr 1.5fr; }
+  .planets .r { grid-column: 2; text-align: left; }
+}
 
 /* ---------- два рода дивинации: две колонки со списками; латинское слово Цицерона — киноварью ---------- */
 .kinds { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s3) var(--s5); }
-.kind-name { font-family: var(--font-label); font-weight: 700; font-size: var(--fs-sm); letter-spacing: var(--track-wide); margin: 0 0 var(--s2); padding-bottom: var(--s1); border-bottom: 2px solid var(--ink); }
+.kind-name { font-family: var(--font-label); font-weight: 600; font-size: var(--fs-sm); margin: 0 0 var(--s2); padding-bottom: var(--s2); border-bottom: 1px solid var(--rule); }
 .kind-name span { font-family: inherit; font-weight: 400; color: var(--rubric); margin-left: .3rem; }
 .kind ul { margin: 0; padding-left: 1rem; font-size: var(--fs-md); display: grid; gap: .2rem; }
 
 /* ---------- лента времени: время (.t) киноварью, под ним — что тогда появилось (.w) ---------- */
-.timeline { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s2); border-left: 2px solid var(--rule-strong); }
-.timeline li { display: grid; gap: .1rem; padding-left: var(--s3); position: relative; }
-.timeline li::before { content: ""; position: absolute; left: -.38rem; top: .45rem; width: .6rem; height: .6rem; border-radius: 50%; background: var(--panel); border: 2px solid var(--rule-strong); }
-.timeline .t { font-family: var(--font-label); font-size: var(--fs-sm); letter-spacing: var(--track); color: var(--rubric); }
+.timeline { list-style: none; margin: var(--s4) 0 0 var(--s1); padding: 0; display: grid; gap: var(--s3); border-left: 1px solid var(--rule); }
+.timeline li { display: grid; gap: .1rem; padding-left: var(--s4); position: relative; }
+.timeline li::before { content: ""; position: absolute; left: -.28rem; top: .45rem; width: .5rem; height: .5rem; border-radius: 50%; background: var(--rubric); box-shadow: 0 0 0 4px var(--panel); }
+.timeline .t { font: 600 var(--fs-sm)/1.5 var(--font-label); color: var(--rubric); }
 .timeline .w { font-size: var(--fs-md); }
 
 /* ---------- блок о «Каталоге греческих астрологических рукописей»: три справки в ряд и ссылка на досье ---------- */
@@ -30,5 +40,4 @@
 
 @media (max-width: 640px) {
   .kinds { grid-template-columns: minmax(0, 1fr); }
-  .planets { grid-template-columns: 5.6rem minmax(min-content, 1fr) auto; }
 }

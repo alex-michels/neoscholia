@@ -1,15 +1,37 @@
-/* Страница «Библиотека»: полки разделов. Полка — это запись каталога (.record) со списком текстов;
-   здесь только то, чего нет в общих компонентах. Данные полок — src/_data/sections.yaml. */
-.shelves { row-gap: var(--s7); align-items: start; }
-.shelf .scope { color: var(--ink-soft); margin-bottom: var(--s2); }
-.shelf .subhead { margin: var(--s3) 0 0; }
-.texts { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s3); }
-.texts li { display: grid; gap: .15rem; }
-.texts .t { color: var(--ink); text-decoration: none; }
-.texts a.t { text-decoration: underline; text-decoration-color: var(--rule-strong); }
-.texts a.t:hover { color: var(--rubric); }
-.texts .info { display: flex; flex-wrap: wrap; gap: .2rem .6rem; align-items: center; }
-.shelf .more { margin-top: 0; padding-top: var(--s3); }
-.future { margin-top: var(--s7); display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--s2) var(--s4); font-size: var(--fs-md); color: var(--ink-soft); }
-.future .label { font-size: var(--fs-sm); }
-.future .f { border-bottom: 1px dotted var(--rule-strong); }
+/* Разделы библиотеки из sections.yaml. Ссылка в строке открывает опубликованный текст. */
+.shelves { display: grid; gap: var(--s8); min-width: 0; }
+.shelf { min-width: 0; }
+.shelf header { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: var(--s1) var(--s4); }
+.shelf h3 { font-size: var(--fs-h2); }
+.shelf h3 a { color: var(--ink); text-decoration: none; }
+.shelf h3 a:hover, .texts a:hover { color: var(--rubric); }
+.shelf .more { font: 500 var(--fs-sm)/1.4 var(--font-label); }
+.shelf .scope { max-width: var(--measure); color: var(--ink-soft); margin: var(--s2) 0 var(--s4); }
+.shelf .subhead { margin: var(--s5) 0 var(--s2); color: var(--rubric); }
+
+.texts { list-style: none; margin: 0; padding: 0; }
+.texts li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  justify-items: start;
+  gap: var(--s2) var(--s4);
+  border-top: 1px solid var(--rule);
+  padding-block: var(--s3);
+  line-height: 1.4;
+}
+.texts .info { display: block; margin-top: .25rem; font: var(--fs-sm)/1.45 var(--font-label); color: var(--ink-soft); }
+.texts a { font-weight: 700; }
+.future ul { list-style: none; padding: 0; margin: 0; color: var(--ink-soft); }
+.future b { display: block; color: var(--ink); font: var(--fs-h4)/1.4 var(--font-display); margin-bottom: var(--s1); }
+
+@media (max-width: 640px) {
+  .shelves { gap: var(--s7); }
+  .texts li { grid-template-columns: minmax(0, 1fr); }
+}
+@media print {
+  .shelves { display: block; }
+  .shelf { margin-bottom: 1rem; }
+  .shelf .more { display: none; }
+  .texts li { break-inside: avoid; }
+}

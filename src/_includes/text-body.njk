@@ -22,7 +22,7 @@
         {%- if t.editor %}
         <span>Редактор: <b>{{ t.editor }}</b></span>
         {%- endif %}
-        <span>Версия <b>{{ version }}</b> · {{ updated }}</span>
+        <span>Версия <b>{{ version }}</b> · <time datetime="{{ updated | isoDate }}">{{ updated }}</time></span>
       {% endcall %}
 
     {{ rd.toolbar(jump) }}
@@ -30,7 +30,7 @@
 
     <section class="panel intro" id="about" aria-labelledby="intro-h" data-fold="Читать введение полностью">
       <h2 class="overline" id="intro-h">О тексте</h2>
-      <div class="fold">
+      <div class="fold" id="intro-body">
         <div class="prose" data-lang="ru">{{ rd.grc(t.intro_ru) }}</div>
         <div class="prose" data-lang="en" lang="en">{{ rd.grc(t.intro_en) }}</div>
       </div>

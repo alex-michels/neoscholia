@@ -3,24 +3,45 @@ title: "История изменений"
 description: "Что появилось и обновилось в библиотеке Neoscholia: новые тексты и разделы, новые версии переводов и статей, новые возможности для читателя."
 nav: "about"
 permalink: "changes.html"
+styles: ["changes"]
 crumbs:
   - { label: "О проекте", href: "about.html" }
   - { label: "История изменений" }
 ---
 {#- Лента собирается сама: версии текстов и статей — из их историй версий, новости содержания — из src/_data/news.yaml. -#}
-{%- import "ui.njk" as ui with context -%}
-<header class="page-head">
-      <h1 id="chg-h">История изменений</h1>
-      <p class="lede">Что появилось и обновилось в библиотеке: новые тексты и разделы, новые версии переводов и статей, новые возможности для читателя. Подробности каждой версии — на странице текста, в журнале рецензии и в истории версий; полная история правок файлов — <a href="{{ site.repo }}/commits/{{ site.branch }}">в репозитории</a>.</p>
-    </header>
+{%- set changes = collections.all | changeFeed(texts, news) -%}
+<header class="page-head page-head--split">
+  <div>
+    <h1 id="chg-h">История изменений</h1>
+    <p class="lede">Новые тексты и разделы библиотеки, обновления переводов и статей, новые возможности для читателя.</p>
+    <p class="small muted">Журнал рецензии и история версий есть на странице каждого текста. Все правки файлов можно посмотреть <a href="{{ site.repo }}/commits/{{ site.branch }}">в репозитории</a>.</p>
+  </div>
+  <form role="search" aria-label="Поиск по истории изменений">
+    <label class="overline" for="history-search">Поиск по истории</label>
+    <input id="history-search" type="search" class="field" placeholder="Название, дата или версия"
+      data-search="#changes" data-search-group=".change-day" data-search-hint="#results" aria-controls="changes">
+    <p class="hint label" role="status" id="results">Всего записей — {{ changes | length }}</p>
+  </form>
+</header>
 
-    <section class="section" aria-label="Изменения по датам">
-      {%- for day in collections.all | changeFeed(texts, news) | byDate %}
-      <h2 class="day"><time datetime="{{ day.date | isoDate }}">{{ day.date }}</time></h2>
-      <ol class="feed">
-        {%- for x in day.items %}
-        <li><span class="kind">{% if x.version %}версия {{ x.version }}{% else %}новое{% endif %}</span><span>{% if x.version %}<a href="{{ x.href }}">{{ x.title }}</a>: {{ x.text | greek | safe }}{% else %}{{ x.text | greek | safe }}{% endif %}</span></li>
-        {%- endfor %}
-      </ol>
+<div id="changes">
+  {%- for day in changes | byDate %}
+  {%- set date = day.date | isoDate %}
+  <section class="section change-day" aria-labelledby="day-{{ date }}">
+    <h2 id="day-{{ date }}"><time datetime="{{ date }}">{{ day.date }}</time></h2>
+    <ol>
+      {%- for x in day.items %}
+      <li data-keywords="{{ day.date }} {{ date }}">
+        {%- if x.version %}
+        <span class="chip chip--status">версия {{ x.version }}</span>
+        <div><a href="{{ x.href }}">{{ x.title }}</a> — {{ x.text | greek | safe }}</div>
+        {%- else %}
+        <span class="chip chip--accent">новое</span>
+        <div>{{ x.text | greek | safe }}</div>
+        {%- endif %}
+      </li>
       {%- endfor %}
-    </section>
+    </ol>
+  </section>
+  {%- endfor %}
+</div>

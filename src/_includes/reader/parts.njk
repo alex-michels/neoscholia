@@ -23,36 +23,41 @@
 {%- endmacro %}
 
 {% macro head(title, sub, badge, ladder, status, note, has) -%}
-<header class="page-head">
+<header class="page-head page-head--split publication">
+    <div>
+      <p class="kicker">Оригинал и перевод</p>
       <h1>{{ title }}</h1>
       <p class="sub">{{ sub }}</p>
       <p class="meta">
         {{- caller() -}}
       </p>
       {%- if badge %}
-      <p class="chips"><span class="chip chip--gap">{{ badge }}</span></p>
+      <p class="first-translation">{{ badge }}</p>
       {%- endif %}
-      {{ ui.status(ladder, status, note) }}
-      <p class="actions">
-        <a class="btn btn--sm" href="#text">К тексту</a>
+      <nav class="actions" aria-label="На странице">
+        <a class="btn btn--primary" href="#text">Читать текст <span aria-hidden="true">↓</span></a>
         {%- if has.about %}
-        <a class="btn btn--sm" href="#about">О тексте</a>
+        <a href="#about">О тексте</a>
         {%- endif %}
         {%- if has.process %}
-        <a class="btn btn--sm" href="#process">Как сделан перевод</a>
+        <a href="#process">Как сделан перевод</a>
         {%- endif %}
         {%- if has.versions %}
-        <a class="btn btn--sm" href="#versions">Версии</a>
+        <a href="#versions">Версии</a>
         {%- endif %}
-        <a class="btn btn--sm" href="#cite">Как цитировать</a>
-      </p>
-    </header>
+        <a href="#cite">Как цитировать</a>
+      </nav>
+    </div>
+    {{ ui.status(ladder, status, note) }}
+  </header>
 {%- endmacro %}
 
 {% macro toolbar(items, label="Перейти к части текста") -%}
-<div class="toolbar" role="group" aria-label="Режим чтения">
+<div class="toolbar reader-tools" role="group" aria-label="Режим чтения">
       <select class="jump" data-jump aria-label="{{ label }}">
+        <option value="" selected disabled>Перейти</option>
         <option value="#text">К тексту</option>
+        <option value="#top">В начало страницы</option>
         {%- set grouped = false %}
         {%- for i in items %}
         {%- if i.group %}
@@ -63,9 +68,9 @@
         {%- endfor %}
         {% if grouped %}</optgroup>{% endif %}
       </select>
-      <div class="group"><span aria-hidden="true">Показ</span>{{ ui.viewControl("Показ") }}</div>
+      <div class="group view"><span aria-hidden="true">Показ</span>{{ ui.viewControl("Показ") }}</div>
       <div class="group"><span aria-hidden="true">Язык перевода</span>{{ ui.langControl() }}</div>
-      <label class="toggle"><input type="checkbox" data-pref="notes" checked> Новые схолии на полях</label>
+      <label class="toggle"><input type="checkbox" data-pref="notes" checked> Примечания</label>
     </div>
 {%- endmacro %}
 
@@ -81,8 +86,8 @@
           {{ caller() }}
         </div>
         {%- if any %}
-        <aside class="margin">
-          <p class="overline">Новые схолии</p>
+        <aside class="margin" aria-labelledby="{{ id }}-h {{ id }}-notes">
+          <p class="overline" id="{{ id }}-notes">Новые схолии</p>
           {%- for n in notes.both %}
           {{ note(n, "ru", n.ru, n.tag) }}
           {{ note(n, "en", n.en, notes.tagEn if n.tag else "") }}

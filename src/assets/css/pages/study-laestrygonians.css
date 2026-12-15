@@ -1,13 +1,13 @@
 /* «Короткие ночи лестригонов» — рисунок 1: небесная сфера в плоскости меридиана.
    Линии и подписи рисует assets/js/study-laestrygonians.js; рамка рисунка и всё остальное оформление статьи — в layouts/article.css. */
 .sv-ground { fill: var(--wash); }
-.sv-sphere { fill: none; stroke: var(--ink-soft); stroke-width: 1.2; }
+.sv-sphere { fill: none; stroke: var(--ink-soft); stroke-width: 1.4; }
 .sv-hor { stroke: var(--ink); stroke-width: 1.6; }
 .sv-axis { stroke: var(--ink-soft); stroke-width: 1; stroke-dasharray: 3 4; }
 .sv-eq { stroke: var(--ink-soft); stroke-width: .8; opacity: .7; }
 /* граница незаходящих звёзд, суточный круг и нижняя точка γ Дракона — лазурью */
 .sv-circ { stroke: var(--lapis); stroke-width: 1; stroke-dasharray: 6 4; opacity: .75; }
-.sv-dra { stroke: var(--lapis); stroke-width: 1.3; }
+.sv-dra { stroke: var(--lapis); stroke-width: 1.75; stroke-linecap: round; }
 .sv-star { fill: var(--lapis); }
 .sv-star.below { fill: var(--rubric); }
 /* путь Солнца в летнее солнцестояние — киноварью: день сплошной линией, ночь пунктиром */
@@ -17,7 +17,7 @@
 .sv-pt-hollow { fill: var(--panel); stroke: var(--rubric); stroke-width: 1.5; }
 .sv-pole { fill: var(--ink); }
 /* подписи; размер — в единицах чертежа (viewBox), вместе с ним и уменьшается */
-.sv-lbl { font-family: var(--font-label); font-size: var(--fs-xs); letter-spacing: var(--track); fill: var(--ink-soft); }
+.sv-lbl { font: 13px var(--font-label); fill: var(--ink-soft); paint-order: stroke; stroke: var(--panel); stroke-width: 3px; stroke-linejoin: round; }
 .sv-lbl.strong { fill: var(--ink); }
 .sv-lbl.dra { fill: var(--lapis); }
 .sv-lbl.sun { fill: var(--rubric); }

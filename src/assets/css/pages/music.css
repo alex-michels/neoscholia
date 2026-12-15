@@ -1,18 +1,15 @@
 /* Раздел «Музыка»: рисунок «Большая совершенная система» (разметка — в _includes/sections/music-figure.njk).
    Рамка и подпись рисунка — общий .figure. Строка: тетрахорд (.tet) | ступень (.nm) | высота (.p). */
-.gps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 7.2rem minmax(0, 1fr) 2.2rem; }
-.gps li { display: contents; }
-.gps .tet, .gps .nm, .gps .p { display: flex; align-items: center; padding: .14rem .3rem; border-bottom: 1px solid var(--rule); }
+.gps { list-style: none; margin: 0; padding: 0; }
+.gps li { display: grid; grid-template-columns: min(7.2rem, 35%) minmax(0, 1fr) 2rem; }
+.gps li > span { display: flex; align-items: center; padding: .22rem .3rem; border-bottom: 1px solid var(--rule); }
 /* название тетрахорда и черта справа от него; в строках-продолжениях (.cont) название не показывается */
-.gps .tet { font-size: var(--fs-xs); color: var(--ink-soft); border-right: 2px solid var(--ink-soft); }
+.gps .tet { font-size: var(--fs-sm); color: var(--ink-soft); border-right: 1px solid var(--rule-strong); }
 .gps .tet.cont { color: transparent; user-select: none; }
 .gps .tet.none { border-right-color: var(--rule); }
 .gps .nm { font-size: var(--fs-md); }
 .gps .p { justify-content: flex-end; font-family: var(--font-label); font-size: var(--fs-xs); color: var(--ink-soft); font-variant-numeric: lining-nums tabular-nums; }
 /* киноварью — меса и разделительный тон под парамесой */
-.gps .mese .nm { color: var(--rubric); }
+.gps .mese { background: var(--wash); }
+.gps .mese .nm { color: var(--rubric); font-weight: 700; }
 .gps .disj .tet, .gps .disj .nm, .gps .disj .p { border-bottom: 2px dashed var(--rubric); }
-
-@media (max-width: 640px) {
-  .gps { grid-template-columns: 5.6rem minmax(0, 1fr) 2rem; }
-}
