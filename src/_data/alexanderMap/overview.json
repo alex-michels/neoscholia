@@ -1,0 +1,85 @@
+{
+  "nodes": [
+    {
+      "id": "root",
+      "parent": null,
+      "label": "Александр",
+      "date": "От романа к преданию",
+      "text": "В греческом романе Александра учит астрологии египетский царь, в персидском эпосе он приходится братом Дарию, а греческие моряки отвечают русалке на вопрос, жив ли царь. Как рассказывали об одном герое в разных странах? Начните с языка или найдите знакомый сюжет.",
+      "refs": [
+        "a-life",
+        "a-history",
+        "a-myth",
+        "a-medieval",
+        "a-persia",
+        "a-mikhaylov",
+        "a-world",
+        "a-brill",
+        "a-cary"
+      ]
+    }
+  ],
+  "books": [
+    {
+      "id": "a-life",
+      "kind": "study",
+      "cite": "Stoneman R. *Alexander the Great: A Life in Legend*. New Haven, London: Yale University Press, 2008. Переизд. 2023.",
+      "url": "https://yalebooks.yale.edu/book/9780300270068/alexander-the-great/",
+      "short": "A Life in Legend · 2008"
+    },
+    {
+      "id": "a-history",
+      "kind": "study",
+      "cite": "Stoneman R., Nawotka K., Wojciechowska A. (eds.). *The Alexander Romance: History and Literature*. Ancient Narrative, Suppl. 25. Groningen: Barkhuis, 2018.",
+      "url": "https://doi.org/10.2307/j.ctv13nb6rb",
+      "short": "Stoneman · 2018"
+    },
+    {
+      "id": "a-medieval",
+      "kind": "study",
+      "cite": "Zuwiyya Z. D. (ed.). *A Companion to Alexander Literature in the Middle Ages*. Leiden, Boston: Brill, 2011.",
+      "url": "https://www.degruyterbrill.com/document/isbn/9789004211933/html"
+    },
+    {
+      "id": "a-persia",
+      "kind": "study",
+      "cite": "Stoneman R., Erickson K., Netton I. R. (eds.). *The Alexander Romance in Persia and the East*. Ancient Narrative, Suppl. 15. Groningen: Barkhuis, 2012.",
+      "url": "https://doi.org/10.2307/j.ctt13wwxb1",
+      "short": "Persia and the East · 2012"
+    },
+    {
+      "id": "a-myth",
+      "kind": "study",
+      "cite": "Stoneman R., Sims-Williams U., Edwards A. S., Tóth P. (eds.). *Alexander the Great: The Making of a Myth*. London: British Library, 2022.",
+      "url": "https://catalogue.bnf.fr/ark%3A/12148/cb47197224q",
+      "short": "Making of a Myth · 2022"
+    },
+    {
+      "id": "a-mikhaylov",
+      "kind": "study",
+      "cite": "Mikhaylov A. *Entgrenzung und Begrenzung Alexanders des Großen: äußere Grenzen im griechischen Alexanderroman, dem Schāhnāmeh und in der altrussischen Aleksandrija*. Diss. phil. Kiel: Christian-Albrechts-Universität, 2015. Электронное издание 2020.",
+      "url": "https://nbn-resolving.org/urn:nbn:de:gbv:8-mods-2020-00496-0",
+      "short": "Mikhaylov A. · 2015 / 2020"
+    },
+    {
+      "id": "a-world",
+      "kind": "study",
+      "cite": "Stoneman R. (ed.). *A History of Alexander the Great in World Culture*. Cambridge: Cambridge University Press, 2022.",
+      "url": "https://doi.org/10.1017/9781316711798",
+      "short": "World Culture · 2022"
+    },
+    {
+      "id": "a-brill",
+      "kind": "study",
+      "cite": "Moore K. R. (ed.). *Brill’s Companion to the Reception of Alexander the Great*. Leiden, Boston: Brill, 2018.",
+      "url": "https://doi.org/10.1163/9789004359932"
+    },
+    {
+      "id": "a-cary",
+      "kind": "study",
+      "cite": "Cary G. *The Medieval Alexander* / ed. D. J. A. Ross. Cambridge: Cambridge University Press, 1956.",
+      "url": "https://catalog.library.tamu.edu/Record/in00000680122/Description"
+    }
+  ],
+  "bridges": []
+}

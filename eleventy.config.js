@@ -7,6 +7,7 @@ import { readFileSync } from "node:fs";
 import { load as loadYaml } from "js-yaml";
 import { renderArticle } from "./lib/article.js";
 import { corpus } from "./lib/publications.js";
+import { makeAtlas } from "./lib/alexander-map.js";
 import { renderDossier } from "./lib/dossier.js";
 
 /** One git invocation for all page footers. The first occurrence is the newest change. */
@@ -99,6 +100,7 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("pageVersion", (slug, pages) => versionsOf(pages || [])[slug] || "");
   // Greek inside running text gets lang="grc": the right font, hyphenation and pronunciation for screen readers.
   eleventyConfig.addFilter("greek", markGreek);
+  eleventyConfig.addFilter("makeAtlas", makeAtlas);
   // Published pages of one library section (for «Опубликовано в разделе»): cards whose sectionHref is the section page.
   eleventyConfig.addFilter("inSection", (cards, href) => cards.filter((c) => c.sectionHref === href));
   // Items of a list that have a truthy field: {{ (items | where("nowhere")).length }}.
@@ -150,22 +152,25 @@ export default function (eleventyConfig) {
     const groups = new Map(cat.groups.map(g => [g.key, { label: g.label, items: [] }]));
     for (const c of cat.items) {
       const group = groups.get(c.group);
-      if (!group || !c.id || !c.shelfTitle) throw new Error(section.key + ": проверьте group, id и shelfTitle у «" + c.title + "»");
+      if (!group || !c.id || !c.title) throw new Error(section.key + ": проверьте group, id и title у «" + c.title + "»");
       group.items.push({
-        title: c.shelfTitle, href: c.href || section.href + "#" + c.id,
-        status: c.shelfStatus || (c.href ? "опубликовано" : c.plan || "кандидат"), published: Boolean(c.href),
+        title: c.shelfTitle || c.title, href: c.href || section.href + "#" + c.id,
+        status: c.shelfStatus || (c.href ? "версия {version:" + c.href.replace(/\.html$/, "") + "}" : c.plan || "кандидат"), published: Boolean(c.href),
         keywords: [c.orig, c.title, c.keywords].filter(Boolean).join(" ").replace(/<[^>]+>/g, " "),
       });
     }
     // Keep the first title of each theme visible. All other titles remain searchable.
-    const preview = { items: [] };
+    const preview = { items: [...(section.extra || [])] };
     const rest = [];
     for (const { label, items } of groups.values()) {
       if (!items.length) continue;
-      const [first, ...others] = items;
-      preview.items.push({ ...first, note: label });
+      const others = items.filter(t => !t.published);
+      const featured = items.filter(t => t.published);
+      if (!featured.length) featured.push(others.shift());
+      for (const t of featured) preview.items.push({ ...t, note: label });
       if (others.length) rest.push({ label, items: others });
     }
+    preview.items.sort((a, b) => Number(!!b.published) - Number(!!a.published));
     return [preview, ...rest];
   });
   eleventyConfig.addWatchTarget("research/studies/");

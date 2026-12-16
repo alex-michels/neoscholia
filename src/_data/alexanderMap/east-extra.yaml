@@ -1,0 +1,77 @@
+nodes:
+  - id: oe-accursed
+    parent: orient
+    label: 'Проклятый Александр'
+    date: 'поздняя античность и Средневековье · пехлеви'
+    text: 'В зороастрийской «Книге о праведном Виразе» Александр сжигает священные тексты и губит жрецов. «Денкард» рассказывает, как после разорения пришлось собирать уцелевшее знание. Это среднеперсидская религиозная память о завоевании, записанная много веков спустя. В том же Иране складывались совсем другие рассказы о царе.'
+    refs: [oe-chunakova, oe-viraf, oe-kreyenbroek]
+    related:
+      - id: i-ferdowsi
+        note: 'В «Шахнаме» Искандер получает место в родословной иранских царей.'
+  - id: oe-georgia
+    parent: orient
+    label: 'Грузинская «Александриани»'
+    date: 'начало XVIII в. · грузинский'
+    text: 'Грузинские летописцы знали предания об Александре задолго до появления этой книги. Сохранившийся прозаический перевод царь Арчил выполнил в Москве по русскому тексту сербской редакции романа. В 1713–1724 годах Петре Чхатараидзе переложил его в стихи и вновь переработал в прозе.'
+    refs: [oe-georgian-ms, oe-mikadze, m-sallam]
+  - id: oe-samaria
+    parent: o-jewish
+    label: 'Самаритянская версия'
+    date: 'Средневековье · арабский'
+    text: 'У самаритян есть собственный рассказ о встрече царя с первосвященником. В главе 46 самаритянской «Книги Иисуса Навина» Искандар направляется к Наблусу. В предводителе встречающих он узнаёт ангела, который во сне обещал ему победу над Дарием, и спешивается, чтобы поклониться.'
+    refs: [oe-crane, oe-abu-fath]
+    related:
+      - id: o-josephus
+        note: 'Самаритянская хроника связывает узнавание с Наблусом, а Иосиф Флавий — с Иерусалимом.'
+  - id: oe-thaalibi
+    parent: i-arabic
+    label: 'Ас-Саалиби и цари Персии'
+    date: 'начало XI в. · арабский'
+    text: 'Кто несёт ответственность за гибель Дары? В истории персидских царей, приписываемой ас-Саалиби, рассказ о смерти побеждённого заставляет читателя задуматься о причастности самого Искандера. К этому эпизоду Марина Гайяр отсылает при разборе неоднозначного героя «Дараб-наме».'
+    refs: [oe-zotenberg, i-gaillard]
+    related:
+      - id: i-tarsusi
+        note: 'В персидском романе о Дарабе после гибели царя в борьбу вступает его дочь.'
+  - id: oe-coffin
+    parent: i-arabic
+    label: 'Мудрецы у гроба'
+    date: 'X–XI вв. · арабские истории'
+    text: 'Когда Искандер умолкает, последнее слово получают собравшиеся у его гроба. Вчера владыка распоряжался целыми народами, сегодня он бессилен перед смертью. У ас-Саалиби таких изречений двадцать шесть. В рассказе аль-Масуди среди голосов скорбящих слышны также Рушанак и Олимпиада.'
+    refs: [oe-zampaki, oe-zotenberg]
+books:
+  - id: oe-chunakova
+    kind: translation
+    cite: 'Чунакова О. М., пер. *Пехлевийская божественная комедия: Книга о праведном Виразе (Арда Вираз намаг) и другие тексты*. М.: Восточная литература, 2001. Гл. I.'
+    url: 'https://search.rsl.ru/ru/record/01000728229'
+  - id: oe-viraf
+    kind: translation
+    cite: 'Haug M., trans. The Book of Arda Viraf // Horne C. F., ed. *The Sacred Books and Early Literature of the East*. Vol. VII. Ancient Persia. New York: Parke, Austin, and Lipscomb, 1917. Ch. I.'
+    url: 'https://www.avesta.org/mp/viraf.html'
+  - id: oe-kreyenbroek
+    kind: study
+    cite: 'Kreyenbroek P. G., Kotwal F. M. P. Alexander the Great ii. In Zoroastrian Tradition // *Encyclopaedia Iranica*. Электронное издание. 15 ноября 2006 г.'
+    url: 'https://www.iranicaonline.org/articles/alexander-the-great-ii/'
+  - id: oe-georgian-ms
+    kind: translation
+    cite: 'ალექსანდრიანი [Александриани] / Пер. царя Арчила. Национальный архив Грузии. Электронный каталог грузинских рукописей, запись 33. Сопоставление со списком 1446/123.'
+    url: 'https://manuscripts.archive.gov.ge/ka/handwriting/show/33'
+  - id: oe-mikadze
+    kind: study
+    cite: 'მიქაძე გ. „ალექსანდრიანი“ [Микадзе Г. Александриани] // *ქართული ენციკლოპედია* [Грузинская энциклопедия]. Электронное издание, статья 20866.'
+    url: 'https://georgianencyclopedia.ge/instruction/form/20866'
+  - id: oe-crane
+    kind: translation
+    cite: 'Crane O. T., trans. *The Samaritan Chronicle, or The Book of Joshua, the Son of Nun*. New York: John B. Alden, 1890. Ch. XLVI.'
+    url: 'https://en.wikisource.org/wiki/The_Samaritan_Chronicle'
+  - id: oe-abu-fath
+    kind: translation
+    cite: 'Жамкочян А. С., пер. *Самаритянская хроника Абу-л-Фатха из собрания Российской национальной библиотеки* / Отв. ред. В. В. Наумкин. М.: Институт востоковедения РАН, 1995. 200 с.'
+    url: 'https://arar.sci.am/publication/388721'
+  - id: oe-zotenberg
+    kind: edition
+    cite: 'Al-Thaʿālibī. *Histoire des rois des Perses* / Texte arabe publié et traduit par H. Zotenberg. Paris: Imprimerie nationale, 1900. P. 408–409, 450–455.'
+    url: 'https://ediscovery.qnl.qa/islandora/object/QNL%3A00011806'
+  - id: oe-zampaki
+    kind: study
+    cite: 'Zampaki T. The Burial Customs for Alexander the Great in Arabic Historiography and the Alexander Romance // Cavanagh H., Cavanagh W., Roy J., eds. *Honouring the Dead in the Peloponnese*. Nottingham: Centre for Spartan and Peloponnesian Studies, 2011. P. 797–815.'
+    url: 'https://www.nottingham.ac.uk/csps/documents/honoringthedead/zampaki.pdf#page=29'

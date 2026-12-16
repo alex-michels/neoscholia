@@ -1,0 +1,620 @@
+nodes:
+  - id: orient
+    parent: root
+    label: 'Восток и библейские предания'
+    date: 'с I в. · несколько языков'
+    text: 'Александр кланяется иерусалимскому первосвященнику, ищет границу мира и запирает проход в горах. Эти эпизоды живут по-разному в Талмуде, переводных романах и пророчествах о конце времён. Языковые ветви помогают сравнить рассказы, даже когда путь от одного текста к другому неизвестен.'
+    refs: [o-amitay, o-budge, o-wolohojian, o-binyam]
+  - id: o-syriac
+    parent: orient
+    label: 'Сирийские тексты'
+    date: 'поздняя античность · сирийский'
+    text: 'В сирийских рукописях рядом могут стоять длинный роман и короткая легенда о вратах. К ним примыкает стихотворная проповедь. В старом издании Баджа эти произведения собраны под одной обложкой, но у каждого своя история.'
+    refs: [o-budge, o-monferrer, o-tesei, o-song]
+  - id: o-romance
+    parent: o-syriac
+    label: 'Сирийский роман'
+    date: 'VI–VII вв.? · проза'
+    text: 'Биография царя от рождения до смерти перемежается посольствами, письмами и рассказами о чудесах. Особые формы имён породили гипотезу о среднеперсидском посреднике. Эта ступень передачи остаётся предметом спора.'
+    refs: [o-budge, o-monferrer, o-pahlavi, o-tesei]
+    related:
+      - id: o-geez
+        note: 'Через арабскую переработку сирийская линия романа достигает Эфиопии.'
+  - id: o-neshana
+    parent: o-syriac
+    label: 'Легенда о вратах'
+    date: 'VI–VII вв. · Neṣḥānā'
+    text: 'Благочестивый Александр по воле Бога запирает Гога, Магога и другие народы за горным проходом. В легенде читают отклик на войны Византии с Персией в эпоху Ираклия. Томмазо Тезеи связывает более ранний слой с царствованием Юстиниана.'
+    refs: [o-tesei, o-budge, o-pigulevskaya]
+    related:
+      - id: i-quran
+        note: 'Горная преграда и народы за ней сближают сюжеты. О пути передачи спорят.'
+  - id: o-memra
+    parent: o-syriac
+    label: 'Стихотворная проповедь'
+    date: 'раннее Средневековье · Mēmrā'
+    text: 'В поисках источника жизни царь узнаёт, что смертному положен предел. Проповедь приписывали Иакову Серугскому, но эта атрибуция спорна. Издание Геррита Рейнинка позволяет сопоставить три редакции поэмы.'
+    refs: [o-song, o-budge]
+  - id: o-methodius
+    parent: o-syriac
+    label: 'Откровение Псевдо-Мефодия'
+    date: 'конец VII в. · сирийский'
+    text: 'Судьба народов по ту сторону ворот определяет будущее мира. За рассказом о заточённых Александром народах следует предсказание их вторжения перед концом мира. С сирийского языка сочинение перевели на греческий, оттуда на латынь.'
+    refs: [o-apoc, o-garstad]
+    related:
+      - id: o-neshana
+        note: 'Оба текста придают эпизоду с воротами пророческое значение.'
+  - id: o-armenian
+    parent: orient
+    label: 'Армянская «История»'
+    date: 'V в.? · древнеармянский'
+    text: 'Древний армянский перевод сохранил черты раннего греческого текста. Там, где греческие списки расходятся, перевод служит самостоятельным свидетельством. Позднейшие переписчики пополняли рассказ стихами и миниатюрами.'
+    refs: [o-wolohojian, o-macfarlane, o-ms473]
+  - id: o-kafas
+    parent: o-armenian
+    label: 'Кафы внутри прозы'
+    date: 'XIII–XVI вв. · армянский'
+    text: 'Стихотворные вставки, кафы, меняют голос повествователя. Сцену из жизни царя можно перечитать как короткое поэтическое размышление. С этой традицией связаны Хачатур Кечареци, Григорис Ахтамарци и Закария Гнунеци.'
+    refs: [o-macfarlane]
+  - id: o-varag
+    parent: o-armenian
+    label: 'Рукопись из Варага'
+    date: '1536 г. · Иерусалим, № 473'
+    text: 'Монах Маркаре переписал книгу к востоку от озера Ван и оставил места для рисунков. Григорис, католикос Ахтамара, получил список обратно с пометами на полях. Несколько пустых участков до сих пор показывают, где он собирался поместить миниатюры.'
+    refs: [o-ms473]
+  - id: o-coptic
+    parent: orient
+    label: 'Коптские фрагменты'
+    date: 'Средневековье · коптский'
+    text: 'Листы одной книги из Белого монастыря близ Сохага оказались в Париже, Лондоне, Москве и Берлине. Узнаваемы беседа с брахманами и смерть в Вавилоне. В другом фрагменте Александр выдаёт себя за собственного посла и беседует с персидским старцем Елеазаром.'
+    refs: [o-selden, o-maccoull]
+  - id: o-geez
+    parent: orient
+    label: 'Эфиопская «История»'
+    date: 'XIV–XV вв. · геэз'
+    text: 'В «Зена Эскендер» царь исповедует христианство и проповедует своим спутникам. Эта версия восходит к сирийскому роману через арабскую переработку. Арабский источник сохранился фрагментарно, поэтому не все добавления можно отнести к конкретному переводчику.'
+    refs: [o-ethiopic, o-ethiopic-en, o-binyam]
+  - id: o-geez-jerusalem
+    parent: o-geez
+    label: 'Паломник и проповедник'
+    date: 'геэз · иерусалимский эпизод'
+    text: 'В Эфиопии рассказ о посещении Иерусалима соседствует с христианскими речами царя и мотивами, знакомыми мусульманским читателям. Привилегии, дарованные иудеям, объясняются признанием их Бога. Сопоставлять этот эпизод можно сразу с несколькими письменными традициями.'
+    refs: [o-binyam, o-ethiopic-en]
+    related:
+      - id: o-josephus
+        note: 'У Иосифа Флавия и в эфиопском романе царь оказывает почести в Иерусалиме.'
+  - id: o-jewish
+    parent: orient
+    label: 'Еврейские предания'
+    date: 'I в. и позднее · три языка'
+    text: 'В греческой историографии, арамейских рассказах и средневековой прозе на иврите у Александра разные собеседники. В одной сцене он признаёт авторитет священника, в другой проверяет мудрецов. Порой учеником оказывается сам царь.'
+    refs: [o-amitay, o-kleczar, o-nisse]
+  - id: o-josephus
+    parent: o-jewish
+    label: 'Кому поклонился царь?'
+    date: 'I в. и позднее · два языка'
+    text: 'У Иосифа Флавия навстречу Александру выходит первосвященник Иаддуй. Талмудический рассказ в трактате «Йома» связывает встречу с Шимоном Праведным. В обоих случаях царь узнаёт того, чей образ уже помогал ему побеждать.'
+    refs: [o-yoma, o-amitay]
+  - id: o-tamid
+    parent: o-jewish
+    label: 'Александр в трактате «Тамид»'
+    date: 'поздняя античность · арамейский'
+    text: 'Царь задаёт десять вопросов мудрецам юга. Как стать богатым? Довольствоваться тем, что имеешь. Затем рассказчик переносит Александра в страну женщин и к вратам рая.'
+    refs: [o-tamid-text, o-tamid-article]
+  - id: o-eye
+    parent: o-tamid
+    label: 'Дар у врат рая'
+    date: '«Тамид» 32b · притча'
+    text: 'На чаше весов маленькая кость перевешивает всё царское золото. Стоит прикрыть её землёй, как равновесие меняется. Мудрецы объясняют, что таков человеческий глаз, который не знает насыщения при жизни.'
+    refs: [o-tamid-text, o-tamid-article]
+    related:
+      - id: i-abai
+        note: 'В казахской поэме Абая значение дара у ворот объясняет Аристотель.'
+  - id: o-hebrew
+    parent: o-jewish
+    label: 'Романы на иврите'
+    date: 'Средневековье · иврит'
+    text: 'Лондонская рукопись № 145 содержит перевод латинской «Истории битв» на иврит. В. ван Беккум издал её отдельно от парижской Hébreu 671.5. В средневековых еврейских версиях читателей занимали в том числе вопросы Александра к Аристотелю о звёздах.'
+    refs: [o-london, o-paris, o-boyarin, o-nisse]
+  - id: o-yosippon
+    parent: o-jewish
+    label: '«Сефер Йосиппон»'
+    date: 'с X в. · иврит'
+    text: 'В некоторых списках хроники рассказ о посещении Иерусалима оброс вставками из романа. Глава 10 позволяет увидеть, как переводные приключения царя становились частью истории эпохи Второго храма. Состав эпизодов зависит от рукописи.'
+    refs: [o-yosippon-ms, o-amitay]
+    related:
+      - id: o-josephus
+        note: 'Рассказ Иосифа и поздние дополнения к еврейской хронике по-разному обрамляют одну встречу.'
+  - id: islam
+    parent: root
+    label: 'Искандер и Зу-ль-Карнайн'
+    date: 'с VII в. · от Аравии до Китая'
+    text: 'Где кончаются владения правителя, которого зовут Двурогим? В одних текстах он добирается до места, где заходит солнце, в других опускается на морское дно. Коран, арабская проза и персидские поэмы предлагают разные ответы и на вопрос о том, кем был этот герой.'
+    refs: [i-quran-text, i-arabicus, i-bertels, i-hanaway, i-ng]
+  - id: i-quran
+    parent: islam
+    label: 'Коран и толкования'
+    date: 'VII в. · сура 18, аяты 83–98'
+    text: 'Зу-ль-Карнайн достигает мест заката и восхода солнца, а затем оказывается между двумя преградами. Он защищает жителей от Яджуджа и Маджуджа. Коран не называет его Александром. Такое отождествление получило широкое распространение, но существовали и другие толкования.'
+    refs: [i-quran-text, i-quran-ru, i-bladel, i-kara]
+  - id: i-barrier
+    parent: i-quran
+    label: 'Железо и расплавленный металл'
+    date: 'сура 18, аяты 93–98'
+    text: 'Люди предлагают плату за защиту. Путник просит помочь ему трудом, возводит преграду и предупреждает, что в назначенный Богом срок она рухнет. Сходство с сирийской легендой ставит вопрос о том, какие рассказы могли обращаться одновременно на нескольких языках.'
+    refs: [i-quran-text, i-bladel, i-kara, o-tesei]
+  - id: i-himyar
+    parent: i-quran
+    label: 'Йеменское толкование'
+    date: 'арабская традиция · Химьяр'
+    text: 'Кого ещё называли Двурогим? В одной линии предания это Сааб ибн Зи-Марасид, царь из Южной Аравии. Такое чтение помогает понять, почему между кораническим рассказом и позднейшей биографией Искандера нельзя ставить знак равенства.'
+    refs: [i-kara, i-quran-text]
+  - id: i-arabic
+    parent: islam
+    label: 'Арабские рассказы'
+    date: 'VIII в. и позднее · арабский'
+    text: 'Слово «роман» объединяет здесь несколько видов рассказа. В хронике поход Искандера завершает историю персидских царей, в собрании мудрости звучат его изречения, а в народной сире разворачивается целая жизнь героя.'
+    refs: [i-arab-minds, i-arabicus, i-zuwiyya]
+  - id: i-umara
+    parent: i-arabic
+    label: 'Сказание под именем Умары'
+    date: 'арабский · список 1504 г.'
+    text: '«Рассказ об Искандере» приписан Умаре ибн Зайду. Между временем предполагаемого автора и известной копией лежит около семи веков. В рукописи British Library Add. 5928 рассказ занимает восемьдесят листов.'
+    refs: [i-zuwiyya-umara, i-zuwiyya]
+  - id: i-sira
+    parent: i-arabic
+    label: 'Сират аль-Искандар'
+    date: 'арабский · народный эпос'
+    text: 'В сире разрозненные подвиги связываются в большое жизнеописание. У неё есть собственная рукописная история. О том, как именно её исполняли перед слушателями, известно значительно меньше, чем о сохранившихся списках.'
+    refs: [i-doufikar, i-arabicus]
+  - id: i-tabari
+    parent: i-arabic
+    label: 'Ат-Табари'
+    date: 'рубеж IX–X вв. · хроника'
+    text: 'Главу о походах Александра в «Истории пророков и царей» нужно искать среди рассказов о двух Дариях. Судьба персидской династии оказывается в центре рассказа о завоевателе. Это один из путей, по которому в исторический труд попадали сюжеты романа.'
+    refs: [i-gad, i-hanaway]
+    related:
+      - id: i-ferdowsi
+        note: 'В обоих рассказах важны родословная Искандера и судьба Дары.'
+  - id: i-mubashshir
+    parent: i-arabic
+    label: 'Аль-Мубашшир ибн Фатик'
+    date: 'XI в. · изречения'
+    text: 'В «Избранных мудростях» у Александра есть биография наряду с изречениями. Эмили Коттрелл сопоставляет именно рассказ о его жизни с ранней греческой редакцией α. Так сборник афоризмов помогает исследовать передачу сюжета.'
+    refs: [i-cottrell, i-arabicus]
+  - id: i-persian
+    parent: islam
+    label: 'Персидские версии'
+    date: 'средневековый Иран · персидский'
+    text: 'В «Шахнаме» победитель Дария оказывается его братом. В персидской эпической традиции родословная даёт Искандеру право на иранский престол. Взгляды на завоевателя расходятся особенно резко при сравнении с зороастрийскими сочинениями, где он выступает губителем царства.'
+    refs: [i-manteghi, i-hanaway]
+  - id: i-ferdowsi
+    parent: i-persian
+    label: 'Фирдоуси. «Шахнаме»'
+    date: 'около 1010 г. · эпос'
+    text: 'Мать Искандера — дочь Филиппа, отец — иранский царь Дараб. Герой растёт на Западе и идёт войной на своего единокровного брата Дару. Перед смертью Дара просит победителя взять в жёны его дочь Роушанак.'
+    refs: [i-shah, i-hanaway, i-manteghi-shah]
+  - id: i-tarsusi
+    parent: i-persian
+    label: 'Тарсуси. «Дараб-наме»'
+    date: 'XII в. · проза'
+    text: 'Дочь павшего царя, Бурандухт, отказывается покориться навязанному ей жениху. Она сама ведёт войско, и от её решений зависит ход походов. Марина Гайяр предлагает заново спросить, кто главный герой этой книги.'
+    refs: [i-darab-fr, i-gaillard, i-manteghi, i-darab-ru]
+    related:
+      - id: i-ferdowsi
+        note: 'Сравните, как меняется роль дочери Дары, когда рассказ переходит из эпоса в народную прозу.'
+  - id: i-iskandarnama
+    parent: i-persian
+    label: 'Анонимная «Искандер-наме»'
+    date: 'XII–XIV вв.? · народная проза'
+    text: 'Под названием «Книга об Искандере» известен и анонимный прозаический роман. В рукописи, по которой Ирадж Афшар готовил издание, есть утраты в начале, середине и конце. Английский перевод Мину Саутгейт даёт выборку из этого рассказа.'
+    refs: [i-afshar, i-southgate, i-hanaway]
+  - id: i-nizami
+    parent: i-persian
+    label: 'Низами. «Искендер-наме»'
+    date: 'рубеж XII–XIII вв. · поэзия'
+    text: 'В «Книге славы» царь побеждает врагов, но терпит неудачу в поисках живой воды. В «Книге счастья» главное место занимают его беседы с мудрецами и пророческое призвание. Две части поэмы входят в «Пятерицу» Низами.'
+    refs: [i-lipskerov, i-blois, i-manteghi]
+    related:
+      - id: o-memra
+        note: 'Поиски воды жизни и пределы человеческого могущества встречаются в обоих произведениях.'
+  - id: i-khusraw
+    parent: i-persian
+    label: 'Амир Хосров Дехлеви'
+    date: '1299–1300 гг. · Дели, персидский'
+    text: '«Зерцало Искандера» отвечает Низами из Дели. Теперь рядом с героем путешествий стоит изобретатель, способный понять устройство астролябии и изготовить чудесное зеркало. Вместо двух книг поэт создаёт одну.'
+    refs: [i-sharma, i-mirror, i-mukunda]
+    related:
+      - id: i-nizami
+        note: 'Амир Хосров прямо обсуждает замысел предшественника и выбирает собственный набор эпизодов.'
+  - id: i-watchtower
+    parent: i-khusraw
+    label: 'Зеркало над морем'
+    date: 'список 1609 г. · миниатюра'
+    text: 'В рукописи Уолтерса зеркало установлено на высокой башне. В нём якобы видно всё на шестьдесят фарсангов вокруг. Таким способом люди Искандера заранее замечают пиратов.'
+    refs: [i-mirror, i-sharma]
+    related:
+      - id: i-zhufan
+        note: 'Похожую башню с зеркалом описывает китайский географ XIII века.'
+  - id: i-jami
+    parent: i-persian
+    label: 'Джами. «Книга мудрости»'
+    date: 'XV в. · Герат, персидский'
+    text: 'Что можно передать правителю, который уже завоевал мир? Джами выстраивает поэму вокруг наставлений мудрецов. Когда Искандеру приходит время умирать, читатель может судить, чему царь научился у своих собеседников.'
+    refs: [i-derzhavin, i-toutant]
+  - id: i-turkic
+    parent: islam
+    label: 'Тюркские поэмы'
+    date: 'XIV–XIX вв. · несколько языков'
+    text: 'Искандер у Ахмеди, Навои и Абая говорит с читателями разных эпох. От анатолийской поэмы со всемирной историей до казахской притчи о ненасытности меняется и сам масштаб рассказа.'
+    refs: [i-unver, i-boeschoten, i-toutant, i-seitova]
+  - id: i-ahmedi
+    parent: i-turkic
+    label: 'Ахмеди. «Искендер-наме»'
+    date: 'около 1389–1410 гг. · Анатолия'
+    text: 'Поэма росла в нескольких редакциях. В рассказ об Искандере Ахмеди включил историю османских правителей. Один из поздних вариантов посвящён Сулейману Челеби, сыну Баязида I.'
+    refs: [i-unver, i-boeschoten]
+  - id: i-navoi
+    parent: i-turkic
+    label: 'Навои. «Стена Искандара»'
+    date: 'XV в. · чагатайский'
+    text: 'В последней поэме «Пятерицы» Алишер Навои вынес в заглавие строительство преграды. Эпизоды царской биографии перемежаются рассуждениями о справедливости и беседами с Аристотелем. Поэму можно читать рядом с сочинением Джами, современника Навои.'
+    refs: [i-navoi-ru, i-toutant]
+    related:
+      - id: i-jami
+        note: 'Оба поэта переосмысляют наставления мудрецов, по-разному расставляя акценты.'
+      - id: i-barrier
+        note: 'Преграда из коранического рассказа стала заглавным образом поэмы.'
+  - id: i-abai
+    parent: i-turkic
+    label: 'Абай. «Ескендір»'
+    date: 'XIX в. · казахский'
+    text: 'Царь требует открыть ему ворота и получает странный подарок. Аристотель кладёт на весы кость, которую не перевешивают сокровища, пока на неё не падает горсть земли. В руках Абая это рассказ о губительной жадности.'
+    refs: [i-seitova, i-satpaeva]
+  - id: i-india
+    parent: islam
+    label: 'Сикандар в Индии'
+    date: 'от Делийского султаната до XX в.'
+    text: 'Придворные поэты в Индии писали о Сикандаре на персидском языке. В мастерских Великих Моголов его подводное путешествие превратилось в миниатюру. Много позже спор о встрече Александра с Пором занял особое место в колониальной и индийской историографии.'
+    refs: [i-vasunia, i-sharma, i-mukunda]
+    related:
+      - id: i-khusraw
+        note: 'Поэма Амира Хосрова возникла в Дели и спустя три века вошла в иллюстрированную книгу Акбара.'
+  - id: i-diving
+    parent: i-india
+    label: 'Погружение в море'
+    date: '1597–1598 гг. · Индия'
+    text: 'В экземпляре «Пятерицы» Амира Хосрова для императора Акбара царя опускают в море в прозрачном колоколе. В глубине ему предстоит встреча с ангелом, который предскажет его смерть. Миниатюру приписывают художнику Мукунде.'
+    refs: [i-mukunda, i-sharma]
+  - id: i-malay
+    parent: islam
+    label: 'Малайский мир и Ява'
+    date: 'Юго-Восточная Азия · малайский и яванский'
+    text: 'На островах Юго-Восточной Азии Искандар Зулкарнайн становится образцом всемирного государя и предком местных династий. Одни книги подробно рассказывают о его странствиях, другие начинают с него родословную собственных владык.'
+    refs: [i-ng, i-hussain, i-ahmad]
+  - id: i-hikayat
+    parent: i-malay
+    label: 'Хикаят об Искандаре'
+    date: 'малайский · Hikayat Iskandar Zulkarnain'
+    text: 'Искандар объединяет Восток и Запад, а чужеземцы становятся родичами. Исследовательница Су Фан Нг предлагает прочесть хикаят на фоне португальского завоевания Малакки. Тогда в древних походах проступают тревоги гораздо более позднего времени.'
+    refs: [i-hussain, i-ng]
+  - id: i-salatin
+    parent: i-malay
+    label: '«Малайские летописи»'
+    date: 'малайский · Sejarah Melayu'
+    text: 'Летопись связывает историю малайских правителей с путешествием Искандара в Индию. От брака Искандара с дочерью раджи Кида Хинди рождается Арастон-шах. Вслед за историей родителей летописец перечисляет потомков царевича.'
+    refs: [i-ahmad, i-leyden, i-ng]
+  - id: i-java
+    parent: i-malay
+    label: 'Яванская «Серат Искандар»'
+    date: 'яванский · список 1729 г.'
+    text: 'Яванский рассказ об Искандаре известен, в частности, по дворцовой рукописи 1729 года. В конце повествования Бог укоряет героя за алчность. Отдельная история книги связана с переходом двора из Картасуры в Суракарту.'
+    refs: [i-sudewa]
+    related:
+      - id: i-hikayat
+        note: 'Исследователи связывают ранний яванский рассказ с малайской повествовательной традицией.'
+  - id: i-china
+    parent: islam
+    label: 'Два пути в Китай'
+    date: 'XIII–XVII вв. · китайский'
+    text: 'Китайские читатели узнали рассказы об Александре сначала через персидских и арабских купцов. Позднее Маттео Риччи ввёл в китайскую письменность европейские рассказы о царе. Обе линии сосуществовали, и героя в них называли по-разному.'
+    refs: [i-fu, i-zhao, i-yamanaka, i-ricci]
+  - id: i-zhufan
+    parent: i-china
+    label: 'Чжао Жугуа о башне'
+    date: '1225 г. · «Чжу фань чжи»'
+    text: 'В статье об Александрии Чжао Жугуа описывает удивительного человека по имени Цугэни (徂葛尼). На приморской башне тот поставил зеркало, позволявшее заранее заметить врага. В статье Фу это имя и рассказ связаны с преданиями о Двурогом.'
+    refs: [i-fu, i-zhao, i-yamanaka]
+  - id: i-ricci-text
+    parent: i-china
+    label: 'Маттео Риччи о дружбе'
+    date: 'рубеж XVI–XVII вв. · Китай'
+    text: 'Для иезуита Маттео Риччи история царя стала примером для разговора о дружбе. «Трактат о дружбе» неоднократно менялся между первым замыслом и печатными изданиями. Поэтому при поиске китайского имени Александра важно различать редакции.'
+    refs: [i-ricci, i-fu]
+
+books:
+  - id: o-budge
+    kind: edition
+    cite: 'Budge E. A. W., ed., trans. *The History of Alexander the Great, Being the Syriac Version of the Pseudo-Callisthenes*. Cambridge: Cambridge University Press, 1889.'
+    url: 'https://syri.ac/bibliography/1976953194'
+  - id: o-monferrer
+    kind: study
+    cite: 'Monferrer-Sala J. P. Alexander the Great in the Syriac Literary Tradition // Zuwiyya Z. D., ed. *A Companion to Alexander Literature in the Middle Ages*. Leiden, Boston: Brill, 2011. P. 41–72.'
+    url: 'https://brill.com/previewpdf/book/edcoll/9789004211933/Bej.9789004183452.i-410_004.xml#page=1'
+  - id: o-kleczar
+    kind: study
+    cite: 'Klęczar A. The Kingship of Alexander the Great in the Jewish Versions of the Alexander Narrative // Stoneman R., Erickson K., Netton I. R., eds. *The Alexander Romance in Persia and the East*. Groningen: Barkhuis, Groningen University Library, 2012. P. 339–348.'
+    url: 'https://www.jstor.org/stable/j.ctt13wwxb1.23'
+  - id: o-tesei
+    kind: study
+    cite: 'Tesei T. *The Syriac Legend of Alexander’s Gate: Apocalypticism at the Crossroads of Byzantium and Iran*. New York: Oxford University Press, 2023.'
+    url: 'https://doi.org/10.1093/oso/9780197646878.001.0001'
+  - id: o-song
+    kind: translation
+    cite: 'Reinink G. J., ed., trans. *Das syrische Alexanderlied: Die drei Rezensionen*. 2 Bde. Corpus Scriptorum Christianorum Orientalium, Scriptores Syri 195–196. Louvain: Peeters, 1983.'
+    url: 'https://catalogue.bnf.fr/ark:/12148/cb376995719'
+  - id: o-apoc
+    kind: edition
+    cite: 'Reinink G. J., ed. *Die syrische Apokalypse des Pseudo-Methodius*. Bd. 1. Text. Corpus Scriptorum Christianorum Orientalium 540. Louvain: Peeters, 1993.'
+    url: 'https://syriaca.org/work/1779'
+  - id: o-garstad
+    kind: translation
+    cite: 'Garstad B., ed., trans. *Apocalypse: Pseudo-Methodius. An Alexandrian World Chronicle*. Dumbarton Oaks Medieval Library 14. Cambridge, MA: Harvard University Press, 2012.'
+    url: 'https://domedieval.org/books/apocalypse-pseudo-methodius-an-alexandrian-world-chronicle/'
+  - id: o-wolohojian
+    kind: translation
+    cite: 'Wolohojian A. M., trans. *The Romance of Alexander the Great by Pseudo-Callisthenes: Translated from the Armenian Version*. New York, London: Columbia University Press, 1969.'
+    url: 'https://www.attalus.org/armenian/Tales_Alexander_Wolohojian_trans.pdf'
+  - id: o-macfarlane
+    kind: study
+    cite: 'MacFarlane A. The Poetic Middle Armenian of Kafas in the Alexander Romance // *Armeniaca*. 2022. Vol. 1. P. 49–62.'
+    url: 'https://doi.org/10.30687/arm/9372-8175/2022/003'
+  - id: o-ms473
+    kind: study
+    cite: 'Alexander Romance. Varag and Aght’amar, 1536. Armenian Patriarchate of Jerusalem, MS 473 // Evans H. C., ed. *Armenia: Art, Religion, and Trade in the Middle Ages*. New York: The Metropolitan Museum of Art, 2018. Cat. 84.'
+    url: 'https://resources.metmuseum.org/resources/metpublications/pdf/Armenia_Art_Religion_and_Trade_in_the_Middle_Ages.pdf#page=201'
+  - id: o-selden
+    kind: study
+    cite: 'Selden D. L. The Coptic Alexander Romance // Zuwiyya Z. D., ed. *A Companion to Alexander Literature in the Middle Ages*. Leiden, Boston: Brill, 2011. P. 133–155.'
+    url: 'https://brill.com/previewpdf/book/edcoll/9789004211933/Bej.9789004183452.i-410_007.xml#page=1'
+  - id: o-maccoull
+    kind: study
+    cite: 'MacCoull L. S. B. Aspects of Alexander in Coptic Egypt // Stoneman R., Erickson K., Netton I. R., eds. *The Alexander Romance in Persia and the East*. Groningen: Barkhuis, Groningen University Library, 2012. P. 255–262.'
+    url: 'https://www.jstor.org/stable/j.ctt13wwxb1.17'
+  - id: o-ethiopic
+    kind: edition
+    short: 'Budge · т. I'
+    cite: 'Budge E. A. W., ed. *The Life and Exploits of Alexander the Great*. Vol. I. The Ethiopic Text. London: C. J. Clay and Sons, 1896.'
+    url: 'https://books.google.com/books?id=-yaEA_osYi0C'
+  - id: o-ethiopic-en
+    kind: translation
+    short: 'Budge · т. II'
+    cite: 'Budge E. A. W., trans. *The Life and Exploits of Alexander the Great*. Vol. II. The Translation. London: C. J. Clay and Sons, 1896.'
+    url: 'https://www.nature.com/articles/053483a0'
+  - id: o-binyam
+    kind: study
+    cite: 'Binyam Y. Jewish and Muslim Elements in the Christianized Ethiopic Alexander Romance // *Co-Produced Religions*. 2024. MS HMML EMDA 00208.'
+    url: 'https://coproduced-religions.org/pdf/sources/e95d6318-e2c6-4ae8-810e-2eb178abf87e#page=1'
+  - id: o-amitay
+    kind: study
+    cite: 'Amitay O. Alexander in Ancient Jewish Literature // Stoneman R., ed. *A History of Alexander the Great in World Culture*. Cambridge: Cambridge University Press, 2022. P. 109–142.'
+    url: 'https://doi.org/10.1017/9781316711798.007'
+  - id: o-yoma
+    kind: edition
+    short: 'Йома · 69a'
+    cite: 'Вавилонский Талмуд. Йома, 69a. Александр и Шимон Праведный. Текст и переводы в электронной библиотеке Sefaria.'
+    url: 'https://www.sefaria.org/Yoma.69a'
+  - id: o-tamid-text
+    kind: edition
+    short: 'Тамид · 32a–32b'
+    cite: 'Вавилонский Талмуд. Тамид, 32a–32b. Беседы Александра и его путешествие. Текст и переводы в электронной библиотеке Sefaria.'
+    url: 'https://www.sefaria.org/Tamid.32'
+  - id: o-tamid-article
+    kind: study
+    cite: 'Amitay O. Alexander in Bavli Tamid: In Search for a Meaning // Stoneman R., Erickson K., Netton I. R., eds. *The Alexander Romance in Persia and the East*. Groningen: Barkhuis, Groningen University Library, 2012. P. 349–366.'
+    url: 'https://www.jstor.org/stable/j.ctt13wwxb1.24'
+  - id: o-london
+    kind: edition
+    cite: 'Van Bekkum W. J., ed., trans. *A Hebrew Alexander Romance According to MS London, Jews’ College No. 145*. Leuven: Peeters, 1992.'
+    url: 'https://isdistribution.com/work/a-hebrew-alexander-romance-according-to-ms-london-jewscollege-n-145/'
+  - id: o-paris
+    kind: edition
+    cite: 'Van Bekkum W. J., ed., trans. *A Hebrew Alexander Romance According to MS Héb. 671.5 Paris, Bibliothèque nationale*. Groningen: Styx, 1994.'
+    url: 'https://catalogue.bnf.fr/ark:/12148/cb39976195v'
+  - id: o-nisse
+    kind: study
+    cite: 'Nisse R. Diaspora as Empire in the Hebrew Deeds of Alexander (Ma’aseh Alexandros) // Stock M., ed. *Alexander the Great in the Middle Ages: Transcultural Perspectives*. Toronto: University of Toronto Press, 2015. P. 76–87.'
+    url: 'https://www.jstor.org/stable/10.3138/j.ctvg251sf.9'
+  - id: o-boyarin
+    kind: study
+    cite: 'Boyarin S. Hebrew Alexander Romances and Astrological Questions: Alexander, Aristotle, and the Medieval Jewish Audience // Stock M., ed. *Alexander the Great in the Middle Ages: Transcultural Perspectives*. Toronto: University of Toronto Press, 2015. P. 88–103.'
+    url: 'https://doi.org/10.3138/9781442661301-009'
+  - id: i-quran-text
+    kind: edition
+    short: 'Коран · арабский текст'
+    cite: '*Коран*. Сура 18 «Аль-Кахф» («Пещера»), аяты 83–98. Арабский текст и сопоставление английских переводов // The Quranic Arabic Corpus. University of Leeds.'
+    url: 'https://corpus.quran.com/translation.jsp?chapter=18&verse=83'
+  - id: i-quran-ru
+    kind: translation
+    short: 'Коран · русский перевод'
+    cite: '*Коран*. Сура 18 «Пещера», аяты 83–98 / Русский перевод смыслов Министерства вакфов Египта. Электронное издание Quran.com.'
+    url: 'https://quran.com/ru/%D0%BF%D0%B5%D1%89%D0%B5%D1%80%D0%B0/83/translations/ru-ministry-of-awqaf'
+  - id: i-bladel
+    kind: study
+    cite: 'Van Bladel K. The Alexander Legend in the Qurʾān 18:83–102 // Reynolds G. S., ed. *The Qurʾān in Its Historical Context*. London, New York: Routledge, 2008. P. 175–203.'
+    url: 'https://doi.org/10.4324/9780203939604'
+  - id: i-kara
+    kind: study
+    cite: 'Kara Y. Zülkarneyn Kıssasının Kaynağı Meselesi: Süryanice İskender Geleneğine Dayalı Türetim Modelinin Sınırları // *İslam Medeniyeti Araştırmaları Dergisi*. 2026. Электронная публикация 18 апреля.'
+    url: 'https://doi.org/10.20486/imad.1896168'
+  - id: i-arabicus
+    kind: study
+    cite: 'Doufikar-Aerts F. *Alexander Magnus Arabicus: A Survey of the Alexander Tradition through Seven Centuries, from Pseudo-Callisthenes to Ṣūrī*. Leuven: Peeters, 2010.'
+    url: 'https://isdistribution.com/work/alexander-magnus-arabicus/'
+  - id: i-zuwiyya
+    kind: study
+    short: 'Zuwiyya · арабский роман'
+    cite: 'Zuwiyya Z. D. The Alexander Romance in the Arabic Tradition // Zuwiyya Z. D., ed. *A Companion to Alexander Literature in the Middle Ages*. Leiden, Boston: Brill, 2011. P. 73–112.'
+    url: 'https://brill.com/previewpdf/display/book/edcoll/9789004211933/Bej.9789004183452.i-410_005.xml#page=1'
+  - id: i-zuwiyya-umara
+    kind: study
+    cite: 'Zuwiyya D. ‘Umāra’s Qiṣṣa al-Iskandar as a Model of the Arabic Alexander Romance // Stoneman R., Erickson K., Netton I. R., eds. *The Alexander Romance in Persia and the East*. Groningen: Barkhuis, Groningen University Library, 2012. P. 205–218.'
+    url: 'https://www.jstor.org/stable/j.ctt13wwxb1.14'
+  - id: i-doufikar
+    kind: study
+    cite: 'Doufikar-Aerts F. Sīrat al-Iskandar: An Arabic Popular Romance of Alexander // *Oriente Moderno*. 2003. Vol. 83, no. 2. P. 505–520.'
+    url: 'https://www.jstor.org/stable/25817892'
+  - id: i-gad
+    kind: study
+    cite: 'Gad E.-S. M. Al-Tabari’s Tales of Alexander: History and Romance // Stoneman R., Erickson K., Netton I. R., eds. *The Alexander Romance in Persia and the East*. Groningen: Barkhuis, Groningen University Library, 2012. P. 219–232.'
+    url: 'https://www.jstor.org/stable/j.ctt13wwxb1.15'
+  - id: i-cottrell
+    kind: study
+    cite: 'Cottrell E. Al-Mubaššir ibn Fātik and the α Version of the Alexander Romance // Stoneman R., Erickson K., Netton I. R., eds. *The Alexander Romance in Persia and the East*. Groningen: Barkhuis, Groningen University Library, 2012. P. 233–254.'
+    url: 'https://www.jstor.org/stable/j.ctt13wwxb1.16'
+  - id: i-manteghi
+    kind: study
+    cite: 'Manteghi H. *Alexander the Great in the Persian Tradition: History, Myth and Legend in Medieval Iran*. London: I. B. Tauris, 2018.'
+    url: 'https://www.bloomsbury.com/uk/alexander-the-great-in-the-persian-tradition-9781788310307/'
+  - id: i-hanaway
+    kind: study
+    cite: 'Hanaway W. L. Eskandar-nāma // *Encyclopaedia Iranica*. 1998. Vol. VIII, fasc. 6. P. 609–612.'
+    url: 'https://www.iranicaonline.org/articles/eskandar-nama/'
+  - id: i-shah
+    kind: translation
+    cite: 'Фирдоуси. *Шахнаме*. Т. 5. От начала царствования Искендера до начала царствования Йездгерда, сына Бехрама Гура / Пер. Ц. Б. Бану-Лахути и В. Г. Берзнева. М.: Наука, 1984.'
+    url: 'https://kronk.spb.ru/library/firdousi-rus.htm'
+  - id: i-gaillard
+    kind: study
+    cite: 'Gaillard M. Alexander the Great or Būrān-Dukht: Who Is the True Hero of the Dārāb-nāma of Ṭarsūsī? / Ed. A. L. Beelaert // *Iranian Studies*. 2023. Vol. 56. P. 623–636.'
+    url: 'https://doi.org/10.1017/irn.2023.49'
+  - id: i-afshar
+    kind: edition
+    cite: 'Afšār Ī., ed. *Eskandar-nāma*. Tehran, 1343 š. [1964]. Сведения об издании в Encyclopaedia Iranica.'
+    url: 'https://www.iranicaonline.org/articles/fiction/i-traditional/'
+  - id: i-southgate
+    kind: translation
+    cite: 'Southgate M. S., trans. *Iskandarnamah: A Persian Medieval Alexander-Romance*. New York: Columbia University Press, 1978. Избранные фрагменты.'
+    url: 'https://search.worldcat.org/title/37265838?tab=details'
+  - id: i-lipskerov
+    kind: translation
+    cite: 'Низами Гянджеви. *Искендер-наме*. В 2 т. Шараф-наме. Игбал-наме / Пер. К. А. Липскерова. Баку: Изд-во АН Азербайджанской ССР, 1953. Перевод с сокращениями.'
+    url: 'https://anl.az/el_ru/kniqi/50241.pdf#page=3'
+  - id: i-blois
+    kind: study
+    cite: 'De Blois F. Eskandar-nāma of Neẓāmī // *Encyclopaedia Iranica*. 1998. Vol. VIII, fasc. 6. P. 612–614.'
+    url: 'https://www.iranicaonline.org/articles/eskandar-nama-of-nezami/'
+  - id: i-mirror
+    kind: edition
+    cite: 'Amīr Khusraw Dihlavī. *Āʾīna-yi Iskandarī*. Alexander the Great Invents a Mirror. 1017 AH / 1609. Baltimore, The Walters Art Museum, MS W.623, fol. 89b.'
+    url: 'https://art.thewalters.org/object/W.623.89B/'
+  - id: i-derzhavin
+    kind: translation
+    cite: 'Джами А. Книга мудрости Искандара / Пер. В. Державина // Джами А. *Избранные произведения*. Л.: Советский писатель, 1978. С. 567–608.'
+    url: 'https://fantlab.ru/edition334783'
+  - id: i-toutant
+    kind: study
+    cite: 'Toutant M. Evaluating Jāmī’s Influence on Navāʾī: The Case Studies of the Khiradnāma-yi iskandarī and the Sadd-i iskandarī // D’Hubert T., Papas A., eds. *Jāmī in Regional Contexts*. Leiden: Brill, 2019. P. 602–648.'
+    url: 'https://doi.org/10.1163/9789004386600_019'
+  - id: i-unver
+    kind: edition
+    cite: 'Ahmedî. *İskender-nâme: İnceleme, Tıpkıbasım* / Haz. İ. Ünver. Ankara: Türk Tarih Kurumu, 1983. Факсимиле. Описание рукописи в проекте The Islamisation of Anatolia.'
+    url: 'https://www.islam-anatolia.ac.uk/data/documents/TK_IUni_921%3Ba1?hl=-%7C%C4%B0stanbul%7C%C3%9Cniversitesi%7CNadir%7CEserleri%7CK%C3%BCt%C3%BCphanesi&hlu='
+  - id: i-navoi-ru
+    kind: translation
+    cite: 'Навои А. *Сочинения: В 10 т.* Т. 7. Стена Искандара / Пер. В. Державина. Ред. и послесл. А. Каюмова. Ташкент: Фан, 1968. 414 с.'
+    url: 'https://search.rsl.ru/ru/record/01005703250'
+  - id: i-seitova
+    kind: study
+    cite: 'Сейітова А. Абай мен Низами поэмаларындағы Ескендір бейнесі // *Вестник КазНУ. Серия востоковедения*. 2009. Т. 47, № 2. Электронная версия 2016 г.'
+    url: 'https://bulletin-orientalism.kaznu.kz/index.php/1-vostok/ru/article/view/94'
+  - id: i-satpaeva
+    kind: study
+    cite: 'Сатпаева Ш. Поэмы Абая Кунанбаева // *Абай*. Казахский национальный университет им. аль-Фараби. Электронная публикация.'
+    url: 'https://abai.kaznu.kz/rus/?p=181'
+  - id: i-vasunia
+    kind: study
+    cite: 'Vasunia P. Sikandar and the History of India // *The Classics and Colonial India*. Oxford: Oxford University Press, 2013. P. 90–115.'
+    url: 'https://doi.org/10.1093/acprof:oso/9780199203239.003.0003'
+  - id: i-hussain
+    kind: edition
+    cite: 'Hussain K. M., ed. *Hikayat Iskandar Zulkarnain*. 2nd ed. Kuala Lumpur: Dewan Bahasa dan Pustaka, 1986. Malay Concordance Project, Australian National University.'
+    url: 'https://mcp.anu.edu.au/N/Isk_bib.html'
+  - id: i-ahmad
+    kind: edition
+    cite: 'Ahmad A. S., ed. *Sulalatus Salatin (Sejarah Melayu)*. Kuala Lumpur: Dewan Bahasa dan Pustaka, 1979. Malay Concordance Project, Australian National University.'
+    url: 'https://mcp.anu.edu.au/N/SM_bib.html'
+  - id: i-ng
+    kind: study
+    cite: 'Ng S. F. Islamic Alexanders in Southeast Asia // *Alexander the Great from Britain to Southeast Asia: Peripheral Empires in the Global Renaissance*. Oxford: Oxford University Press, 2019. P. 75–112.'
+    url: 'https://doi.org/10.1093/oso/9780198777687.003.0003'
+  - id: i-sudewa
+    kind: study
+    cite: 'Sudewa A. *Dari Kartasura ke Surakarta: Studi Kasus Serat Iskandar*. Jilid I. Yogyakarta: Lembaga Studi Asia, 1995.'
+    url: 'https://opac.isi.ac.id/index.php?id=54303&p=show_detail'
+  - id: i-fu
+    kind: study
+    cite: 'Fu Y. Matteo Ricci’s Depictions of Alexander the Great in Late Ming China // *Renaissance Studies*. 2024. Vol. 38, no. 2. P. 227–244.'
+    url: 'https://doi.org/10.1111/rest.12863'
+  - id: i-sharma
+    kind: study
+    cite: 'Sharma S. Ḵamsa of Amir Ḵosrow // *Encyclopaedia Iranica*. 2010. Vol. XV, fasc. 4. P. 445–448.'
+    url: 'https://www.iranicaonline.org/articles/kamsa-amir-kosrow/'
+  - id: i-mukunda
+    kind: edition
+    cite: 'Amīr Khusraw Dihlavī. *Khamsa*. Alexander Is Lowered into the Sea. Миниатюра, приписываемая Мукунде. Индия, 1597–1598. New York, The Metropolitan Museum of Art, 13.228.27.'
+    url: 'https://www.metmuseum.org/art/collection/search/446561'
+  - id: i-zhao
+    kind: translation
+    cite: 'Hirth F., Rockhill W. W., trans. *Chau Ju-kua: His Work on the Chinese and Arab Trade in the Twelfth and Thirteenth Centuries, Entitled Chu-fan-chï*. St. Petersburg: Printing Office of the Imperial Academy of Sciences, 1911.'
+    url: 'https://wellcomecollection.org/works/hxk9f992'
+  - id: i-ricci
+    kind: translation
+    cite: 'Ricci M. *On Friendship: One Hundred Maxims for a Chinese Prince* / Trans. T. Billings. New York: Columbia University Press, 2009.'
+    url: 'https://cup.columbia.edu/book/on-friendship/9780231149242/'
+  - id: o-pahlavi
+    kind: study
+    cite: 'Hämeen-Anttila J. Transmitting Materials over a Linguistic Border // *Khwadāynāmag: The Middle Persian Book of Kings*. Leiden, Boston: Brill, 2018. P. 26–58, особ. § 2.3, p. 45–51.'
+    url: 'https://doi.org/10.1163/9789004277649_003'
+  - id: o-yosippon-ms
+    kind: study
+    cite: 'Dönitz S. The Hebrew Manuscripts of Sefer Yosippon // Bay C., Avioz M., Van Henten J. W., eds. *From Josephus to Yosippon and Beyond*. Leiden, Boston: Brill, 2024. P. 169–210.'
+    url: 'https://doi.org/10.1163/9789004693296_008'
+  - id: i-bertels
+    kind: study
+    cite: 'Бертельс Е. Э. *Роман об Александре и его главные версии на Востоке*. М., Л.: Изд-во АН СССР, 1948. 188 с.'
+    url: 'https://search.rsl.ru/ru/record/01005758996'
+  - id: i-manteghi-shah
+    kind: study
+    cite: 'Manteghi H. Alexander the Great in the Shāhnāmeh of Ferdowsī // Stoneman R., Erickson K., Netton I. R., eds. *The Alexander Romance in Persia and the East*. Groningen: Barkhuis, Groningen University Library, 2012. P. 161–174.'
+    url: 'https://www.jstor.org/stable/j.ctt13wwxb1.12'
+  - id: i-darab-fr
+    kind: translation
+    cite: 'Ṭarsūsī A. Ṭ. *Alexandre le Grand en Iran: Le Dârâb Nâmeh d’Abu Tâher Tarsusi* / Trad. et annoté par M. Gaillard. Paris: De Boccard, 2005.'
+    url: 'https://www.persee.fr/authority/61823'
+  - id: i-boeschoten
+    kind: study
+    cite: 'Boeschoten H. Adventures of Alexander in Medieval Turkish // Stoneman R., Erickson K., Netton I. R., eds. *The Alexander Romance in Persia and the East*. Groningen: Barkhuis, Groningen University Library, 2012. P. 117–126.'
+    url: 'https://www.jstor.org/stable/j.ctt13wwxb1.10'
+  - id: i-leyden
+    kind: translation
+    cite: 'Leyden J., trans. *Malay Annals* / Introd. T. S. Raffles. London: Longman, Hurst, Rees, Orme, and Brown, 1821. Ch. I.'
+    url: 'https://en.wikisource.org/wiki/Malay_Annals/Chapter_1'
+  - id: i-yamanaka
+    kind: study
+    cite: 'Yamanaka Y. The Islamized Alexander in Chinese Geographies and Encyclopaedias // Stoneman R., Erickson K., Netton I. R., eds. *The Alexander Romance in Persia and the East*. Groningen: Barkhuis, Groningen University Library, 2012. P. 263–274.'
+    url: 'https://www.jstor.org/stable/j.ctt13wwxb1.18'
+  - id: o-pigulevskaya
+    kind: translation
+    cite: 'Пигулевская Н. В. Сирийская легенда об Александре Македонском // *Палестинский сборник*. 1958. Вып. 3 (66). С. 75–97.'
+    url: 'https://www.orientalstudies.ru/rus/images/pdf/journals/PPS_03_66_1958_06_pigulevskaya.pdf'
+    short: 'Пигулевская Н. В.'
+  - id: i-darab-ru
+    kind: translation
+    cite: 'Тарсуси Абу Тахер. *Дараб-наме, или Книга о Дарабе* / пер. с перс., статья и примеч. Н. Б. Кондыревой. М.: Ладомир, Наука, 2000. Литературные памятники.'
+    url: 'https://fantlab.ru/work1194226'
+    short: 'Тарсуси · Н. Б. Кондырева'
+  - id: i-arab-minds
+    kind: study
+    cite: 'Doufikar-Aerts F. Alexander in Medieval Arab Minds: Archetype of Kings, Magnificent Warrior, and Custodian of Philosophy and Divine Principles // Stoneman R. (ed.). *A History of Alexander the Great in World Culture*. Cambridge: Cambridge University Press, 2022. P. 308–333.'
+    url: 'https://doi.org/10.1017/9781316711798.015'

@@ -3,13 +3,13 @@
 h1: Схолии
 intro:
   - 'Схолии — заметки на полях рукописей: объяснения слов, споры о чтениях, мифы, география, мораль. В них сохранилась работа александрийских филологов — Аристарха, Дидима, Геродиана — и множество цитат из утраченных книг.'
-  - 'Почти ни один корпус схолий не переведён на русский, большинство — ни на один современный язык. Наш проект назван по ним: «новые схолии» — это и переводы старых, и наш комментарий на полях.'
+  - 'Какой именно текст переведён? В одной рукописи соседствуют словарная глосса, пересказ мифа и спор об ударении. Поэтому в каталоге мы указываем, до какого стиха дошёл перевод и какой слой комментария он охватывает.'
 editor: 'Раздел ведёт: Александр Михельс, PhD · рецензенты-эллинисты и латинисты приглашаются'
 facts:
   - label: Первая публикация
     text: '<a href="odyssey-10.html">Схолии к «Одиссее», песнь X, ст. 1–4</a> — версия {version:odyssey-10}: текст сверен по сканам, перевод сведён из двух независимых'
   - label: Основа текстов
-    text: 'издания XIX — начала XX в. в общественном достоянии: Dindorf, Drachmann, Wendel, Stallbaum, Wessner; открытые TEI, где они есть'
+    text: 'Греческие схолии к «Одиссее» приводим по <a href="https://atlas.perseus.tufts.edu/library/urn%3Acts%3AgreekLit%3Atlg5026.tlg007/">изданию Диндорфа (1855)</a>. Современные критические издания и переводы перечислены в <a href="#sources-h">библиографии</a>.'
 figure: sections/scholia-figure.njk
 blocks:
   - include: sections/scholia-lay.njk
@@ -18,11 +18,11 @@ blocks:
     id: lay-h
   - include: sections/scholia-ody.njk
     title: Серия «Схолии к „Одиссее“»
-    note: 'В библиотеке опубликованы <a href="odyssey-10.html">схолии к первым четырём стихам песни X</a> на русском и английском. Полного перевода схолий на современный язык пока нет. Английский перевод комментария Евстафия в издательстве Brill дошёл до песни 12.'
+    note: 'На русском и английском доступны <a href="odyssey-10.html">схолии к X.1–4</a>. В приложении к <a href="study-laestrygonians.html#appx">исследованию о лестригонах</a> рассмотрены X.82–86. Отдельно вышел <a href="https://www.manto-myth.org/blog/mythical-stories-in-the-ancient-notes-to-homers-odyssey">английский перевод мифографических рассказов D-схолий</a>. В нижней строке показано, какие песни охвачены изданием Евстафия с английским переводом.'
     id: ody-h
   - include: sections/scholia-cat.njk
     title: Корпуса схолий и комментариев
-    note: Для каждого корпуса указана первая единица перевода. Порядок — по значимости и готовности текста.
+    note: 'В колонках RU и EN отмечены подтверждённые русские и английские переводы. Прочерк означает, что по проверенным источникам перевод указанного отрывка установить не удалось.'
     id: cat-h
   - closing
 exists:
@@ -42,10 +42,264 @@ exists:
     - - Корнут, «Греческое богословие»
       - Позднев, 1999
     - - Сервий к «Энеиде», кн. I
-      - '2001'
+      - Н. А. Федоров, 2001
     - - Боббиенские схолии к «За Архия»
       - Н. В. Бугаева, 2019
     - - Схолии к Дионисию Фракийскому — отрывки
       - '2022'
     - - Понтийские выдержки из схолий (Аполлоний, Пиндар, Ликофрон, Евстафий)
       - В. В. Латышев, 1890–1906
+catalogue:
+  groups:
+    - { key: grc, label: Греческие схолии }
+    - { key: byz, label: Византийские комментаторы }
+    - { key: lat, label: Латинские комментарии }
+  items:
+    - id: sch-od-x
+      group: grc
+      shelfTitle: '«Одиссея» · Схолии к песне X'
+      author: '«Одиссея»'
+      title: 'Схолии к песне X'
+      unit: 'Эол и его остров. Сиглы по Диндорфу, т. II. Для сравнения — <a href="https://ddd.uab.cat/record/273918?ln=es">издание García Prat</a>.'
+      ru: 'ст. 1–4'
+      en: 'ст. 1–4'
+      href: odyssey-10.html
+      plan: 'черновик v{version:odyssey-10}'
+    - id: sch-od-end
+      group: grc
+      shelfTitle: '«Одиссея» · Конец поэмы и Аристоник'
+      author: '«Одиссея»'
+      title: 'Конец поэмы и Аристоник'
+      unit: 'От ст. 23.296 до конца песни XXIV. Где Аристарх и Аристофан видели завершение поэмы? <a href="https://atlas.perseus.tufts.edu/library/urn%3Acts%3AgreekLit%3Atlg5026.tlg007/">Dindorf 1855</a> и Carnuth 1869.'
+      en: 'готовится'
+      plan: 'кандидат'
+    - id: sch-pindar
+      group: grc
+      shelfTitle: 'Пиндар · Древние схолии к Пифийской оде 1'
+      author: 'Пиндар'
+      title: 'Древние схолии к Пифийской оде 1'
+      unit: 'Образы лиры и вулкана Этны. <a href="https://atlas.perseus.tufts.edu/library/passage/urn%3Acts%3AgreekLit%3Atlg5034.tlg001b.perseus-grc1%3A1.1-1.56/">Греческий текст по Драхману</a>.'
+      ru: 'выборка¹'
+      en: 'готовится'
+      plan: 'кандидат'
+    - id: sch-apollonius
+      group: grc
+      shelfTitle: 'Аполлоний Родосский · Схолии к «Аргонавтике» II.1–647'
+      author: 'Аполлоний Родосский'
+      title: 'Схолии к «Аргонавтике» II.1–647'
+      unit: 'Амик, Финей и Симплегады. Wendel 1935 и <a href="https://www.lesbelleslettres.com/livre/9782251742083/scholies-a-apollonios-de-rhodes">французский перевод Г. Лашено</a>.'
+      ru: 'выборка¹'
+      en: 'готовится'
+      plan: 'кандидат'
+    - id: sch-il-vi
+      group: grc
+      shelfTitle: '«Илиада» · Схолии A, bT и D к песне VI'
+      author: '«Илиада»'
+      title: 'Схолии A, bT и D к песне VI'
+      unit: 'Гектор и Андромаха. Сравнение традиций, в том числе помет в <a href="https://www.homermultitext.org/manuscripts/venetusA/">Venetus A</a>.'
+      plan: 'кандидат'
+    - id: sch-theocritus
+      group: grc
+      shelfTitle: 'Феокрит · Древние схолии к идиллиям'
+      author: 'Феокрит'
+      title: 'Древние схолии к идиллиям'
+      unit: 'Пастушеская песня и состязание в первой идиллии. <a href="https://catalogue.nli.ie/Record/vtls000459804">Wendel 1914</a>.'
+      plan: 'кандидат'
+    - id: sch-aratus
+      group: grc
+      shelfTitle: 'Арат · Схолии к «Явлениям» 1–136'
+      author: 'Арат'
+      title: 'Схолии к «Явлениям» 1–136'
+      unit: '<a href="study-laestrygonians.html#s4">Исследование о лестригонах</a> даёт перевод краткой схолии к ст. 62. У <a href="https://webspace.science.uu.nl/~gent0113/downloads/hs2/Aratus/Halma%20-%20Les%20ph%C3%A9nom%C3%A8nes%20d%27Aratos%20de%20Soles%2C%20et%20de%20Germanicus%20C%C3%A9sar%20%281821%29.pdf">N. Halma (1821)</a> по-французски напечатаны схолии под именем Теона.'
+      ru: 'ст. 62, краткая'
+      plan: 'кандидат'
+    - id: sch-hesiod
+      group: grc
+      shelfTitle: 'Гесиод · Прокл о «Трудах и днях»'
+      author: 'Гесиод'
+      title: 'Прокл о «Трудах и днях»'
+      unit: 'Пролегомены и ст. 1–201. Отбор фрагментов Прокла из схолий в <a href="https://www.narr.de/der-kommentar-des-proklos-zu-hesiods-werken-und-tagen-16353/">издании П. Марцилло</a>.'
+      plan: 'кандидат'
+    - id: sch-clouds
+      group: grc
+      shelfTitle: 'Аристофан · Схолии и Цец к «Облакам» 1–262'
+      author: 'Аристофан'
+      title: 'Схолии и Цец к «Облакам» 1–262'
+      unit: 'Школа Сократа и театральные реалии. Древние схолии и византийские толкования следует читать раздельно.'
+      plan: 'кандидат'
+    - id: sch-frogs
+      group: grc
+      shelfTitle: 'Аристофан · Древние схолии к «Лягушкам»'
+      author: 'Аристофан'
+      title: 'Древние схолии к «Лягушкам»'
+      unit: 'Спор Эсхила и Еврипида. <a href="https://www.lesbelleslettres.com/livre/9782251742052/scholies-anciennes">Перевод М. Шантри</a> даёт французский текст и к «Плутосу».'
+      plan: 'кандидат'
+    - id: sch-orestes
+      group: grc
+      shelfTitle: 'Еврипид · Схолии к «Оресту» 1–100'
+      author: 'Еврипид'
+      title: 'Схолии к «Оресту» 1–100'
+      unit: 'Речь Электры о Тантале и бедствиях семьи. <a href="https://berkeley.pressbooks.pub/scholia/chapter/orestes-1-100/">Издание Д. Мастронарде</a> различает чтения и объяснения схолиастов.'
+      en: 'есть переводы'
+      plan: 'кандидат'
+    - id: sch-oedipus
+      group: grc
+      shelfTitle: 'Софокл · Древние схолии к «Царю Эдипу»'
+      author: 'Софокл'
+      title: 'Древние схолии к «Царю Эдипу»'
+      unit: 'Обращение жреца к царю в прологе. <a href="https://doi.org/10.1515/9783110715781">Издание Г. Ксениса (2024)</a> позволяет сверить варианты по рукописям.'
+      plan: 'кандидат'
+    - id: sch-eust-od
+      group: byz
+      shelfTitle: '«Одиссея» · Евстафий к песням XIII–XXIV'
+      author: '«Одиссея»'
+      title: 'Евстафий к песням XIII–XXIV'
+      unit: 'Начать с пещеры нимф в песне XIII. Stallbaum 1825–1826. <a href="https://bmcr.brynmawr.edu/2026/2026.11.02/">Английские тома I–III</a> охватывают песни I–XII.'
+      en: 'I–XII²'
+      plan: 'готовится'
+    - id: sch-eust-il
+      group: byz
+      shelfTitle: '«Илиада» · Евстафий к песне I'
+      author: '«Илиада»'
+      title: 'Евстафий к песне I'
+      unit: 'Пролог и ссора вождей. <a href="https://scholarlyeditions.brill.com/eoic/">Критический текст М. ван дер Валка</a>.'
+      plan: 'кандидат'
+    - id: sch-eust-pindar
+      group: byz
+      shelfTitle: 'Пиндар · Евстафий, предисловие к комментарию'
+      author: 'Пиндар'
+      title: 'Евстафий, предисловие к комментарию'
+      unit: 'Введение в лирическую поэзию и чтение Пиндара в Византии.'
+      plan: 'кандидат'
+    - id: sch-eust-dion
+      group: byz
+      shelfTitle: 'Дионисий Периэгет · Евстафий к «Описанию земли»'
+      author: 'Дионисий Периэгет'
+      title: 'Евстафий к «Описанию земли»'
+      unit: 'Сопоставить введение и описание Океана с понтийскими выдержками. Müller, GGM II.'
+      ru: 'выборка¹'
+      plan: 'кандидат'
+    - id: sch-tzetz-alex
+      group: byz
+      shelfTitle: 'Ликофрон · Схолии к «Александре» и традиция Цецов'
+      author: 'Ликофрон'
+      title: 'Схолии к «Александре» и традиция Цецов'
+      unit: 'Пророчества Кассандры. Отдельно учитывать имена Исаака и Иоанна Цеца в рукописной традиции.'
+      ru: 'выборка¹'
+      plan: 'кандидат'
+    - id: sch-tzetz-iliad
+      group: byz
+      shelfTitle: '«Илиада» · Иоанн Цец, «Экзегеза»'
+      author: '«Илиада»'
+      title: 'Иоанн Цец, «Экзегеза»'
+      unit: 'Пролегомены к чтению Гомера. Переводы «Аллегорий» Цеца относятся к другому сочинению.'
+      plan: 'кандидат'
+    - id: sch-adelphoe
+      group: lat
+      shelfTitle: 'Теренций · Элий Донат к «Братьям»'
+      author: 'Теренций'
+      title: 'Элий Донат к «Братьям»'
+      unit: 'Два подхода к воспитанию. Текст Wessner и проект <a href="https://odysseum-biblissima.ens.psl.eu/video/projet-hyperdonat/">HyperDonat</a>.'
+      plan: 'готовится'
+    - id: sch-porphyrio
+      group: lat
+      shelfTitle: 'Гораций · Порфирион к «Науке поэзии»'
+      author: 'Гораций'
+      title: 'Порфирион к «Науке поэзии»'
+      unit: 'Цельность произведения и образ чудовища в начале послания. Holder 1894.'
+      plan: 'кандидат'
+    - id: sch-servius
+      group: lat
+      shelfTitle: 'Вергилий · Сервий к «Энеиде» VI'
+      author: 'Вергилий'
+      title: 'Сервий к «Энеиде» VI'
+      unit: 'Сивилла и загробный мир. <a href="https://ancientrome.ru/antlitr/servius/serv1.htm">Перевод Н. А. Федорова</a> охватывает другую книгу.'
+      ru: 'кн. I²'
+      plan: 'кандидат'
+    - id: sch-tcd
+      group: lat
+      shelfTitle: 'Вергилий · Тиберий Клавдий Донат к «Энеиде» IV'
+      author: 'Вергилий'
+      title: 'Тиберий Клавдий Донат к «Энеиде» IV'
+      unit: 'Риторическое объяснение поступков Дидоны в <a href="https://atlas.perseus.tufts.edu/library/urn%3Acts%3AlatinLit%3Astoa0110a.stoa001.nd-dlc-lat1/">Interpretationes Vergilianae</a>.'
+      plan: 'кандидат'
+    - id: sch-juvenal
+      group: lat
+      shelfTitle: 'Ювенал · Древние схолии к сатирам 1 и 4'
+      author: 'Ювенал'
+      title: 'Древние схолии к сатирам 1 и 4'
+      unit: 'Римская жизнь и императорский совет о рыбе. Wessner 1931.'
+      plan: 'кандидат'
+    - id: sch-lucan
+      group: lat
+      shelfTitle: 'Лукан · Бернские комментарии к книге I'
+      author: 'Лукан'
+      title: 'Бернские комментарии к книге I'
+      unit: 'Начало гражданской войны и образ Рима. Usener 1869.'
+      plan: 'кандидат'
+    - id: sch-statius
+      group: lat
+      shelfTitle: 'Стаций · Лактанций Плацид к «Фиваиде» I'
+      author: 'Стаций'
+      title: 'Лактанций Плацид к «Фиваиде» I'
+      unit: 'Родословие Эдипа и распря братьев. Jahnke 1898.'
+      plan: 'кандидат'
+    - id: sch-bobbio
+      group: lat
+      shelfTitle: 'Цицерон · Боббиенские схолии'
+      author: 'Цицерон'
+      title: 'Боббиенские схолии'
+      unit: 'К речам «За Сестия» и «Против Ватиния». Stangl 1912. <a href="https://aristeas.ru/arhiv">Перевод Н. В. Бугаевой</a> посвящён речи «За поэта Архия».'
+      ru: '«За Архия»²'
+      plan: 'кандидат'
+    - id: sch-asconius
+      group: lat
+      shelfTitle: 'Цицерон · Асконий к речи «За Милона»'
+      author: 'Цицерон'
+      title: 'Асконий к речи «За Милона»'
+      unit: 'Хронология процесса и столкновение на Аппиевой дороге. <a href="https://catalogue.bnf.fr/ark%3A/12148/cb410015665">Издание А. Кларка с переводом Р. Льюиса (2006)</a>.'
+      en: 'перевод'
+      plan: 'кандидат'
+sources:
+  - title: 'Dindorf W., ed. Scholia Graeca in Homeri Odysseam. I–II. Oxford, 1855'
+    href: 'https://atlas.perseus.tufts.edu/library/urn%3Acts%3AgreekLit%3Atlg5026.tlg007/'
+    note: 'Греческий текст двух томов. В переводе Neoscholia сиглы следуют этому изданию.'
+  - title: 'Pontani F., ed. Scholia Graeca in Odysseam. VI. Roma, 2025'
+    href: 'https://iris.unive.it/handle/10278/5101808'
+    note: 'Схолии к песням XI–XII. Запись Венецианского университета с выходными данными.'
+  - title: 'García Prat S. Edició crítica dels escolis al cant X de l’Odissea. Bellaterra, 2022'
+    href: 'https://ddd.uab.cat/record/273918?ln=es'
+    note: 'Диссертация о рукописях и критический текст схолий к песне X.'
+  - title: 'Roy C., Smith R. S., trans. Mythographical Narratives in the D Scholia to the Odyssey. 2026'
+    href: 'https://www.manto-myth.org/blog/mythical-stories-in-the-ancient-notes-to-homers-odyssey'
+    note: 'Английские переводы мифографических рассказов. На странице проекта есть ссылка на сборник.'
+  - title: 'Olson S. D., Cullhed E. Eustathius of Thessalonica. Commentary on the Odyssey. III. Leiden, 2026'
+    href: 'https://bmcr.brynmawr.edu/2026/2026.11.02/'
+    note: 'Рецензия BMCR с описанием перевода комментария к песням IX–XII и сопоставлением с первыми двумя томами.'
+  - title: 'The Homer Multitext. Venetus A, Marcianus graecus Z. 454 (= 822)'
+    href: 'https://www.homermultitext.org/manuscripts/venetusA/'
+    note: 'Описание рукописи «Илиады» и размещения разных групп схолий на её страницах.'
+  - title: 'Drachmann A. B., ed. Scholia in Pindarum Pythian Odes. Scaife ATLAS'
+    href: 'https://atlas.perseus.tufts.edu/library/passage/urn%3Acts%3AgreekLit%3Atlg5034.tlg001b.perseus-grc1%3A1.1-1.56/'
+    note: 'Размеченный греческий текст к первой Пифийской оде. Ссылки на отдельные схолии.'
+  - title: 'Lachenaud G., trad. Scholies à Apollonios de Rhodes. Paris, 2010'
+    href: 'https://www.lesbelleslettres.com/livre/9782251742083/scholies-a-apollonios-de-rhodes'
+    note: 'Французский перевод с комментарием. В оглавлении можно найти схолии к соответствующей книге «Аргонавтики».'
+  - title: 'Chantry M., trad. Aristophane. Scholies anciennes. Paris, 2009'
+    href: 'https://www.lesbelleslettres.com/livre/9782251742052/scholies-anciennes'
+    note: 'Французский перевод древних схолий к двум комедиям, «Лягушкам» и «Плутосу».'
+  - title: 'Mastronarde D. J., ed. Euripides Scholia. Orestes 1–100. Berkeley'
+    href: 'https://berkeley.pressbooks.pub/scholia/chapter/orestes-1-100/'
+    note: 'Электронное издание. У отдельных заметок приведены греческие чтения, перевод и комментарий.'
+  - title: 'Xenis G. A., ed. Scholia vetera in Sophoclis Oedipum Tyrannum. Berlin, Boston, 2024'
+    href: 'https://doi.org/10.1515/9783110715781'
+    note: 'Новое критическое издание древних схолий к «Царю Эдипу».'
+  - title: 'Гараджа А. В. Аллегории Михаила Пселла II. ΣΧΟΛΗ. 2026. Т. 20, № 1. С. 447–460'
+    href: 'https://classics.nsu.ru/schole/assets/files/20-1-garaja.pdf'
+    note: 'Русский перевод с комментарием и отсылкой к первой части публикации.'
+  - title: 'Сервий. Комментарии к «Энеиде» Вергилия. Кн. I / пер. Н. А. Федорова. М., 2001'
+    href: 'https://ancientrome.ru/antlitr/servius/serv1.htm'
+    note: 'Русский текст комментария к началу поэмы. Для книги VI нужна отдельная проверка.'
+  - title: 'Тиберий Клавдий Донат. Interpretationes Vergilianae. Scaife ATLAS'
+    href: 'https://atlas.perseus.tufts.edu/library/urn%3Acts%3AlatinLit%3Astoa0110a.stoa001.nd-dlc-lat1/'
+    note: 'Латинский комментарий к «Энеиде». В каталоге выбран рассказ о Дидоне в четвёртой книге.'

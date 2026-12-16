@@ -1,0 +1,84 @@
+nodes:
+  - id: wisdom
+    parent: greek
+    label: Риторика и мудрость
+    date: Греческая и латинская традиции
+    text: 'Чему можно научиться у царя, задав ему один вопрос? Риторы сохраняли острые ответы Александра, придумывали для него собеседников и предлагали ученикам самим дать совет завоевателю. В таких сценах даже тот, кто стоит перед царём с пустыми руками, может превзойти его в споре.'
+    refs: [wis-dio-volume, wis-apoph-ru, wis-gibson]
+  - id: wis-papyrus
+    parent: wisdom
+    label: Вопросы гимнософистам
+    date: II–I вв. до н. э. · греческий
+    text: 'Один из древнейших свидетелей беседы Александра с индийскими мудрецами нашли в египетском Абусир-эль-Мелеке. В первых столбцах берлинского свитка царь испытывает «нагих мудрецов» вопросами. Посреди шестого столбца беседа уступает место перечням достопримечательностей и других памятных вещей.'
+    refs: [wis-berlin, wis-wilcken]
+    related:
+      - id: g-sages
+        note: 'Папирус позволяет читать рассказ о беседе отдельно от его места в позднейших версиях романа.'
+  - id: wis-dio
+    parent: wisdom
+    label: Диоген экзаменует царя
+    date: Дион Хрисостом · I–II вв. н. э.
+    text: 'Во второй речи о царской власти Александр объясняет отцу Филиппу, почему правителю стоит читать Гомера. В четвёртой роли меняются. Диоген предлагает Александру доказать, что тот достоин называться сыном Зевса. Теперь мерой царского происхождения становятся свойства ума и характера.'
+    refs: [wis-dio-volume, wis-dio-four]
+  - id: wis-sayings
+    parent: wisdom
+    label: Апофтегмы Александра
+    date: Плутарховский корпус · греческий
+    text: 'Парменион взял бы предложенные Дарием деньги и половину Азии, будь он Александром. Александр тоже согласился бы, будь он Парменионом. В сборнике под именем Плутарха этот обмен репликами живёт как самостоятельная апофтегма, короткий рассказ с метким ответом.'
+    refs: [wis-apoph-ru, wis-babbitt]
+    related:
+      - id: g-anabasis
+        note: 'В «Жизни Александра», 29, Плутарх помещает тот же обмен репликами в рассказ о переговорах перед Гавгамелами.'
+  - id: wis-libanius
+    parent: wisdom
+    label: Где сокровища царя?
+    date: Корпус Либания · IV в. н. э.
+    text: 'На вопрос, где он хранит сокровища, Александр указывает на друзей. В школьном упражнении из корпуса Либания этот жест становится темой хрии, краткого поучительного рассказа. Образец показывает, как похвалить героя, пересказать сцену и объяснить, чем дружба полезна в мирное и военное время.'
+    refs: [wis-gibson]
+  - id: wis-seneca
+    parent: wisdom
+    label: Плыть ли за Океан?
+    date: Сенека Старший · I в. н. э. · латынь
+    text: 'Суазория — учебная речь, в которой оратор даёт совет перед трудным выбором. В первой суазории Сенеки Старшего Александр раздумывает, плыть ли дальше через Океан. Один оратор напоминает о тревоге матери, другой доводит спор до вопроса о том, где природа положила предел человеческому честолюбию.'
+    refs: [wis-edward, wis-labua]
+
+books:
+  - id: wis-berlin
+    kind: edition
+    short: 'Берлин · P. 13044 R'
+    cite: 'Ägyptisches Museum und Papyrussammlung, Berlin. *P. 13044 R: Gespräch zwischen Alexander und den Gymnosophisten und Laterculi Alexandrini*. Col. I–VI, 9. II–I вв. до н. э. Berliner Papyrusdatenbank, № 00468.'
+    url: 'https://berlpap.smb.museum/00468/'
+  - id: wis-wilcken
+    kind: edition
+    cite: 'Wilcken U. Alexander der Große und die indischen Gymnosophisten // *Sitzungsberichte der Preußischen Akademie der Wissenschaften. Philosophisch-historische Klasse*. Berlin, 1923. S. 160–183.'
+    url: 'https://commons.wikimedia.org/wiki/File%3AWilcken_-_Alexander_der_Gro%C3%9Fe_und_die_indischen_Gymnosophisten.pdf'
+  - id: wis-dio-volume
+    kind: translation
+    short: 'Дион · речь II'
+    cite: 'Dio Chrysostom. *Discourses 1–11* / transl. J. W. Cohoon. London: William Heinemann, 1932. Loeb Classical Library, 257. Or. II, On Kingship.'
+    url: 'https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Dio_Chrysostom/Discourses/2%2A.html'
+  - id: wis-dio-four
+    kind: translation
+    short: 'Дион · речь IV'
+    cite: 'Dio Chrysostom. The Fourth Discourse on Kingship // *Discourses 1–11* / transl. J. W. Cohoon. London: William Heinemann, 1932. Loeb Classical Library, 257. Or. IV, особенно §§ 26–28.'
+    url: 'https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Dio_Chrysostom/Discourses/4%2A.html'
+  - id: wis-apoph-ru
+    kind: translation
+    cite: 'Плутарх. Изречения царей и полководцев / пер. М. Л. Гаспарова // *Застольные беседы*. Л.: Наука, 1990. Раздел об Александре, № 11 (Mor. 180).'
+    url: 'https://ancientrome.ru/antlitr/t.htm?a=1438015000'
+  - id: wis-babbitt
+    kind: translation
+    cite: 'Plutarch. Sayings of Kings and Commanders // *Moralia*. Vol. III / transl. F. C. Babbitt. London: William Heinemann, 1931. Loeb Classical Library, 245. Alexander, 11.'
+    url: 'https://www.attalus.org/translate/sayings1.html'
+  - id: wis-gibson
+    kind: translation
+    cite: 'Gibson C. A., ed. and transl. *Libanius’s Progymnasmata: Model Exercises in Greek Prose Composition and Rhetoric*. Atlanta: Society of Biblical Literature, 2008. Anecdote 1, §§ 1–6.'
+    url: 'https://www.sbl-site.org/wp-content/uploads/2024/11/Gibson.pdf#page=74'
+  - id: wis-edward
+    kind: translation
+    cite: 'Seneca the Elder. *The Suasoriae of Seneca the Elder* / transl. W. A. Edward. Cambridge: Cambridge University Press, 1928. Suasoria I.'
+    url: 'https://www.attalus.org/translate/suasoria1.html'
+  - id: wis-labua
+    kind: study
+    cite: 'La Bua G. Nihil infinitum est nisi Oceanus (Sen. Suas. 1, 1). Il mare nelle declamazioni latine // *Maia*. 2015. Vol. 67, no. 2. P. 325–339.'
+    url: 'https://iris.uniroma1.it/handle/11573/788548'

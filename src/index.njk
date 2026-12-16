@@ -2,7 +2,7 @@
 title: "Neoscholia — первые переводы античных текстов"
 nav: home
 permalink: index.html
-styles: ["home"]
+styles: ["home", "flight"]
 ---
 {%- import "ui.njk" as ui with context -%}
 {%- set publications = collections.all | publishedCards -%}
@@ -42,6 +42,8 @@ styles: ["home"]
   </div>
   <p class="hint">Переводы подготовлены с помощью ИИ. Версию, <a href="method.html#statuses">статус проверки</a> и журнал рецензий вы найдёте на странице текста.</p>
 </section>
+
+{% include "sections/flight.njk" %}
 
 <section class="section" aria-labelledby="sec-h">
   {{ ui.sectionHead("Разделы библиотеки", "", "sec-h") }}

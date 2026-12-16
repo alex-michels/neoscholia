@@ -2,8 +2,8 @@
 # Как устроен файл и что значит каждое поле — в src/_data/catalogue/README.md. Шаблон страницы: src/_includes/section-body.njk.
 h1: Лексикография
 intro:
-  - 'Античные словари начались с трудных слов Гомера: александрийские филологи собирали «глоссы» — устаревшие и диалектные слова поэтов. Потом появились словари к ораторам, к Платону и Гиппократу, словари «правильного» аттического языка, тематический «Ономастикон» Поллукса, сборники пословиц с объяснениями, а в Византии — огромные Гесихий, «Суда» и этимологики.'
-  - 'Для читателя это не только слова. В словарях сохранились цитаты из утраченных книг, прежде всего из комедии, и тысячи бытовых реалий: инструменты и игры, одежда и посуда, суды и праздники. По-русски из этого почти ничего нет, кроме отдельных глосс и латинских антикваров; мы начинаем с Поллукса и Зенобия.'
+  - 'Античные словари начались с трудных слов Гомера: александрийские филологи собирали «глоссы» — устаревшие и диалектные слова поэтов. Потом появились словари к ораторам, к Платону и Гиппократу, словари «правильного» аттического языка, тематический «Ономастикон» Поллукса, сборники пословиц с объяснениями, за ними — позднеантичный лексикон Гесихия, византийская «Суда» и этимологические словари.'
+  - 'Для читателя это не только слова. В словарях сохранились цитаты из утраченных книг, прежде всего из комедии, и тысячи бытовых реалий: инструменты и игры, одежда и посуда, суды и праздники. Уже переведены отдельные греческие глоссы, подборки из Феста и Нония Марцелла. Наша первая пара — игры у Поллукса и пословицы Зенобия.'
 editor: 'Раздел ведёт: Александр Михельс, PhD · рецензенты-лексикографы приглашаются'
 facts:
   - label: Первый пилот
@@ -41,7 +41,7 @@ map:
     - Пробелы
   legend:
     - dot: none
-      text: нет по-русски
+      text: русский перевод не найден
     - dot: part
       text: по-русски отрывки
     - dot: ru
@@ -74,7 +74,7 @@ map:
       haveClosed: Не найдено.
       gap:
         - dot: none
-          text: Фриних, «Эклога»; Мерид
+          text: Фриних, «Эклога», Мерид и «Антиаттикист»
         - dot: none
           text: Псевдо-Аммоний, «О сходных и различных словах»
     - topic: Словари к авторам
@@ -84,7 +84,7 @@ map:
       gap:
         - dot: none
           text: Тимей, словарь к Платону; Эротиан, словарь к Гиппократу
-    - topic: Византийские словари
+    - topic: Позднеантичные и византийские словари
       have:
         - dot: part
           text: «Суда», Гесихий — отдельные статьи
@@ -96,7 +96,7 @@ map:
         - dot: ru
           text: Исидор, «Этимологии»
         - dot: part
-          text: эпитома Феста; часть Нония; Варрон VIII–X — отрывки
+          text: Фест и его эпитома, часть Нония, Варрон VIII–X — отрывки
       gap:
         - dot: part
           text: Фест, Ноний Марцелл, Варрон V–VII
@@ -115,10 +115,10 @@ catalogue:
       label: Латинские
     - key: ru
       label: Только для русского
-  flag: только не переведённые ни на один язык
   empty: По этому фильтру текстов нет.
   items:
     - group: gr
+      id: pollux
       flag: true
       plan: первый пилот
       title: Поллукс, «Ономастикон»
@@ -128,16 +128,17 @@ catalogue:
       tr:
         - text: 'RU: отрывки'
           kind: gap
-        - 'EN: отрывки; полный перевод объявлен (CUP, 2027)'
+        - 'EN: отрывки; перевод заявлен на 2027 г.'
         - 'IT: IX.94–129'
       rows:
         - - Основа
-          - Bethe 1900–1937 (ОД в России и ЕС)
+          - 'Bethe 1900–1937. <a href="https://www.cambridge.org/core/books/julius-pollux-the-onomasticon/68A0C67AB747974EA69E9E231E2FFE3E">Анонс издания С. Д. Олсона в Cambridge University Press</a>'
         - - Первая часть
           - 'IX.94–129: игры — игральные кости (<span lang="grc">κύβοι</span>) и астрагалы (<span lang="grc">ἀστράγαλοι</span>, по-русски «бабки»: косточки из суставов овец и коз), мяч, детские игры с припевами (~3 тыс. слов)'
         - - Зачем
           - 'словарь, где слова собраны по предметам: театр и музыка, суд и рынок, кухня и ремёсла; полон цитат утраченной комедии'
     - group: gr
+      id: zenobius
       flag: true
       plan: основная серия
       title: Зенобий, «Эпитома пословиц»
@@ -147,35 +148,37 @@ catalogue:
       tr:
         - text: 'RU: отрывки'
           kind: gap
-        - text: 'EN: нет'
+        - text: 'EN: не найден'
           kind: gap
-        - 'IT: полный (Lelli 2006)'
+        - 'IT: Lelli, 2006'
       rows:
         - - Основа
-          - Leutsch, Schneidewin, «Corpus paroemiographorum Graecorum» I, 1839 (ОД)
+          - 'Leutsch, Schneidewin, CPG I, 1839. <a href="https://www.store.rubbettinoeditore.it/catalogo/i-proverbi-greci/">Э. Лелли о сборниках Зенобия и Диогениана</a>'
         - - Первая часть
           - первая сотня (~4–5 тыс. слов)
         - - Зачем
-          - 'откуда пошло выражение: каждая пословица объяснена мифом, обрядом, историей или строкой из комедии'
+          - 'откуда пошло выражение: пословицы объясняются мифом, обрядом, историей или строкой из комедии'
     - group: gr
+      id: ammonius
       plan: кандидат
       title: Псевдо-Аммоний, «О сходных и различных словах»
       orig: Περὶ ὁμοίων καὶ διαφόρων λέξεων
       origLang: grc
       info: поздняя античность · греческий · словарь синонимов
       tr:
-        - text: 'RU: нет'
+        - text: 'RU: не найден'
           kind: gap
-        - text: 'EN: нет'
+        - text: 'EN: не найден'
           kind: gap
       rows:
         - - Основа
-          - Valckenaer 1822 (ОД)
+          - 'Valckenaer 1822. Для сверки — <a href="https://atticism.eu/manuscripts-and-editions/reference-editions-of-erudite-sources/">Nickau 1966</a>'
         - - Первая часть
           - буква Α (91 статья, ~3 тыс. слов)
         - - Зачем
           - чем различаются близкие слова — например, βίος и ζωή, «образ жизни» и «жизнь»
     - group: gr
+      id: apollonius
       nowhere: true
       plan: кандидат · сверить статус
       planMuted: true
@@ -190,100 +193,178 @@ catalogue:
           kind: gap
       rows:
         - - Основа
-          - Bekker 1833 (ОД); готовится новое издание
+          - '<a href="https://catalogue.bnf.fr/ark%3A/12148/cb427580734">Bekker, Lexicon Homericum</a> (первое издание 1833 г.)'
         - - Первая часть
           - глоссы к словам «Одиссеи» X — в пару к нашим схолиям
         - - Зачем
           - как понимали трудные слова Гомера в римское время; сохранил глоссы Апиона
     - group: gr
+      id: phrynichus
       plan: кандидат
       title: Фриних, «Эклога»
       orig: Ἐκλογὴ ῥημάτων καὶ ὀνομάτων Ἀττικῶν
       origLang: grc
       info: II в. · греческий
       tr:
-        - text: 'RU: нет'
+        - text: 'RU: не найден'
           kind: gap
         - 'EN: отрывки'
       rows:
         - - Основа
-          - Rutherford 1881 (ОД)
+          - 'Rutherford 1881 и Fischer 1974. <a href="https://atticism.eu/corpus/item/view?id=db12fe76-9c1f-4bed-89fe-8a2ee615091a">Пример разбора ἔνδον и εἴσω</a>'
         - - Первая часть
           - посвящение и статьи 1–100
         - - Зачем
           - '«так не говори, говори так»: живой язык II в. глазами пуриста'
     - group: gr
+      id: timaeus
       plan: кандидат
       title: Тимей, «Словарь к Платону»
       orig: Ἐκ τῶν τοῦ Πλάτωνος λέξεων
       origLang: grc
       info: поздняя античность · греческий
       tr:
-        - text: 'RU: нет'
+        - text: 'RU: не найден'
           kind: gap
-        - text: 'EN: нет'
+        - text: 'EN: не найден'
           kind: gap
         - 'FR: полный (Bonelli 2007)'
       rows:
         - - Основа
-          - Ruhnken 1789 (ОД)
+          - 'Ruhnken 1789. <a href="https://aisberg.unibg.it/handle/10446/21114">Издание и перевод М. Бонелли</a>'
         - - Первая часть
           - предисловие и буква Α
     - group: gr
+      id: erotian
       plan: кандидат
       title: Эротиан, «Словарь к Гиппократу»
       orig: Τῶν παρ’ Ἱπποκράτει λέξεων συναγωγή
       origLang: grc
       info: I в. · греческий
       tr:
-        - text: 'RU: нет'
+        - text: 'RU: не найден'
           kind: gap
-        - text: 'EN: нет'
+        - text: 'EN: не найден'
           kind: gap
         - 'LA: XVI–XVIII вв.'
       rows:
         - - Основа
-          - Nachmanson 1918 (ОД)
+          - '<a href="https://wellcomecollection.org/concepts/rqb2vzu8">Nachmanson 1918 и издание Франца 1780 года</a>'
         - - Зачем
-          - в предисловии — древнейший перечень сочинений Гиппократа
-    - group: la
+          - в предисловии — один из ранних перечней сочинений Гиппократа
+    - group: gr
+      id: moeris-lexicon
+      shelfTitle: 'Мерид. Аттический словарь'
       plan: кандидат
-      title: Ноний Марцелл, «Сжатое учение»
+      title: 'Мерид, «Аттический словарь»'
+      orig: 'Λέξεις Ἀττικαί'
+      info: 'римская эпоха · греческий · аттикизм'
+      tr:
+        - text: 'RU: полный не найден'
+          kind: gap
+        - 'EN: отдельные статьи в PURA'
+      rows:
+        - - Издание
+          - 'D. U. Hansen, Das attizistische Lexikon des Moeris (1998). <a href="https://atticism.eu/corpus/item/view?id=78faaf24-5e1e-48b1-a17d-d85792a37d29">Пример разбора ἥρῳ</a>'
+        - - Первая часть
+          - 'Падежные формы имён у Мерида и Фриниха.'
+        - - Зачем
+          - 'Что составитель считал собственно аттическим и кого приводил в пример.'
+    - group: gr
+      id: antiatticist
+      shelfTitle: 'Антиаттикист'
+      plan: кандидат
+      title: 'Анонимный «Антиаттикист»'
+      orig: 'Antiatticista'
+      info: 'императорское время · греческий · сохранился в сокращении'
+      tr:
+        - text: 'RU: полный не найден'
+          kind: gap
+        - 'EN: отдельные статьи в PURA'
+      rows:
+        - - Издание
+          - '<a href="https://atticism.eu/manuscripts-and-editions/reference-editions-of-erudite-sources/">S. Valente, The Antiatticist (2015)</a>. <a href="https://atticism.eu/corpus/item/view?id=f0c6de6d-bb98-4204-8fba-6aed2073d9c7">Статья η 6 и её чтения</a>'
+        - - Первая часть
+          - 'Группа слов вокруг ἡσύχιος, «тихий».'
+        - - Зачем
+          - 'Иногда трудность создаёт сам переписчик. Одна форма в рукописи меняет наше понимание всей словарной статьи.'
+    - group: gr
+      id: hesychius-glosses
+      shelfTitle: 'Гесихий. Глоссы к Гомеру'
+      plan: кандидат
+      title: 'Гесихий Александрийский, «Лексикон»'
+      orig: 'Λεξικόν'
+      info: 'поздняя античность · греческий · глоссы'
+      tr:
+        - text: 'RU: отдельные глоссы'
+          kind: gap
+        - 'EN: полный не найден'
+      rows:
+        - - Издание
+          - '<a href="https://www.degruyterbrill.com/serial/hesych-b/html">Hesychii Alexandrini Lexicon</a>. Издания К. Латте, П. А. Хансена и И. К. Каннингема.'
+        - - Первая часть
+          - 'Глоссы к X песни «Одиссеи» в сопоставлении с Аполлонием Софистом.'
+        - - Зачем
+          - 'Какие слова гомеровской речи нуждались в объяснении и как менялся комментарий от автора к автору.'
+    - group: gr
+      id: photius-lexicon
+      shelfTitle: 'Фотий. Лексикон'
+      plan: кандидат
+      title: 'Патриарх Фотий, «Лексикон»'
+      orig: 'Λέξεων συναγωγή'
+      info: 'IX в. · греческий · Византия'
+      tr:
+        - text: 'RU: полный не найден'
+          kind: gap
+        - 'EN: полный не найден'
+      rows:
+        - - Издание
+          - '<a href="https://www.degruyterbrill.com/serial/photii-b/html">Ch. Theodoridis, Photii Patriarchae Lexicon</a> (с 1982 г.)'
+        - - Первая часть
+          - 'Статьи, общие с <a href="https://cs.uky.edu/~raphael/sol/sol-html/findentry.shtml">византийской «Судой»</a>.'
+        - - Зачем
+          - 'Сопоставление цитат помогает восстановить чтение утраченной комедии. У «Библиотеки» того же Фотия другая задача — рассказывать о книгах.'
+    - group: la
+      id: nonius
+      plan: кандидат
+      title: Ноний Марцелл, «Сжатая наука»
       orig: De compendiosa doctrina
       origLang: la
       info: IV в. · латынь · 20 книг
       tr:
-        - text: 'RU: частично (кн. XIV–XX)'
+        - text: 'RU: пять книг и избранные глоссы'
           kind: gap
-        - text: 'EN: нет'
+        - text: 'EN: не найден'
           kind: gap
       rows:
         - - Основа
-          - Lindsay 1903 (ОД)
+          - 'Lindsay 1903. <a href="https://roii.ru/adam-and-eve/28/roii-adam-and-eve-28_7.pdf#page=1">О составе русского перевода</a>'
         - - Первая часть
-          - кн. V или VI
+          - Глоссы книг V–VI после сверки с выборкой А. А. Павлова
         - - Зачем
           - главный хранитель цитат из утраченной латинской литературы Республики
     - group: la
+      id: festus
       plan: кандидат
       title: Фест, «О значении слов»
       orig: De verborum significatu
       origLang: la
       info: II в. · латынь · сохранился частично
       tr:
-        - text: 'RU: только эпитома Павла Диакона'
+        - text: 'RU: избранные глоссы Феста и Павла Диакона'
           kind: gap
-        - text: 'EN: научного нет'
+        - text: 'EN: полный не найден'
           kind: gap
-        - 'FR: полный (1846)'
+        - 'FR: Savagner, 1846'
       rows:
         - - Основа
-          - Lindsay 1913 (ОД)
+          - 'Lindsay 1913. <a href="https://pifk.magtu.ru/doc/2024/1/285-300.pdf#page=1">Перевод А. А. Павлова</a>. <a href="https://uolpress.co.uk/book/verrius-festus-and-paul-bics-supplement-93/">О взаимосвязи текстов Веррия, Феста и Павла</a>'
         - - Первая часть
-          - буква M — уцелевший текст самого Феста
+          - Сохранившиеся глоссы на M после сверки с переводом 2024 года
         - - Зачем
           - римская религия, право и древности по Веррию Флакку
     - group: ru
+      id: fulgentius
       plan: кандидат
       title: Фульгенций, «Объяснение старинных слов»
       orig: Expositio sermonum antiquorum
@@ -299,18 +380,19 @@ catalogue:
         - - Зачем
           - словарь, где многие «цитаты» древних авторов, по-видимому, выдуманы самим Фульгенцием
     - group: ru
+      id: varro
       plan: кандидат
       title: Варрон, «О латинском языке», кн. V–VII
       orig: De lingua Latina
       origLang: la
       info: I в. до н. э. · латынь
       tr:
-        - text: 'RU: только кн. VIII–X, отрывки'
+        - text: 'RU: известны отрывки VIII–X'
           kind: gap
-        - 'EN: полный'
+        - 'EN: de Melo, 2019'
       rows:
         - - Основа
-          - Goetz, Schoell 1910 (ОД)
+          - 'Goetz, Schoell 1910. <a href="https://www.cambridge.org/core/services/aop-cambridge-core/content/view/960D7C26D92B8E1EF0B00B51878DDCD7/S0009838823000770a.pdf/notes_on_the_text_of_varros_de_lingva_latina.pdf#page=1">О чтениях издания де Мело 2019 года</a>'
         - - Первая часть
           - 'кн. VI: слова времени — дни, месяцы, праздники'
 exists:
@@ -323,11 +405,59 @@ exists:
       - Логвинова 2022; Логвинова, Болгов 2023
     - - Исидор Севильский, «Этимологии»
       - 'отдельные книги: А. В. Гараджа и др.'
-    - - Павел Диакон, эпитома Феста
-      - Павлов, 2012
-    - - Ноний Марцелл, кн. XIV–XX
-      - Павлов, 2019–2020
+    - - Павел Диакон, избранные глоссы из эпитомы Феста
+      - А. А. Павлов, ВДИ, 2012, № 2
+    - - Секст Помпей Фест, «О значении слов»
+      - 'Глоссы о праве, <a href="https://pifk.magtu.ru/doc/2024/1/285-300.pdf#page=1">А. А. Павлов, 2024</a>'
+    - - Ноний Марцелл, кн. XIV, XV, XVII, XVIII, XX и избранные грамматические глоссы
+      - 'А. А. Павлов, <a href="https://roii.ru/adam-and-eve/27/roii-adam-and-eve-27_8.pdf#page=2">2019</a> и <a href="https://roii.ru/adam-and-eve/28/roii-adam-and-eve-28_7.pdf#page=1">2020</a>'
     - - '<a href="geography.html#ethnika">Стефан Византийский, «Этника»</a>'
       - 'М. М. Холод, 2003. Статьи на <a href="https://elib.utmn.ru/jspui/bitstream/ru-tsu/34122/1/Evropa_2003_3_166_184.pdf#page=3">Δ</a> и <a href="https://vostlit.info/Texts/Dokumenty/Byzanz/VI/520-540/Stefan/text.htm">Ε</a>'
     - - Глоссы о Скифии и Кавказе из Гесихия, Зенобия, Диогениана и др.
       - В. В. Латышев
+sources:
+  - title: 'S. D. Olson. Julius Pollux. The Onomasticon'
+    href: https://www.cambridge.org/core/books/julius-pollux-the-onomasticon/68A0C67AB747974EA69E9E231E2FFE3E
+    note: 'Текст, английский перевод и примечания. Cambridge University Press указывает февраль 2027 года. Это анонс.'
+  - title: 'E. Lelli, a cura di. I proverbi greci'
+    href: https://www.store.rubbettinoeditore.it/catalogo/i-proverbi-greci/
+    note: 'Rubbettino, 2006. Итальянское издание сборников Зенобия и Диогениана.'
+  - title: 'PURA. Reference Editions of Erudite Sources'
+    href: https://atticism.eu/manuscripts-and-editions/reference-editions-of-erudite-sources/
+    note: 'Венецианский университет Ка-Фоскари. Список изданий, в том числе Псевдо-Аммония и «Антиаттикиста».'
+  - title: 'PURA. ἔνδον, εἴσω'
+    href: https://atticism.eu/corpus/item/view?id=db12fe76-9c1f-4bed-89fe-8a2ee615091a
+    note: 'Разбор употребления наречий места и направления у Фриниха и других авторов.'
+  - title: 'PURA. ἡσύχιος, ἡσυχώτερος, ἡσύχιμος'
+    href: https://atticism.eu/corpus/item/view?id=f0c6de6d-bb98-4204-8fba-6aed2073d9c7
+    note: '«Антиаттикист», η 6. Рукописные разночтения, варианты восстановления и комментарий.'
+  - title: 'Аполлоний Софист. Lexicon Homericum'
+    href: https://catalogue.bnf.fr/ark%3A/12148/cb427580734
+    note: 'Национальная библиотека Франции. Каталожная запись репринта издания И. Беккера.'
+  - title: 'M. Bonelli. Timée le Sophiste. Lexique platonicien'
+    href: https://aisberg.unibg.it/handle/10446/21114
+    note: '2007. Издание греческого словаря к Платону с французским переводом и комментарием.'
+  - title: 'Эротиан. Словарь к Гиппократу'
+    href: https://wellcomecollection.org/concepts/rqb2vzu8
+    note: 'Wellcome Collection. Греко-латинское издание 1780 года и текст Э. Нахмансона.'
+  - title: 'Hesychii Alexandrini Lexicon'
+    href: https://www.degruyterbrill.com/serial/hesych-b/html
+    note: 'De Gruyter. Серия критических изданий Гесихия. Отдельно описаны исправленные тома и указатели.'
+  - title: 'Photii Patriarchae Lexicon'
+    href: https://www.degruyterbrill.com/serial/photii-b/html
+    note: 'De Gruyter. Издание Х. Теодоридиса по томам с 1982 года.'
+  - title: 'Suda On Line'
+    href: https://cs.uky.edu/~raphael/sol/sol-html/findentry.shtml
+    note: 'Поиск по греческим статьям и английским переводам. Важны номер статьи по Аде Адлер и история её редакций.'
+  - title: 'А. А. Павлов. О Нонии Марцелле замолвите слово…'
+    href: https://roii.ru/adam-and-eve/27/roii-adam-and-eve-27_8.pdf#page=2
+    note: 'Адам и Ева. 2019. № 27. К переводу книг XIV, XV, XVII, XVIII и XX.'
+  - title: 'А. А. Павлов. «Сжатая наука» Нония Марцелла'
+    href: https://roii.ru/adam-and-eve/28/roii-adam-and-eve-28_7.pdf#page=1
+    note: 'Адам и Ева. 2020. № 28. О составе первой подборки и избранных грамматических глоссах.'
+  - title: 'Секст Помпей Фест. О значении слов'
+    href: https://pifk.magtu.ru/doc/2024/1/285-300.pdf#page=1
+    note: 'Перевод, предисловие и комментарии А. А. Павлова. Проблемы истории, филологии, культуры. 2024. № 1. С. 285–300.'
+  - title: 'Verrius, Festus and Paul'
+    href: https://uolpress.co.uk/book/verrius-festus-and-paul-bics-supplement-93/
+    note: 'BICS Supplement 93. Исследования о римской лексикографии и передаче труда Веррия Флакка.'

@@ -8,6 +8,10 @@
 
 > Use case: illustration-story. Create the actual artwork for a museum-quality literary journal masthead, landscape wide 1.8:1. Beautiful finely detailed antique copperplate engraved panorama of the ancient Greek Mediterranean coast on a perfectly clean white background. Striking asymmetrical composition: on the RIGHT, a dramatic rocky promontory with a magnificent classical Greek columned marble temple with pediment in three-quarter view on top, a few tall slender Italian cypress trees and delicate Mediterranean pine branches, rocky steps, stone ruins and vegetation. On the LEFT an expansive calm Aegean sea below, on which a single small ancient Greek sailing vessel with a billowing square sail floats, delicate distant layered mountainous islands and a few tiny flying gulls. Behind the mountains in the open sky just LEFT of the temple, a single large perfect flat muted vermilion red-orange circle sun, subtle print grain within the disc, diameter about a third of the picture HEIGHT. Sun is the only color. Delicate charcoal black + fine warm grey etched linework, detailed hatching and stippling like a genuine 18th century Piranesi plate, masterful inky darks with lots of white, elegant and poetic, modern editorial art direction, no heavy sky shading or clouds. Sky and margins are pure seamless white paper. Full scene bleeds to bottom and right edges, the far left edge gradually dissolves into white, top 10 percent empty. Fill the image with artwork, no surrounding frame, no borders, no mockup, no text, lettering, numerals, labels, signature or watermarks, no parchment stains, no other colors.
 
+## Полёт Александра
+
+Штриховая иллюстрация создана в ImageGen для Neoscholia. Два грифона с расправленными крыльями несут колесницу над приморским городом. За фигурой Александра — киноварное солнце. Это свободная интерпретация сюжета. Общий шаблон [flight.njk](../src/_includes/sections/flight.njk) выводит `alexander-flight.webp` (1344 × 624) на главной странице и в разделе «Роман об Александре».
+
 ## Иллюстрации переводов
 
 Файлы `alexander.webp`, `odyssey.webp` и `lyre.webp` экспортированы из одного листа. Запрос для ImageGen приведён ниже.

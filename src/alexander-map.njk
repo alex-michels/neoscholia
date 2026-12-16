@@ -1,0 +1,123 @@
+---
+title: "Карта преданий об Александре"
+description: "Интерактивная карта Романа об Александре и народных преданий. Языки, редакции, сюжеты и научная библиография с переходами к изданиям и переводам."
+permalink: alexander-map.html
+nav: library
+styles: ["alexander-map"]
+scripts: ["alexander-map"]
+crumbs:
+  - { label: "Библиотека", href: "library.html" }
+  - { label: "Роман об Александре", href: "alexander.html" }
+  - { label: "Карта преданий" }
+---
+{%- import "ui.njk" as ui with context -%}
+{%- set atlas = alexanderMap | makeAtlas -%}
+<header class="atlas-head">
+  <h1>Карта преданий об&nbsp;Александре</h1>
+  <p>Выберите традицию или сюжет. В режиме «Работы» на схеме появятся авторы и публикации.</p>
+  <nav aria-label="На странице">
+    <a href="#guide">Путеводитель · {{ atlas.nodes.length }}</a>
+    <a href="#books">Библиография · {{ atlas.count }}</a>
+    <a href="#about-atlas">Как читать карту</a>
+  </nav>
+</header>
+
+<section class="atlas" id="map-h" aria-label="Интерактивная карта" hidden>
+  <div class="atlas-top">
+    <nav id="trail" aria-label="Путь на карте"></nav>
+    <div class="map-mode" role="group" aria-label="Что показать на схеме">
+      <button type="button" aria-pressed="true" id="show-branches">Ветви</button>
+      <button type="button" aria-pressed="false" id="show-books">Работы</button>
+    </div>
+    <div class="atlas-search">
+      <label for="find-node" class="sr-only">Поиск по узлам, авторам и работам</label>
+      <input type="search" class="field" placeholder="Сюжет, автор или работа" id="find-node" autocomplete="off" aria-controls="matches">
+      <div id="matches" hidden></div>
+    </div>
+  </div>
+  <div class="atlas-body">
+    <div class="atlas-space">
+      <div id="sky" tabindex="0" role="group" aria-label="Сеть преданий. Стрелки перемещают карту, плюс и минус меняют масштаб.">
+        <div id="world">
+          <svg id="threads" aria-hidden="true"></svg>
+          <div id="stars"></div>
+        </div>
+      </div>
+      <div class="atlas-tools" role="group" aria-label="Управление картой">
+        <button type="button" id="smaller" aria-label="Отдалить" title="Отдалить">−</button>
+        <button type="button" id="fit" title="Вернуть исходное положение" aria-label="Вернуть исходное положение">100%</button>
+        <button type="button" id="larger" aria-label="Приблизить" title="Приблизить">+</button>
+        <button type="button" id="expand" aria-pressed="false">На весь экран</button>
+      </div>
+    </div>
+    <aside id="focus-node" tabindex="-1" aria-live="polite" aria-label="Выбранный узел"></aside>
+  </div>
+  <div class="atlas-bottom">
+    <span id="map-key"><i></i>Ветвь <i></i>См. также</span>
+    <span>Перетаскивайте карту и узлы. Масштаб меняется колёсиком или двумя пальцами.</span>
+  </div>
+  <template id="portrait"><img src="{{ 'art/alexander.webp' | asset }}" width="78" height="78" alt=""></template>
+</section>
+<details id="about-atlas" class="atlas-fold">
+  <summary>Как читать карту</summary>
+  <p>В центре находится выбранный узел. Сплошные линии ведут к более узкой теме или обратно к разделу. Пунктир связывает разные ветви. Пояснение к каждой такой связи находится в карточке. Для перехода к любой предыдущей теме выберите её над схемой.</p>
+  <p>Ветви группируют тексты по языку, среде бытования и мотиву. Сходство двух рассказов само по себе не доказывает заимствования. Даты могут относиться к созданию произведения, сохранившейся рукописи, изданию или записи рассказа. Проблемные случаи оговорены в описаниях.</p>
+  <p>Ссылку на выбранный узел можно скопировать из адресной строки. Режим «Работы» выводит на схему авторов и публикации, относящиеся к выбранному узлу. Нажмите на фамилию или номер работы, чтобы увидеть полную запись. Оттуда можно вернуться к любому связанному с ней узлу. В путеводителе те же сведения доступны без управления схемой.</p>
+</details>
+<details id="guide" class="atlas-fold" open>
+  <summary>Путеводитель по ветвям · {{ atlas.nodes.length }}</summary>
+  <nav class="atlas-nav" aria-label="Ветви карты">{% for n in atlas.root.children %}<a href="#node-{{ n.id }}">{{ n.label }}</a>{% endfor %}</nav>
+  <div id="entries">
+    {% for n in atlas.nodes -%}
+    <article id="node-{{ n.id }}" data-parent="{{ n.parent }}" data-branch="{{ n.branch }}" data-label="{{ n.label | escape }}">
+      <nav class="atlas-path" aria-label="Ветка">{% for p in n.path %}<a href="#node-{{ p.id }}">{{ p.label }}</a> › {% endfor %}</nav>
+      <div class="node-copy">
+        <p class="kicker">{{ n.date | escape | greek | safe }}</p>
+        <h3>{{ n.label | escape | greek | safe }}</h3>
+        <p>{{ n.text | escape | greek | safe }}</p>
+        {% if n.href %}<a class="node-site" href="{{ n.href }}">{{ n.action }} {{ ui.icon("arrow") }}</a>{% endif %}
+        {% if n.children.length %}<details class="node-next" open><summary>В этой ветви · {{ n.children.length }}</summary>
+          {% for c in n.children %}<a href="#node-{{ c.id }}">{{ c.label | escape | greek | safe }}</a>{% endfor %}
+        </details>{% endif %}
+        {% if n.links.length %}<h4>Связи</h4>
+        {% for l in n.links %}<p class="node-cross"><a href="#node-{{ l.id }}">{{ l.label | escape | greek | safe }}</a> · {{ l.note | escape | greek | safe }}</p>{% endfor %}{% endif %}
+        <h4>Литература</h4>
+        <ul class="node-refs">{% for r in n.books %}<li><a href="#ref-{{ r.id }}" title="{{ r.cite | replace('*','') | escape }}"><span>[{{ r.number }}]</span> {{ r.short | escape | greek | safe }}</a></li>{% endfor %}</ul>
+      </div>
+    </article>
+    {%- endfor %}
+  </div>
+</details>
+<section class="section" id="books" aria-labelledby="books-h">
+  {{ ui.sectionHead("Библиография", "", "books-h", { href: "#map-h", label: "К карте ↑" }) }}
+  <p>Свод изданий, переводов и исследований по состоянию на декабрь 2026 года. Внутри разделов записи расположены по алфавиту. Двуязычные издания с оригиналом включены в источники. Ссылки ведут к текстам, издателям и библиотечным описаниям. Доступ к полному тексту может быть ограничен.</p>
+  <form id="filters" role="search" hidden>
+    <input class="field" type="search" id="find-book" placeholder="Фамилия, название, год" aria-label="Поиск по библиографии">
+    <select class="field" id="branch" aria-label="Ветвь карты">
+      <option value="">Все ветви</option>
+      <option value="root">Общие работы</option>
+      {% for n in atlas.root.children %}<option value="{{ n.id }}">{{ n.label }}</option>{% endfor %}
+    </select>
+    <select class="field" id="kind" aria-label="Вид публикации">
+      <option value="">Все публикации</option>
+      {% for list in atlas.lists %}<option value="{{ list.id }}">{{ list.label }}</option>{% endfor %}
+    </select>
+    <button class="btn btn--ghost" type="reset">Сбросить</button>
+    <div class="book-count"><span role="status" id="found"></span>
+      <button type="button" id="export-list">Скачать выбранные записи (.txt)</button>
+    </div>
+  </form>
+  {% for list in atlas.lists %}
+  <section class="book-list" data-kind="{{ list.id }}">
+    <h3>{{ list.label }} · {{ list.books.length }}</h3>
+    <ol>
+      {% for book in list.books %}
+      <li id="ref-{{ book.id }}" data-branches="{{ book.sections }}" data-short="{{ book.short | escape }}" value="{{ book.number }}">
+        <div>{{ book.html | greek | safe }} {% if book.url %}<a class="ext-source" href="{{ book.url | escape }}" aria-label="{{ 'DOI' if 'doi.org/' in book.url else 'Источник' }} · {{ book.short | escape }}">{{ "DOI" if "doi.org/" in book.url else "Источник" }} ↗</a>{% endif %}</div>
+        <div class="backlinks">{% for n in book.nodes %}<a href="#node-{{ n.id }}">{{ n.label | escape | greek | safe }}</a>{% endfor %}<a href="#books">К поиску ↑</a></div>
+      </li>
+      {% endfor %}
+    </ol>
+  </section>
+  {% endfor %}
+</section>

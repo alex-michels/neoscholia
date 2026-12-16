@@ -1,0 +1,698 @@
+{
+  "nodes": [
+    {
+      "id": "greek",
+      "parent": "root",
+      "label": "Греция и Византия",
+      "date": "Греческий язык",
+      "text": "Историк Каллисфен участвовал в походе Александра, но до смерти царя не дожил. Его именем позднее надписывали фантастическую биографию. Условное имя «Псевдо-Каллисфен» объединяет несколько заметно разных текстов.",
+      "refs": [
+        "g-jouanno",
+        "g-naw",
+        "g-pin",
+        "g-bosworth",
+        "g-djurslev",
+        "g-dowden",
+        "g-garcia"
+      ]
+    },
+    {
+      "id": "g-early",
+      "parent": "greek",
+      "label": "До романа",
+      "date": "Египет и греческий мир",
+      "text": "Царские письма, предсказания и рассказы о египетском фараоне дошли и отдельно от романа. Сопоставление этих текстов с книгой о македонском царе помогает понять, как складывалась его вымышленная биография.",
+      "refs": [
+        "g-letters",
+        "g-naw",
+        "g-dream",
+        "g-merkelbach"
+      ]
+    },
+    {
+      "id": "g-egypt",
+      "parent": "g-early",
+      "label": "Сон Нектанеба",
+      "date": "Египет · UPZ I 81",
+      "text": "Бог во сне сетует фараону, что работы в его храме не окончены. Греческая запись из Мемфиса обрывается, демотические фрагменты позволяют проследить иные части рассказа. Переход от этой истории к бегству царя в Македонию остаётся гипотезой.",
+      "refs": [
+        "g-dream",
+        "g-ryholt"
+      ],
+      "href": "magic.html#nectanebo-dream",
+      "action": "К папирусам в каталоге"
+    },
+    {
+      "id": "g-potter",
+      "parent": "g-early",
+      "label": "Оракул горшечника",
+      "date": "Египет · пророчество",
+      "text": "Горшечник предсказывает упадок города у моря, который толкуют как Александрию. Сравните с благоприятными знамениями при основании города в книге I романа. В этих рассказах одно и то же место получает противоположные оценки.",
+      "refs": [
+        "g-potter-en",
+        "g-naw"
+      ]
+    },
+    {
+      "id": "g-papyri",
+      "parent": "g-early",
+      "label": "Александр и Дарий",
+      "date": "P.Hamb. II 129 · PSI XII 1285",
+      "text": "Письма царей из папирусов сопоставляют с обменом посланиями в романе. Так, упрёки Дария в PSI 1285 напоминают II.10. Сходство отдельных писем оставляет открытым вопрос, существовал ли самостоятельный роман в письмах.",
+      "refs": [
+        "g-letters",
+        "g-derev",
+        "g-naw",
+        "g-merkelbach"
+      ]
+    },
+    {
+      "id": "g-rec",
+      "parent": "greek",
+      "label": "Редакции романа",
+      "date": "Поздняя Античность и Византия",
+      "text": "Редакция объединяет родственные тексты. Рукопись может содержать чтения сразу нескольких версий. Строчные греческие буквы обозначают редакции, прописные латинские — конкретные рукописи в аппарате издания.",
+      "refs": [
+        "g-pin",
+        "g-jouanno",
+        "g-valla",
+        "g-merkelbach",
+        "g-bounoure"
+      ]
+    },
+    {
+      "id": "g-alpha",
+      "parent": "g-rec",
+      "label": "α · Древнейшая редакция",
+      "date": "Около III в. н. э.",
+      "text": "Три книги ведут героя от рождения через победу над Дарием до смерти в Вавилоне. Важнейшая греческая рукопись A, Parisinus gr. 1711, местами повреждена. Латинский и армянский тексты позволяют увидеть, что могло исчезнуть из греческой традиции.",
+      "refs": [
+        "g-kroll",
+        "g-haight",
+        "g-egunov",
+        "g-naw",
+        "a-mikhaylov",
+        "g-attalus",
+        "g-antinoopolis",
+        "g-oxford"
+      ]
+    },
+    {
+      "id": "g-beta",
+      "parent": "g-rec",
+      "label": "β · Новые чудеса",
+      "date": "Поздняя Античность",
+      "text": "Во второй книге расширено путешествие за пределы известного мира. Рукописи этой семьи по-разному передают рассказы от первого лица. В английском переводе Стоунмена к основе β присоединены эпизоды из других версий.",
+      "refs": [
+        "g-bergson",
+        "g-thiel",
+        "g-stoneman"
+      ]
+    },
+    {
+      "id": "g-lambda",
+      "parent": "g-rec",
+      "label": "λ · Добавления к β",
+      "date": "Средневековый греческий",
+      "text": "В третьей книге рядом с обычным рассказом о Кандаке можно встретить его иной вариант в письме Олимпиаде. Сравнение двух рассказчиков помогает увидеть, как редактор включал в роман новый материал. Издание Франки ограничено третьей книгой.",
+      "refs": [
+        "g-franchi",
+        "g-jouanno",
+        "g-franchi19"
+      ]
+    },
+    {
+      "id": "g-epsilon",
+      "parent": "g-rec",
+      "label": "ε · Царь в Иерусалиме",
+      "date": "Византия · обычно VIII в.",
+      "text": "Эта версия придаёт походу религиозный смысл. Александр поклоняется Богу в Иерусалиме и запирает опасные народы. Критический текст Трумпфа позволяет обращаться к отдельным главам без привычного деления романа на три книги.",
+      "refs": [
+        "g-trumpf",
+        "g-jouanno",
+        "g-pin",
+        "g-bot",
+        "g-amitay",
+        "g-b17",
+        "g-franchi19"
+      ]
+    },
+    {
+      "id": "g-gamma",
+      "parent": "g-rec",
+      "label": "γ · Соединение версий",
+      "date": "Византия",
+      "text": "Редактор сочетает повествование из семьи β с эпизодами, знакомыми по ε. Пользуйтесь отдельными изданиями трёх книг. Во французском переводе Коринн Жуанно это разросшееся повествование читается как единое целое.",
+      "refs": [
+        "g-gamma-ed",
+        "g-jou-fr",
+        "g-jouanno"
+      ]
+    },
+    {
+      "id": "g-delta",
+      "parent": "g-rec",
+      "label": "δ · Утраченная версия",
+      "date": "Научная реконструкция",
+      "text": "Буквой δ обозначают предполагаемое греческое звено в передаче романа на другие языки. Его восстанавливают по совпадениям переводных версий. Для проверки конкретного чтения нужно назвать сохранившегося свидетеля.",
+      "refs": [
+        "g-jouanno",
+        "g-naw"
+      ]
+    },
+    {
+      "id": "g-scenes",
+      "parent": "greek",
+      "label": "Эпизоды трёх книг",
+      "date": "Сквозное чтение",
+      "text": "Три книги имеют разный состав в разных редакциях. Нумерация ниже следует древнейшей версии. Посмотрите, когда сам царь начинает рассказывать о путешествии и как меняется его образ в речи других героев.",
+      "refs": [
+        "g-kroll",
+        "g-stoneman",
+        "g-naw",
+        "g-attalus",
+        "g-dowden",
+        "g-garcia",
+        "g-bounoure"
+      ],
+      "href": "alexander.html#syn-h",
+      "action": "Сопоставить эпизоды"
+    },
+    {
+      "id": "g-father",
+      "parent": "g-scenes",
+      "label": "Чей сын Александр?",
+      "date": "Книга I · Нектанеб",
+      "text": "Беглый египетский царь выдаёт себя за бога Аммона и становится отцом Александра. Позднее мальчик испытывает способность звездочёта предвидеть собственную смерть. В латинской эпитоме к этой сцене прибавлена насмешка о небе и земле.",
+      "refs": [
+        "g-kroll",
+        "g-jouanno",
+        "l-siem"
+      ],
+      "href": "zacher-1.html#c14",
+      "action": "Читать эпизод с комментарием"
+    },
+    {
+      "id": "g-darius",
+      "parent": "g-scenes",
+      "label": "Смерть Дария",
+      "date": "Книга II · Персия",
+      "text": "Враг становится частью семьи. Умирающий Дарий доверяет победителю близких, и рассказ связывает новую власть с браком Александра и Роксаны. Его можно сопоставить с другой родословной Искандара в персидском эпосе.",
+      "refs": [
+        "g-kroll",
+        "g-naw",
+        "a-persia"
+      ]
+    },
+    {
+      "id": "g-sages",
+      "parent": "g-scenes",
+      "label": "Вопросы мудрецам",
+      "date": "Книга III · Индия",
+      "text": "Гимнософисты, то есть «нагие мудрецы», встречают царя вопросами и парадоксами о власти и смертности. Для сравнения важна отдельная традиция рассказа Палладия о брахманах. По-русски обе группы отрывков собраны у Тароняна.",
+      "refs": [
+        "g-taron",
+        "g-kroll",
+        "l-pfister"
+      ]
+    },
+    {
+      "id": "g-india",
+      "parent": "g-scenes",
+      "label": "Чудеса Индии",
+      "date": "Книга III.17",
+      "text": "Письмо Аристотелю позволяет Александру самому выступить свидетелем чудес. Деревья Солнца и Луны предсказывают ему скорую смерть. У Юлия Валерия рассказ пространнее, а по-латыни письмо переписывали также отдельно.",
+      "refs": [
+        "g-kroll",
+        "g-valla",
+        "l-kuebler",
+        "g-letters"
+      ]
+    },
+    {
+      "id": "g-candace",
+      "parent": "g-scenes",
+      "label": "Царица Кандака",
+      "date": "Книга III.18–24",
+      "text": "Александр является ко двору под чужим именем. У царицы уже есть его портрет, и она узнаёт гостя. От версии к версии меняется даже место её царства. В ε встреча переносится на черноморское побережье.",
+      "refs": [
+        "g-kroll",
+        "g-trumpf",
+        "g-franchi",
+        "g-naw"
+      ]
+    },
+    {
+      "id": "g-death",
+      "parent": "g-scenes",
+      "label": "Смерть и завещание",
+      "date": "Финал книги III",
+      "text": "Знамения, пир и отравление приводят к оглашению завещания. Латинская «Книга о смерти» позволяет рассмотреть политическую сторону сюжета. Приведённые в романе условия раздела державы нельзя принимать за подлинный документ без независимых свидетельств.",
+      "refs": [
+        "g-derev",
+        "g-kroll",
+        "l-aprile25"
+      ]
+    },
+    {
+      "id": "g-late",
+      "parent": "greek",
+      "label": "От стиха к народной книге",
+      "date": "XIV–XIX вв.",
+      "text": "В греческой традиции рядом существуют пространная поэма, поздняя проза, печатные рифмованные стихи и народная книга. Одну и ту же сцену пересказывают для слушателя стихов и для читателя дешёвого издания.",
+      "refs": [
+        "g-jouanno",
+        "g-phyllada"
+      ]
+    },
+    {
+      "id": "g-poem",
+      "parent": "g-late",
+      "label": "Поэма из Венеции",
+      "date": "Marcianus gr. 408 · 1388",
+      "text": "В греческой рукописи из библиотеки Марчиана жизнь Александра изложена пятнадцатисложным стихом. Дата в колофоне относится к рукописному свидетельству. У Аертса опубликованы критический текст и подробный комментарий.",
+      "refs": [
+        "g-aerts",
+        "g-pin"
+      ]
+    },
+    {
+      "id": "g-zeta",
+      "parent": "g-late",
+      "label": "ζ · Греческая и славянская проза",
+      "date": "Позднее Средневековье",
+      "text": "За сербской версией предполагают утраченный греческий текст. Сохранившиеся греческие памятники F и E обсуждают и как результат обратного перевода. Указание на родство ещё не даёт права ставить конкретную греческую рукопись во главе славянской ветви.",
+      "refs": [
+        "g-zeta-ed",
+        "g-jouanno",
+        "g-usak",
+        "g-herodotus"
+      ]
+    },
+    {
+      "id": "g-rimada",
+      "parent": "g-late",
+      "label": "Римада",
+      "date": "Венеция · 1529",
+      "text": "Попарно рифмующиеся стихи задают другой ритм повествования. Отдельно прослеживается судьба венецианских печатных изданий. Текст Холтона позволяет сопоставить рифмованную версию с более ранней поэмой.",
+      "refs": [
+        "g-holton",
+        "g-jouanno"
+      ]
+    },
+    {
+      "id": "g-phyllada",
+      "parent": "g-late",
+      "label": "Филлада",
+      "date": "Новогреческая проза",
+      "text": "Небольшую печатную книгу о подвигах Александра читали на протяжении нескольких столетий. В ней есть параллели к сербской «Александрии». Печатный текст и рассказ, записанный от моряка, требуют разных способов датировки.",
+      "refs": [
+        "g-phyllada",
+        "g-usak",
+        "a-life"
+      ]
+    },
+    {
+      "id": "g-history",
+      "parent": "greek",
+      "label": "Историки и хронисты",
+      "date": "I–XII вв.",
+      "text": "Свидетельства биографа, историка похода и хрониста позволяют увидеть, как анекдот о царе меняется в новом жанре. Это точки сравнения с романом. Включение в карту не устанавливает прямого заимствования.",
+      "refs": [
+        "g-plutarch",
+        "g-arrian",
+        "g-zonaras"
+      ]
+    },
+    {
+      "id": "g-anabasis",
+      "parent": "g-history",
+      "label": "Арриан и Плутарх",
+      "date": "Римская империя · греческий",
+      "text": "В начале «Анабасиса» Арриан объясняет, каким свидетелям похода доверяет. У Плутарха уже в первой главе «Александра» мерилом для выбора анекдота служит характер героя. Сравните, как каждый из них говорит о происхождении царя и о признаках божественности.",
+      "refs": [
+        "g-arrian",
+        "g-plutarch"
+      ]
+    },
+    {
+      "id": "g-josephus",
+      "parent": "g-history",
+      "label": "Иосиф Флавий",
+      "date": "Конец I в. · Древности XI.8",
+      "text": "Первосвященник встречает Александра в облачении, которое царь уже видел во сне. Этой сценой Иосиф объясняет благосклонность завоевателя к Иерусалиму. Её историчность — отдельный вопрос.",
+      "refs": [
+        "g-josephus",
+        "g-jouanno",
+        "g-amitay"
+      ]
+    },
+    {
+      "id": "g-zonaras",
+      "parent": "g-history",
+      "label": "Иоанн Зонара",
+      "date": "XII в. · Книга IV",
+      "text": "Место Александра в истории библейских царств становится важнее географии его похода. Эпизод с первосвященником полезно читать рядом с Иосифом Флавием и византийским романом.",
+      "refs": [
+        "g-zonaras",
+        "g-josephus"
+      ],
+      "href": "chronography.html#zonaras",
+      "action": "К описанию хроники"
+    },
+    {
+      "id": "g-race",
+      "parent": "g-alpha",
+      "label": "Гонка колесниц",
+      "date": "Антинополь · VI в. (?)",
+      "text": "Юный Александр добивается права состязаться с Николаем и обгоняет соперника. В 2026 году Брент Нонгбри сопоставил уцелевшие буквы по обеим сторонам листа с этим рассказом. Если атрибуция верна, перед нами ранний иллюстрированный кодекс романа. Одни чтения сближают его с α, другие с β.",
+      "refs": [
+        "g-antinoopolis",
+        "g-egunov",
+        "g-kroll"
+      ]
+    }
+  ],
+  "books": [
+    {
+      "id": "g-pin",
+      "kind": "study",
+      "cite": "Institut de recherche et d’histoire des textes. *Pinakes. Textes et manuscrits grecs*. Notice 6809. Callisthenes (pseudo), Historia Alexandri Magni. Электронный каталог, обращение 16.12.2026.",
+      "url": "https://pinakes.irht.cnrs.fr/notices/oeuvre/6809/",
+      "short": "Pinakes · № 6809"
+    },
+    {
+      "id": "g-jouanno",
+      "kind": "study",
+      "cite": "Jouanno C. *Naissance et métamorphoses du Roman d’Alexandre. Domaine grec*. Paris: CNRS Éditions, 2002.",
+      "url": "https://www.persee.fr/doc/antiq_0770-2817_2004_num_73_1_2554_t1_0367_0000_1"
+    },
+    {
+      "id": "g-naw",
+      "kind": "study",
+      "cite": "Nawotka K. *The Alexander Romance by Ps.-Callisthenes: A Historical Commentary*. Mnemosyne, Suppl. 399. Leiden, Boston: Brill, 2017.",
+      "url": "https://www.degruyterbrill.com/document/isbn/9789004335226/html"
+    },
+    {
+      "id": "g-valla",
+      "kind": "edition",
+      "cite": "Stoneman R. (ed.), Gargiulo T. (trad.). *Il Romanzo di Alessandro*. Vol. I–II. Milano: Fondazione Lorenzo Valla, Mondadori, 2007, 2012.",
+      "url": "https://www.fondazionevalla.it/wp-content/catalogo/Valla-2026-Italiano.pdf#page=111",
+      "short": "Stoneman, Gargiulo · 2007–2012"
+    },
+    {
+      "id": "g-kroll",
+      "kind": "edition",
+      "cite": "Kroll W. (ed.). *Historia Alexandri Magni (Pseudo-Callisthenes)*. Vol. I. Recensio vetusta. Berlin: Weidmann, 1926.",
+      "url": "https://catalogue.bnf.fr/ark%3A/12148/cb323266538"
+    },
+    {
+      "id": "g-haight",
+      "kind": "translation",
+      "cite": "Haight E. H. (trans.). *The Life of Alexander of Macedon by Pseudo-Callisthenes*. New York: Longmans, Green, 1955.",
+      "url": "https://www.attalus.org/info/alexander.html"
+    },
+    {
+      "id": "g-egunov",
+      "kind": "translation",
+      "cite": "Егунов А. Н. (пер.). Псевдо-Каллисфен. Роман об Александре. Кн. I, фрагменты // *Поздняя греческая проза*. М.: Гослитиздат, 1961.",
+      "url": "https://www.facetia.ru/pseudo-callisthenes-alexander-romance",
+      "short": "Егунов А. Н."
+    },
+    {
+      "id": "g-bergson",
+      "kind": "edition",
+      "cite": "Bergson L. (Hrsg.). *Der griechische Alexanderroman. Rezension β*. Stockholm: Almqvist & Wiksell, 1965.",
+      "url": "https://pinakes.irht.cnrs.fr/notices/oeuvre/6809/"
+    },
+    {
+      "id": "g-thiel",
+      "kind": "edition",
+      "cite": "Van Thiel H. (Hrsg., Übers.). *Leben und Taten Alexanders von Makedonien. Der griechische Alexanderroman nach der Handschrift L*. Darmstadt: Wissenschaftliche Buchgesellschaft, 1974.",
+      "url": "https://catalogue.bnf.fr/ark%3A/12148/cb35621108s"
+    },
+    {
+      "id": "g-stoneman",
+      "kind": "translation",
+      "cite": "Stoneman R. (trans.). *The Greek Alexander Romance*. London: Penguin Books, 1991.",
+      "url": "https://www.penguin.co.uk/books/35185/the-greek-alexander-romance-by-richard-stoneman/9780141907116"
+    },
+    {
+      "id": "g-franchi",
+      "kind": "edition",
+      "cite": "Franchi C. *Alexander Romance λ III: Introduction, Critical Edition and Commentary*. Bologna: Pàtron, 2021.",
+      "url": "https://catalogue.bnf.fr/ark%3A/12148/cb47104814g"
+    },
+    {
+      "id": "g-trumpf",
+      "kind": "edition",
+      "cite": "Trumpf J. (ed.). *Anonymi Byzantini Vita Alexandri regis Macedonum*. Leipzig: Teubner, 1974.",
+      "url": "https://catalogue.bnf.fr/ark%3A/12148/cb35621107f"
+    },
+    {
+      "id": "g-jou-fr",
+      "kind": "translation",
+      "cite": "Jouanno C. (trad.). *Histoire merveilleuse du roi Alexandre, maître du monde*. Toulouse: Anacharsis, 2009.",
+      "url": "https://www.editions-anacharsis.com/Histoire-merveilleuse-du-Roi"
+    },
+    {
+      "id": "g-taron",
+      "kind": "translation",
+      "cite": "Таронян Г. А. (пер., коммент.). *Древний Восток в античной и раннехристианской традиции (Индия, Китай, Юго-Восточная Азия)* / под ред. А. А. Вигасина. М.: Ладомир, 2007.",
+      "url": "https://otval.spb.ru/library/2007-m-dvarht.htm"
+    },
+    {
+      "id": "g-derev",
+      "kind": "translation",
+      "cite": "Деревенский Б. Г. (авт.-сост.), Гимадеев Р. А. (пер.). *Письма Александра Великого*. СПб.: Алетейя, 2022.",
+      "url": "https://esxatos.com/pisma-aleksandra-velikogo"
+    },
+    {
+      "id": "g-aerts",
+      "kind": "edition",
+      "cite": "Aerts W. J. (ed.). *The Byzantine Alexander Poem*. Berlin, Boston: De Gruyter, 2014.",
+      "url": "https://doi.org/10.1515/9781614513070"
+    },
+    {
+      "id": "g-holton",
+      "kind": "edition",
+      "cite": "Holton D. (ed.). *Διήγησις τοῦ Ἀλεξάνδρου. The Tale of Alexander: The Rhymed Version*. Thessaloniki, 1974. 2nd ed. Athens: MIET, 2002.",
+      "url": "https://greeklanguage.gr/wp-content/uploads/2020/06/bibliografikos_odigos_kriaras.pdf#page=5"
+    },
+    {
+      "id": "g-phyllada",
+      "kind": "translation",
+      "cite": "Stoneman R. (trans.). *The Book of Alexander the Great: A Life of the Conqueror*. London: I. B. Tauris, 2012.",
+      "url": "https://www.bloomsbury.com/us/book-of-alexander-the-great-9781848852938/"
+    },
+    {
+      "id": "g-dream",
+      "kind": "translation",
+      "cite": "Lewis N. *The Interpretation of Dreams and Portents in Antiquity*. Wauconda, IL: Bolchazy-Carducci, 1996. P. 51. UPZ I 81.",
+      "url": "https://www.attalus.org/egypt/nectanebo.html"
+    },
+    {
+      "id": "g-potter-en",
+      "kind": "translation",
+      "cite": "Koenen L. (trans.). *The Potter’s Oracle*. In: Attalus. Egyptian Texts. Электронная публикация, обращение 16.12.2026.",
+      "url": "https://www.attalus.org/egypt/potters_oracle.html"
+    },
+    {
+      "id": "g-ryholt",
+      "kind": "study",
+      "cite": "Ryholt K. S. B. A Demotic Version of Nectanebos’ Dream (P. Carlsberg 562) // *Zeitschrift für Papyrologie und Epigraphik*. 1998. Bd. 122. S. 197–200.",
+      "url": "https://researchprofiles.ku.dk/da/publications/a-demotic-version-of-nectanebos-dream-p-carlsberg-562/"
+    },
+    {
+      "id": "g-letters",
+      "kind": "study",
+      "cite": "Arthur-Montagne J. Persuasion, Emotion, and the Letters of the Alexander Romance // *Ancient Narrative*. 2014. Vol. 11. P. 159–189.",
+      "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=4790396"
+    },
+    {
+      "id": "g-gamma-ed",
+      "kind": "edition",
+      "cite": "Lauenstein U. von, Engelmann H., Parthe F. (Hrsg.). *Der griechische Alexanderroman. Rezension γ*. Buch I–III. Meisenheim am Glan: Hain, 1962, 1963, 1969.",
+      "url": "https://bmcr.brynmawr.edu/2014/2014.05.09/",
+      "short": "Lauenstein et al. · 1962–1969"
+    },
+    {
+      "id": "g-bot",
+      "kind": "translation",
+      "cite": "Псевдо-Каллисфен. Роман об Александре (главы 44, 2–46, 6) / пер. и вступ. заметка Н. М. Ботвинник // *Абарис*. СПб., 2007. № 8.",
+      "url": "https://610.ru/rest/abaris/8/",
+      "short": "Ботвинник Н. М."
+    },
+    {
+      "id": "g-zeta-ed",
+      "kind": "edition",
+      "cite": "Lolos A., Konstantinopulos V. L. (Hrsg.). *Ps.-Kallisthenes. Zwei mittelgriechische Prosa-Fassungen des Alexanderromans*. Teil I–II. Königstein im Taunus: Hain, 1983.",
+      "url": "https://catalogue.bnf.fr/ark%3A/12148/cb34940891n",
+      "short": "Lolos, Konstantinopulos"
+    },
+    {
+      "id": "g-herodotus",
+      "kind": "study",
+      "cite": "Jouanno C. Herodotean Material in a Late Version of the Alexander Romance // *Reading the Late Byzantine Romance: A Handbook*. Cambridge: Cambridge University Press, 2019. P. 211–229.",
+      "url": "https://doi.org/10.1017/9781108163767.010"
+    },
+    {
+      "id": "g-usak",
+      "kind": "study",
+      "cite": "Usakiewicz K. The Greek Phyllada and the Old Serbian Alexander Romance // *Colloquia Humanistica*. 2013. No. 2. Электронная публикация 2015.",
+      "url": "https://doi.org/10.11649/ch.2013.012"
+    },
+    {
+      "id": "g-plutarch",
+      "kind": "translation",
+      "cite": "Плутарх. Александр / пер. М. Н. Ботвинника и И. А. Перельмутера // *Сравнительные жизнеописания*. 2-е изд. М.: Наука, 1994. Т. II.",
+      "url": "https://ancientrome.ru/antlitr/t.htm?a=1439003300",
+      "short": "Плутарх · 1994"
+    },
+    {
+      "id": "g-arrian",
+      "kind": "edition",
+      "cite": "Arrian. *Anabasis of Alexander. Indica* / ed. and trans. P. A. Brunt. Loeb Classical Library 236, 269. Cambridge, MA: Harvard University Press, 1976, 1983. Vol. I–II.",
+      "url": "https://catalog.folger.edu/record/85267"
+    },
+    {
+      "id": "g-josephus",
+      "kind": "translation",
+      "cite": "Иосиф Флавий. *Иудейские древности* / пер. Г. Г. Генкеля. СПб., 1900. Кн. XI, гл. 8.",
+      "url": "https://ru.wikisource.org/wiki/%D0%98%D1%83%D0%B4%D0%B5%D0%B9%D1%81%D0%BA%D0%B8%D0%B5_%D0%B4%D1%80%D0%B5%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D0%B8"
+    },
+    {
+      "id": "g-zonaras",
+      "kind": "edition",
+      "cite": "Dindorf L. (ed.). *Ioannis Zonarae Epitome historiarum*. Vol. I. Leipzig: Teubner, 1868. Lib. IV.",
+      "url": "https://catalogo.share-cat.unina.it/sharecat/resource?dcnr=7&uri=UNINA990005772830403321&v=l"
+    },
+    {
+      "id": "g-amitay",
+      "kind": "study",
+      "cite": "Amitay O. The Greek Alexander Romance (Epsilon) // *Alexander the Great in Jerusalem: Myth and History*. Oxford: Oxford University Press, 2025. P. 7–64.",
+      "url": "https://doi.org/10.1093/9780198929550.003.0002"
+    },
+    {
+      "id": "g-franchi19",
+      "kind": "study",
+      "cite": "Franchi C. I mss. Barocc. 17 e 23 del Romanzo di Alessandro tra lettori e collezionisti // *Eikasmós*. 2019. Vol. 30. P. 285–292.",
+      "url": "https://www.torrossa.com/en/resources/an/4584632"
+    },
+    {
+      "id": "g-b17",
+      "kind": "edition",
+      "cite": "Oxford, Bodleian Library. *MS. Barocci 17*, ff. 1–109. Historia Alexandri Magni, recensio ε. Первая половина XIII в. Pinakes, diktyon 47303.",
+      "url": "https://pinakes.irht.cnrs.fr/notices/cote/47303/",
+      "short": "Oxford · Barocci 17"
+    },
+    {
+      "id": "g-attalus",
+      "kind": "translation",
+      "cite": "Attalus. *Alexander Romance*. Книги I–III. Греческий текст, английский перевод и параллели к армянской и сирийской версиям. Электронное издание, обращение 16.12.2026.",
+      "url": "https://www.attalus.org/info/alexander.html",
+      "short": "Attalus · Сопоставление версий"
+    },
+    {
+      "id": "g-antinoopolis",
+      "kind": "study",
+      "cite": "Nongbri B. The Antinoopolis Charioteers Papyrus: A Leaf from an Illustrated Codex of the Alexander Romance // *The Classical Quarterly*. FirstView, 18 September 2026. P. 1–15.",
+      "url": "https://doi.org/10.1017/S0009838826101645"
+    },
+    {
+      "id": "g-bosworth",
+      "kind": "study",
+      "cite": "Bosworth A. B. Pseudo-Callisthenes // *Oxford Classical Dictionary*. Oxford University Press, 7 March 2016.",
+      "url": "https://doi.org/10.1093/acrefore/9780199381135.013.5406"
+    },
+    {
+      "id": "g-djurslev",
+      "kind": "study",
+      "cite": "Djurslev C. T. The Alexander Romance // Ogden D. (ed.). *The Cambridge Companion to Alexander the Great*. Cambridge: Cambridge University Press, 2024. P. 452–470.",
+      "url": "https://doi.org/10.1017/9781108888349.029"
+    },
+    {
+      "id": "g-merkelbach",
+      "kind": "study",
+      "cite": "Merkelbach R., unter Mitarbeit von J. Trumpf. *Die Quellen des griechischen Alexanderromans*. 2. Aufl. München: C. H. Beck, 1977.",
+      "url": "https://www.chbeck.de/merkelbach-quellen-griechischen-alexanderromans/product/16655"
+    },
+    {
+      "id": "g-dowden",
+      "kind": "translation",
+      "cite": "Dowden K. (trans.). Pseudo-Callisthenes. The Alexander Romance // Reardon B. P. (ed.). *Collected Ancient Greek Novels*. Berkeley: University of California Press, 1989. P. 650–735.",
+      "url": "https://www.ucpress.edu/book/9780520305595/collected-ancient-greek-novels"
+    },
+    {
+      "id": "g-bounoure",
+      "kind": "translation",
+      "cite": "Bounoure G., Serret B. (trad.). Pseudo-Callisthène. *Le Roman d’Alexandre*. Paris: Les Belles Lettres, 1992.",
+      "url": "https://www.lesbelleslettres.com/livre/9782251339122/le-roman-d-alexandre",
+      "short": "Bounoure, Serret · 1992"
+    },
+    {
+      "id": "g-garcia",
+      "kind": "translation",
+      "cite": "García Gual C. (trad.). Pseudo Calístenes. *Vida y hazañas de Alejandro de Macedonia*. Biblioteca clásica Gredos 1. Madrid: Gredos, 1977.",
+      "url": "https://catalogo.upsa.es/cgi-bin/koha/opac-ISBDdetail.pl?biblionumber=29147"
+    },
+    {
+      "id": "g-oxford",
+      "kind": "study",
+      "cite": "Jouanno C. The Alexander Romance // De Temmerman K. (ed.). *The Oxford Handbook of Ancient Biography*. Oxford: Oxford University Press, 2021. P. 209–220.",
+      "url": "https://doi.org/10.1093/oxfordhb/9780198703013.013.17"
+    }
+  ],
+  "bridges": [
+    [
+      "g-egypt",
+      "g-father",
+      "Один египетский царь, разные рассказы о его судьбе."
+    ],
+    [
+      "g-early",
+      "g-rec",
+      "Материал, из которого могли складываться части романа."
+    ],
+    [
+      "g-beta",
+      "g-lambda",
+      "Дополнения к β видны при параллельном чтении третьей книги."
+    ],
+    [
+      "g-candace",
+      "g-lambda",
+      "Второй пересказ истории с портретом."
+    ],
+    [
+      "g-alpha",
+      "g-scenes",
+      "Общая нумерация эпизодов восходит к изданию Кролля."
+    ],
+    [
+      "g-gamma",
+      "g-epsilon",
+      "Редактор γ включает материал ε."
+    ],
+    [
+      "g-josephus",
+      "g-epsilon",
+      "Византийская переработка мотива встречи с первосвященником."
+    ],
+    [
+      "g-josephus",
+      "g-zonaras",
+      "Иудейская история в составе христианской хроники."
+    ],
+    [
+      "g-anabasis",
+      "g-father",
+      "Сопоставьте рассказы о происхождении героя."
+    ],
+    [
+      "g-race",
+      "g-beta",
+      "Некоторые чтения фрагмента ближе к β."
+    ]
+  ]
+}

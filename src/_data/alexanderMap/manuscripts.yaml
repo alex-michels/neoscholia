@@ -1,0 +1,167 @@
+nodes:
+  - id: manuscripts
+    parent: root
+    label: 'Рукописи и миниатюры'
+    date: 'XIV–XVIII вв. · коллекции'
+    text: 'Сравните, как художник во Фландрии представляет Индию, а мастер из Герата — пир Искандара. В библиографии ссылки ведут к цифровым копиям книг, отдельным листам и музейным описаниям. После номера листа r означает лицевую сторону, v — оборот.'
+    refs: [ms-politics, ms-ross, ms-ox-book, ms-getty-leaf, ms-nizami-feast]
+  - id: ms-venice
+    parent: manuscripts
+    label: 'Венеция · кодекс 05'
+    date: 'XIV в. · греческий'
+    text: 'На листе 1r изображён император. Повреждённая надпись не сохранила имени, и отождествление с Алексеем III Трапезундским остаётся гипотезой. Греческий институт насчитывает в кодексе 250 миниатюр и предлагает интерактивный пересказ по их мотивам.'
+    refs: [ms-ven-codex, ms-ven-app, ms-tarlescu]
+  - id: ms-oxford
+    parent: manuscripts
+    label: 'Оксфорд · Bodl. 264'
+    date: 'XIV–XV вв. · французский и английский'
+    text: 'За фламандской частью с французским романом (л. 3r–208v) следует английский рассказ о переписке Александра с Диндимом (л. 209–215). Перелистните книгу к самому началу. Тот же английский художник, что иллюстрировал переписку, оформил и лист 1r.'
+    refs: [ms-ox-book, ms-ox-part]
+    related:
+      - id: w-dindimus
+        note: 'Среднеанглийская поэма о брахманах сохранилась именно в этой рукописи.'
+  - id: ms-london
+    parent: manuscripts
+    label: 'Лондон · Royal 20 B XX'
+    date: 'около 1420–1425 гг. · Париж'
+    text: 'Два соседних листа переносят царя с неба на дно моря. На л. 76v шесть грифонов поднимают на цепях деревянную клеть с Александром. На л. 77v царя спускают под воду в бочке. В увеличенном фрагменте второй миниатюры разглядите спутников царя — кота и петуха.'
+    refs: [ms-bl-record, ms-bl-flight, ms-bl-detail]
+    related:
+      - id: w-prose
+        note: 'В рукописи проиллюстрирована французская прозаическая история Александра.'
+  - id: ms-paris
+    parent: manuscripts
+    label: 'Париж · Français 9342'
+    date: '1447–1448 гг. · Монс'
+    text: 'На л. 5 изображён герцог Бургундский Филипп Добрый, которому подносят книгу. Перед тем как показать деяния древнего царя, миниатюрист показывает двор читателя. У BnF доступны и этот лист с пояснениями, и цифровая копия рукописи.'
+    refs: [ms-paris-book, ms-paris-front]
+    related:
+      - id: w-wauquelin
+        note: 'Фронтиспис предваряет составленную Жаном Вокленом историю Александра.'
+  - id: ms-getty
+    parent: manuscripts
+    label: 'Гетти · Ludwig XV 8'
+    date: 'около 1470–1475 гг. · Фландрия'
+    text: 'На л. 204 Александр уже внутри индийского города, а его спутники остались за стеной. Художник показывает стену в разрезе, и зритель видит обе группы сразу. Мастер иллюстрировал французский перевод Квинта Курция Руфа, у которого поход царя получил собственное литературное воплощение.'
+    refs: [ms-getty-leaf, ms-getty-work]
+  - id: ms-shahnama
+    parent: manuscripts
+    label: '«Шахнаме» · два листа'
+    date: 'около 1330–1340 гг. · Иран'
+    text: 'В нью-йоркском Метрополитен-музее хранятся две миниатюры к поэме Фирдоуси. На одной царь слушает брахманов, избравших простую жизнь. На второй с Искандаром говорит птица и указывает путь к вершине, где он узнает о близкой смерти.'
+    refs: [ms-shah-brahmins, ms-shah-bird]
+    related:
+      - id: w-dindimus
+        note: 'В английской поэме спор царя с брахманами принимает форму переписки. Это сопоставление мотивов.'
+  - id: ms-khamsa
+    parent: manuscripts
+    label: 'Низами · миниатюры Герата'
+    date: 'конец XV – начало XVI в. · персидский'
+    text: 'На листе из собрания Фрира Ильяс и Хизр находят источник жизни, когда в воде оживает сушёная рыба. Искандар ищет тот же источник. Другая рукопись «Хамсе», датированная 1524–1525 годами, показывает пир царя на л. 321b.'
+    refs: [ms-nizami-water, ms-nizami-feast]
+  - id: ms-petersburg
+    parent: manuscripts
+    label: 'Петербург · Вяз. Q. 108'
+    date: 'XVIII в. · церковнославянский'
+    text: 'Небольшая рукопись из Российской национальной библиотеки насчитывает 178 листов и 49 миниатюр. Текст написан полууставом. В постраничной копии можно проследить, на каких поворотах рассказа переписчик оставлял место для рисунка.'
+    refs: [ms-nlr-book, ms-nlr-record]
+    related:
+      - id: s-peter
+        note: 'Для сравнения — другой иллюстрированный список из собрания Петра I, ныне в Библиотеке Академии наук.'
+
+books:
+  - id: ms-ross
+    kind: study
+    cite: 'Ross D. J. A. *Alexander Historiatus. A Guide to Medieval Illustrated Alexander Literature*. Frankfurt am Main: Athenäum, 1988.'
+    url: 'https://books.google.com/books/about/Alexander_Historiatus.html?id=2H5fAAAAMAAJ'
+  - id: ms-ven-codex
+    kind: edition
+    short: 'Венеция · кодекс 05'
+    cite: 'Венеция, Греческий институт византийских и поствизантийских исследований, cod. 05. *Ἀλεξάνδρου διήγησις*. XIV в. Описание рукописи и иллюстраций.'
+    url: 'https://newsite.istitutoellenico.org/en/show-item/alexander-the-great-en/'
+  - id: ms-ven-app
+    kind: edition
+    short: 'Венеция · экспозиция'
+    cite: 'Hellenic Institute of Byzantine and Post-Byzantine Studies in Venice. *Alexander the Great*. Цифровая экспозиция по миниатюрам cod. 05.'
+    url: 'https://newalexander.istitutoellenico.org/'
+  - id: ms-tarlescu
+    kind: study
+    cite: 'Țârlescu I.-A. Cel mai vechi text cunoscut al istoriei lui Alexandru Macedon: manuscrisul 5 din Biblioteca Institutului Grec de la Veneția. *Studii și cercetări de istoria artei. Teatru, muzică, cinematografie*. 2021–2022. Ser. nouă, t. 15–16 (59–60). P. 117–123.'
+    url: 'https://www.scia.istoria-artei.ro/resources/2021-2022/07._NOTE_I.A.Tarlescu_Manuscris_despre_Alexandru_Macedon.pdf'
+  - id: ms-ox-book
+    kind: edition
+    short: 'Оксфорд · Bodl. 264'
+    cite: 'Oxford, Bodleian Library, MS. Bodl. 264. *Roman d’Alexandre. Alexander and Dindimus. Marco Polo*. XIV–XV вв. Digital Bodleian. Цифровая копия.'
+    url: 'https://digital.bodleian.ox.ac.uk/objects/ae9f6cca-ae5c-4149-8fe4-95e6eca1f73c/'
+  - id: ms-ox-part
+    kind: edition
+    cite: 'Oxford, Bodleian Library, MS. Bodl. 264, pt. II, ff. 209–215. *Alexander and Dindimus*. Около 1400 г. Biblissima, IIIF Collections.'
+    url: 'https://iiif.biblissima.fr/collections/manifest/bdcc35b6b7e2c30b8f09ebd1bd7da3ebce441ce6'
+  - id: ms-bl-record
+    kind: edition
+    short: 'Лондон · Royal 20 B XX'
+    cite: 'London, British Library, Royal MS 20 B XX. *Le livre et la vraye hystoire du bon roy Alixandre*. Paris, около 1420–1425 гг. Опись миниатюр, в частности ff. 76v–77v.'
+    url: 'https://searcharchives.bl.uk/catalog/040-002107679'
+  - id: ms-bl-flight
+    kind: edition
+    short: 'Лондон · л. 76v'
+    cite: 'London, British Library, Royal MS 20 B XX, f. 76v. *Полёт Александра*. Париж, около 1420–1425 гг. Репродукция миниатюры из факсимильного издания. Археологическое собрание Фрайбургского университета.'
+    url: 'https://www.archaeologische-sammlung.uni-freiburg.de/uploads/bilder-und-grafiken/ausstellungen/pariser-alexanderroman-faksimile/alx_f.76v_luftfahrt.jpg'
+  - id: ms-bl-detail
+    kind: edition
+    short: 'Лондон · л. 77v'
+    cite: 'London, British Library, Royal MS 20 B XX, f. 77v. *Александр в стеклянной бочке*. Фрагмент миниатюры в публикации British Library «Lolcats of the Middle Ages», 21 января 2013 г.'
+    url: 'https://www.bl.uk/stories/blogs/posts/lolcats-of-the-middle-ages'
+  - id: ms-paris-book
+    kind: edition
+    short: 'BnF · Français 9342'
+    cite: 'Paris, Bibliothèque nationale de France, Français 9342. Wauquelin J. *Les faits et conquêtes du bon roi Alexandre*. Mons, 1447–1448. Gallica. Цифровая копия.'
+    url: 'https://gallica.bnf.fr/ark:/12148/btv1b6000083z'
+  - id: ms-paris-front
+    kind: edition
+    short: 'BnF · л. 5'
+    cite: 'Paris, Bibliothèque nationale de France, Français 9342, f. 5. *Présentation du livre à Philippe le Bon*. Mons, 1447–1448. Фронтиспис с пояснением BnF.'
+    url: 'https://expositions.bnf.fr/livres/alexandre/grand/fr_9342_005.htm'
+  - id: ms-getty-leaf
+    kind: edition
+    short: 'Getty · л. 204'
+    cite: 'Los Angeles, J. Paul Getty Museum, MS Ludwig XV 8, f. 204 (83.MR.178.204). *Alexander Fights in the Town of the Sudracae*. Около 1470–1475 гг. Увеличенное изображение и разбор композиции.'
+    url: 'https://www.getty.edu/education/k-12-learning/explore-alexander-fights-in-the-town-of-the-sudracae/'
+  - id: ms-getty-work
+    kind: edition
+    short: 'Getty · Ludwig XV 8'
+    cite: 'Los Angeles, J. Paul Getty Museum, MS Ludwig XV 8 (83.MR.178). *Livre des fais d’Alexandre le grant*. Trad. Vasco da Lucena. Около 1470–1475 гг. Описание рукописи, Getty CONA 700002325.'
+    url: 'https://www.getty.edu/cona/CONAFullSubject.aspx?subid=700002325'
+  - id: ms-shah-brahmins
+    kind: edition
+    short: 'Метрополитен · брахманы'
+    cite: 'New York, The Metropolitan Museum of Art, 1974.290.32. *Iskandar in the Presence of the Brahmins*. Лист «Шахнаме» Фирдоуси. Иран, предположительно Исфахан, около 1330–1340 гг.'
+    url: 'https://www.metmuseum.org/art/collection/search/452657'
+  - id: ms-shah-bird
+    kind: edition
+    short: 'Метрополитен · птица'
+    cite: 'New York, The Metropolitan Museum of Art, 1974.290.33. *Iskandar Speaks with the Bird on the Mountain*. Лист «Шахнаме» Фирдоуси. Иран, предположительно Исфахан, около 1330–1340 гг.'
+    url: 'https://www.metmuseum.org/art/collection/search/452658'
+  - id: ms-nizami-water
+    kind: edition
+    cite: 'Washington, DC, Smithsonian National Museum of Asian Art, Freer Gallery of Art, F1937.24. *The Prophets Elias and Khidr at the Fountain of Life*. Лист «Хамсе» Низами. Герат, конец XV в.'
+    url: 'https://asia.si.edu/explore-art-culture/collections/search/edanmdm%3Afsg_F1937.24/'
+  - id: ms-nizami-feast
+    kind: edition
+    short: 'Метрополитен · пир'
+    cite: 'New York, The Metropolitan Museum of Art, 13.228.7.16. *Alexander at a Banquet*. «Хамсе» Низами, f. 321b. Каллиграф Султан Мухаммад Нур. Герат, 931 г. х. (1524–1525).'
+    url: 'https://www.metmuseum.org/art/collection/search/446612'
+  - id: ms-nlr-book
+    kind: edition
+    short: 'РНБ · Вяз. Q. 108'
+    cite: 'Санкт-Петербург, Российская национальная библиотека, Вяз. Q. 108. *Александрия*. Лицевая рукопись. XVIII в. 178 л., 49 миниатюр. Цифровая копия НЭБ.'
+    url: 'https://kp.rusneb.ru/item/reader/aleksandriya-5'
+  - id: ms-nlr-record
+    kind: edition
+    short: 'РНБ · описание'
+    cite: 'Санкт-Петербург, Российская национальная библиотека, Вяз. Q. 108. *Александрия*. Описание рукописи в каталоге «Книжные памятники» НЭБ. Оцифровка 2020 г.'
+    url: 'https://kp.rusneb.ru/item/material/aleksandriya-5'
+  - id: ms-politics
+    kind: study
+    cite: 'Pérez-Simon M. The Medieval Alexander: Art and Politics // Stoneman R. (ed.). *A History of Alexander the Great in World Culture*. Cambridge: Cambridge University Press, 2022. P. 143–166.'
+    url: 'https://doi.org/10.1017/9781316711798.008'

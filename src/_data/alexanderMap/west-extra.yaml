@@ -1,0 +1,71 @@
+nodes:
+  - id: we-quilichinus
+    parent: latin
+    label: Квиликин из Сполето
+    date: 1236–1237 гг. · латынь
+    text: 'Судья из Сполето переложил одну из версий «Истории битв» элегическими двустишиями. В заключительных стихах он сообщает, что закончил поэму в 1236 году, а год спустя внёс поправки. В рассказ о народах, заточённых Александром, входит весть о монголах, современниках поэта.'
+    refs: [we-kirsch, we-bernardinello, we-hautala]
+  - id: we-andalus
+    parent: i-arabic
+    label: Арабская легенда из Испании
+    date: рукопись XV в. · арабский
+    text: 'В мадридской рукописи Junta XXVII рассказ о Зу-ль-Карнайне занимает листы 1–51r. По-арабски он известен как «Хадис о Двурогом». В издании Эмилио Гарсии Гомеса рядом с арабским текстом появился испанский перевод, и за памятником закрепилось название Leyenda de Alejandro.'
+    refs: [we-garcia, i-zuwiyya]
+    related:
+      - id: w-iberia
+        note: 'Два рассказа об Александре с Пиренейского полуострова можно сравнить по тому, как в них понимают предназначение царя.'
+  - id: we-aljamiado
+    parent: i-arabic
+    label: «Рассказ о короле Александре»
+    date: 1588 г. · альхамиадо
+    text: 'Арабские буквы в рукописи MSS/5254 Национальной библиотеки Испании передают кастильскую речь. Переписчика из Арагона выдают местные формы, например morrán вместо morirán. В этом рассказе о подвигах царя героя называют кораническим именем Двурогий.'
+    refs: [we-bivira, we-nykl]
+    related:
+      - id: we-andalus
+        note: 'Сходное письмо скрывает различие языков. В Junta XXVII текст арабский, а в MSS/5254 — романский.'
+  - id: we-irish
+    parent: w-celtic
+    label: Ирландские сказания
+    date: вероятно, XI в. · среднеирландский
+    text: 'В Scéla Alaxandair историю походов Александра составили из нескольких латинских источников, в том числе из сочинения Орозия. Одна из версий дошла в Баллимотской книге, другая — в Пёстрой книге с утраченным началом. В оксфордской рукописи Rawlinson B 512 отдельно сохранились письма царя и Диндима.'
+    refs: [we-kuno, we-letters, we-meyer]
+    related:
+      - id: w-dindimus
+        note: 'Один и тот же латинский сюжет о споре царя с брахманами получил ирландскую и английскую версии.'
+books:
+  - id: we-kirsch
+    kind: edition
+    cite: 'Quilichinus de Spoleto. *Historia Alexandri Magni nebst dem Text der Zwickauer Handschrift der Historia de preliis Alexandri Magni – Rezension I 3*. Hrsg. von W. Kirsch. Skopje: Универзитетска печатница, 1971. Жива антика, Monographies, 4.'
+    url: 'https://www.arlima.net/qt/quilichino_da_spoleto/historia_alexandri_magni.html'
+  - id: we-bernardinello
+    kind: translation
+    cite: 'Quilichino da Spoleto. *Storia di Alessandro Magno*. A cura di L. Bernardinello. Pisa: Pacini, 2021. Scrittori latini dell’Europa medievale, 15.'
+    url: 'https://centroideugsu.unisi.it/wp-content/uploads/sites/60/2024/04/Storia-di-Alessandro_Def.pdf'
+  - id: we-hautala
+    kind: translation
+    cite: 'Квиликино из Сполето. Фрагмент из «Истории сражений Александра Великого» // Хаутала Р. *От «Давида, царя Индий» до «ненавистного плебса сатаны». Антология ранних латинских сведений о татаро-монголах*. Казань: Институт истории им. Ш. Марджани АН РТ, 2015. С. 150–153.'
+    url: 'https://proshloe.com/hisbat/2020/short-list/mongolskoe-nashestvie-na-vostochnuju-evropu-1237-1242-gg/'
+  - id: we-garcia
+    kind: translation
+    cite: 'García Gómez E., ed., trad. *Un texto árabe occidental de la leyenda de Alejandro según el manuscrito ár. XXVII de la Biblioteca de la Junta para Ampliación de Estudios*. Madrid: Instituto de Valencia de Don Juan, 1929.'
+    url: 'https://bibliotecavirtualmadrid.comunidad.madrid/bvmadrid_publicacion/es/bib/462366.do'
+  - id: we-bivira
+    kind: edition
+    cite: 'Madrid, Biblioteca Nacional de España, MSS/5254. *Rrekontamiento del rey Ališandre*. 1588. Bivirá, Biblioteca Virtual del Aragonés.'
+    url: 'https://bivira.lenguasdearagon.org/recontamiento-del-rey-alixandre/'
+  - id: we-nykl
+    kind: edition
+    cite: 'Nykl A. R., ed. El Rrekontamiento del Rrey Alisandere. *Revue Hispanique*. 1929. T. 77. P. 409–611.'
+    url: 'https://www.hispanicseminary.org/lsmst/files/m-3.htm'
+  - id: we-kuno
+    kind: translation
+    cite: 'Meyer K. Die Geschichte von Philipp und Alexander von Macedonien aus dem Lebar Brecc mit deutscher Übersetzung und mit Excerpten aus dem Buch von Ballymote. In: Stokes W., Windisch E., Hrsg. *Irische Texte*. II.2. Leipzig: Hirzel, 1887. S. 1–108.'
+    url: 'https://celt.ucc.ie/MsOmit/texts.html'
+  - id: we-letters
+    kind: edition
+    cite: 'Meyer K., ed. The Correspondence between Alexander and Dindimus. *Anecdota from Irish Manuscripts*. Vol. V. Halle, 1913. P. 1–8.'
+    url: 'https://www.ucc.ie/en/media/academic/seanmeanghaeilge/cdi/texts/AnecdotaV.pdf'
+  - id: we-meyer
+    kind: study
+    cite: 'Meyer R. T. The Sources of the Middle Irish Alexander. *Modern Philology*. 1949. Vol. 47, no. 1. P. 1–7.'
+    url: 'https://www.jstor.org/stable/i218173'
