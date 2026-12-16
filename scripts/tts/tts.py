@@ -1,16 +1,17 @@
 """Voice the translations of a text page with Silero TTS (pre-recorded audio for the static site).
 
-For every chapter and language the script makes <lang>-c<chapter>-<hash>.mp3, uploads it to the GitHub
+For each Silero chapter the script makes <lang>-c<chapter>-<hash>.mp3, uploads it to the GitHub
 release "audio-<textKey>" of the site's repository (the audio is not kept in git, so it does not pile up
 in the history) and records its URL in src/_data/audio/<textKey>.json. A local copy stays in the cache
 folder (see NEOSCHOLIA_TTS_CACHE). <hash> is the first 10 hex digits of the SHA-1 of
 the chapter's translation as it stands in src/_data/texts/<textKey>.json. The page template computes
 the same hash at build time and shows the play button only if they match, so a chapter edited after
-it was voiced simply loses its button until the script is run again.
+it was voiced simply loses its button until it is recorded again. Other engines are protected
+at both language and chapter level, even when --force is used.
 
 Usage (from the project root, in the TTS environment, see scripts/tts/README.md):
   python scripts/tts/tts.py zacher-1                 # voice what is missing or out of date
-  python scripts/tts/tts.py zacher-1 --lang ru --chapters 14,15 --force
+  python scripts/tts/tts.py zacher-1 --lang en --chapters 14,15 --force
 """
 import argparse
 import hashlib
@@ -141,7 +142,7 @@ def main():
     ap.add_argument("key", help="text key, e.g. zacher-1 (src/_data/texts/<key>.json)")
     ap.add_argument("--lang", default="ru,en")
     ap.add_argument("--chapters", default="", help="comma-separated chapter numbers (default: all)")
-    ap.add_argument("--force", action="store_true", help="voice again even if up to date")
+    ap.add_argument("--force", action="store_true", help="voice Silero chapters again even if up to date")
     a = ap.parse_args()
 
     data = json.loads((ROOT / "src" / "_data" / "texts" / f"{a.key}.json").read_text(encoding="utf-8"))
@@ -151,19 +152,36 @@ def main():
     site = json.loads((ROOT / "src" / "_data" / "site.json").read_text(encoding="utf-8"))
     repo = site["repo"].split("github.com/")[1]
     tag = f"audio-{a.key}"
-    assets = ensure_release(repo, tag, data["title"])
+    assets = None
     stress = load_stress()
     torch.set_num_threads(os.cpu_count() or 4)
 
     for lang in a.lang.split(","):
         v = VOICES[lang]
-        entries = manifest.setdefault(lang, {})
-        manifest.setdefault("voices", {})[lang] = {"engine": "Silero", "model": v["model"], "speaker": v["speaker"]}
-        todo = [c for c in data["chapters"] if (not want or c["chapter"] in want)
-                and (a.force or entries.get(str(c["chapter"]), {}).get("hash") != text_hash(c[lang]))]
-        if not todo:
-            print(f"{lang}: up to date")
+        # Older Silero manifests may omit engine. Never take ownership of another engine's work.
+        engine = manifest.get("voices", {}).get(lang, {}).get("engine", "Silero")
+        if engine != "Silero":
+            print(f"{lang}: skipping recordings by {engine}")
             continue
+        entries = manifest.get(lang, {})
+        todo = []
+        for c in data["chapters"]:
+            ch = c["chapter"]
+            if want and ch not in want:
+                continue
+            entry = entries.get(str(ch), {})
+            if entry.get("engine", "Silero") != "Silero":
+                print(f"{lang} ch {ch}: skipping recording by {entry['engine']}")
+                continue
+            if a.force or entry.get("hash") != text_hash(c[lang]):
+                todo.append(c)
+        if not todo:
+            print(f"{lang}: no Silero chapters to update")
+            continue
+        if assets is None:
+            assets = ensure_release(repo, tag, data["title"])
+        manifest[lang] = entries
+        manifest.setdefault("voices", {})[lang] = {"engine": "Silero", "model": v["model"], "speaker": v["speaker"]}
         model = model_for(lang)
         out_dir = CACHE / "audio" / a.key / lang
         out_dir.mkdir(parents=True, exist_ok=True)
