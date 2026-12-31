@@ -1,0 +1,50 @@
+{# The same citations are readable without JavaScript and copied into the active row. #}
+<details id="episode-index" class="atlas-fold">
+  <summary>Указатель эпизодов · {{ atlas.episodes.size }}</summary>
+  <p>Одна строка сопоставляет конкретные места в текстах и описаниях миниатюр. В указателе отмечены только проверенные места. Если версия пропущена, это ещё не доказывает отсутствия эпизода.</p>
+  <details id="ep-sources">
+    <summary>Что означают названия столбцов</summary>
+    {% for f in atlas.episodes.families %}
+    <section data-family="{{ f.id }}">
+      <h3>{{ f.label }}</h3>
+      {% for v in f.columns -%}
+      <p data-version="{{ v.id }}" data-short="{{ v.short | escape }}" data-node="{{ v.node }}"{% if v.manuscript %} data-manuscript="{{ v.manuscript }}"{% endif %}>
+        <strong>{{ v.label | escape }}</strong> · <span>{{ v.note | escape }}</span>
+        <a href="#node-{{ v.node }}">На карте</a>
+        {% if v.manuscript %}<a href="#node-{{ v.manuscript }}">{{ v.copyLabel | escape }}</a>{% endif %}
+        {% for book in v.books -%}
+        <a href="#ref-{{ book.id }}">[{{ book.number }}] {{ book.short | escape }}</a>
+        {%- endfor %}
+      </p>
+      {% endfor %}
+    </section>
+    {% endfor %}
+  </details>
+  <div id="ep-rows">
+    {% for group in atlas.episodes.sections %}
+    <section data-group="{{ group.id }}">
+      <h3>{{ group.label | escape }}</h3>
+      {% for row in group.rows -%}
+      <details id="episode-{{ row.id }}">
+        <summary>{{ row.title | escape }}</summary>
+        {% if row.note %}<p>{{ row.note | escape }}</p>{% endif %}
+        {% if row.links.length %}<nav>{% for l in row.links %}<a href="?view=graph#node-{{ l.id }}" class="graph-to">{{ l.label | escape }}</a> {% endfor %}</nav>{% endif %}
+        <ul>
+          {% for cell in row.cells -%}
+          {%- set v = atlas.episodes.versionById[cell.version] -%}
+          {%- set ref = atlas.episodes.refById[cell.basis] -%}
+          <li data-v="{{ v.id }}" data-kind="{{ cell.kind }}">
+            <a class="ep-name" href="#node-{{ v.node }}">{{ v.label | escape }}</a>
+            <small>{{ cell.caption }}</small>
+            <span>{{ cell.detail | escape }}</span>
+            <div><a href="#ref-{{ ref.id }}">[{{ ref.number }}] {{ ref.short | escape }}</a> · <b>{{ cell.label | escape }}</b>
+              {% if cell.href %}<a class="ep-text" href="{{ cell.href | escape }}">{{ cell.action }} ↗</a>{% endif %}</div>
+          </li>
+          {%- endfor %}
+        </ul>
+      </details>
+      {%- endfor %}
+    </section>
+    {% endfor %}
+  </div>
+</details>

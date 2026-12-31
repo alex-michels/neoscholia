@@ -124,15 +124,40 @@
   border: 0; color: var(--lapis); text-decoration: underline; text-underline-offset: .15em;
 }
 .graph-focus button:hover { color: var(--rubric); }
+.graph-group > summary {
+  color: var(--lapis); padding-block: .22rem; cursor: pointer;
+}
+.graph-group > summary:hover { color: var(--rubric); }
 .graph-related { font: var(--fs-sm)/1.45 var(--font-label); border-top: 1px solid var(--rule); padding: .6rem 0 .6rem .6rem; margin-left: -.6rem; }
 .graph-related .node-cross { margin: 0; }
 .graph-related:is(:hover, :focus-within) { box-shadow: inset 3px 0 var(--dye); }
 .graph-related .reason { color: var(--ink-soft); }
 .graph-to { font-weight: 600; }
 
-@container (width < 620px) {
-  #graph-filters { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .38rem; padding: .5rem; }
+@container (width < 735px) {
+  #graph-filters {
+    display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto;
+    gap: .38rem; padding: .5rem;
+  }
+  #graph-branch { grid-column: span 2; }
+  #graph-layer { grid-column: 3; }
+  #graph-type { grid-column: 1; }
+  #graph-near { grid-column: 2; }
+  #graph-filters #graph-reset { grid-column: 3; min-width: 0; }
   #graph-filters :is(button,select) { font-size: .84rem; padding-inline: .35rem; }
+  #graph-filters #graph-layer { min-width: 0; max-width: 11rem; }
+}
+@container (width < 490px) {
+  #graph-filters { grid-template-columns: minmax(0, 1fr) auto auto; }
+  #graph-filters #graph-layer { max-width: 7.8rem; }
+}
+@container (width < 426px) {
+  #graph-filters { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .28rem; padding: .36rem; }
+  #graph-branch, #graph-near { grid-column: 1; }
+  #graph-filters #graph-layer, #graph-filters #graph-reset { grid-column: 2; max-width: none; }
+  #graph-type { grid-column: 1 / -1; }
+}
+@container (width < 620px) {
   .graphing .atlas-tools { justify-content: center; flex-wrap: wrap; padding: .48rem .3rem; gap: .2rem .4rem; }
   #graph-summary { flex: 0 0 100%; text-align: center; line-height: 1.8; }
   .graphing #expand { margin: 0; }

@@ -1,0 +1,104 @@
+# Сиглы V, S, B обозначают редакции поэмы. У рукописей свои адреса.
+nodes:
+  - id: w-vorau
+    parent: w-lambrecht
+    role: redaction
+    label: 'Редакция V · «Александр» из Форау'
+    date: 'Средневерхненемецкий · Vorauer Alexander'
+    text: 'Самая краткая из трёх редакций. В ней можно прочитать о детстве царя, осаде Тира и войне с Дарием. Со смертью персидского царя повествование подходит к концу. Для сравнения с продолжением индийского похода откройте страсбургскую редакцию.'
+    refs: [w-dal-v, w-cipolla, w-lienert]
+  - id: w-strassburg
+    parent: w-lambrecht
+    role: redaction
+    label: 'Редакция S · Страсбургский «Александр»'
+    date: 'Средневерхненемецкий · Straßburger Alexander'
+    text: 'Рассказ доходит от детства героя до его смерти. После индийского похода неутомимый завоеватель пытается покорить земной рай. Оттуда он уносит камень, который оказывается тяжелее золота и легче пера с горсткой земли.'
+    refs: [w-dal-s, w-lienert, w-titus]
+  - id: w-basel
+    parent: w-lambrecht
+    role: redaction
+    label: 'Редакция B · Базельский «Александр»'
+    date: 'Алеманнские черты · Basler Alexander'
+    text: 'Базельский рассказ охватывает жизнь царя до конца. Хотя он короче страсбургского, составители электронного издания насчитали в нём больше эпизодов. Стихи об Александре здесь вставлены в прозаическую «Саксонскую всемирную хронику».'
+    refs: [w-dal-b, ms-basel-cat, w-werner]
+  - id: ms-german
+    parent: ms-west
+    role: section
+    label: 'Немецкие поэмы и хроники в рукописях'
+    date: 'Форау, Страсбург, Базель, Гейдельберг'
+    text: 'Три списка поэмы Лампрехта дали имена трём редакциям. В четвёртом кодексе, гейдельбергском, историю царя можно проследить в стихах и миниатюрах «Всемирной хроники» Янса Эникеля.'
+    refs: [ms-vorau-cat, ms-strassburg-cat, ms-basel-cat, ms-heidelberg-cat]
+  - id: ms-vorau
+    parent: ms-german
+    label: 'Форау · Cod. 276'
+    date: 'Монастырская библиотека · конец XII — начало XIII в.'
+    text: 'В пергаменном сборнике поэма занимает листы 109ra–115va. Старый шифр рукописи — XI. В проекте DAL рядом со снимком листа можно открыть дипломатическую транскрипцию.'
+    refs: [ms-vorau-cat, w-dal-v, w-cipolla]
+  - id: ms-strassburg
+    parent: ms-german
+    label: 'Страсбург · Cod. C. V. 16.6. 4°'
+    date: 'Начало XIII в. · рукопись погибла в 1870 г.'
+    text: 'В описании сгоревшего сборника поэме соответствуют листы 13vb–29ra. Публикации, подготовленные до пожара, позволяют читать страсбургскую версию. Утрата самого кодекса ограничивает возможность проверки чтений.'
+    refs: [ms-strassburg-cat, w-dal-s, w-titus]
+  - id: ms-basel
+    parent: ms-german
+    label: 'Базель · Cod. E VI 26'
+    date: 'Университетская библиотека · XV в.'
+    text: 'Листы 22vb–67va бумажной рукописи содержат базельскую переработку «Песни об Александре». На листах 8vb–10va в том же кодексе есть выдержки из хроники Янса Эникеля. Это другой текст.'
+    refs: [ms-basel-cat, w-dal-b, w-werner]
+
+books:
+  - id: w-dal-v
+    kind: edition
+    short: 'DAL · Форау'
+    cite: '*Digital Alexanderlied*. V — Vorauer Alexander. Ed. M. A. Cipolla, A. Cappellotto. Università di Verona. Электронное издание по Cod. 276.'
+    url: 'https://dh.dlls.univr.it/dse/dal/v/'
+  - id: w-dal-s
+    kind: edition
+    short: 'DAL · Страсбург'
+    cite: '*Digital Alexanderlied*. S — Straßburger Alexander. Università di Verona. Электронное издание и сведения об утраченной рукописи.'
+    url: 'https://dh.dlls.univr.it/dse/dal/s/'
+  - id: w-dal-b
+    kind: edition
+    short: 'DAL · Базель'
+    cite: '*Digital Alexanderlied*. B — Basler Alexander. Università di Verona. Электронное издание по Cod. E VI 26.'
+    url: 'https://dh.dlls.univr.it/dse/dal/b/'
+  - id: w-werner
+    kind: edition
+    short: 'Вернер · Редакция B'
+    cite: 'Werner R. M., Hrsg. *Die Basler Bearbeitung von Lambrechts Alexander*. Tübingen, 1881. Bibliothek des Litterarischen Vereins in Stuttgart, 154.'
+    url: 'https://archive.org/details/diebaslerbearbe02werngoog'
+  - id: w-titus
+    kind: edition
+    short: 'TITUS · Страсбург'
+    cite: '*Straßburger Alexander (Lamprecht)* / Ed. R. Schlechtweg-Jahn, J. Gippert. TITUS, 2000–2003. По изданию К. Кинцеля, Галле, 1884.'
+    url: 'https://titus.uni-frankfurt.de/texte/etcs/germ/mhd/a_strass/a_str001.htm'
+  - id: w-augustana
+    kind: edition
+    short: 'Эникель · Стихи об Александре'
+    cite: 'Jans Enikel. *Weltchronik*. Alexander der Große, V. 18923–19658. Электронный текст Bibliotheca Augustana.'
+    url: 'https://www.tha.de/homes/harsch/germanica/Chronologie/13Jh/JansEnikel/jan_w019.html'
+  - id: ms-vorau-cat
+    kind: edition
+    short: 'Каталог · Vorau 276'
+    cite: '*Handschriftencensus*. Vorau, Stiftsbibliothek, Cod. 276 (früher XI), Bl. 109ra–115va. Описание рукописи и указатель изданий.'
+    url: 'https://handschriftencensus.de/1432'
+  - id: ms-strassburg-cat
+    kind: edition
+    short: 'Каталог · Страсбург, C. V. 16.6.'
+    cite: '*Handschriftencensus*. Straßburg, Seminarbibliothek, Cod. C. V. 16.6. 4°, Bl. 13vb–29ra. Описание утраченной рукописи и сведения о публикациях XIX в.'
+    url: 'https://handschriftencensus.de/3680'
+  - id: ms-basel-cat
+    kind: edition
+    short: 'Каталог · Basel E VI 26'
+    cite: '*Handschriftencensus*. Basel, Universitätsbibliothek, Cod. E VI 26. Состав сборника, в том числе Bl. 8vb–10va и 22vb–67va.'
+    url: 'https://handschriftencensus.de/7373'
+
+bridges:
+  - [w-vorau, ms-vorau, witness, [w-dal-v, ms-vorau-cat], 'Редакция V занимает листы 109ra–115va. Открыть оцифровку можно из описания издания DAL.']
+  - [w-strassburg, ms-strassburg, witness, [w-dal-s, ms-strassburg-cat], 'Сигла S указывает на текст, известный по изданиям утраченной рукописи.']
+  - [w-basel, ms-basel, witness, [w-dal-b, ms-basel-cat], 'Редакция B читается на листах 22vb–67va внутри «Саксонской всемирной хроники».']
+  - [w-enikel, ms-basel, witness, [ms-basel-cat], 'Эникелю принадлежат лишь выдержки на листах 8vb–10va. Их наличие в сборнике не доказывает, что в них вошли эпизоды об Александре.']
+  - [w-vorau, w-strassburg, compare, [w-lienert], 'В издании Э. Линерт представлены обе редакции. После смерти Дария их объём особенно сильно расходится.']
+  - [w-basel, w-strassburg, compare, [w-dal-b, w-dal-s], 'Оба повествования доведены до смерти Александра. В базельском тексте больше отдельных сцен, хотя он короче.']
+  - [w-vorau, g-darius, compare, [w-dal-v, w-cipolla], 'Война и смерть Дария завершают сохранившийся в Форау рассказ.']

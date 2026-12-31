@@ -9,7 +9,7 @@ facts:
   - label: Опубликовано
     text: '<a href="zacher-1.html">Эпитома Юлия Валерия, кн. I</a> · латынь, русский и английский · 38 глав с озвучкой русского перевода · версия {version:zacher-1}'
   - label: Как читать
-    text: '<a href="#syn-h">Сопоставить эпизоды</a> по книгам и главам или <a href="alexander-map.html?view=links&amp;via=l-julius#node-g-alpha">проследить путь от греческой редакции α к эпитоме</a>'
+    text: '<a href="alexander-map.html?view=motifs&amp;episode=horse&amp;topic=g-bucephalus#node-g-bucephalus">Сравнить рассказы о Буцефале</a> или <a href="#syn-h">найти эпизод по книге и главе</a>'
   - label: Научный аппарат
     text: '<a href="alexander-map.html#books">Издания, переводы и исследования</a> с поиском по имени, названию и традиции'
 factsAside: true
@@ -21,7 +21,7 @@ blocks:
   - catalogue
   - include: sections/alexander-syn.njk
     title: Синопсис по эпизодам
-    note: Выберите эпизод, чтобы перейти к описанию или сверить место по греческому и латинскому тексту.
+    note: Выберите название для сравнения всех свидетельств. Ссылки в соседних столбцах ведут к главам греческого текста и страницам латинского издания Кюблера.
     id: syn-h
   - closing
 catalogue:
@@ -72,7 +72,7 @@ catalogue:
       tr:
         - { ref: g-bot, text: 'RU · главы 44.2–46.6, Н. М. Ботвинник (2007)' }
       rows:
-        - [Сверка, 'Издание Трумпфа (1974). Визит в Иерусалим можно сопоставить с рассказом Иосифа Флавия и Зонары.']
+        - [Сверка, 'В главе 20 по Трумпфу (1974) город не назван. Сравните <a href="alexander-map.html?view=motifs&amp;episode=jerusalem&amp;topic=m-jerusalem#node-m-jerusalem">встречу со священниками</a> у Иосифа Флавия и Зонары. Перевод Н. М. Ботвинник охватывает финал романа.']
         - [Рукопись, 'Q — полный список. Отдельные чтения известны и за его пределами.']
     - group: lat
       id: julius
@@ -164,7 +164,7 @@ catalogue:
       tr:
         - { ref: g-fontes, text: 'Книга IV · греческий оригинал с английскими глоссами' }
       rows:
-        - [Сверка, 'Диндорф (1868). Рассказ об Иерусалиме сравнивают с Иосифом Флавием, XI.8. Полный перевод книги IV на русский в проверенной выборке не установлен.']
+        - [Сверка, 'У Зонары (Диндорф, 1868) об укрощении коня рассказывается в IV.8. <a href="alexander-map.html?view=motifs&amp;source=zonaras&amp;compare=josephus&amp;episode=jerusalem#node-m-jerusalem">Сцену в Иерусалиме</a> из IV.15 можно сопоставить с Иосифом Флавием, XI.8. Полный перевод книги IV на русский в проверенной выборке не установлен.']
         - [Хроника, '<a href="chronography.html#zonaras">Зонара и его источники</a>']
     - group: doc
       id: royal-letters
@@ -344,7 +344,7 @@ catalogue:
         - { ref: g-antinoopolis, text: 'Гипотеза Б. Нонгбри (2026)' }
         - { ref: g-egunov, text: 'Русский перевод эпизода в романе · А. Н. Егунов' }
       rows:
-        - [Атрибуция, 'Буквы на обеих сторонах листа сопоставлены с эпизодом гонки колесниц. Перевод литературной сцены следует отличать от публикации самого фрагмента.']
+        - [Атрибуция, 'Буквы на обеих сторонах <a href="alexander-map.html#node-ms-antinoopolis">папирусного листа</a> сопоставлены с эпизодом <a href="alexander-map.html?view=motifs&amp;episode=race&amp;topic=g-race#node-g-race">гонки колесниц</a>. Перевод литературной сцены следует отличать от публикации самого фрагмента.']
     - group: lat
       id: epistola
       mapNode: l-india
@@ -414,7 +414,7 @@ catalogue:
         - { ref: s-izbornik, text: 'RU · фрагменты, О. В. Творогов, «Изборник» (1969)' }
       rows:
         - [Текст, '<a href="alexander-map.html#ref-s-istrin">В. М. Истрин, 1893</a>. Для чтения в составе хроники — <a href="alexander-map.html#ref-s-tvorogov">«Летописец Еллинский и Римский»</a>, т. 1.']
-        - [Эпизод, '<a href="alexander-map.html#node-s-jerusalem">Визит в Иерусалим</a> и описание одежд первосвященника позволяют различить два слоя вставок.']
+        - [Эпизод, '<a href="alexander-map.html?view=motifs&amp;topic=m-jerusalem&amp;episode=jerusalem#node-m-jerusalem">Визит в Иерусалим</a> после I.35 и описание облачения первосвященника позволяют различить <a href="alexander-map.html#node-s-jerusalem">два слоя вставок</a>.']
     - group: slavic
       id: serb-alex
       mapNode: s-serbia
@@ -466,11 +466,13 @@ catalogue:
       orig: Šaraf-nāma · Eqbāl-nāma
       info: Персидский язык · две поэмы в составе «Пятерицы»
       tr:
+        - { ref: i-nizami-1940, text: 'RU · Е. Э. Бертельс (1940), первая часть' }
         - { ref: i-lipskerov, text: 'RU · К. А. Липскеров (1953), сокращённо' }
+        - { ref: i-nizami-1983, text: 'RU · Е. Э. Бертельс, А. К. Арендс (1983), обе части' }
         - { ref: i-clarke, text: 'EN · первая часть (1881)' }
         - { ref: i-burgel, text: 'DE · Й. К. Бюргель (1991)' }
       rows:
-        - [Переводы, 'Английская проза <a href="alexander-map.html#ref-i-clarke">Г. У. Кларка</a> передаёт «Шараф-наме». Сравните с <a href="alexander-map.html#ref-i-lipskerov">русским стихотворным</a> и <a href="alexander-map.html#ref-i-burgel">немецким прозаическим</a> переводами.']
+        - [Переводы, 'Английская проза <a href="alexander-map.html#ref-i-clarke">Г. У. Кларка</a> передаёт «Шараф-наме». Сравните <a href="alexander-map.html#ref-i-lipskerov">русские стихи</a> с <a href="alexander-map.html#ref-i-nizami-1983">переводом в прозе</a>. <a href="alexander-map.html#ref-i-burgel">Й. К. Бюргель</a> переложил по-немецки обе части, сократив вступления и заключения.']
     - group: east
       id: kafas
       mapNode: o-kafas
@@ -500,7 +502,7 @@ catalogue:
         - { ref: i-abai-en, text: 'EN · О. Шарце, с русского' }
       rows:
         - [Тексты, 'На сайте Института Абая можно прочесть <a href="alexander-map.html#ref-i-abai-text">оригинал</a>, <a href="alexander-map.html#ref-i-abai-ru">русский</a> и <a href="alexander-map.html#ref-i-abai-en">английский</a> переводы.']
-        - [Сверка, 'Что перевешивает золото царя? <a href="alexander-map.html?view=links&amp;via=i-abai#node-o-eye">Сравните дар у ворот</a> в трактате «Тамид», казахской поэме и латинском «Путешествии в рай».']
+        - [Сверка, 'Что перевешивает золото царя? <a href="alexander-map.html?view=links&amp;via=i-abai#node-m-eye">Сравните дар у ворот</a> в трактате «Тамид», казахской поэме и латинском «Путешествии в рай».']
 exists:
   title: Уже есть на русском
   note: Избранные русские публикации. В ряде случаев переведены отдельные эпизоды.
@@ -516,7 +518,9 @@ exists:
     - ['Хронографическая Александрия, фрагменты', '<a href="alexander-map.html#ref-s-izbornik">О. В. Творогов, 1969</a>']
     - ['Псевдо-Аристотель, «Тайная тайных»', '<a href="alexander-map.html#ref-s-tt-bulanin">Д. М. Буланин, 2000</a>']
     - ['Сирийская легенда о вратах', '<a href="alexander-map.html#ref-o-pigulevskaya">Н. В. Пигулевская, 1958</a>']
-    - ['Низами, «Искендер-наме», с сокращениями', '<a href="alexander-map.html#ref-i-lipskerov">К. А. Липскеров, 1953</a>']
+    - ['Низами, «Шараф-намэ», первая часть «Искендер-намэ»', '<a href="alexander-map.html#ref-i-nizami-1940">Е. Э. Бертельс, 1940</a>']
+    - ['Низами, «Искендер-наме», стихи с сокращениями', '<a href="alexander-map.html#ref-i-lipskerov">К. А. Липскеров, 1953</a>']
+    - ['Низами, «Искендер-наме», обе части в прозе', '<a href="alexander-map.html#ref-i-nizami-1983">Е. Э. Бертельс и А. К. Арендс, 1983</a>']
     - ['Навои, «Стена Искандара»', '<a href="alexander-map.html#ref-i-navoi-ru">В. Державин, 1968</a>']
     - ['Джами, «Книга мудрости Искандара»', '<a href="alexander-map.html#ref-i-derzhavin">В. Державин, 1978</a>']
     - ['Фирдоуси, «Шахнаме», т. 5, с начала царствования Искендера', '<a href="alexander-map.html#ref-i-shah">Ц. Б. Бану-Лахути и В. Г. Берзнев, 1984</a>']
@@ -570,9 +574,9 @@ sources:
     map: alexander-map.html#ref-g-b17
     note: 'Редакция ε в описании рукописи. Листы 1–109.'
   - title: '«Абарис», вып. 8 (2007)'
-    href: 'https://610.ru/rest/abaris/8/'
+    href: 'https://610.ru/rest/abaris/8/abaris8.pdf#page=48'
     map: alexander-map.html#ref-g-bot
-    note: 'Н. М. Ботвинник, русский перевод глав 44.2–46.6.'
+    note: 'Н. М. Ботвинник, русский перевод глав 44.2–46.6. С. 47–50. Последние дни царя в редакции ε.'
   - title: 'O. Amitay. The Greek Alexander Romance (Epsilon), 2025'
     href: 'https://academic.oup.com/book/59783/chapter-abstract/511056616'
     map: alexander-map.html#ref-g-amitay
@@ -617,14 +621,34 @@ sources:
     href: 'https://www.degruyterbrill.com/document/doi/10.1515/9783111091679-012/html'
     map: alexander-map.html#ref-l-siem
     note: 'Сокращения и расширения в эпитоме по сравнению с Юлием Валерием.'
+  - title: 'Ф. Пфистер. Малые латинские тексты, 1910'
+    href: 'https://elekpub.bib.uni-wuppertal.de/ubwretro/content/titleinfo/7502930'
+    map: alexander-map.html#ref-l-pfister
+    note: 'Палладий, переписка с Диндимом и письмо об Индии. Цифровая копия Университетской библиотеки Вупперталя, 2026.'
+  - title: 'Ф. Пфистер. Роман Льва Неаполитанского, 1913'
+    href: 'https://resources.warburg.sas.ac.uk/pdf/neh2380b2329951.pdf#page=58'
+    map: alexander-map.html#ref-l-leo
+    note: 'Латинский текст с прологом, с. 44–131. Институт Варбурга.'
   - title: 'Arlima. Лев Неаполитанский'
     href: 'https://www.arlima.net/il/leo_da_napoli.html'
-    map: alexander-map.html#ref-l-leo
+    map: alexander-map.html#ref-l-arlima
     note: 'Издания, рукописи и переводы, включая переходы к редакциям «Истории битв».'
   - title: 'Д. Крац. The Romances of Alexander, 1991'
     href: 'https://www.routledge.com/The-Romances-of-Alexander/Kratz/p/book/9781041161233'
     map: alexander-map.html#ref-l-kratz
     note: 'Оглавление английского перевода Льва, J¹, письма об Индии, путешествия в рай и отрывков J² и J³.'
+  - title: 'Вальтер Шатильонский. «Александреида», 2022'
+    href: 'https://www.brepols.net/products/IS-9782503594743-1'
+    map: alexander-map.html#ref-l-alexandreis
+    note: 'Латинский текст с французским переводом и примечаниями Ж.-И. Тийетта. Описание издательства Brepols.'
+  - title: 'Томас Кентский. «Роман обо всём рыцарстве»'
+    href: 'https://anglo-norman.net/textbase-browse/alexander'
+    map: alexander-map.html#ref-w-kent-and
+    note: 'Англо-нормандский текст издания Фостера и Шорта, 1976–1977. Укрощение коня в т. I, с. 22.'
+  - title: 'Кастильская «Книга об Александре»'
+    href: 'https://www.cervantesvirtual.com/obra/libro-de-alexandre--0/'
+    map: alexander-map.html#ref-w-marin
+    note: 'Электронное издание Ф. Маркоса Марина. Для сопоставления строф доступны разночтения рукописей.'
   - title: 'Британская библиотека. Cotton MS Vitellius A XV'
     href: 'https://searcharchives.bl.uk/catalog/041-001102975'
     map: alexander-map.html#ref-ms-nowell-record
@@ -645,10 +669,18 @@ sources:
     href: 'https://doi.org/10.1093/oso/9780197646878.005.0001'
     map: alexander-map.html#ref-o-tesei-en
     note: 'Приложение с английским переводом легенды.'
+  - title: 'Э. Бадж. Эфиопский роман, 1896'
+    href: 'https://resources.warburg.sas.ac.uk/pdf/neh2305b2705268.pdf#page=83'
+    map: alexander-map.html#ref-o-ethiopic-en
+    note: 'Во втором томе «История Александра» занимает с. 1–353. За ней следуют другие произведения об Александре.'
   - title: 'M. Maróth. The Correspondence between Aristotle and Alexander the Great, 2006'
     href: 'https://avicenna-kkki.hu/documenta-et-monographiae/the-correspondence-between-aristotle-and-alexander-the-great/'
     map: alexander-map.html#ref-l-maroth
     note: 'Описание арабского эпистолярного корпуса издателем.'
+  - title: 'Низами. «Шараф-намэ» в переводе Е. Э. Бертельса, 1940'
+    href: 'https://rusneb.ru/catalog/000199_000009_005222771/'
+    map: alexander-map.html#ref-i-nizami-1940
+    note: 'Первая часть «Искендер-намэ» по экземпляру Российской государственной библиотеки.'
   - title: 'Александрия по русской рукописи XV века, 1965'
     href: 'https://search.rsl.ru/ru/record/01005927778'
     map: alexander-map.html#ref-s-lurie
@@ -665,6 +697,10 @@ sources:
     href: 'https://doi.org/10.53656/bel-2026-1s-4'
     map: alexander-map.html#ref-s-prieto-east
     note: 'Сопоставление восточных чудес в славянских версиях.'
+  - title: 'А. Гальярдо Луке. Буцефал как единорог в средневековой миниатюре, 2018'
+    href: 'https://www.ucm.es/data/cont/docs/621-2019-01-16-7.%20Bucefalo%20%28digital%29.pdf'
+    map: alexander-map.html#ref-w-gallardo
+    note: 'Иконография коня и сопоставление изображений с разными версиями романа.'
   - title: 'Э. Нолан. Буцефал и Александр, 2024'
     href: 'https://doi.org/10.6153/EXP.202412_(52).0004'
     map: alexander-map.html#ref-g-nolan

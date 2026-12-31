@@ -1,16 +1,34 @@
+{%- set atlas = alexanderMap | makeAtlas(catalogue.alexander.catalogue.items) -%}
+{%- set ep = atlas.episodes -%}
+<nav class="tradition-routes" aria-label="Сравнить эпизоды на карте">
+  <a href="alexander-map.html?view=motifs#node-motifs">Все эпизоды · {{ ep.size }}</a>
+  <a href="alexander-map.html?view=motifs&amp;source=alpha&amp;compare=julius&amp;shared=1#node-g-alpha">Общие места в α и у Юлия Валерия</a>
+  <a href="alexander-map.html#node-g-composition">Как устроены три книги</a>
+</nav>
 <div class="table-wrap" role="region" tabindex="0" aria-label="Эпизоды в редакции альфа и латинских версиях">
   <table class="table table--grid syn" aria-labelledby="{{ b.id }}">
     <thead><tr><th scope="col">Эпизод</th><th scope="col"><a href="alexander-map.html#node-g-alpha">Редакция <span lang="grc">α</span></a></th><th scope="col"><a href="alexander-map.html#node-l-julius">Юлий Валерий</a></th><th scope="col">Другие свидетельства</th></tr></thead>
     <tbody>
-      <tr><th scope="row"><a href="alexander-map.html#node-g-father">Нектанеб и рождение</a></th><td>I.1–14</td><td>Книга I</td><td><a href="zacher-1.html#c14">Эпитома Цахера, I.14</a></td></tr>
-      <tr><th scope="row"><a href="alexander-map.html#node-g-bucephalus">Укрощение Буцефала</a></th><td>I.13, 15, 17</td><td>I.13, 15, 17</td><td>Эпитома Цахера, <a href="zacher-1.html#c13">конь</a>, <a href="zacher-1.html#c15">прорицание</a> и <a href="zacher-1.html#c17">укрощение</a> · <a href="alexander-map.html#ref-g-plutarch">Плутарх, «Александр», 6</a></td></tr>
-      <tr><th scope="row"><a href="alexander-map.html#node-g-race">Гонка колесниц</a></th><td>I.18–19</td><td>I.18–19</td><td>Эпитома Цахера, <a href="zacher-1.html#c18">I.18</a> и <a href="zacher-1.html#c19">I.19</a> · <a href="#antinoopolis">лист из Антинополя (гипотеза)</a></td></tr>
-      <tr><th scope="row"><a href="alexander-map.html#node-g-gifts">Дары Дария</a></th><td>I.36–38</td><td>I.36–38</td><td>Эпитома Цахера, <a href="zacher-1.html#c36">письмо Дария</a> и <a href="zacher-1.html#c38">ответ Александра</a></td></tr>
-      <tr><th scope="row"><a href="alexander-map.html#node-g-sages">Мудрецы Индии</a></th><td>III.7–16</td><td>Книга III</td><td><a href="#dindimus">Переписка с Диндимом</a></td></tr>
-      <tr><th scope="row"><a href="alexander-map.html#node-g-india">Чудеса Индии</a></th><td>III.17</td><td>III.17</td><td><a href="alexander-map.html#node-l-india">Отдельное латинское письмо</a></td></tr>
-      <tr><th scope="row"><a href="alexander-map.html#node-g-candace">Кандака</a></th><td>III.18–24</td><td>III.18–24</td><td><a href="#lambda">Вторая версия в письме Олимпиаде</a></td></tr>
-      <tr><th scope="row"><a href="alexander-map.html#node-g-amazons">Письма амазонкам</a></th><td>III.25–26</td><td>III.25–26</td><td><a href="alexander-map.html#ref-g-latyshev">Греческий и русский, с. 901–904</a> · <a href="alexander-map.html#ref-l-brenez-1">Латинский и французский, с. 376–385</a></td></tr>
-      <tr><th scope="row"><a href="alexander-map.html#node-g-death">Смерть и завещание</a></th><td>III.30–33</td><td>Конец книги III</td><td><a href="#metz">«Книга о смерти», §§ 87–123</a></td></tr>
+      {% for row in ep.synopsis %}
+      <tr>
+        <th scope="row"><a href="alexander-map.html?view=motifs&amp;episode={{ row.id }}&amp;topic={{ row.links[0].id }}#node-{{ row.links[0].id }}">{{ row.title | escape }}</a></th>
+        {% for cell in [row.bySource.alpha, row.bySource.julius] %}
+        <td><a href="{{ cell.href | escape }}">{{ cell.label | escape }}</a></td>
+        {% endfor %}
+        <td>
+          {%- if row.id == "fall" %}<a href="{{ row.bySource.epitome.href }}">Эпитома Цахера, {{ row.bySource.epitome.label }}</a>
+          {%- elif row.id == "horse" %}Эпитома Цахера, <a href="zacher-1.html#c13">конь</a>, <a href="zacher-1.html#c15">прорицание</a> и <a href="{{ row.bySource.epitome.href }}">укрощение</a> · <a href="{{ row.bySource.plutarch.href | escape }}">Плутарх, «Александр», {{ row.bySource.plutarch.label }}</a>
+          {%- elif row.id == "race" %}Эпитома Цахера, <a href="{{ row.bySource.epitome.href }}">I.18</a> и <a href="zacher-1.html#c19">I.19</a> · <a href="#antinoopolis">лист из Антинополя (гипотеза)</a>
+          {%- elif row.id == "toys" %}Эпитома Цахера, <a href="{{ row.bySource.epitome.href }}">письмо Дария</a> и <a href="zacher-1.html#c38">ответ Александра</a>
+          {%- elif row.id == "riddles" %}<a href="#dindimus">Переписка с Диндимом</a>
+          {%- elif row.id == "marvels" %}<a href="alexander-map.html#node-l-india">Отдельное латинское письмо</a>
+          {%- elif row.id == "candace" %}<a href="#lambda">Вторая версия в письме Олимпиаде</a>
+          {%- elif row.id == "amazons" %}<a href="alexander-map.html#ref-g-latyshev">Греческий и русский, с. 901–904</a> · <a href="alexander-map.html#ref-l-brenez-1">Латинский и французский, с. 376–385</a>
+          {%- elif row.id == "will" %}<a href="#metz">«Книга о смерти», §§ 87–123</a>
+          {%- endif %}
+        </td>
+      </tr>
+      {% endfor %}
     </tbody>
   </table>
 </div>

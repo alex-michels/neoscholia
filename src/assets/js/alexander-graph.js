@@ -3,7 +3,7 @@
 class AtlasGraph {
   constructor(entries, pairs) {
     this.points = entries.map(n => ({
-      entry: n, id: n.dataset.key.slice(5), branch: n.dataset.branch,
+      entry: n, id: n.dataset.key.slice(5), branch: n.dataset.branch, layer: n.dataset.layer,
       label: n.dataset.label, parent: n.dataset.parent,
       x: +n.dataset.x, y: +n.dataset.y, lines: [],
     }));
@@ -24,15 +24,19 @@ class AtlasGraph {
 
   // The cross-branch filter includes the other endpoint, even if it is
   // outside the chosen branch. A normal branch filter shows only its interior.
-  subset(branch, type, focus = null) {
-    const inside = p => !branch || p.branch === branch;
+  subset(branch, type, focus = null, layer = '') {
+    const inside = p => (!branch || p.branch === branch) && (!layer || p.layer === layer);
+    const across = type === 'topics' ? 'topic' : type === 'copies' ? 'manuscript' : '';
     const lines = this.lines.filter(({a, b, edge, type: kind}) => {
       if (focus && focus !== a && focus !== b) return false;
+      if (across) {
+        return edge && (a.layer === across) !== (b.layer === across) && (inside(a) || inside(b));
+      }
       if (type === 'between') return edge && a.branch !== b.branch && (inside(a) || inside(b));
       return inside(a) && inside(b) && (!type || (type === 'sources' ? edge : kind === type));
     });
     const endpoints = new Set(lines.flatMap(l => [l.a, l.b]));
-    const points = this.points.filter(p => !type && !focus ? inside(p) : endpoints.has(p));
+    const points = this.points.filter(p => !type && !focus ? inside(p) : p === focus || endpoints.has(p));
     return {points, lines};
   }
 }
@@ -50,6 +54,7 @@ function createAlexanderGraph({entries, pairs, axes, crossKinds, get, make, node
   const sky = get('sky'), plane = get('graph-plane');
   const wireLayer = get('graph-lines'), dotLayer = get('graph-nodes'), texts = get('graph-labels');
   const branch = get('graph-branch'), kind = get('graph-type'), near = get('graph-near');
+  const layer = get('graph-layer');
   const reset = get('graph-reset'), summary = get('graph-summary');
   const pointFor = n => byId.get(n.dataset.key.slice(5));
   const other = (line, p) => line.a === p ? line.b : line.a;
@@ -69,11 +74,12 @@ function createAlexanderGraph({entries, pairs, axes, crossKinds, get, make, node
   };
   let selection, nearby, view, scope, hovered, cursor;
   let width, height, zoomLevel, sizedView;
-  const state = () => ({branch: branch.value, type: kind.value, near: nearby});
+  const state = () => ({branch: branch.value, layer: layer.value, type: kind.value, near: nearby});
 
   function graphURL(p, options = state()) {
     const url = address((p || root).entry, 'graph', '', options.type);
     if (options.branch) url.searchParams.set('branch', options.branch);
+    if (options.layer) url.searchParams.set('layer', options.layer);
     if (p && options.near) url.searchParams.set('near', '1');
     // #node-root alone means "show everything", as it does in the matrix.
     if (p === root) url.searchParams.set('pick', '1');
@@ -88,11 +94,11 @@ function createAlexanderGraph({entries, pairs, axes, crossKinds, get, make, node
     follow((p || root).entry, graphURL(p, options), replace, fit);
   }
   function filter() {
-    const next = model.subset(branch.value, kind.value);
+    const next = model.subset(branch.value, kind.value, null, layer.value);
     const keep = next.points.includes(selection) ? selection : null;
     choose(keep, true, state(), true);
   }
-  branch.onchange = kind.onchange = filter;
+  branch.onchange = layer.onchange = kind.onchange = filter;
   near.onclick = () => choose(selection, true, {...state(), near: !nearby}, true);
   reset.onclick = () => choose(null, false, {}, true);
   for (const [type,title] of crossKinds) kind.add(new Option(title, type));
@@ -133,7 +139,8 @@ function createAlexanderGraph({entries, pairs, axes, crossKinds, get, make, node
     copy.querySelectorAll('.node-next, .node-cross, h4').forEach(el => el.remove());
     const list = make('div', 'graph-adjacent', '');
     list.append(make('h4', '', 'Выделенные линии · ' + direct.length));
-    for (const line of [...direct].sort((a,b) => Number(!!b.edge) - Number(!!a.edge))) {
+    const groups = new Map();
+    for (const line of direct) {
       const target = other(line, p);
       const item = make('div', 'graph-related', '');
       item.dataset.branch = target.branch;
@@ -153,7 +160,18 @@ function createAlexanderGraph({entries, pairs, axes, crossKinds, get, make, node
         const label = p === line.a ? 'В этом разделе' : 'К разделу';
         item.append(make('span', 'relation', label), a);
       }
-      list.append(item);
+      const group = line.edge ? target.layer : 'branch';
+      if (!groups.has(group)) groups.set(group, []);
+      groups.get(group).push(item);
+    }
+    for (const id of ['topic', 'redaction', 'text', 'manuscript', 'record', 'section', 'branch']) {
+      const items = groups.get(id);
+      if (!items) continue;
+      const title = id === 'branch' ? 'Дерево разделов' : [...layer.options].find(o => o.value === id).text;
+      const block = make('details', 'graph-group', '');
+      block.open = true;
+      block.append(make('summary', '', title + ' · ' + items.length), ...items);
+      list.append(block);
     }
     copy.querySelector('.node-refs').before(list, make('h4', '', 'Литература'));
   }
@@ -176,6 +194,7 @@ function createAlexanderGraph({entries, pairs, axes, crossKinds, get, make, node
     for (const p of points) {
       p.el = svg('g', 'graph-dot', dotLayer);
       p.el.dataset.point = p.id;
+      p.el.dataset.layer = p.layer;
       p.el.dataset.branch = p.branch;
       p.el.setAttribute('role', 'button');
       p.el.setAttribute('aria-label', p.label);
@@ -197,16 +216,18 @@ function createAlexanderGraph({entries, pairs, axes, crossKinds, get, make, node
     const previous = view;
     selection = n !== root.entry || params.get('pick') === '1' ? pointFor(n) : null;
     branch.value = params.get('branch') || '';
+    layer.value = params.get('layer') || '';
+    if (layer.selectedIndex < 0) layer.selectedIndex = 0;
     kind.value = params.get('type') || '';
     if (branch.selectedIndex < 0) branch.selectedIndex = 0;
     if (kind.selectedIndex < 0) kind.selectedIndex = 0;
-    scope = model.subset(branch.value, kind.value);
+    scope = model.subset(branch.value, kind.value, null, layer.value);
     if (selection && !scope.points.includes(selection)) {
-      branch.value = kind.value = '';
+      branch.value = kind.value = layer.value = '';
       scope = model.subset('', '');
     }
     nearby = !!selection && params.get('near') === '1';
-    view = nearby ? model.subset(branch.value, kind.value, selection) : scope;
+    view = nearby ? model.subset(branch.value, kind.value, selection, layer.value) : scope;
     near.disabled = !selection;
     near.setAttribute('aria-pressed', String(nearby));
     hovered = null;
@@ -224,7 +245,7 @@ function createAlexanderGraph({entries, pairs, axes, crossKinds, get, make, node
     for (const p of view.points) {
       p.exemplar = !visible.has(byId.get(p.branch)) && leaders.get(p.branch) === p;
     }
-    plane.classList.toggle('filtered', !!kind.value || !!branch.value);
+    plane.classList.toggle('filtered', !!kind.value || !!layer.value || !!branch.value);
     plane.classList.toggle('sparse', view.lines.length <= 45);
     for (const l of lines) {
       l.el.style.display = included.has(l) ? '' : 'none';
@@ -304,8 +325,12 @@ function createAlexanderGraph({entries, pairs, axes, crossKinds, get, make, node
       opt.label = opt.selected && short && branch.clientWidth < 240 ? short : opt.text;
     }
     branch.title = branch.selectedOptions[0].text;
+    for (const opt of layer.options) {
+      opt.label = opt.selected && opt.value === 'record' && layer.clientWidth < 215 ? 'Предания' : opt.text;
+    }
+    layer.title = layer.selectedOptions[0].text;
     for (const opt of kind.options) {
-      const short = {sources:'С источниками',branch:'Только дерево'}[opt.value];
+      const short = {sources:'С источниками',branch:'Только дерево',topics:'С сюжетами',copies:'С рукописями',between:'Между ветвями'}[opt.value];
       opt.label = opt.selected && short && kind.clientWidth < 200 ? short : opt.text;
     }
     kind.title = kind.selectedOptions[0].text;

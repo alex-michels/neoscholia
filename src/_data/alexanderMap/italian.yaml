@@ -1,0 +1,97 @@
+# В издании Гриона и в работе Томмази сигла A относится к разным рукописям.
+nodes:
+  - id: w-nobili
+    parent: w-italy
+    label: '«Благородные деяния Александра Великого»'
+    date: 'Итальянская проза · I nobili fatti di Alessandro Magno'
+    text: 'Итальянское переложение латинской «Истории битв» известно в двух версиях. Грион печатал текст по флорентийским спискам B и C. После того как Томмази опознала в Йеле рукопись, считавшуюся утраченной, для сравнения стали доступны четыре свидетеля, включая фрагмент.'
+    refs: [w-grion, w-tommasi, w-vercesi]
+  - id: w-nobili-ab
+    parent: w-nobili
+    role: redaction
+    label: '«Деяния» · версия A и B'
+    date: 'Нью-Хейвен и Флоренция · сиглы Томмази'
+    text: 'Список A помогает восстановить пропуск в B. Это особенно важно для письма Пора. Грион восполнял утраченный отрывок по C, который передаёт другую версию. Томмази печатает соответствующее место из йельской рукописи на с. 25–27.'
+    refs: [w-tommasi, ms-beinecke-cat, w-grion]
+  - id: w-nobili-cd
+    parent: w-nobili
+    role: redaction
+    label: '«Деяния» · версия C и фрагмент D'
+    date: 'Флоренция · сиглы Томмази'
+    text: 'Небольшой фрагмент D близок по тексту к списку C. В нём сохранились пророчество деревьев, письмо царице амазонок и рассказ о борьбе с Пором. Текст прерывает вставка из Сенеки. В старом издании варианты C можно найти в примечаниях Гриона.'
+    refs: [w-tommasi, w-grion]
+  - id: w-vita
+    parent: w-italy
+    label: '«Жизнь Александра Великого с иллюстрациями»'
+    date: 'Итальянская проза · Vita di Alessandro Magno con figure'
+    text: 'Текст краковского фрагмента восходит к латинской J³. Камоцци Пистоя и Тарделли Терри публикуют его рядом с латинским текстом. В истории изданий «Благородных деяний» фрагмент долго фигурировал под буквой A.'
+    refs: [w-vita-ed, w-tommasi]
+  - id: ms-italian
+    parent: ms-west
+    role: section
+    label: 'Рукописи итальянской прозы'
+    date: 'Флоренция, Нью-Хейвен, Краков'
+    text: 'Сиглы зависят от издания. Буква A у Гриона означает краковский фрагмент из бывшей рукописи Риккардианы 1222. В статье Томмази та же буква указывает на список из Йеля. Различить их помогают шифры и номер латинской редакции.'
+    refs: [w-grion, w-tommasi, w-vita-ed, ms-beinecke-cat]
+  - id: ms-beinecke
+    parent: ms-italian
+    label: 'Йель · Beinecke MS 194, I'
+    date: 'Вторая половина XV в. · A у Томмази'
+    text: 'В Нью-Хейвене хранятся два тома под одним шифром. «Благородные деяния» находятся в первом, на листах 1r–55v с перерывами. На листах 31r–32v можно прочесть отрывок, выпавший из списка B.'
+    refs: [ms-beinecke-cat, w-tommasi]
+  - id: ms-florence-b
+    parent: ms-italian
+    label: 'Флоренция · BNCF II.IV.29'
+    date: 'Национальная центральная библиотека · B'
+    text: 'Листы 1r–63r. Это основная рукопись, которой пользовался Грион. В печатном тексте на с. 105–109 издатель восполнил пропуск в рассказе о начале индийского похода по списку C.'
+    refs: [w-tommasi, w-grion]
+  - id: ms-florence-c
+    parent: ms-italian
+    label: 'Флоренция · BNCF II.I.62'
+    date: 'Национальная центральная библиотека · C'
+    text: 'Листы 1r–35v. Разночтения касаются и имён, и описаний предметов. В примечании на с. 160 у Гриона по этому списку приведено чтение «стеклянный шар» там, где в основном тексте стоит «стеклянная клетка».'
+    refs: [w-tommasi, w-grion]
+  - id: ms-florence-d
+    parent: ms-italian
+    label: 'Флоренция · BNCF II.I.146'
+    date: 'Национальная центральная библиотека · D'
+    text: 'В этом сборнике сохранился лишь фрагмент романа. На листах 141a–142a, 142c–d Томмази отмечает отдельные эпизоды. Содержание остальной версии C не следует приписывать этим листам.'
+    refs: [w-tommasi]
+  - id: ms-krakow
+    parent: ms-italian
+    label: 'Краков · Ital. Quart. 33'
+    date: 'Ягеллонская библиотека · A у Гриона'
+    text: 'Фрагмент когда-то был переплетён в составе флорентийской рукописи Riccardiana 1222. Старый и нынешний шифры относятся к одному памятнику. Выделить его из числа свидетелей «Благородных деяний» позволила сверка с латинской J³.'
+    refs: [w-vita-ed, w-tommasi, w-grion]
+
+books:
+  - id: w-tommasi
+    kind: study
+    short: 'Томмази · Рукописи «Деяний»'
+    cite: 'Tommasi A. Un manoscritto ritrovato dei «Nobili fatti di Alessandro Magno» // *Revista de Literatura Medieval*. 2022. Vol. 34, n. 1. P. 13–32. DOI 10.37536/RLM.2022.34.1.95216.'
+    url: 'https://recyt.fecyt.es/index.php/RLM/article/view/95216'
+  - id: ms-beinecke-cat
+    kind: edition
+    short: 'Каталог · Beinecke 194'
+    cite: '*Yale University. Beinecke Rare Book and Manuscript Library*. MS 194, vol. I, ff. 1r–55v. Historia Alexandri Magni (It. tr.), etc. Italy, s. XV.'
+    url: 'https://pre1600ms.beinecke.library.yale.edu/docs/pre1600.ms194.htm'
+  - id: w-vita-ed
+    kind: edition
+    short: 'Камоцци Пистоя и Тарделли Терри'
+    cite: 'Camozzi Pistoja A., Tardelli Terry C., eds. *Vita di Alessandro Magno con figure secondo il ms. Cracovia, Biblioteca Jagellonica, Ital. Quart. 33 (olim Firenze, Biblioteca Riccardiana, 1222)*. Turnhout: Brepols, 2018. Alexander redivivus, 10. ISBN 9782503576138.'
+    url: 'https://www.brepols.net/products/IS-9782503576138-1'
+
+bridges:
+  - [l-j2, w-nobili, translation, [w-tommasi], 'На с. 13–15 Томмази относит «Благородные деяния» к итальянским переложениям второй редакции «Истории битв». Сопоставьте с указанием на французский оригинал в заглавии издания 1872 года.']
+  - [l-j3, w-vita, translation, [w-vita-ed, w-tommasi], 'Проза краковской «Жизни» восходит к третьей латинской редакции. В издании 2018 года оба текста напечатаны параллельно.']
+  - [w-vita, w-nobili, compare, [w-tommasi, w-grion], 'Историю двух итальянских переводов долго связывала сигла A, которой Грион обозначил фрагмент из Риккардианы. В их основе лежат разные латинские редакции.']
+  - [w-nobili-ab, ms-beinecke, witness, [w-tommasi, ms-beinecke-cat], 'Томмази опознала в первом томе MS 194 список, который описал А. Хилка.']
+  - [w-nobili-ab, ms-florence-b, witness, [w-grion, w-tommasi], 'Основной список издания Гриона обозначен буквой B и у Томмази.']
+  - [w-nobili-cd, ms-florence-c, witness, [w-grion, w-tommasi], 'Текст C отличают от версии списков A и B. Отдельные чтения C Грион приводит под строкой.']
+  - [w-nobili-cd, ms-florence-d, witness, [w-tommasi], 'В статье на с. 14 отмечено сходство текста на листах 141–142 с версией флорентийского списка C.']
+  - [w-vita, ms-krakow, witness, [w-vita-ed, w-tommasi], 'Основой издания «Жизни» 2018 года послужил краковский фрагмент.']
+  - [ms-florence-b, ms-beinecke, compare, [w-tommasi], 'Наличие текста в первом томе MS 194 особенно важно для восстановления пропущенного в B рассказа об индийском походе.']
+  - [ms-krakow, ms-beinecke, compare, [w-tommasi], 'Два кодекса под одной буквой в разных публикациях. У Гриона A относится к Кракову, у Томмази — к Нью-Хейвену.']
+  - [ms-florence-c, m-dive, motif, [w-grion], 'В примечании 1 на с. 160 Грион приводит по C вариант с шаром из стекла.']
+  - [ms-florence-d, g-amazons, compare, [w-tommasi], 'Томмази, с. 14. На листе 142c указано письмо Александра царице амазонок.']
+  - [ms-florence-d, m-porus, compare, [w-tommasi], 'Томмази, с. 14. На листе 142d за письмом Александра к Пору следует рассказ о раскалённых статуях.']

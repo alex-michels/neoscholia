@@ -1,0 +1,984 @@
+# Свидетельство — конкретный текст, фрагмент, подборка записей или цикл изображений.
+# Несколько столбцов могут обращаться к одной карточке или к одному изданию.
+episodeGroups:
+  - { id: birth, hub: m-birth }
+  - { id: throne, hub: m-throne }
+  - { id: sea, hub: m-sea }
+  - { id: war, hub: g-darius }
+  - { id: camp, hub: m-camp }
+  - { id: india, hub: m-india }
+  - { id: kings, hub: m-encounters }
+  - { id: edge, hub: m-edge }
+  - { id: magic, hub: m-wonders }
+  - { id: end, hub: g-death }
+  - { id: story, hub: m-story }
+
+witnessFamilies:
+  - { id: greek, label: Греческий роман }
+  - { id: latin, label: Латинские тексты }
+  - { id: west, label: Западная Европа }
+  - { id: east, label: Восточные версии }
+  - { id: slavic, label: Славянские тексты }
+  - { id: iran, label: Иран и Коран }
+  - { id: asia, label: Азия от Анатолии до Китая }
+  - { id: history, label: Античные авторы }
+  - { id: egypt, label: Тексты греко-египетских папирусов }
+  - { id: rhetoric, label: Риторика и изречения }
+  - { id: chronicles, label: Хроники }
+  - { id: tales, label: Устная традиция }
+  - { id: art, label: Миниатюры }
+
+witnesses:
+  - id: alpha
+    family: greek
+    node: g-alpha
+    ref: g-kroll
+    also: [g-attalus]
+    short: "Греч. α"
+    label: "Греческая редакция α"
+    note: "Книги и главы по Кроллю. На Attalus рядом печатаются и дополнения из других редакций."
+  - id: beta
+    family: greek
+    node: g-beta
+    ref: g-attalus
+    short: "Греч. β"
+    label: "Греческий роман, дополнения β"
+    note: "Эпизоды второй книги, выделенные в параллельном издании Attalus. Состав рукописей различается."
+  - id: leiden
+    family: greek
+    node: ms-leiden
+    ref: g-thiel
+    also: [g-dowden, g-attalus]
+    short: "Лейден L"
+    label: "Греческая рукопись L"
+    note: "Vulc. 93. Нумерация по ван Тилю, сопоставление с переводом К. Даудена. Не всякое чтение L общее для семьи β."
+  - id: epsilon
+    family: greek
+    node: g-epsilon
+    ref: g-nolan
+    also: [g-trumpf, g-bot, g-amitay, g-magness]
+    short: "Греч. ε"
+    label: "Греческая редакция ε"
+    note: "Главы и параграфы по Трумпфу. Главу 20 разбирает О. Амитай. Финал читается в русском переводе Н. М. Ботвинник. Для § 46.4 Э. Нолан приводит греческий текст."
+  - id: gamma
+    family: greek
+    node: g-gamma
+    ref: g-nolan
+    also: [s-jerusalem-study]
+    short: "Греч. γ"
+    label: "Греческая редакция γ"
+    note: "Греческий текст сцены с иудейскими священниками опубликован в статье С. Торрес Прието. О мести Буцефала сообщает Э. Нолан."
+  - id: julius
+    family: latin
+    node: l-julius
+    ref: l-kuebler
+    index: [229]
+    short: "Юл. Валерий"
+    label: "Юлий Валерий"
+    note: "Латинский роман IV века. Указаны страницы издания Кюблера, нумерация не совпадает с главами греческого текста."
+  - id: epitome
+    family: latin
+    node: l-epitome
+    ref: l-neos
+    short: "Эпитома"
+    label: "Эпитома Юлия Валерия"
+    note: "Первая книга по Цахеру в публикации Neoscholia. Ссылка ведёт к началу выбранного места."
+  - id: leo
+    family: latin
+    node: l-leo
+    ref: l-leo
+    also: [l-gorelov]
+    short: "Лев"
+    label: "Лев Неаполитанский"
+    note: "Страницы издания Ф. Пфистера 1913 года. Добавления позднейших изводов «Истории битв» в столбец не включены."
+  - id: letter
+    family: latin
+    node: l-india
+    ref: l-kuebler
+    short: "Письмо"
+    label: "Письмо Аристотелю об Индии"
+    note: "Отдельная латинская Epistola ad Aristotelem, страницы издания Кюблера."
+  - id: collatio
+    family: latin
+    node: l-dindimus
+    ref: l-kuebler
+    short: "Диндим"
+    label: "Переписка с Диндимом"
+    note: "Латинская Collatio Alexandri cum Dindimo, страницы издания Кюблера."
+  - id: armenian
+    family: east
+    node: o-armenian
+    ref: o-wolohojian
+    short: "Армян."
+    label: "Армянская «История»"
+    note: "Страницы английского перевода A. M. Wolohojian."
+  - id: short-arm
+    family: east
+    node: o-armenian
+    ref: o-wolohojian
+    short: "Арм. Е"
+    label: "Армянское сокращение E"
+    note: "Варианты из примечаний к английскому переводу армянской версии."
+  - id: syriac
+    family: east
+    node: o-romance
+    ref: o-budge
+    also: [g-attalus]
+    short: "Сирийск."
+    label: "Сирийский роман"
+    note: "Английский перевод Э. Баджа. Номера глав сирийской версии по параллельной публикации Attalus."
+  - id: ethiopic
+    family: east
+    node: o-geez
+    ref: o-ethiopic-en
+    short: "Геэз"
+    label: "Эфиопская «История Александра»"
+    note: "По переводу Э. Баджа с геэза. Указаны страницы «Истории» во втором томе 1896 года. Другие сочинения сборника в этот столбец не входят."
+  - id: kent
+    family: west
+    node: w-kent
+    ref: w-kent-and
+    also: [w-kent-ed]
+    short: "Томас"
+    label: "Томас Кентский, «Роман обо всём рыцарстве»"
+    note: "Англо-нормандский стихотворный роман. Том и страница издания Б. Фостера и И. Шорта по электронной публикации Anglo-Norman Dictionary."
+  - id: strassburg
+    family: west
+    node: w-strassburg
+    manuscript: ms-strassburg
+    ref: w-titus
+    short: "Страсб. S"
+    label: "Страсбургский «Александр» (S)"
+    note: "Строки по изданию К. Кинцеля в электронной версии TITUS. Страсбургская рукопись утрачена."
+  - id: enikel
+    family: west
+    node: w-enikel
+    ref: w-augustana
+    short: "Эникель"
+    label: "Янс Эникель, «Всемирная хроника»"
+    note: "Стихи из раздела об Александре в Bibliotheca Augustana. Нумерацию текста не переносим на отдельные списки."
+  - id: marco
+    family: west
+    node: w-marco
+    ref: f-marco
+    short: "Поло"
+    label: "Марко Поло, глава о Бадахшане"
+    note: "Книга I, глава XXIX, по английскому переводу Г. Юла под редакцией А. Кордье. Слова путешественника отделены от примечаний редакторов."
+  - id: nobili
+    family: west
+    node: w-nobili
+    ref: w-grion
+    short: "Грион"
+    label: "«Благородные деяния», изд. Гриона"
+    note: "Страницы основного текста издания 1872 года. Оно сочетает чтения B и C и не заменяет отдельные списки."
+  - id: nobili-a
+    family: west
+    node: w-nobili-ab
+    manuscript: ms-beinecke
+    ref: w-tommasi
+    short: "Йель A"
+    label: "«Деяния», список A по Томмази"
+    note: "Листы 31r–32v йельского списка в транскрипции А. Томмази, с. 25–27. Во флорентийском списке B здесь пропуск."
+  - id: nobili-c
+    family: west
+    node: w-nobili-cd
+    manuscript: ms-florence-c
+    ref: w-grion
+    short: "Флор. C"
+    label: "«Деяния», чтения списка C"
+    note: "Флорентийский список II.I.62. Учтены варианты C в примечаниях Гриона и вставка из C на с. 105–109."
+  - id: nobili-d
+    family: west
+    node: w-nobili-cd
+    manuscript: ms-florence-d
+    ref: w-tommasi
+    short: "Флор. D"
+    label: "«Деяния», фрагмент D по Томмази"
+    note: "Флорентийские листы 141–142. Состав эпизодов по описанию А. Томмази, с. 14."
+  - id: fragment-a
+    family: west
+    node: w-fragment-a
+    manuscript: ms-greaves
+    ref: w-magoun
+    secondary: w-a-guide
+    short: "Поэма A"
+    label: "Английские «Деяния Александра» (A)"
+    note: "По изложению Database of Middle English Romance. Указаны листы, которые фрагмент занимает в целом. Детали не приписываются отдельным строкам."
+  - id: fragment-b
+    family: west
+    node: w-dindimus
+    manuscript: ms-oxford
+    ref: w-b-skeat
+    also: [w-khalaf, w-b-guide]
+    short: "Поэма B"
+    label: "Английские «Александр и Диндим» (B)"
+    note: "Аллитерационная поэма в Bodl. 264, л. 209–215. Нумерация стихов У. Скита (1878)."
+  - id: wars
+    family: west
+    node: w-wars
+    ref: w-skeat
+    also: [w-c-guide, w-turville]
+    short: "Поэма C"
+    label: "Английские «Войны Александра» (C)"
+    note: "Страницы издания У. Скита (1886) по Ashmole 44 и Trinity College 213. Список назван вверху страницы. Поэма обрывается на с. 276, ст. 5677. Следующий далее пересказ по латыни в таблицу не входит."
+  - id: taliesin
+    family: west
+    node: w-taliesin
+    manuscript: ms-peniarth
+    ref: w-skene
+    short: "Талиесин"
+    label: "Стихи из Книги Талиесина"
+    note: "Валлийское стихотворение «Rhyfeddaf na Chiawr». Текст и английский перевод по изданию У. Ф. Скина."
+  - id: irish
+    family: west
+    node: w-irish-letters
+    manuscript: ms-rawl
+    ref: we-letters
+    also: [we-kuno]
+    short: "Ирл. письма"
+    label: "Ирландские письма Александра и Диндима"
+    note: "Текст на среднеирландском по оксфордской рукописи Rawlinson B 512. Страницы издания К. Мейера, 1913."
+  - id: castile
+    family: west
+    node: w-iberia
+    ref: w-marin
+    short: "Кастилия"
+    label: "Кастильская «Книга об Александре»"
+    note: "Номера строф сводного текста в издании Ф. Маркоса Марина. В отдельных рукописях и других изданиях нумерация может отличаться."
+  - id: coptic
+    family: east
+    node: o-coptic
+    ref: o-lemm
+    short: "Коптск."
+    label: "Коптские фрагменты"
+    note: "Номера фрагментов по изданию О. фон Лемма с немецким переводом."
+  - id: chronicle
+    family: slavic
+    node: s-chron
+    ref: s-istrin
+    short: "Хроногр."
+    label: "Хронографическая Александрия"
+    note: "Первая редакция по В. М. Истрину. Нумерация по книгам и главам издания 1893 года."
+  - id: serbian
+    family: slavic
+    node: s-rus-serb
+    manuscript: ms-efrosin
+    ref: s-lurie
+    short: "Ефросин"
+    label: "Сербская Александрия, список Ефросина"
+    note: "Русская рукопись XV века. Страницы перевода на современный русский язык в издании 1965 года."
+  - id: croatian
+    family: slavic
+    node: s-croatian
+    manuscript: ms-zagreb
+    ref: s-croat-ed
+    also: [ms-zagreb-note]
+    short: "Загреб"
+    label: "Хорватская «Александрида», сборник Деречкая"
+    note: "Начало повествования по загребской рукописи R 3495. Печатные страницы издания 2017 года в открытом фрагменте издательства."
+  - id: panoria
+    family: slavic
+    node: s-panoria
+    manuscript: ms-panoria
+    ref: s-lurie
+    also: [ms-efr-nlr]
+    short: "Панория"
+    label: "Сказание «От Александра Макидонского»"
+    note: "Самостоятельное сказание из сборника Ефросина Кир.-Бел. 22/1099, л. 505–506. Страницы приложения к изданию 1965 года."
+  - id: secret
+    family: slavic
+    node: s-secret
+    ref: s-tt-dict
+    short: "«Тайная»"
+    label: "Восточнославянская «Тайная тайных»"
+    note: "Место в памятнике по статье Д. М. Буланина. Описание вставного письма в славянской версии."
+  - id: shahnameh
+    family: iran
+    node: i-ferdowsi
+    ref: i-ganjoor
+    short: "Шахнаме"
+    label: "Фирдоуси, «Шахнаме»"
+    note: "Разделы о Дарабе, Даре и Искандере по персидскому тексту на Ganjoor. Нумерация этого сайта."
+  - id: iskander
+    family: iran
+    node: i-iskandarnama
+    ref: i-venetis
+    secondary: i-venetis-phd
+    short: "Искандер"
+    label: "Анонимная «Искандер-наме»"
+    note: "Страницы английского перевода Э. Венетиса. Для косвенного свидетельства указана страница его диссертации."
+  - id: quran
+    family: iran
+    node: i-quran
+    ref: i-quran-text
+    short: "Коран"
+    label: "Коран, сура «Пещера»"
+    note: "Сопоставление с рассказом о Зу-ль-Карнайне. В самой суре имя Александр не названо."
+  - id: viraz
+    family: iran
+    node: oe-accursed
+    ref: oe-viraf
+    short: "Вираз"
+    label: "«Книга о праведном Виразе»"
+    note: "Первая глава памятника на среднеперсидском языке в английском переводе М. Хауга."
+  - id: thaalibi
+    family: east
+    node: oe-thaalibi
+    ref: oe-zampaki
+    short: "Ас-Саалиби"
+    label: "История персидских царей, приписываемая ас-Саалиби"
+    note: "Сведения о речах при погребении по Т. Зампаки, примечание 47. Ссылка ведёт к статье исследовательницы."
+  - id: ahmedi
+    family: asia
+    node: i-ahmedi
+    ref: i-ozturk
+    short: "Ахмеди"
+    label: "Ахмеди, «Искендер-наме»"
+    note: "Османская поэма. Для косвенных свидетельств указаны страницы исследования Ф. Озтюрка 2026 года."
+  - id: abai
+    family: asia
+    node: i-abai
+    ref: i-abai-text
+    also: [i-abai-ru, i-abai-en]
+    short: "Абай"
+    label: "Абай, «Ескендір»"
+    note: "Казахский текст Института Абая. Строки посчитаны от начала поэмы в электронной публикации. Переводы приведены для сопоставления."
+  - id: malay
+    family: asia
+    node: i-salatin
+    ref: i-leyden
+    short: "Малайск."
+    label: "«Малайские летописи», глава I"
+    note: "Родословие в английском переводе Дж. Лейдена."
+  - id: podsho
+    family: asia
+    node: f-podsho-story
+    ref: f-podsho
+    short: "Подшо"
+    label: "Узбекская повесть «Искандар-подшо»"
+    note: "По фрагментам, приведённым в статье Ш. Худайбердиевой. Страницы указаны по статье."
+  - id: zhao
+    family: asia
+    node: i-zhufan
+    ref: i-zhao
+    also: [i-fu]
+    short: "Чжао"
+    label: "Чжао Жугуа, «Чжу фань чжи»"
+    note: "Рассказ об Александрии по переводу Ф. Хирта и У. Рокхилла. Отождествление строителя с Двурогим обсуждается отдельно в исследовании Фу."
+  - id: arrian
+    family: history
+    node: g-anabasis
+    ref: hist-chinnock
+    short: "Арриан"
+    label: "Арриан, «Поход Александра»"
+    note: "Книги и главы по английскому переводу Э. Дж. Чиннока. Русский перевод М. Е. Сергеенко указан в карточке."
+  - id: plutarch
+    family: history
+    node: g-life
+    ref: g-plutarch
+    short: "Плутарх"
+    label: "Плутарх, «Александр»"
+    note: "Главы жизнеописания в переводе М. Н. Ботвинника и И. А. Перельмутера."
+  - id: diodorus
+    family: history
+    node: g-diodorus
+    ref: hist-diodorus
+    short: "Диодор"
+    label: "Диодор Сицилийский, книга XVII"
+    note: "Главы «Исторической библиотеки» в переводе М. Е. Сергеенко."
+  - id: curtius
+    family: history
+    node: l-curtius
+    ref: hist-curtius
+    short: "Курций"
+    label: "Квинт Курций Руф"
+    note: "Книги III–X «Истории Александра Македонского» в русском переводе."
+  - id: pliny
+    family: history
+    node: l-pliny
+    ref: hist-pliny
+    short: "Плиний"
+    label: "Плиний Старший, «Естественная история»"
+    note: "Книга VIII, глава 64, параграф 154. Рассказ о коне в разделе о животных. Перевод Г. Рэкхема в публикации Attalus."
+  - id: ovid
+    family: latin
+    node: l-ovid
+    ref: m-ovid
+    short: "Овидий"
+    label: "Овидий, «Метаморфозы»"
+    note: "Латинская параллель к преданиям о рогах Искандера. В XI книге речь идёт о Мидасе."
+  - id: gellius
+    family: history
+    node: l-gellius
+    ref: hist-gellius
+    short: "Геллий"
+    label: "Авл Геллий, «Аттические ночи»"
+    note: "Книга V, глава 2. Сведения о коне в пяти параграфах. Перевод Дж. К. Ролфа, электронная публикация LacusCurtius."
+  - id: malalas
+    family: chronicles
+    node: g-malalas
+    ref: hist-kholod
+    short: "Малала"
+    label: "Иоанн Малала, «Хронография»"
+    note: "Книги VII–VIII в переводе М. М. Холода по изданию И. Турна. Страницы 227–229."
+  - id: nikiu
+    family: chronicles
+    node: g-nikiu
+    ref: hist-charles
+    also: [hist-kholod]
+    short: "Никиус."
+    label: "Иоанн Никиуский, «Хроника»"
+    note: "Главы LI и LIX. Переводы Р. Чарльза и М. М. Холода."
+  - id: legends
+    family: tales
+    node: f-balkans
+    ref: f-chekha
+    short: "Легенды"
+    label: "Новогреческие легенды"
+    note: "Разные записи, опубликованные О. В. Чёхой. Указаны страницы статьи."
+  - id: stavros
+    family: tales
+    node: f-stavros
+    ref: f-taietti
+    short: "Ставрос"
+    label: "Греческие предания Ставроса"
+    note: "По статье Г. Тайетти со ссылкой на Г. Ф. Эбботта, с. 280."
+  - id: iskanderkul
+    family: tales
+    node: f-lake
+    ref: f-bol
+    short: "Искандеркуль"
+    label: "Таджикские предания Искандеркуля"
+    note: "Два рассказа в статье Е. А. Болашенковой. Сверяйте отдельные страницы."
+  - id: zeravshan
+    family: tales
+    node: f-zeravshan
+    ref: f-bol
+    short: "Зеравшан"
+    label: "Предание верхнего Зеравшана"
+    note: "Пересказ у Е. А. Болашенковой со ссылкой на С. Н. Абашина."
+  - id: darvaz
+    family: tales
+    node: f-darvaz
+    ref: f-bol
+    short: "Дарваз"
+    label: "Рассказ об основании Калай-Хумба"
+    note: "Предание Дарваза в статье Е. А. Болашенковой."
+  - id: yazgulom
+    family: tales
+    node: f-yazgulom
+    ref: f-bol
+    short: "Язгулем"
+    label: "Предания долины Язгулема"
+    note: "Два разных рассказа о кончине царя, приведённые Е. А. Болашенковой."
+  - id: pamirs
+    family: tales
+    node: f-sheva
+    ref: f-middleton
+    short: "Памир"
+    label: "Памирские предания у Р. Миддлтона"
+    note: "Три отдельных пересказа об Искандаре на с. 10. Только первый из них прямо связан с озером Шева."
+  - id: ancestry
+    family: tales
+    node: f-ancestry
+    ref: f-bol
+    short: "Родословия"
+    label: "Дарваз и Каратегин, предания о родословиях"
+    note: "Свидетельства о правителях двух областей по статье Е. А. Болашенковой."
+  - id: hunza
+    family: tales
+    node: f-hunza
+    ref: f-caco
+    short: "Хунза"
+    label: "Хунза, предание о трёх племенах"
+    note: "По А. Какопардо со ссылкой на Д. Лоримера. Рассказ о происхождении трёх групп следует отличать от родословия правителя."
+  - id: kalasha
+    family: tales
+    node: f-kalasha
+    ref: f-caco
+    short: "Калаши"
+    label: "Читрал, рассказы о происхождении калашей"
+    note: "А. Какопардо возражает против приписывания этой версии старой местной традиции."
+  - id: ladakh
+    family: tales
+    node: f-ladakh
+    ref: f-brokpa
+    short: "Ладакх"
+    label: "Гаркон, репортаж о брокпа"
+    note: "Свидетельство журналистов AFP о разговорах с жителями в 2024 году. Это не текст песни."
+  - id: royal-a
+    family: art
+    node: ms-royal-a
+    ref: m-royal
+    short: "Лондон A"
+    label: "Лондон, Royal MS 20 A V"
+    note: "Миниатюры французского прозаического романа по описи Британской библиотеки. Указаны листы."
+  - id: royal-b
+    family: art
+    node: ms-london
+    ref: ms-bl-record
+    also: [ms-bl-detail]
+    short: "Лондон B"
+    label: "Лондон, Royal MS 20 B XX"
+    note: "Миниатюры по описи Британской библиотеки. Указаны листы рукописи, изготовленной в Париже."
+  - id: getty
+    family: art
+    node: ms-getty-130
+    ref: m-getty
+    also: [ms-getty-36, ms-getty-prose, ms-getty-sale]
+    short: "Гетти 130"
+    label: "Музей Гетти, Ms. 130"
+    note: "Миниатюры французского романа по публикации музея. Указаны листы рукописи 2025.32."
+  - id: ludwig
+    family: art
+    node: ms-getty
+    ref: ms-getty-leaf
+    also: [ms-getty-bagoas, ms-getty-orsines, ms-getty-work]
+    short: "Людвиг"
+    label: "Музей Гетти, Ludwig XV 8"
+    note: "Миниатюры к французскому переводу Курция Руфа. Указаны листы и ссылки на описания музея."
+  - id: shah-art
+    family: art
+    node: ms-shahnama
+    ref: ms-shah-brahmins
+    short: "Met · 32"
+    label: "«Шахнаме», беседа с брахманами"
+    note: "Отдельный лист, около 1330–1340 годов. Указан инвентарный номер Метрополитен-музея в Нью-Йорке."
+  - id: shah-bird
+    family: art
+    node: ms-shah-mountain
+    ref: ms-shah-bird
+    short: "Met · 33"
+    label: "«Шахнаме», птица на горе"
+    note: "Другой лист поэмы Фирдоуси в Метрополитен-музее. Номер относится к музейному предмету."
+  - id: freer
+    family: art
+    node: ms-khamsa
+    ref: ms-nizami-water
+    short: "Фрир"
+    label: "«Хамсе» Низами, собрание Фрира"
+    note: "Изображение Ильяса и Хизра на листе из Герата. Номер в собрании Фрира."
+  - id: feast
+    family: art
+    node: ms-khamsa-feast
+    ref: ms-nizami-feast
+    short: "Герат"
+    label: "«Хамсе» Низами, 1524–1525 годы"
+    note: "Нью-Йорк, Метрополитен-музей. Лист 321b гератской рукописи."
+  - id: mughal
+    family: art
+    node: i-diving
+    ref: i-mukunda
+    short: "Мукунда"
+    label: "«Пятерица» для Акбара, Нью-Йорк"
+    note: "Миниатюра, приписываемая Мукунде. Указан инвентарный номер листа в Метрополитен-музее."
+  - id: walters
+    family: art
+    node: i-watchtower
+    ref: i-mirror
+    short: "W.623"
+    label: "«Зерцало Искандера», Балтимор"
+    note: "Одна миниатюра из рукописи W.623 по описанию Художественного музея Уолтерса."
+  - id: walters-life
+    family: art
+    node: ms-walters-607
+    ref: m-walters
+    short: "W.607"
+    label: "«Пятерица» Низами, Балтимор"
+    note: "Лист 258b рукописи W.607. В описании музея Уолтерса различаются дата списка и более позднее обновление живописи."
+  - id: cpg
+    family: art
+    node: ms-heidelberg
+    ref: m-enikel
+    also: [ms-heidelberg-cat]
+    short: "Cpg 336"
+    label: "«Всемирная хроника» Эникеля, Гейдельберг"
+    note: "Миниатюра на листе 152r. Текст хроники и иллюстрированная рукопись относятся к разному времени."
+  - id: emda
+    family: art
+    node: ms-emda
+    ref: o-binyam
+    short: "EMDA"
+    label: "«Зена Эскендер», Годжам"
+    note: "Миниатюры рукописи из Годжама, EMDA 00208. Указана страница публикации Й. Биньяма с воспроизведением."
+  - id: josephus
+    family: history
+    node: g-josephus
+    ref: g-josephus
+    short: "Иосиф"
+    label: "Иосиф Флавий, «Иудейские древности»"
+    note: "Книга XI, глава 8, перевод Г. Г. Генкеля. Эпизод встречи первосвященника с царём и рассказ о книге Даниила."
+  - id: sallam
+    family: asia
+    node: i-routes
+    ref: m-sallam
+    also: [i-velikhanova]
+    short: "Саллам"
+    label: "Ибн Хордадбех, рассказ Саллама"
+    note: "Страница английского перевода у ван Донзела и Шмидта, начало рассказа на с. 162 арабского издания де Гуе."
+  - id: yoma
+    family: east
+    node: o-josephus
+    ref: o-yoma
+    short: "Йома"
+    label: "Вавилонский Талмуд, Йома"
+    note: "Лист 69a, деление электронной библиотеки Sefaria. Рассказ о походе к Иерусалиму и встрече у Антипатриды."
+  - id: tamid
+    family: east
+    node: o-tamid
+    ref: o-tamid-text
+    short: "Тамид"
+    label: "Вавилонский Талмуд, Тамид"
+    note: "Листы 32a–32b, деление электронной библиотеки Sefaria. Описано путешествие к вратам Эдема."
+  - id: heb-london
+    family: east
+    node: o-heb-london
+    manuscript: ms-heb-london
+    ref: o-london
+    secondary: o-gate-study
+    short: "Лондон 145"
+    label: "Роман на иврите, Лондон"
+    note: "Версия по рукописи Jews’ College 145. Рассказ о горах приведён по сопоставлению А. Кленчар. Указаны страницы статьи."
+  - id: heb-paris
+    family: east
+    node: o-heb-paris
+    manuscript: ms-heb-paris
+    ref: o-paris
+    secondary: o-gate-study
+    short: "Париж 671"
+    label: "Роман на иврите, Париж, Hébreu 671.5"
+    note: "Версия, изданная В. ван Беккумом в 1994 году. Указаны страницы исследования А. Кленчар и лист парижской рукописи."
+  - id: bonfils
+    family: east
+    node: o-bonfils
+    manuscript: ms-heb-bonfils
+    ref: o-kazis
+    also: [o-gate-study]
+    short: "Бонфис"
+    label: "Бонфис, «Деяния Александра»"
+    note: "Версия на иврите по рукописи Hébreu 750.3. Страницы английского перевода И. Казиса (1962). На с. 59–60 и 143 есть восполнения по латыни (см. с. 54). Чтения опираются на сохранившийся текст. Изречения у гроба входят в отдельную часть сборника."
+  - id: iter
+    family: latin
+    node: l-paradise
+    ref: l-iter
+    short: "К раю"
+    label: "«Путешествие в рай»"
+    note: "Латинское повествование Alexandri Magni iter ad paradisum. Страницы издания Цахера 1859 года."
+  - id: grevena
+    family: tales
+    node: f-bucephalus
+    ref: f-taietti
+    short: "Гревена"
+    label: "Греческое предание о Венетикосе"
+    note: "Региональное предание по статье Г. Тайетти со ссылкой на Г. Спиридакиса."
+  - id: masson
+    family: tales
+    node: f-asia
+    ref: f-masson
+    short: "Ср. Азия"
+    label: "Средняя Азия, записи М. Е. Массона"
+    note: "Страницы публикации о преданиях конца XIX — начала XX века."
+  - id: khem
+    family: tales
+    node: f-caucasus
+    ref: m-khem
+    short: "Арм. сказ."
+    label: "Армянские рассказы о рогатом царе"
+    note: "Сопоставление вариантов по статье Э. Хемчян. Это фольклорный материал, отдельный от книжного романа."
+  - id: zonaras
+    family: chronicles
+    node: g-zonaras
+    ref: g-fontes
+    also: [g-zonaras]
+    short: "Зонара"
+    label: "Иоанн Зонара, «Сокращение историй»"
+    note: "Книга IV, главы по Диндорфу. Для иерусалимской встречи Зонара возвращается к событиям похода уже после сообщения о смерти царя."
+  - id: gymnosophists
+    family: egypt
+    node: g-gymnosophists
+    manuscript: wis-papyrus
+    ref: wis-wilcken
+    also: [wis-berlin]
+    short: "P. 13044"
+    label: "Беседа с гимнософистами, P. 13044 R"
+    note: "Берлинский папирус. Столбцы и строки указаны по изданию У. Вилькена."
+  - id: potter
+    family: egypt
+    node: g-potter
+    manuscript: ms-rainer
+    ref: g-potter-en
+    also: [g-koenen]
+    short: "Оракул"
+    label: "«Оракул горшечника»"
+    note: "Греческое пророчество. Его город у моря обычно отождествляют с Александрией. Это сопоставление со знамениями в романе."
+  - id: dream
+    family: egypt
+    node: g-egypt
+    manuscript: ms-nectanebo
+    ref: g-dream
+    also: [ms-nectanebo-record]
+    short: "Сон"
+    label: "«Сон Нектанеба», греческий текст"
+    note: "Отдельный рассказ. На странице Attalus греческая версия UPZ I 81 помещена под литерой B."
+  - id: libanius
+    family: rhetoric
+    node: wis-libanius
+    ref: wis-gibson
+    short: "Либаний"
+    label: "Прогимнасмы из корпуса Либания"
+    note: "Первая хрия. Разворот греческого текста и английского перевода К. Гибсона."
+  - id: theon
+    family: rhetoric
+    node: wis-theon
+    ref: wis-kennedy
+    short: "Теон"
+    label: "Элий Теон, «Прогимнасмы»"
+    note: "Пример ответа жестом в главе о хрии. Страница перевода Дж. Кеннеди."
+  - id: seneca
+    family: rhetoric
+    node: wis-seneca
+    ref: wis-edward
+    short: "Сенека"
+    label: "Сенека Старший, «Суазории»"
+    note: "Первая суазория. Советы царю сочинены риторами как учебное упражнение."
+  - id: dio
+    family: rhetoric
+    node: wis-dio
+    ref: wis-dio-four
+    short: "Дион"
+    label: "Дион Хрисостом, четвёртая речь о царской власти"
+    note: "Беседа Диогена и Александра. Параграфы по изданию Loeb."
+  - id: sayings
+    family: rhetoric
+    node: wis-sayings
+    ref: wis-apoph-ru
+    also: [wis-babbitt]
+    short: "Изреч."
+    label: "«Изречения царей и полководцев»"
+    note: "Сборник под именем Плутарха, отдельный от жизнеописания Александра. Номер изречения в разделе об Александре у М. Л. Гаспарова."
+  - id: samaria
+    family: east
+    node: oe-samaria
+    ref: oe-crane
+    short: "Самар."
+    label: "Самаритянская «Книга Иисуса Навина»"
+    note: "В главе XLVI английского перевода О. Т. Крейна встреча происходит у Наблуса. Отдельно рассказано о путешествиях царя в темноту и в небо."
+  - id: leopoldov
+    family: tales
+    node: f-saratov
+    ref: f-afan
+    short: "Саратов"
+    label: "Запись А. Леопольдова, Саратовская губерния"
+    note: "№ 318 в сборнике А. Н. Афанасьева. В тексте говорится о заточённых народах без указания их имён."
+  - id: gorgona
+    family: tales
+    node: f-karkavitsas
+    ref: f-karka
+    short: "Горгона"
+    label: "А. Каркавицас, «Горгона»"
+    note: "Греческий литературный рассказ в форме воспоминаний моряка. Весь рассказ и развязка в издании 1924 года."
+  - id: flight-note
+    family: slavic
+    node: ms-efrosin
+    ref: ms-efr-nlr
+    also: [s-lurie]
+    short: "Л. 502"
+    label: "Рассказ о полёте из сборника Кир.-Бел. 11/1088"
+    note: "Отдельный отрывок в сборнике Ефросина. Лист 502 по описанию РНБ и археографическому обзору в издании 1965 года, с. 187."
+  - id: gemstones
+    family: slavic
+    node: s-jerusalem
+    ref: s-jerusalem-study
+    short: "Летоп. II"
+    label: "«Летописец Еллинский и Римский», вторая редакция"
+    note: "Вставки из Амартола и Епифания в пересказе С. Торрес Прието. Страницы статьи, отдельно от текста первой редакции по Истрину."
+
+nodes:
+  - id: l-ovid
+    parent: l-authors
+    label: 'Овидий · «Метаморфозы»'
+    date: 'Начало I в. н. э. · латинский'
+    text: 'О тайне Мидаса рассказывается в XI книге. Сопоставьте рассказ Овидия с преданиями об Искандере и цирюльнике. В обоих случаях тайна доверена земле, но разглашают её по-разному.'
+    refs: [m-ovid, m-khem]
+  - id: i-routes
+    parent: i-arabic
+    label: 'Ибн Хордадбех · «Книга путей и стран»'
+    date: 'IX в. · арабский'
+    text: 'Географ приводит рассказ Саллама Переводчика о поисках преграды от Гога и Магога. В повествовании халиф поручает посланцу узнать, что стало со стеной, которую когда-то возвёл Двурогий.'
+    refs: [i-velikhanova, m-sallam]
+  - id: l-pliny
+    parent: l-authors
+    label: Плиний Старший
+    date: I в. · Естественная история, VIII.64
+    text: 'В рассказе о лошадях Плиний сообщает, сколько стоил конь Александра и почему получил своё имя. По его версии, Буцефал различал всадников, когда на него надевали царское седло.'
+    refs: [hist-pliny]
+  - id: l-gellius
+    parent: l-authors
+    label: Авл Геллий
+    date: II в. · Аттические ночи, V.2
+    text: 'У Геллия конь ещё успевает вынести Александра из боя. В короткой главе о Буцефале собраны и другие рассказы. Указывая цену покупки, автор ссылается на Харета.'
+    refs: [hist-gellius]
+  - id: g-malalas
+    parent: g-history
+    label: Иоанн Малала
+    date: VI в. · Антиохия и Константинополь
+    text: 'Из истории о перестановке ролей царя и посла хронист делает задачу на узнавание. Кандака видит приметы, о которых ей сказали заранее. В том же рассказе меняется и география её царства.'
+    refs: [hist-kholod]
+  - id: g-nikiu
+    parent: orient
+    label: Иоанн Никиуский
+    date: VII в. · Египет · текст сохранился на геэзе
+    text: 'Египетский хронист рассказывает о завоевателе в двух главах. В главе LIX Александр прибывает с лазутчиками к царице Абиссинии. За пленением следует брак. М. М. Холод сопоставляет эту версию с греческой хроникой Малалы.'
+    refs: [hist-charles, hist-kholod]
+  - id: s-panoria
+    parent: slavic
+    label: "«От Александра Макидонского»"
+    date: "Сказание о Панории · XV в."
+    text: "Ефросин переписал сказание о Панории в сборнике Кир.-Бел. 22/1099, л. 505–506. Его Сербская Александрия находится в другом сборнике. Здесь ожившая рыба выдаёт тайну воды. Дочь царя Панория завладевает ею, обретает бессмертие и становится невидимой."
+    refs: [s-lurie, ms-efr-nlr]
+  - id: ms-royal-a
+    parent: ms-french
+    label: Лондон · Royal 20 A V
+    date: Первая четверть XIV в. · французская проза
+    text: 'На л. 9v трёхрогий Буцефал преклоняет колени перед юным царём. На л. 70v четыре грифона поднимают Александра в небо. В следующем путешествии на л. 71v с ним уже совсем другие спутники — петух, кот и собака.'
+    refs: [m-royal, w-hilka]
+
+books:
+  - id: i-velikhanova
+    kind: translation
+    short: 'Велиханова · 1986'
+    cite: 'Ибн Хордадбех. *Книга путей и стран* / пер. с арабского, комментарии, исследование, указатели и карты Н. Велихановой. Баку: Элм, 1986.'
+    url: 'https://www.preslib.az/en/book/Q7FhT2P1xUqrEot'
+  - id: ms-ox-inventory
+    kind: edition
+    short: 'Бодлиана · состав'
+    cite: 'Oxford, Bodleian Libraries. *MS. Bodl. 264*. Medieval Manuscripts in Oxford Libraries. Электронная опись. Французская часть с редакцией Александра Парижского и продолжениями, английская поэма о Диндиме.'
+    url: 'https://github.com/bodleian/medieval-mss/blob/master/collections/Bodl/MS_Bodl_264.xml'
+  - id: w-marin
+    kind: edition
+    short: 'Marcos Marín · 2000'
+    cite: '*Libro de Alexandre* / estudio y edición de Francisco Marcos Marín. Alicante: Biblioteca Virtual Miguel de Cervantes, 2000. Пересмотренное электронное издание по книге Madrid: Alianza, 1987, при участии Julia Bernal и Antoni Biosca.'
+    url: 'https://www.cervantesvirtual.com/obra/libro-de-alexandre--0/'
+  - id: w-gallardo
+    kind: study
+    cite: 'Gallardo Luque A. Bucéfalo como unicornio en la miniatura medieval // *Revista Digital de Iconografía Medieval*. 2018. Vol. X, n.º 20. P. 73–101.'
+    url: 'https://www.ucm.es/data/cont/docs/621-2019-01-16-7.%20Bucefalo%20%28digital%29.pdf'
+  - id: w-kent-and
+    kind: edition
+    short: 'Foster, Short · 1976–1977'
+    cite: 'Thomas of Kent. *The Anglo-Norman «Alexander». Le Roman de toute chevalerie* / ed. B. Foster with the assistance of I. Short. London: Anglo-Norman Text Society, 1976–1977. Электронное издание в Textbase, Anglo-Norman Dictionary.'
+    url: 'https://anglo-norman.net/textbase-browse/alexander'
+  - id: hist-pliny
+    kind: translation
+    short: 'Rackham · 1952'
+    cite: 'Pliny the Elder. *Natural History*, VIII.64, § 154 / trans. H. Rackham. 1952. Текст перевода с небольшими изменениями на Attalus.'
+    url: 'https://www.attalus.org/translate/pliny_hn8b.html#154'
+  - id: hist-gellius
+    kind: translation
+    short: 'Rolfe · 1927'
+    cite: 'Aulus Gellius. *The Attic Nights*. Vol. I, V.2 / trans. J. C. Rolfe. Loeb Classical Library, 1927, rev. 1946. Электронное издание LacusCurtius.'
+    url: 'https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Gellius/5%2A.html#2.1'
+  - id: hist-kholod
+    kind: study
+    cite: 'Холод М. М. Александр Великий в «Хронике» Иоанна Никиуского // *Мнемон. Исследования и публикации по истории античного мира*. 2022. Вып. 22 (1–2). С. 223–243. С переводами фрагментов Иоанна Никиуского и Иоанна Малалы.'
+    url: 'https://grant.rscf.ru/file/pubs/file/00000000000000007138061_/file.pdf'
+  - id: hist-charles
+    kind: translation
+    cite: 'Charles R. H. (trans.). *The Chronicle of John, Bishop of Nikiu*. London: Williams & Norgate, 1916. Ch. LI, LIX.'
+    url: 'https://www.tertullian.org/fathers/nikiu2_chronicle.htm'
+  - id: hist-chinnock
+    kind: translation
+    cite: 'Arrian. *The Anabasis of Alexander* / trans. E. J. Chinnock. London: Hodder and Stoughton, 1884. Project Gutenberg, eBook 46976.'
+    short: 'Chinnock · 1884'
+    url: 'https://www.gutenberg.org/ebooks/46976'
+  - id: o-lemm
+    kind: edition
+    parallel: true
+    cite: 'Lemm O. von. *Der Alexanderroman bei den Kopten. Ein Beitrag zur Geschichte der Alexandersage im Orient. Text, Übersetzung, Anmerkungen*. St.-Pétersbourg, 1903. Коптский текст и немецкий перевод.'
+    url: 'https://www.prlib.ru/item/1969056'
+  - id: i-ganjoor
+    kind: edition
+    short: 'Фирдоуси · Ganjoor'
+    cite: 'Фирдоуси. *Шахнаме*. Разделы о Дарабе, Даре и Искандере. Персидский текст по частям // Ganjoor. Электронная публикация.'
+    url: 'https://ganjoor.net/ferdousi/shahname'
+  - id: i-venetis
+    kind: translation
+    cite: 'Venetis E. (trans.). *The Persian Alexander. The First Complete English Translation of the Iskandarnāma*. London, New York: I.B. Tauris, 2018. ISBN 9781784538798.'
+    url: 'https://www.bloomsbury.com/us/persian-alexander-9781784538798/'
+  - id: i-venetis-phd
+    kind: study
+    cite: 'Venetis E. *Iskandarnama: An Analysis of an Anonymous Medieval Persian Prose Romance*. PhD thesis. University of Edinburgh, 2006.'
+    url: 'https://era.ed.ac.uk/items/afe13c7f-f25f-47f6-92ab-0f020e07df48'
+
+bridges:
+  - [w-paris, ms-oxford, witness, [ms-ox-inventory, ms-ox-book], 'В первой части Bodl. 264 переписан роман в редакции Александра Парижского с дополнениями.']
+  - [w-vows, ms-oxford, witness, [ms-ox-inventory, ms-ox-book], 'Среди дополнений в оксфордском кодексе опись называет «Обеты павлина».']
+  - [m-midas, l-ovid, motif, [m-ovid], 'Овидий рассказывает о тайне ослиных ушей Мидаса и о тростнике, который её выдаёт.']
+  - [m-gates, i-routes, compare, [m-sallam, i-velikhanova], 'В «Книге путей и стран» Саллам рассказывает, как искал уже воздвигнутую преграду.']
+  - [l-pliny, l-gellius, compare, [hist-pliny, hist-gellius], 'Оба автора ограничивают исключительную верность коня особыми обстоятельствами. Плиний упоминает царское седло, Геллий — снаряжение для боя. Различается и цена покупки.']
+  - [g-composition, g-scenes, compare, [g-kroll, l-kuebler], 'Для сквозного чтения трёх книг можно начать с плана греческой редакции и сопоставить эпизоды с латинским романом.']
+  - [g-malalas, g-nikiu, compare, [hist-kholod], 'М. М. Холод обосновывает зависимость рассказа Иоанна Никиуского от Малалы. В эпизоде Кандаки меняются обстоятельства пленения.']
+  - [s-panoria, m-water, motif, [s-lurie], 'В приложении к изданию Сербской Александрии приведено отдельное сказание о воде, которую выпивает Панория.']
+  - [m-jerusalem, s-jerusalem, compare, [s-jerusalem-study], 'Вставки в русских хронографах позволяют проследить, как меняется рассказ о встрече с первосвященником.']
+  - [m-jerusalem, g-josephus, motif, [g-josephus], 'В XI книге «Иудейских древностей» Александр приходит в Иерусалим и беседует с первосвященником.']
+  - [m-jerusalem, o-geez, compare, [o-binyam, o-ethiopic-en], 'В эфиопском христианском жизнеописании рассказ о посещении Иерусалима объясняет дарование привилегий иудеям. Сравните с. 73–75 перевода Баджа.']
+  - [ms-royal-a, w-prose, witness, [m-royal, w-hilka], 'Опись Британской библиотеки относит этот экземпляр к французскому прозаическому роману и указывает параллельное издание Хилки.']
+  - [ms-royal-a, ms-london, compare, [m-royal, ms-bl-record], 'Обе описи ставят рядом подъём на грифонах и погружение. Сравните л. 70v–71v и 76v–77v.']
+
+# Одно ребро на пару «тема — свидетель», даже если совпадает несколько сцен.
+# Существующие сопоставления с развёрнутым комментарием сохраняют приоритет.
+# Уточнение only ограничивает более узкую тему. Так, не каждый полёт совершается на грифонах.
+episodePaths:
+  m-birth: [games]
+  m-throne: [wedding]
+  m-sea: [foundation]
+  m-alexandria: [foundation, meal, port-city, sacrifice, size, snake-city, sarapis]
+  m-diogenes: [sunlight, diogenes-athens, son-zeus]
+  m-ocean: [ocean, {id: hyphasis, compare: true}, {id: tide, compare: true}]
+  m-treasures: [treasures, {id: at-home, compare: true}]
+  m-terms: [suns]
+  i-advice: [advice]
+  m-porus: [duel, kingly, bells, hydaspes, statues, bucephalus, porus-letter]
+  f-gorgona: [sisters, kale]
+  m-camp: [proskynesis]
+  m-india: [duel]
+  m-encounters: [skin, calanus]
+  m-edge: [foals]
+  m-wonders: [dogheads, hoofprint, mountain-bird]
+  m-landmarks: [hoof, mint, lake-making, lake-horse, fruit-hoof, peri-cave, stone-horse, {id: carrier-hand, only: [yazgulom]}, {id: settlers, only: [darvaz]}]
+  m-lineages: [dynasty, settlers]
+  m-mirror: [mirror]
+  m-story: [preface, fortune, accursed, music-feast]
+  g-father: [fall, egg, exile, ammon, seal, dream, temple-dream, father-death, brothers, sun-son, son-zeus, marun]
+  g-bucephalus: [horse, man-eater, horse-oracle, horse-price, horse-name, horse-rider, horse-theft, duchipal, bucephalus, memorial, hoofprint, hoof, horse-revenge, horse-doctor, lake-horse, horse-line, stone-horse, fruit-hoof]
+  g-race: [race]
+  g-gifts: [toys, seeds, tribute]
+  g-darius: [last-darius, regicides]
+  g-sages: [riddles, dindimus, immortality, wise-treasure, dandamis, calanus]
+  g-india: [marvels, statues, six-hands, night, beast, duel, dragon, island, bells, {id: oracle, only: [nobili, nobili-d]}]
+  g-candace: [portrait, candace]
+  g-amazons: [amazons, river-women, amazons-history]
+  g-olympias: [last-letter, gold-statue, river-women, retreat, banquet, shroud]
+  g-death: [will, farewell, omen-baby, horse-revenge, carrier-hand, banquet]
+  oe-coffin: [funeral-sages]
+  m-jerusalem: [jerusalem, daniel, robe, temple-memorial]
+  m-water: [fish, kale, khidr, witch, cousin]
+  m-flight: [ascent]
+  m-dive: [descent]
+  m-barber: [barber]
+  m-horns: [horns, {id: barber, only: [masson, khem]}, lake-rider]
+  m-midas: [{id: barber, only: [ovid]}]
+  m-fish: [fish]
+  m-barrier: [{id: barrier, only: [quran, shahnameh, royal-a, royal-b, ethiopic, kent, ahmedi, leopoldov, epsilon]}, wall-quest]
+  m-animals: [{id: descent, only: [royal-a, royal-b, enikel]}]
+  m-griffins: [{id: ascent, only: [castile, leo, royal-a, royal-b, flight-note, wars, taliesin, enikel, nobili]}]
+  m-stone: [{id: scales, only: [iter, ethiopic, strassburg, enikel]}]
+  s-creatures: [dogheads, two-heads, winged, headless, giants, mushrooms, cold-fish]
+  m-plants: [seeds]
+  m-gates: [barrier, nations, wind-horns, wall-quest]
+  m-paradise: [scales, foals]
+  m-eye: [{id: scales, only: [tamid, iter, ethiopic, abai, strassburg]}]
+  m-khidr-guide: [khidr, khidr-crossing]
+
+# Краткая таблица на странице раздела. Заголовки и локаторы берутся из тех же чтений.
+synopsis: [fall, horse, race, toys, riddles, marvels, candace, amazons, will]

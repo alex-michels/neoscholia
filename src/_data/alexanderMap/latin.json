@@ -47,8 +47,8 @@
     },
     {
       "id": "l-metz",
-      "parent": "latin",
-      "label": "Мецская рукопись",
+      "parent": "ms-west",
+      "label": "Мец · утраченный сборник",
       "date": "Латинская историография",
       "text": "Имя города связано с местом хранения утраченного сборника. В нём рядом находились два разных рассказа о походах и о конце жизни Александра. Их продолжающуюся нумерацию важно отличать от нумерации книг Юлия Валерия.",
       "refs": [
@@ -61,7 +61,7 @@
     },
     {
       "id": "l-campaign",
-      "parent": "l-metz",
+      "parent": "l-authors",
       "label": "Мецская эпитома",
       "date": "§§ 1–86",
       "text": "Сжатый рассказ сосредоточен на восточных походах Александра. Этот текст полезен для проверки деталей, которые в романе превращаются в чудесные приключения. Испанский перевод Гильермо Априле снабжён введением и примечаниями.",
@@ -74,8 +74,8 @@
     },
     {
       "id": "l-will",
-      "parent": "l-metz",
-      "label": "Книга о смерти",
+      "parent": "l-authors",
+      "label": "«Книга о смерти Александра»",
       "date": "§§ 87–123",
       "text": "Кто приготовил яд, что успел распорядиться Александр и кому должна достаться власть? Рассказ об отравлении и завещании имеет собственную историю передачи. С греческим романом его связывают детали финала.",
       "refs": [
@@ -88,8 +88,8 @@
     },
     {
       "id": "l-route",
-      "parent": "latin",
-      "label": "Итинерарий Александра",
+      "parent": "l-authors",
+      "label": "«Итинерарий Александра»",
       "date": "IV в. · Констанций II",
       "text": "Автор представляет путь македонского царя римскому императору, которому предстоит столкнуться с Персией. Рассказ о походе становится наставлением правителю. Сопоставьте эту задачу с советами, вложенными позднее в уста Аристотеля.",
       "refs": [
@@ -107,6 +107,7 @@
       "text": "Согласно прологу, архипресвитер Лев привёз список греческой книги из Константинополя и по просьбе герцога Иоанна перевёл его на латынь. Изводы J¹, J² и J³ расширяют эту основу. Их нумерация не задаёт простую цепочку копий.",
       "refs": [
         "l-leo",
+        "l-arlima",
         "l-gorelov",
         "l-gilhaus",
         "l-kratz",
@@ -125,7 +126,8 @@
         "l-leo",
         "l-syn",
         "l-kratz"
-      ]
+      ],
+      "role": "redaction"
     },
     {
       "id": "l-j2",
@@ -137,7 +139,8 @@
         "l-j2-ed",
         "l-kratz",
         "l-syn"
-      ]
+      ],
+      "role": "redaction"
     },
     {
       "id": "l-j3",
@@ -151,7 +154,8 @@
         "l-j2-ed",
         "l-syn",
         "l-kratz"
-      ]
+      ],
+      "role": "redaction"
     },
     {
       "id": "l-small",
@@ -163,7 +167,8 @@
         "l-pfister",
         "l-gorelov",
         "l-kuebler"
-      ]
+      ],
+      "role": "section"
     },
     {
       "id": "l-india",
@@ -186,7 +191,7 @@
     {
       "id": "l-dindimus",
       "parent": "l-small",
-      "label": "Александр и Диндим",
+      "label": "Переписка с Диндимом",
       "date": "Collatio Alexandri cum Dindimo",
       "text": "Пять писем превращают встречу с брахманами в диспут. Царь, которому принадлежит весь мир, и мудрец, обходящийся без собственности, оспаривают представления друг друга о благой жизни.",
       "refs": [
@@ -199,7 +204,7 @@
     {
       "id": "l-paradise",
       "parent": "l-small",
-      "label": "Путешествие в рай",
+      "label": "«Путешествие в рай»",
       "date": "Iter ad paradisum · XII в.",
       "text": "У границы земного рая Александр получает камень, который перевешивает золото, пока его не покроют землёй. Толкователь узнаёт в нём человеческий глаз. Царь должен задуматься, что положит конец его желанию обладать миром.",
       "refs": [
@@ -240,7 +245,24 @@
       "refs": [
         "l-alexandreis",
         "l-townsend",
+        "l-townsend-rev",
         "a-medieval"
+      ]
+    },
+    {
+      "id": "l-authors",
+      "parent": "latin",
+      "role": "section",
+      "label": "Римские авторы и сборники",
+      "date": "История, риторика и учёная проза",
+      "text": "Курций Руф рассказывает о походе, Юстин сокращает труд Помпея Трога. Плиний и Геллий собирают примечательные сведения, а у Сенеки Старшего поход служит темой для учебной речи. В двух сочинениях из Мецской рукописи по-разному рассказано о последних годах царя.",
+      "refs": [
+        "hist-curtius",
+        "hist-justin",
+        "hist-pliny",
+        "hist-gellius",
+        "wis-edward",
+        "l-thomas"
       ]
     }
   ],
@@ -314,6 +336,13 @@
       "id": "l-leo",
       "kind": "edition",
       "cite": "Pfister F. (Hrsg.). *Der Alexanderroman des Archipresbyters Leo*. Sammlung mittellateinischer Texte 6. Heidelberg: Winter, 1913.",
+      "url": "https://resources.warburg.sas.ac.uk/pdf/neh2380b2329951.pdf#page=58"
+    },
+    {
+      "id": "l-arlima",
+      "kind": "study",
+      "short": "Arlima · Лев",
+      "cite": "*Leo da Napoli*. Archives de littérature du Moyen Âge (Arlima). Библиографический указатель рукописей, изданий и переводов.",
       "url": "https://www.arlima.net/il/leo_da_napoli.html"
     },
     {
@@ -359,8 +388,9 @@
     {
       "id": "l-pfister",
       "kind": "edition",
-      "cite": "Pfister F. (Hrsg.). *Kleine Texte zum Alexanderroman. Commonitorium Palladii, Briefwechsel zwischen Alexander und Dindimus, Brief Alexanders über die Wunder Indiens*. Heidelberg: Winter, 1910.",
-      "url": "https://www.arlima.net/ad/collatio_alexandri_cum_dindimo.html"
+      "cite": "Pfister F. (Hrsg.). *Kleine Texte zum Alexanderroman. Commonitorium Palladii, Briefwechsel zwischen Alexander und Dindimus, Brief Alexanders über die Wunder Indiens*. Heidelberg: Winter, 1910. Электронная копия Университетской библиотеки Вупперталя, 2026.",
+      "url": "https://elekpub.bib.uni-wuppertal.de/ubwretro/content/titleinfo/7502930",
+      "short": "Pfister · 1910"
     },
     {
       "id": "l-epistle",
@@ -374,7 +404,7 @@
       "kind": "edition",
       "parallel": true,
       "cite": "Steinmann M. *Alexander der Große und die „nackten Weisen“ Indiens. Der fiktive Briefwechsel zwischen Alexander und dem Brahmanenkönig Dindimus*. Berlin: Frank & Timme, 2012. Латинский текст с немецким переводом и комментарием.",
-      "url": "https://www.arlima.net/ad/collatio_alexandri_cum_dindimo.html"
+      "url": "https://www.frank-timme.de/en/programme/product/alexander_der_grosse_und_die_nackten_weisen_indiens"
     },
     {
       "id": "l-iter",
@@ -399,13 +429,19 @@
       "kind": "edition",
       "parallel": true,
       "cite": "Gautier de Châtillon. *Alexandréide* / éd. M. Colker, révision, trad. et notes J.-Y. Tilliette. Turnhout: Brepols, 2022.",
-      "url": "https://www.arlima.net/eh/gautier_de_chatillon/alexandreis.html"
+      "url": "https://www.brepols.net/products/IS-9782503594743-1"
     },
     {
       "id": "l-townsend",
       "kind": "translation",
-      "cite": "Townsend D. (trans.). *The Alexandreis of Walter of Châtillon: A Twelfth-Century Epic*. Philadelphia: University of Pennsylvania Press, 1997.",
-      "url": "https://www.arlima.net/eh/gautier_de_chatillon/alexandreis.html"
+      "cite": "Townsend D. (trans.). *The Alexandreis of Walter of Châtillon. A Twelfth-Century Epic*. Philadelphia: University of Pennsylvania Press, 1996. ISBN 9780812233476.",
+      "url": "https://www.pennpress.org/9780812233476/the-alexandreis-of-walter-of-chatilon/"
+    },
+    {
+      "id": "l-townsend-rev",
+      "kind": "translation",
+      "cite": "Townsend D. (ed., trans.). *The Alexandreis. A Twelfth-Century Epic*. Peterborough, Ont.: Broadview Press, 2006. ISBN 9781551116761. Переработанный английский перевод с историческими документами и фрагментами других латинских поэм.",
+      "url": "https://broadviewpress.com/product/the-alexandreis/"
     },
     {
       "id": "l-thomas",
@@ -416,8 +452,8 @@
     {
       "id": "l-syn",
       "kind": "edition",
-      "cite": "Bergmeister H.-J. (Hrsg.). *Die Historia de preliis Alexandri Magni (Der lateinische Alexanderroman des Mittelalters). Synoptische Edition der Rezensionen des Leo Archipresbyter und der interpolierten Fassungen J¹, J², J³ (Buch I und II)*. Meisenheim am Glan: Hain, 1975.",
-      "url": "https://bmcr.brynmawr.edu/2014/2014.05.09/"
+      "cite": "Bergmeister H.-J. (Hrsg.). *Die Historia de preliis Alexandri Magni (Der lateinische Alexanderroman des Mittelalters). Synoptische Edition der Rezensionen des Leo Archipresbyter und der interpolierten Fassungen J¹, J², J³ (Buch I und II)*. Meisenheim am Glan: Hain, 1975. ISBN 9783445012043.",
+      "url": "https://books.google.com/books/about/Die_Historia_de_Preliis_Alexandri_Magni.html?id=P2kOzQEACAAJ"
     }
   ]
 }

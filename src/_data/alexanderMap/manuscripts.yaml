@@ -2,59 +2,146 @@ nodes:
   - id: manuscripts
     parent: root
     label: 'Рукописи и миниатюры'
-    date: 'Списки и отдельные листы'
-    text: 'Сравните, как художник во Фландрии представляет Индию, а мастер из Герата — пир Искандара. В библиографии ссылки ведут к цифровым копиям книг, отдельным листам и музейным описаниям. После номера листа r означает лицевую сторону, v — оборот.'
+    date: "Папирусы, кодексы и отдельные листы"
+    text: "Списки сгруппированы по языкам текстов. Карточка показывает, где хранится рукопись и что в ней можно увидеть. Откройте связь с произведением, чтобы перейти к другим версиям. В обозначениях листов r означает лицевую сторону, v — оборот. В библиографии есть цифровые копии, отдельные миниатюры и музейные описания."
     refs: [ms-politics, ms-ross, ms-ox-book, ms-getty-leaf, ms-nizami-feast]
   - id: ms-venice
-    parent: manuscripts
+    parent: ms-greek
     label: 'Венеция · кодекс 05'
     date: 'XIV в. · греческий'
-    text: 'На листе 1r изображён император. Повреждённая надпись не сохранила имени, и отождествление с Алексеем III Трапезундским остаётся гипотезой. Греческий институт насчитывает в кодексе 250 миниатюр и предлагает интерактивный пересказ по их мотивам.'
-    refs: [ms-ven-codex, ms-ven-app, ms-tarlescu]
+    text: 'В Греческом институте хранится иллюстрированная рукопись редакции γ. На листе 1r изображён император. Повреждённая надпись не сохранила имени, и отождествление с Алексеем III Трапезундским остаётся гипотезой. Греческий институт насчитывает в кодексе 250 миниатюр и предлагает интерактивный пересказ по их мотивам.'
+    refs: [ms-ven-codex, ms-ven-app, ms-tarlescu, ms-pin-gamma]
+  - id: ms-marciana
+    parent: ms-greek
+    label: 'Венеция · Marc. gr. Z. 408'
+    date: 'Библиотека Марчиана · 1388–1392 гг. по Pinakes'
+    text: 'Сборник gr. Z. 408 (coll. 0672) хранит византийскую стихотворную версию романа на л. 16–142. Другая венецианская рукопись, кодекс 05 Греческого института, известна миниатюрами к прозаическому роману.'
+    refs: [ms-poem-record, g-aerts, g-matzukis, ms-pin-gamma]
   - id: ms-oxford
-    parent: manuscripts
+    parent: ms-english
     label: 'Оксфорд · Bodl. 264'
     date: 'XIV–XV вв. · французский и английский'
-    text: 'За фламандской частью с французским романом (л. 3r–208v) следует английский рассказ о переписке Александра с Диндимом (л. 209–215). Перелистните книгу к самому началу. Тот же английский художник, что иллюстрировал переписку, оформил и лист 1r.'
-    refs: [ms-ox-book, ms-ox-part]
+    text: "Французская часть (л. 3r–208v) содержит роман в редакции Александра Парижского с дополнениями, в том числе «Обетами павлина». Затем следует английский рассказ о переписке Александра с Диндимом (л. 209–215). Тот же английский художник, что иллюстрировал переписку, оформил и лист 1r."
+    refs: [ms-ox-book, ms-ox-part, ms-ox-inventory, w-b-skeat]
   - id: ms-london
-    parent: manuscripts
+    parent: ms-french
     label: 'Лондон · Royal 20 B XX'
     date: 'около 1420–1425 гг. · Париж'
     text: 'Два соседних листа переносят царя с неба на дно моря. На л. 76v шесть грифонов поднимают на цепях деревянную клеть с Александром. На л. 77v царя спускают под воду в бочке. В увеличенном фрагменте второй миниатюры разглядите спутников царя — кота и петуха.'
     refs: [ms-bl-record, ms-bl-flight, ms-bl-detail]
   - id: ms-paris
-    parent: manuscripts
+    parent: ms-french
     label: 'Париж · Français 9342'
     date: '1447–1448 гг. · Монс'
     text: 'На л. 5 изображён герцог Бургундский Филипп Добрый, которому подносят книгу. Перед тем как показать деяния древнего царя, миниатюрист показывает двор читателя. У BnF доступны и этот лист с пояснениями, и цифровая копия рукописи.'
     refs: [ms-paris-book, ms-paris-front]
   - id: ms-getty
-    parent: manuscripts
+    parent: ms-french
     label: 'Гетти · Ludwig XV 8'
     date: 'около 1470–1475 гг. · Фландрия'
     text: 'На л. 204 Александр уже внутри индийского города, а его спутники остались за стеной. Художник показывает стену в разрезе, и зритель видит обе группы сразу. Мастер иллюстрировал французский перевод Квинта Курция Руфа, у которого поход царя получил собственное литературное воплощение.'
-    refs: [ms-getty-leaf, ms-getty-work, hist-curtius]
+    refs: [ms-getty-leaf, ms-getty-work, hist-curtius, ms-getty-bagoas, ms-getty-orsines]
   - id: ms-shahnama
-    parent: manuscripts
-    label: '«Шахнаме» · два листа'
+    parent: ms-east
+    label: "Нью-Йорк · Met 1974.290.32"
     date: 'около 1330–1340 гг. · Иран'
-    text: 'В нью-йоркском Метрополитен-музее хранятся две миниатюры к поэме Фирдоуси. На одной царь слушает брахманов, избравших простую жизнь. На второй с Искандаром говорит птица и указывает путь к вершине, где он узнает о близкой смерти.'
+    text: "На миниатюре к «Шахнаме» Искандар беседует с брахманами в простой одежде, с листьями на головах. Метрополитен-музей предположительно связывает этот лист с Исфаханом. Сцену на горе ищите под отдельным номером 1974.290.33."
     refs: [ms-shah-brahmins, ms-shah-bird]
   - id: ms-khamsa
-    parent: manuscripts
-    label: 'Низами · миниатюры Герата'
-    date: 'конец XV – начало XVI в. · персидский'
-    text: 'На листе из собрания Фрира Ильяс и Хизр находят источник жизни, когда в воде оживает сушёная рыба. Искандар ищет тот же источник. Другая рукопись «Хамсе», датированная 1524–1525 годами, показывает пир царя на л. 321b.'
+    parent: ms-east
+    label: 'Вашингтон · Фрир F1937.24'
+    date: 'Герат · конец XV в. · персидский'
+    text: 'На листе «Хамсе» Низами из собрания Фрира Ильяс и Хизр находят источник жизни, когда в воде оживает сушёная рыба. Искандар ищет тот же источник. Для сравнения откройте лист с пиром из другой гератской рукописи в Нью-Йорке.'
     refs: [ms-nizami-water, ms-nizami-feast]
+  - id: ms-khamsa-feast
+    parent: ms-east
+    label: 'Нью-Йорк · Met 13.228.7.16'
+    date: 'Герат · 1524–1525 гг. · персидский'
+    text: 'На л. 321b «Хамсе» Низами изображён пир Александра. Инструменты музыкантов и тюрбаны участников позволяют рассмотреть праздничный быт времени художника. Каллиграф рукописи — Султан Мухаммад Нур.'
+    refs: [ms-nizami-feast]
   - id: ms-petersburg
-    parent: manuscripts
+    parent: ms-slavic
     label: 'Петербург · Вяз. Q. 108'
     date: 'XVIII в. · церковнославянский'
     text: 'Небольшая рукопись из Российской национальной библиотеки насчитывает 178 листов и 49 миниатюр. Текст написан полууставом. В постраничной копии можно проследить, на каких поворотах рассказа переписчик оставлял место для рисунка.'
     refs: [ms-nlr-book, ms-nlr-record]
+  - id: ms-greek
+    parent: manuscripts
+    role: section
+    label: "Греческие рукописи"
+    date: "Кодексы греческого романа"
+    text: "Парижский список A передаёт раннюю форму романа, лейденский L относится к семье β. У венецианских рукописей важно различать библиотеки. В Греческом институте хранится иллюстрированный кодекс 05, а в Марчиане можно сопоставить прозу λ и стихотворную поэму. Папирусы собраны в соседней группе."
+    refs: [wis-berlin, ms-a-record, ms-l-record, g-b17, ms-ven-codex, ms-poem-record, ms-pin-lambda]
+  - id: ms-west
+    parent: manuscripts
+    role: section
+    label: "Западноевропейские рукописи"
+    date: "Латинские и народные языки Европы"
+    text: "В Мецском сборнике соседствовали две латинские книги. В оксфордском Bodl. 264 переписаны французские и английские стихи. Группы помогают найти рукопись, а связи показывают, какие произведения можно прочесть в ней."
+    refs: [l-thomas, ms-nowell-record, ms-bl-record, m-royal, ms-getty-work]
+  - id: ms-east
+    parent: manuscripts
+    role: section
+    label: "Армянские и персидские рукописи"
+    date: "Проза, поэзия и миниатюры"
+    text: "Армянские списки показывают, как в прозу включали стихи и где оставляли место для рисунков. В рукописях персидских поэм можно сравнить сцены поисков воды, создания зеркала и путешествия под воду."
+    refs: [o-kafa-1, o-ms473, ms-nizami-water, i-mirror, i-mukunda]
+  - id: ms-slavic
+    parent: manuscripts
+    role: section
+    label: "Славянские и румынские рукописи"
+    date: "Сборники и лицевые списки"
+    text: "У Ефросина роман и дополнительные рассказы сохранились в двух сборниках. Отдельно представлены иллюстрированные списки из Библиотеки Академии наук и Российской национальной библиотеки. В Бухаресте хранится список румынской «Александрии» из сборника 1620 года."
+    refs: [ms-efr-nlr, s-lurie, s-veselov, ms-nlr-record, s-grigoriu]
+  - id: ms-barocci
+    parent: ms-greek
+    label: "Оксфорд · Barocci 17"
+    date: "Первая половина XIII в. · греческий"
+    text: "В Бодлианской библиотеке хранится список редакции ε. По описи Pinakes роман занимает листы 1–109. Цифровая копия позволяет рассмотреть сам кодекс. Номера параграфов на карте относятся к изданию Трумпфа."
+    refs: [g-b17, ms-ox-barocci, g-franchi19, g-trumpf]
+  - id: ms-efrosin
+    parent: ms-slavic
+    label: "РНБ · Кир.-Бел. 11/1088"
+    date: "Сборник Ефросина · XV в."
+    text: "Здесь переписана Сербская Александрия. Её текст заканчивается хронологическим расчётом на л. 194. На л. 483–485 об. помещено отдельное «Слово о рахманах». На л. 502 читается отрывок о полёте царя. Эти дополнения занимают свои места в сборнике за пределами романа."
+    refs: [ms-efr-nlr, s-lurie]
+  - id: ms-panoria
+    parent: ms-slavic
+    label: "РНБ · Кир.-Бел. 22/1099"
+    date: "Сборник Ефросина · XV в."
+    text: "На листах 505–506 помещено сказание о дочери Александра. В издании 1965 года оно напечатано в приложении на с. 141–142. С этой рукописью можно сопоставить другой сборник Ефросина, содержащий Сербскую Александрию."
+    refs: [ms-efr-nlr, s-lurie]
+
+bridges:
+  - [ms-venice, g-gamma, witness, [ms-pin-gamma, ms-ven-codex], 'Греческий текст XIV века в кодексе 05 Венецианского института отнесён в Pinakes к редакции γ.']
+  - [ms-marciana, g-poem, witness, [ms-poem-record, g-aerts], 'Стихотворный текст сохранился на л. 16–142 в венецианской рукописи gr. Z. 408.']
+  - [ms-marciana, ms-venice, compare, [ms-poem-record, ms-pin-gamma], 'В Марчиане хранится стихотворная переработка, а в Греческом институте — проза редакции γ с миниатюрами.']
 
 books:
+  - id: ms-getty-bagoas
+    kind: edition
+    short: 'Гетти · л. 133v'
+    cite: 'Los Angeles, J. Paul Getty Museum, Ms. Ludwig XV 8 (83.MR.178), fol. 133v. *Bagoas/Bagoe Pleads on Behalf of Nabarzanes*. Около 1470–1475 гг. Миниатюра и описание сцены во французском переводе Васко да Лусены.'
+    url: 'https://www.getty.edu/art/collection/object/103SBD'
+  - id: ms-getty-orsines
+    kind: edition
+    short: 'Гетти · л. 226'
+    cite: 'Los Angeles, J. Paul Getty Museum, Ms. Ludwig XV 8 (83.MR.178), fol. 226. *Orsines Presenting a Gift to Alexander and the Execution of Orsines*. Около 1470–1475 гг. Миниатюра и описание.'
+    url: 'https://www.getty.edu/art/collection/object/103SBK'
+  - id: ms-pin-gamma
+    kind: edition
+    short: 'Pinakes · γ'
+    cite: 'Institut de recherche et d’histoire des textes. *Pinakes*. Notice 491. Callisthenes (pseudo), Historia Alexandri Magni. Recensio γ. В том числе Venezia, Istituto Ellenico, Mss. 05.'
+    url: 'https://pinakes.irht.cnrs.fr/notices/recension/491/'
+  - id: ms-poem-record
+    kind: edition
+    short: 'Pinakes · Marc. 408'
+    cite: 'Institut de recherche et d’histoire des textes. *Pinakes*. Notice 496. Callisthenes (pseudo), Historia Alexandri Magni. Recensio Byzantina poetica. Venezia, Biblioteca Nazionale Marciana, gr. Z. 408, ff. 16–142.'
+    url: 'https://pinakes.irht.cnrs.fr/notices/recension/496/'
+  - id: g-matzukis
+    kind: study
+    cite: 'Matzukis C. The Alexander Romance in the Codex Marcianus 408. New Perspectives for the Date 1388: Hellenic Consciousness and Imperial Ideology // *Byzantinische Zeitschrift*. 2006. Vol. 99, no. 1. P. 109–117.'
+    url: 'https://doi.org/10.1515/BYZS.2006.109'
   - id: ms-ross
     kind: study
     cite: 'Ross D. J. A. *Alexander Historiatus. A Guide to Medieval Illustrated Alexander Literature*. Frankfurt am Main: Athenäum, 1988.'
@@ -152,3 +239,13 @@ books:
     kind: study
     cite: 'Pérez-Simon M. The Medieval Alexander: Art and Politics // Stoneman R. (ed.). *A History of Alexander the Great in World Culture*. Cambridge: Cambridge University Press, 2022. P. 143–166.'
     url: 'https://doi.org/10.1017/9781316711798.008'
+  - id: ms-efr-nlr
+    kind: edition
+    short: 'РНБ · Сборники Ефросина'
+    cite: 'Российская национальная библиотека. *Энциклопедические сборники XV века книгописца Ефросина. Литературное наследие Ефросина*. Кир.-Бел. 11/1088, л. 194, 483–485 об., 502. Кир.-Бел. 22/1099, л. 505–506. Описание и цифровые копии.'
+    url: 'https://expositions.nlr.ru/facsimile/EfrosinManuscripts/RA6838/literaturnoe-nasledie-efrosina'
+  - id: ms-ox-barocci
+    kind: edition
+    short: 'Оксфорд · Barocci 17'
+    cite: 'Oxford, Bodleian Library. *MS. Barocci 17. Ps.-Callisthenes, Historia Alexandri Magni, recension epsilon*. Digital Bodleian. Цифровая копия рукописи.'
+    url: 'https://digital.bodleian.ox.ac.uk/objects/44cebd0c-c046-486c-806c-2552a6ed47a2/'

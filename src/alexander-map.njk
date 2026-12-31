@@ -3,8 +3,8 @@ title: "Карта преданий об Александре"
 description: "Интерактивная карта Романа об Александре и народных преданий. Языки, редакции, сюжеты и научная библиография с переходами к изданиям и переводам."
 permalink: alexander-map.html
 nav: library
-styles: ["alexander-map", "alexander-graph"]
-scripts: ["alexander-graph", "alexander-map"]
+styles: ["alexander-map", "alexander-graph", "alexander-episodes"]
+scripts: ["alexander-graph", "alexander-episodes", "alexander-map"]
 crumbs:
   - { label: "Библиотека", href: "library.html" }
   - { label: "Роман об Александре", href: "alexander.html" }
@@ -14,9 +14,10 @@ crumbs:
 {%- set atlas = alexanderMap | makeAtlas(catalogue.alexander.catalogue.items) -%}
 <header class="atlas-head">
   <h1>Карта преданий об&nbsp;Александре</h1>
-  <p>Начните с традиции, откройте общий граф или проследите связи между текстами. Для каждого сопоставления указаны источники.</p>
+  <p>Проследите связи между текстами или сравните один сюжет в разных версиях. У каждого сопоставления есть ссылка на источник.</p>
   <nav aria-label="На странице">
     <a href="#guide">Путеводитель · {{ atlas.nodes.length }}</a>
+    <a class="motif-to" id="all-episodes" href="#episode-index">Эпизоды · {{ atlas.episodes.size }}</a>
     <a href="#books">Библиография · {{ atlas.count }}</a>
     <a href="?view=links#node-root" id="all-links" hidden>Все связи · {{ atlas.connections }}</a>
     <a href="?view=graph#node-root" id="all-graph" hidden>Общий граф</a>
@@ -31,9 +32,11 @@ crumbs:
       <button type="button" aria-pressed="true" id="show-branches">Ветви</button>
       <button type="button" aria-pressed="false" id="show-links">Связи</button>
       <button type="button" aria-pressed="false" id="show-graph" hidden>Граф</button>
+      <button type="button" aria-pressed="false" id="show-motifs" hidden>Эпизоды</button>
       <button type="button" aria-pressed="false" id="show-books">Работы</button>
     </div>
-    <div class="atlas-search">
+    <div class="atlas-search" id="ep-find" hidden><label class="sr-only" for="find-episode">Поиск по эпизодам и чтениям</label><input id="find-episode" type="search" class="field" autocomplete="off" placeholder="Поиск по эпизодам" aria-controls="ep-matrix"></div>
+    <div class="atlas-search" id="map-find">
       <label for="find-node" class="sr-only">Поиск по узлам, авторам и работам</label>
       <input type="search" class="field" placeholder="Сюжет, автор или работа" id="find-node" autocomplete="off" aria-controls="matches">
       <div id="matches" hidden></div>
@@ -41,15 +44,53 @@ crumbs:
   </div>
   <div class="atlas-body">
     <div class="atlas-space">
+      <div id="motif-view" hidden>
+        <div class="ep-tools" role="group" aria-label="Сравнить эпизоды">
+          <select id="ep-group" class="field" aria-label="Группа эпизодов">
+            <option value="">Все сюжеты</option>
+            {% for group in atlas.episodes.sections %}<option value="{{ group.id }}" data-hub="{{ group.hub }}">{{ group.label }}</option>{% endfor %}
+          </select>
+          <select id="ep-first" class="field" aria-label="Первое свидетельство">
+            <option value="">Все свидетельства</option>
+          </select>
+          <select id="ep-second" class="field" aria-label="Второе свидетельство">
+            <option value="">Сравнить с…</option>
+          </select>
+          <label class="ep-common"><input type="checkbox" id="ep-shared" disabled> Только общие</label>
+        </div>
+        <div class="ep-state">
+          <button type="button" id="ep-topic" hidden></button>
+          <button type="button" id="ep-pivot" hidden></button>
+          <span id="ep-count" role="status"></span>
+          <button type="button" id="ep-reset">Сбросить</button>
+        </div>
+        <div id="ep-scroll" tabindex="0" role="region" aria-label="Матрица эпизодов и свидетельств" aria-describedby="ep-instructions">
+          <p id="ep-instructions" class="sr-only">Стрелки перемещают фокус между заполненными ячейками. Enter открывает чтение. В заголовках тоже работают стрелки. Выберите заголовок для сравнения или закрепите столбцы выбранного эпизода в его описании.</p>
+          <table id="ep-matrix" aria-label="Где встречается эпизод"></table>
+          <div id="ep-empty" hidden><p>По этим условиям совпадений нет.</p><button id="ep-clear" type="button">Показать все эпизоды</button></div>
+        </div>
+        <div class="ep-foot">
+          <button id="ep-prev" type="button" aria-label="Прокрутить к предыдущим столбцам">←</button>
+          <span id="ep-position"></span>
+          <button id="ep-next" type="button" aria-label="Прокрутить к следующим столбцам">→</button>
+          <button id="ep-detail" type="button">К чтениям ↓</button>
+        </div>
+      </div>
       <div id="graph-filters" role="group" aria-label="Фильтры графа" hidden>
         <select id="graph-branch" class="field" aria-label="Ветвь графа">
           <option value="">Все ветви</option>
           {% for n in atlas.root.children %}<option value="{{ n.id }}">{{ n.label }}</option>{% endfor %}
         </select>
+        <select id="graph-layer" class="field" aria-label="Тип узла на графе">
+          <option value="">Все узлы</option>
+          {% for l in atlas.layers %}<option value="{{ l.id }}">{{ l.title }}</option>{% endfor %}
+        </select>
         <select id="graph-type" class="field" aria-label="Вид связи на графе">
           <option value="">Все линии</option>
           <option value="sources">Все связи с источниками</option>
           <option value="between">Между ветвями</option>
+          <option value="topics">Связи с сюжетами</option>
+          <option value="copies">Связи с рукописями</option>
           <option value="branch">Дерево разделов</option>
         </select>
         <button type="button" id="graph-near" aria-pressed="false" title="Оставить выбранный узел и его прямые связи">Только соседи</button>
@@ -107,7 +148,7 @@ crumbs:
           <g id="graph-nodes"></g>
           <g id="graph-labels" aria-hidden="true"></g>
         </svg>
-        <p id="graph-empty" hidden>Для этой ветви нет таких связей. Выберите другой вид связи или сбросьте фильтры.</p>
+        <p id="graph-empty" hidden>Нет узлов для такого сочетания фильтров. Смените тип узла или вид связи.</p>
         <div id="world">
           <svg id="threads" aria-hidden="true"></svg>
           <div id="stars"></div>
@@ -143,6 +184,8 @@ crumbs:
 </section>
 <nav class="atlas-examples" aria-label="Примеры связей">
   <strong>Проследить связи</strong>
+  <a class="motif-to" href="?view=motifs&amp;episode=horse&amp;topic=g-bucephalus#node-g-bucephalus">Буцефал в разных версиях</a>
+  <a class="graph-to" href="?view=graph&amp;near=1#node-m-jerusalem">Встреча в Иерусалиме</a>
   <a href="?view=links&amp;via=l-julius#node-g-alpha">От α до эпитомы Цахера</a>
   <a href="?view=links&amp;via=w-prose#node-l-j2">От латыни к миниатюре</a>
   <a href="?view=links&amp;via=m-dive#node-m-flight">В небе и под водой</a>
@@ -151,25 +194,31 @@ crumbs:
 <details id="about-atlas" class="atlas-fold">
   <summary>Как читать карту</summary>
   <p>В «Ветвях» выбранная тема выделена кругом. Сплошная линия без стрелки ведёт к разделу или его части. Стрелка идёт от основы к переводу, переработке или сокращению. Пунктир соединяет тексты для сравнения, общие мотивы и рукописные свидетельства. Гипотезы отмечены отдельно.</p>
-  <p>В режиме «Граф» вся карта видна сразу. Цвет круга обозначает ветвь. Чем ближе масштаб, тем больше подписей. Выберите узел на рисунке или через поиск. Его прямые связи выделятся, а в описании появятся пояснения и источники. «Только соседи» оставляет выбранный узел и все линии от него. Нажмите на свободное место, чтобы снять выделение.</p>
-  <p>Фильтр по ветви оставляет темы и линии внутри неё. Выберите «Между ветвями», чтобы увидеть связи с другими традициями. Дерево разделов можно смотреть отдельно. Если одна пара связана и по рубрикации, и по источникам, на графе видны две линии. Расстояние между узлами ничего не говорит о времени или степени родства текстов.</p>
+  <p>В «Эпизодах» строки обозначают сюжеты, столбцы — отдельные тексты, записи преданий и циклы миниатюр. Нажмите на знак, чтобы увидеть место, пересказ и ссылку. Выберите два столбца и включите «Только общие», чтобы оставить параллели. Кнопка «Оставить столбцы эпизода» показывает, что ещё встречается в этих же версиях. Пустая ячейка означает, что для неё пока нет проверенного свидетельства. Совпадение само по себе не доказывает прямого заимствования.</p>
+  <p>В режиме «Граф» вся карта видна сразу. Цвет круга обозначает ветвь. Чем ближе масштаб, тем больше подписей. Выберите узел на рисунке или через поиск. Фильтры позволяют оставить тексты, редакции, рукописи или сюжеты. У связи с пометкой «К эпизоду» можно сразу открыть соответствующее чтение. Его прямые связи выделятся, а в описании появятся пояснения и источники. «Только соседи» оставляет выбранный узел и все линии от него. Нажмите на свободное место, чтобы снять выделение.</p>
+  <p>В первом списке выберите ветвь, во втором — тип узла, например редакции. По умолчанию останутся узлы и линии внутри выборки. «Между ветвями» добавит связанные узлы других традиций. «Связи с сюжетами» и «Связи с рукописями» покажут, какие темы и списки относятся к выбранным текстам. Дерево разделов можно смотреть отдельно. Если одна пара связана и по рубрикации, и по источникам, на графе видны две линии. Расстояние между узлами ничего не говорит о времени или степени родства текстов.</p>
   <p>Перетаскивайте граф, меняйте масштаб кнопками, двумя пальцами или колёсиком с Ctrl. Кнопка с процентами возвращает все видимые узлы в кадр. На графе стрелки переводят фокус между узлами, Enter выбирает узел, а Shift со стрелками перемещает граф. По ссылке в адресной строке открывается тот же узел с выбранными фильтрами.</p>
   <p>В общем обзоре «Связи» открывают таблицу пересечений. На телефоне выберите две ветви из списков. Фильтр позволяет, например, оставить только переводы или гипотезы. Простое деление на разделы в подсчёт не входит.</p>
   <p>У отдельной темы в режиме «Связи» видны сразу два шага. Выберите промежуточный узел, чтобы увидеть пояснение, источники и продолжения пути. Название на втором шаге открывает новую отправную точку. Фильтр над схемой относится к первому шагу. Ссылка в адресной строке сохраняет выбор.</p>
   <p>Ветви группируют тексты по языку, среде бытования и мотиву. Сходство двух рассказов само по себе не доказывает заимствования. Даты могут относиться к созданию произведения, сохранившейся рукописи, изданию или записи рассказа. Проблемные случаи оговорены в описаниях.</p>
   <p>«Работы» показывают публикации выбранного узла. Нажмите на фамилию или номер для перехода к полной записи и всем связанным с ней темам. На схеме можно пользоваться клавишами Tab, Enter, стрелками, +, − и 0. Клавиша Esc закрывает поиск или полноэкранный режим. В путеводителе те же сведения доступны без управления схемой.</p>
 </details>
-<details id="guide" class="atlas-fold" open>
+{# Start collapsed so the browser need not lay out every connection
+   before the interactive controls load. Native fragment links still
+   reveal the relevant entry when scripting is disabled. #}
+<details id="guide" class="atlas-fold">
   <summary>Путеводитель по ветвям · {{ atlas.nodes.length }}</summary>
   <nav class="atlas-nav" aria-label="Ветви карты">{% for n in atlas.root.children %}<a href="#node-{{ n.id }}">{{ n.label }}</a>{% endfor %}</nav>
   <div id="entries">
     {% for n in atlas.nodes -%}
-    <article id="node-{{ n.id }}" data-parent="{{ n.parent }}" data-branch="{{ n.branch }}" data-label="{{ n.label | escape }}" data-x="{{ n.x }}" data-y="{{ n.y }}">
+    <article id="node-{{ n.id }}" data-parent="{{ n.parent }}" data-branch="{{ n.branch }}" data-layer="{{ n.layer }}" data-label="{{ n.label | escape }}" data-x="{{ n.x }}" data-y="{{ n.y }}">
+      {% for old in n.aliases %}<span id="node-{{ old }}" data-former></span>{% endfor %}
       <nav class="atlas-path" aria-label="Ветка">{% for p in n.path %}<a href="#node-{{ p.id }}">{{ p.label }}</a> › {% endfor %}</nav>
       <div class="node-copy">
-        <p class="kicker">{{ n.date | escape | greek | safe }}</p>
+        <p class="kicker">{% if n.role != "section" %}<span class="node-role">{{ n.roleName }}</span> · {% endif %}{{ n.date | escape | greek | safe }}</p>
         <h3>{{ n.label | escape | greek | safe }}</h3>
         <p>{{ n.text | escape | greek | safe }}</p>
+        {% if n.matrix %}<a class="motif-to node-episodes" href="{{ n.matrix.href | escape }}" data-ids="{{ n.matrix.ids }}">{{ n.matrix.caption }} · {{ n.matrix.count }} {{ ui.icon("arrow") }}</a>{% endif %}
         {% if n.href %}<a class="node-site" href="{{ n.href }}">{{ n.action }} {{ ui.icon("arrow") }}</a>{% endif %}
         {% if n.card and n.card != n.href %}<a class="node-site" href="{{ n.card }}">К карточке в каталоге {{ ui.icon("arrow") }}</a>{% endif %}
         {% if n.children.length %}<details class="node-next" open><summary>В этой ветви · {{ n.children.length }}</summary>
@@ -180,15 +229,17 @@ crumbs:
           <span class="relation">{{ l.caption }}</span>
           <a class="node-target" href="#node-{{ l.id }}">{{ l.label | escape | greek | safe }}</a>
           <span class="reason">{{ l.note | escape | greek | safe }}</span>
-          {% for r in l.books %}<a class="evidence" href="#ref-{{ r.id }}" title="{{ r.cite | replace('*','') | escape }}" aria-label="Запись {{ r.number }} · {{ r.short | escape }}">[{{ r.number }}]</a>{% endfor %}
+          {% for r in l.books %}<a class="evidence" href="#ref-{{ r.id }}" aria-label="Запись {{ r.number }} · {{ r.short | escape }}">[{{ r.number }}]</a>{% endfor %}
+          {% if l.example %}<a class="motif-to ep-example" href="{{ l.example.href | escape }}" title="{{ l.example.label | escape }}">К эпизоду · {{ l.example.title | escape }}</a>{% endif %}
         </p>{% endfor %}{% endif %}
         <h4>Литература</h4>
-        <ul class="node-refs">{% for r in n.books %}<li><a href="#ref-{{ r.id }}" title="{{ r.cite | replace('*','') | escape }}"><span>[{{ r.number }}]</span> {{ r.short | escape | greek | safe }}</a></li>{% endfor %}</ul>
+        <ul class="node-refs">{% for r in n.books %}<li><a href="#ref-{{ r.id }}"><span>[{{ r.number }}]</span> {{ r.short | escape | greek | safe }}</a></li>{% endfor %}</ul>
       </div>
     </article>
     {%- endfor %}
   </div>
 </details>
+{% include "alexander-episodes.njk" %}
 <section class="section" id="books" aria-labelledby="books-h">
   {{ ui.sectionHead("Библиография", "", "books-h", { href: "#guide", label: "К путеводителю ↑" }) }}
   <p>На 31 декабря 2026 года в подборке {{ atlas.count }} записей. Под каждой работой указаны связанные с ней темы. По ссылкам в пояснениях к {{ atlas.connections }} связям можно сверить основания сопоставлений. Внутри разделов записи расположены по алфавиту. Издания с переводом можно найти по обоим фильтрам. Часть ссылок ведёт к описаниям в каталогах или к издателям с ограниченным доступом.</p>
@@ -214,8 +265,9 @@ crumbs:
     <ol>
       {% for book in list.books %}
       <li id="ref-{{ book.id }}" data-branches="{{ book.sections }}" data-short="{{ book.short | escape }}" value="{{ book.number }}"{% if book.parallel %} data-parallel{% endif %}>
-        <div>{{ book.html | greek | safe }} {% if book.url %}<a class="ext-source" href="{{ book.url | escape }}" aria-label="{{ 'DOI' if 'doi.org/' in book.url else 'Источник' }} · {{ book.short | escape }}">{{ "DOI" if "doi.org/" in book.url else "Источник" }} ↗</a>{% endif %}</div>
+        <div><span class="citation">{{ book.html | greek | safe }}</span> {% if book.url %}<a class="ext-source" href="{{ book.url | escape }}" aria-label="{{ 'DOI' if 'doi.org/' in book.url else 'Источник' }} · {{ book.short | escape }}">{{ "DOI" if "doi.org/" in book.url else "Источник" }} ↗</a>{% endif %}</div>
         <div class="backlinks">{% for n in book.nodes %}<a href="#node-{{ n.id }}">{{ n.label | escape | greek | safe }}</a>{% endfor %}<a href="#books">К поиску ↑</a></div>
+        {% if book.witnesses %}<div class="backlinks ep-books">{% for w in book.witnesses %}<a class="motif-to" href="?view=motifs&amp;source={{ w.id }}#node-{{ w.node }}">Эпизоды · {{ w.label | escape }}</a>{% endfor %}</div>{% endif %}
         {% if book.connections.length %}<details class="book-links">
           <summary>Связи на карте · {{ book.connections.length }}</summary>
           {% for pair in book.connections %}<a href="?view=links&amp;via={{ pair.to }}#node-{{ pair.from }}"><span>{{ pair.title }}</span> {{ pair.start | escape | greek | safe }} {{ "→" if pair.directed else "—" }} {{ pair.end | escape | greek | safe }}</a>{% endfor %}

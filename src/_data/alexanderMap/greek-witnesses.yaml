@@ -1,0 +1,158 @@
+# Собственные шифры списков сохраняются отдельно от сигл текстовых редакций.
+nodes:
+  - id: ms-papyri
+    parent: manuscripts
+    role: section
+    label: 'Папирусы Египта'
+    date: 'Греческие и демотические тексты'
+    text: 'В разных собраниях хранятся письма, предсказания и беседа с мудрецами. Для сопоставления с романом важно отличать дату записи от времени, к которому относится действие рассказа.'
+    refs: [ms-nectanebo-record, g-ryholt, g-psi, wis-berlin, g-koenen]
+  - id: ms-nectanebo
+    parent: ms-papyri
+    label: 'Лейден · AMS 67'
+    date: 'Саккара · 160–150 гг. до н. э. по описи музея'
+    text: 'В Государственном музее древностей хранится папирус из архива Птолемея и Аполлония. Аполлоний переписал начало греческого рассказа. На первой части листа (AMS 67 vel 1) видны два столбца. В издании документ получил номер UPZ I 81.'
+    refs: [ms-nectanebo-record, g-dream]
+  - id: ms-carlsberg
+    parent: ms-papyri
+    label: 'Копенгаген · P. Carlsberg 562'
+    date: 'Тебтунис · демотическое письмо'
+    text: 'В библиотеке храма в Тебтунисе сохранился фрагмент египетской версии рассказа о сне Нектанеба. В нём действие датировано восемнадцатым годом царствования фараона. В греческой записи указан шестнадцатый год.'
+    refs: [g-ryholt, g-dream]
+  - id: ms-rainer
+    parent: ms-papyri
+    label: 'Вена · P. Vindob. G 19813'
+    date: 'Собрание Райнера · греческий'
+    text: 'Номер P. Rainer 19.813 в переводе на Attalus соответствует шифру G 19813 Австрийской национальной библиотеки. Это один из свидетелей «Оракула горшечника». Начальная история известна по другому венскому папирусу, G 29787.'
+    refs: [g-koenen, g-potter-en]
+  - id: ms-hamburg
+    parent: ms-papyri
+    label: 'Гамбург · P. Hamb. II 129'
+    date: 'Середина II в. до н. э. · греческий'
+    text: 'Фрагмент сборника вымышленных писем сохранил в том числе послания, приписанные Дарию. Некоторые из них имеют параллели в романе, другие известны отдельно.'
+    refs: [g-domazakis, g-letters, g-merkelbach]
+  - id: ms-psi
+    parent: ms-papyri
+    label: 'Каир · PSI XII 1285'
+    date: 'Оксиринх · II в. н. э.'
+    text: 'На лицевой стороне свитка был документальный текст. Письма из круга преданий об Александре написаны на обороте. Египетский музей в Каире хранит папирус под номером SR 3796 25/1/55/2 (7). В первой публикации он значился под номером 1305.'
+    refs: [g-psi, g-domazakis, g-letters]
+  - id: ms-paris-gamma
+    parent: ms-greek
+    label: 'Париж · Suppl. grec 113'
+    date: '1566–1567 гг. · греческий'
+    text: 'В парижском списке редакция γ занимает л. 1–205. В каталоге Pinakes этот список и венецианская рукопись 05 стоят под одной рубрикой.'
+    refs: [ms-pin-gamma, g-gamma-ed]
+  - id: ms-barocci-lambda
+    parent: ms-greek
+    label: 'Оксфорд · Barocci 23'
+    date: 'Первая половина XIII в. · греческий'
+    text: 'Текст редакции λ на л. 1–49v сохранился с утратами в начале и конце. В том же оксфордском фонде под номером 17 хранится другая редакция, ε.'
+    refs: [ms-pin-lambda, g-b17, g-thiel-lambda]
+  - id: ms-venice-lambda
+    parent: ms-greek
+    label: 'Венеция · Marc. gr. II. 91'
+    date: 'XV–XVI вв. · греческий'
+    text: 'Роман редакции λ занимает л. 95–186v сборника gr. II. 91 (coll. 1260). В этой же библиотеке стихотворный роман читается в отдельном сборнике gr. Z. 408.'
+    refs: [ms-pin-lambda, ms-poem-record]
+  - id: g-red-f
+    parent: g-late
+    role: redaction
+    label: 'Народная проза · редакция F'
+    date: 'Флоренция и Метеоры'
+    text: 'В каталоге Pinakes под литерой F объединены два списка с разными началами. Флорентийский открывается рассказом о рождении и жизни Александра, а в начале метеорского упомянут царь в древнем Риме.'
+    refs: [ms-pin-f, g-zeta-ed, g-moennig]
+  - id: g-red-e
+    parent: g-late
+    role: redaction
+    label: 'Народная проза · редакция E'
+    date: 'Итон и Афон'
+    text: 'В каталоге Pinakes редакция E представлена итонским и иверским списками на народном греческом языке. Латинская литера E здесь обозначает поздний вариант прозы. Греческой буквой ε помечают другую редакцию.'
+    refs: [ms-pin-e, g-zeta-ed, g-moennig]
+  - id: ms-florence
+    parent: ms-greek
+    label: 'Флоренция · Ashb. 1444'
+    date: 'XV в. · народный греческий'
+    text: 'Библиотека Лауренциана. Текст редакции F занимает л. 1–189. Первые и последние слова можно сверить по описи Pinakes.'
+    refs: [ms-pin-f, g-zeta-ed]
+  - id: ms-meteora
+    parent: ms-greek
+    label: 'Метеоры · Преображенский монастырь 400'
+    date: '1640 г. · греческий'
+    text: 'На л. 2–101 читается версия, отнесённая в Pinakes к редакции F. Даже внутри этой пары рукописей начало рассказа не совпадает.'
+    refs: [ms-pin-f]
+  - id: ms-eton
+    parent: ms-greek
+    label: 'Итон · MS 163'
+    date: 'XVI в. · народный греческий'
+    text: 'Итонский колледж, MS. 0163 (Bl.6.18). Роман в редакции E занимает л. 1–209v по каталогу Pinakes.'
+    refs: [ms-pin-e, g-zeta-ed]
+  - id: ms-iviron
+    parent: ms-greek
+    label: 'Афон · Иверский монастырь 169'
+    date: 'XVI в. · народный греческий'
+    text: 'Рукопись 169 (Lambros 4289) содержит текст редакции E на л. 1–132v. Список той же редакции хранится в Итонском колледже.'
+    refs: [ms-pin-e]
+books:
+  - id: ms-nectanebo-record
+    kind: edition
+    short: 'Лейден · AMS 67'
+    cite: 'Leiden, Rijksmuseum van Oudheden, AMS 67 vel 1. *Droom van Nectanebo*. Саккара, 160–150 гг. до н. э. Столбцы 1–2. Запись TMS 195873, описание 2025 г.'
+    url: 'https://www.rmo.nl/en/collection/search-collection/collection-piece/?object=195873'
+  - id: g-koenen
+    kind: study
+    short: 'Koenen · 2007'
+    cite: 'Koenen L. Papyrology, Ptolemaic Egypt and Byzantine Palestine // *Akten des 23. Internationalen Papyrologenkongresses, Wien, 22.–28. Juli 2001* / Hrsg. B. Palme. Wien, 2007. S. 5–13. О венских папирусах см. прим. 8.'
+    url: 'https://austriaca.at/0xc1aa5572%200x00149998.pdf#page=4'
+  - id: g-domazakis
+    kind: study
+    cite: 'Domazakis N. *Additions B and E to Esther Reconsidered*. Lund: Centre for Languages and Literature, Lund University, 2024. Studia Graeca et Latina Lundensia, 30. О письмах, приписанных Дарию, в P. Hamb. II 129 и PSI XII 1285.'
+    url: 'https://portal.research.lu.se/sv/publications/additions-b-and-e-to-esther-reconsidered/'
+  - id: g-moennig
+    kind: study
+    short: 'Moennig · 1992'
+    cite: 'Moennig U. *Die spätbyzantinische Rezension ∗ζ des Alexanderromans*. Köln: Romiosini, 1992. Neograeca Medii Aevi, 6. В перечне публикаций автора.'
+    url: 'https://www.slm.uni-hamburg.de/igrlatphil/personen/moennig/downloads/publikationen.pdf#page=1'
+  - id: s-falski
+    kind: translation
+    short: 'Falski · 2014'
+    cite: 'Usakiewicz K. The Old Serbian Alexander Romance and the Greek Phyllada // *Colloquia Humanistica*. 2014. No. 3. Введение и четыре отрывка из Сербской Александрии в польском переводе М. Фальского.'
+    url: 'https://doi.org/10.11649/ch.2014.011'
+  - id: ms-pin-lambda
+    kind: edition
+    short: 'Pinakes · λ'
+    cite: 'Institut de recherche et d’histoire des textes. *Pinakes*. Notice 494. Callisthenes (pseudo), Historia Alexandri Magni. Recensio λ. В том числе Oxford, Barocci 23 и Venezia, Marc. gr. II. 91.'
+    url: 'https://pinakes.irht.cnrs.fr/notices/recension/494/'
+  - id: ms-pin-f
+    kind: edition
+    short: 'Pinakes · F'
+    cite: 'Institut de recherche et d’histoire des textes. *Pinakes*. Notice 495. Callisthenes (pseudo), Historia Alexandri Magni. Recensio F. Firenze, Ashb. 1444 и Meteōra, Metamorphōseōs 400.'
+    url: 'https://pinakes.irht.cnrs.fr/notices/recension/495/'
+  - id: ms-pin-e
+    kind: edition
+    short: 'Pinakes · E'
+    cite: 'Institut de recherche et d’histoire des textes. *Pinakes*. Notice 497. Callisthenes (pseudo), Historia Alexandri Magni. Recensio E. Eton College, MS 163 и Athos, Iviron 169.'
+    url: 'https://pinakes.irht.cnrs.fr/notices/recension/497/'
+bridges:
+  - [ms-nectanebo, g-egypt, witness, [ms-nectanebo-record, g-dream], 'Лейденский папирус из архива Аполлония передаёт начало «Сна Нектанеба» по-гречески.']
+  - [ms-carlsberg, g-egypt, witness, [g-ryholt, g-dream], 'Рюхольт издал демотический фрагмент из Тебтуниса. На странице Attalus это текст A.']
+  - [ms-carlsberg, ms-nectanebo, compare, [g-ryholt, g-dream, ms-nectanebo-record], 'Сопоставьте первые строки рассказа на двух языках и разные даты сна фараона.']
+  - [ms-rainer, g-potter, witness, [g-koenen, g-potter-en], 'Изречение о будущем города у моря входит в перевод, опубликованный на Attalus под шифром венского папируса Райнера.']
+  - [ms-hamburg, g-papyri, witness, [g-domazakis, g-letters], 'В антологии P. Hamb. II 129 собраны письма от имени знаменитых людей. Часть писем относится к истории Дария и Александра.']
+  - [ms-psi, g-papyri, witness, [g-psi, g-domazakis], 'На обороте свитка из Оксиринха сохранились письма александровского цикла. В описи помещена фотография.']
+  - [ms-psi, ms-hamburg, compare, [g-domazakis], 'Оба фрагмента позволяют сравнить послания от имени Дария с эпистолярным материалом греческого романа.']
+  - [ms-paris-gamma, g-gamma, witness, [ms-pin-gamma], 'В Pinakes французский шифр Supplément grec 113 приведён среди свидетелей греческой редакции γ.']
+  - [ms-paris-gamma, ms-venice, compare, [ms-pin-gamma], 'Парижский список XVI века и венецианская иллюстрированная рукопись XIV века отнесены к одной редакции.']
+  - [ms-barocci-lambda, g-lambda, witness, [ms-pin-lambda], 'Начало и конец текста λ в оксфордской рукописи утрачены.']
+  - [ms-barocci-lambda, ms-barocci, compare, [ms-pin-lambda, g-b17], 'Список Barocci 23 передаёт λ. Версия ε известна по рукописи Barocci 17.']
+  - [ms-venice-lambda, g-lambda, witness, [ms-pin-lambda], 'Опись относит текст на л. 95–186v венецианского сборника gr. II. 91 к редакции λ.']
+  - [ms-venice-lambda, ms-marciana, compare, [ms-pin-lambda, ms-poem-record], 'В двух кодексах библиотеки Марчиана представлены разные формы романа, одна в прозе, другая в стихах.']
+  - [g-red-e, g-red-f, compare, [g-zeta-ed, ms-pin-e, ms-pin-f], 'В указателе греческих текстов народная проза представлена отдельными записями E и F.']
+  - [g-red-f, g-zeta, hypothesis, [g-moennig, g-zeta-ed], 'Вопрос о том, как по поздней греческой прозе восстановить предысторию ζ, требует сопоставления со славянскими текстами.']
+  - [g-red-e, g-zeta, hypothesis, [g-moennig, g-zeta-ed], 'Списки E используются при обсуждении поздней традиции ζ. Непосредственная зависимость Сербской Александрии от одного из этих списков не установлена.']
+  - [g-red-e, s-serbia, compare, [g-moennig, s-falski], 'При сопоставлении народной греческой прозы с Сербской Александрией следует учитывать гипотезу обратного перевода.']
+  - [g-red-f, s-serbia, compare, [g-moennig, s-falski], 'Общность поздней греческой и сербской версий обсуждают в связи с промежуточными стадиями перевода.']
+  - [ms-florence, g-red-f, witness, [ms-pin-f], 'Кодекс Ashb. 1444 передаёт текст F на л. 1–189.']
+  - [ms-meteora, g-red-f, witness, [ms-pin-f], 'Список из Метеор 1640 года отнесён к F. Начальные слова отличаются от флорентийских.']
+  - [ms-eton, g-red-e, witness, [ms-pin-e], 'Итонский список относится к группе E в Pinakes.']
+  - [ms-iviron, g-red-e, witness, [ms-pin-e], 'Иверский список на Афоне отнесён в описи к E.']

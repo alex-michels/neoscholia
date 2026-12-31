@@ -1,0 +1,286 @@
+# Отдельные произведения и группы списков. Сведения о сюжете в одном
+# свидетеле не переносятся автоматически на остальные списки текста.
+nodes:
+  - id: w-buik
+    parent: w-scots
+    label: '«Книга Александра» с «Обетами павлина»'
+    date: 'Среднешотландский · печать около 1580 г.'
+    text: 'Автор соединил две французские истории. В первой рыцари отправляются за припасами, во второй дают обеты над павлином. В издании Ричи шотландские стихи можно читать рядом с французским текстом. Дата печати в Эдинбурге и время создания поэмы различаются.'
+    refs: [w-ritchie, w-ashurst]
+  - id: w-hay-poem
+    parent: w-scots
+    label: 'Гилберт Хей · «Книга о царе Александре Завоевателе»'
+    date: 'XV в. · среднешотландский'
+    text: 'Гилберт Хей изложил историю Александра рифмованными двустишиями. О работе поэта и последующих изменениях текста можно прочесть у Э. Уингфилд. Один из списков поэмы находится в Лондоне.'
+    refs: [w-hay, w-wingfield, w-ashurst]
+  - id: w-taliesin
+    parent: w-celtic
+    label: '«Rhyfeddaf na Chiawr» · стихи об Александре'
+    date: 'Средневаллийский · Книга Талиесина'
+    text: 'В начале поэт удивляется, почему небеса не возвестили земле о появлении великого властителя. Затем в нескольких строках Александр опускается под воду в поисках знания и летит между двумя грифонами.'
+    refs: [w-skene, ms-peniarth-catalogue]
+  - id: w-irish-letters
+    parent: w-celtic
+    label: 'Ирландская переписка Александра и Диндима'
+    date: 'Среднеирландский · Epistil Alaxandair'
+    text: 'Текст обмена письмами с вождём брахманов сохранился и отдельно от повествования о походах. Куно Мейер напечатал его по оксфордскому списку и указал соответствующие места своего издания «Сказаний об Александре».'
+    refs: [we-letters, we-kuno]
+  - id: w-nordic
+    parent: west
+    role: section
+    label: 'Скандинавские переложения'
+    date: 'Древнескандинавский и древнешведский'
+    text: 'Прозаическая сага и шведская поэма опираются на разные латинские тексты. За первой стоит «Александреида» Вальтера Шатильонского, за второй — одна из редакций «Истории битв».'
+    refs: [w-saga, w-jansson, w-nilsson]
+  - id: w-low-countries
+    parent: west
+    role: section
+    label: 'Литература Нидерландов'
+    date: 'Средненидерландский'
+    text: 'Якоб ван Марлант пересказывает латинскую поэму. У нидерландского «Романа о Кассамусе» другой источник — французские «Обеты павлина».'
+    refs: [w-franck, w-cass-ed, w-gaullier]
+  - id: ms-french
+    parent: ms-west
+    role: section
+    label: 'Книги на французском языке'
+    date: 'Прозаический роман, Воклен и перевод Курция'
+    text: 'Рукописи из Берлина, Стокгольма и Лондона позволяют сопоставить списки прозаического романа. Две книги из музея Гетти содержат разные тексты. Смешанный французско-английский сборник Bodl. 264 находится среди рукописей с английскими текстами.'
+    refs: [w-hilka, w-perez, ms-getty-work, ms-getty-prose, ms-ox-inventory]
+  - id: ms-english
+    parent: ms-west
+    role: section
+    label: 'Английские и шотландские рукописи'
+    date: 'От древнеанглийского письма до Гилберта Хея'
+    text: 'Буквы A, B и C обозначают три произведения. Только для C здесь указаны два списка, из Оксфорда и Дублина. В отдельной лондонской рукописи читают шотландскую поэму Хея.'
+    refs: [ms-nowell-record, w-a-guide, w-b-guide, w-c-guide, w-hay]
+  - id: ms-celtic
+    parent: ms-west
+    role: section
+    label: 'Валлийские и ирландские рукописи'
+    date: 'Стихи, повествование, письма'
+    text: 'Книга Талиесина хранит валлийские стихи. Две ирландские книги содержат версии рассказа о походах. В рукописи Rawlinson B 512 представлены только письма Александра и Диндима.'
+    refs: [ms-peniarth-catalogue, we-kuno, we-letters]
+  - id: ms-am519
+    parent: ms-west
+    label: 'Копенгаген · AM 519 a 4to'
+    date: 'Около 1280 г. · Арнамагнеанское собрание'
+    text: 'Старший список древнескандинавской «Саги об Александре». По этой рукописи А. де Леув ван Венен подготовила издание 2009 года. Вопрос об имени переводчика требует сопоставления с другими списками.'
+    refs: [w-saga, w-saga-study]
+  - id: ms-d4
+    parent: ms-west
+    label: 'Стокгольм · D 4'
+    date: 'Королевская библиотека · 1420-е гг.'
+    text: 'В этом сборнике сохранился шведский стихотворный роман «Король Александр». По нему Г. Э. Клемминг напечатал поэму. В той же библиотеке у французского романа другой шифр, Vu 20.'
+    refs: [w-jansson, w-klemming, w-nilsson, w-perez]
+  - id: ms-berlin-78
+    parent: ms-french
+    label: 'Берлин · 78 C 1'
+    date: 'Кабинет гравюр · старофранцузский'
+    text: 'Берлинский иллюстрированный список послужил основой издания А. Хилки. Латинский текст J², с которым издатель сопоставил французскую прозу, напечатан рядом для сравнения.'
+    refs: [ms-berlin-arlima, w-hilka]
+  - id: ms-vu20
+    parent: ms-french
+    label: 'Стокгольм · Vu 20'
+    date: 'Королевская библиотека · старофранцузский'
+    text: 'Роман об Александре занимает листы 1ra–85vb. На материале этого списка М. Перес-Симон изучила, как в рассказ о царе вошли средневековые научные сведения.'
+    refs: [w-perez, w-hilka]
+  - id: ms-greaves
+    parent: ms-english
+    label: 'Оксфорд · Greaves 60'
+    date: 'Бодлианская библиотека · около 1600 г.'
+    text: 'По этому позднему списку на листах 1v–24r известен фрагмент A. Датировка списка не определяет возраст среднеанглийского произведения.'
+    refs: [w-a-guide, w-magoun]
+  - id: ms-ashmole
+    parent: ms-english
+    label: 'Оксфорд · Ashmole 44'
+    date: 'Бодлианская библиотека · середина XV в.'
+    text: 'Поэма C, «Войны Александра», на листах 1r–97v. В конце уцелевшего текста названы подвластные царю страны. Изложение о смерти Александра, следующее в издании Скита за стихом 5677, составлено по латыни.'
+    refs: [w-c-guide, w-skeat]
+  - id: ms-trinity-213
+    parent: ms-english
+    label: 'Дублин · Trinity College 213'
+    date: 'Тринити-колледж · конец XV в.'
+    text: 'На листах 27r–66v читают второй список «Войн Александра». В издании Скита рассказ об укрощении Буцефала на с. 27 и 29 дан именно по дублинскому списку. Здесь номера стихов помечены звёздочкой.'
+    refs: [w-c-guide, w-skeat]
+  - id: ms-40732
+    parent: ms-english
+    label: 'Лондон · Add MS 40732'
+    date: 'Британская библиотека · начало XVI в.'
+    text: 'Текст «Книги» Гилберта Хея переписан уже после смерти поэта. Описание рукописи и указание на издание Дж. Картрайта доступны в каталоге библиотеки. Первоначальный переплёт хранится отдельно.'
+    refs: [w-hay, w-wingfield]
+  - id: ms-peniarth
+    parent: ms-celtic
+    label: 'Аберистуит · Peniarth 2'
+    date: 'Национальная библиотека Уэльса · первая половина XIV в.'
+    text: 'Книга Талиесина — сборник стихотворений на валлийском языке. Среди них сохранился короткий текст об Александре с двумя путешествиями за пределы человеческого мира.'
+    refs: [ms-peniarth-catalogue, w-skene]
+  - id: ms-ballymote
+    parent: ms-celtic
+    label: 'Дублин · Баллимотская книга'
+    date: 'Ирландская королевская академия · 23 P 12'
+    text: 'Повествование об Александре занимает листы 268ra–275v. В издании Куно Мейера приведены выборки из этой рукописи для сравнения с Пёстрой книгой.'
+    refs: [ms-bb-catalogue, we-kuno]
+  - id: ms-breac
+    parent: ms-celtic
+    label: 'Дублин · Пёстрая книга'
+    date: 'Ирландская королевская академия · 23 P 16'
+    text: 'В сборнике An Leabhar Breac рассказ о Филиппе и Александре читается без начала, на с. 205a–213a. В 1887 году Куно Мейер напечатал этот текст с немецким переводом.'
+    refs: [ms-br-catalogue, we-kuno]
+  - id: ms-rawl
+    parent: ms-celtic
+    label: 'Оксфорд · Rawlinson B 512'
+    date: 'Бодлианская библиотека · часть III, л. 99ra–100vb'
+    text: 'В этом сборнике помещена переписка с Диндимом. Её издание в пятом томе «Anecdota from Irish Manuscripts» начинается с вопроса Александра об образе жизни брахманов.'
+    refs: [we-letters, we-kuno]
+  - id: ms-zwickau
+    parent: ms-west
+    label: 'Цвиккау · Ms. 10'
+    date: 'Ratsschulbibliothek · латынь'
+    text: 'Вольфганг Кирш приложил текст «Истории битв» по этой рукописи к изданию латинской поэмы Квиликина из Сполето. Редакцию J³ в заглавии издания обозначают I³.'
+    refs: [we-kirsch, l-j3-ed, l-zwickau]
+  - id: ms-zagreb
+    parent: ms-slavic
+    label: 'Загреб · R 3495'
+    date: 'Национальная и университетская библиотека · начало XVII в.'
+    text: 'Список хорватской «Александриды» из сборника Деречкая. В издании 2017 года сохранено деление на строки и страницы подлинника. Начало доступно на сайте издателя.'
+    refs: [s-croat-ed, ms-zagreb-note]
+  - id: ms-leonard
+    parent: ms-slavic
+    label: 'Варшава · рукопись Леонарда'
+    date: 'Национальная библиотека Польши · 1510 г.'
+    text: 'В конце работы Леонард из Боньчи поставил дату. Вопрос о том, сам ли он переводил роман или переписывал готовый текст, вызвал спор. Для сравнения с изданием 1550 года важно различать два польских перевода.'
+    refs: [s-zarebski, s-polnames, ms-polona]
+  - id: ms-5928
+    parent: ms-arabic-turkish
+    label: 'Лондон · Add MS 5928'
+    date: 'Британская библиотека · арабский'
+    text: 'В сборнике читают рассказ об Искандере, приписанный Умаре ибн Зайду. Д. Зувийя рассматривает его как пример арабского романа об Александре.'
+    refs: [i-zuwiyya-umara, ms-umara]
+  - id: ms-5254
+    parent: ms-arabic-turkish
+    label: 'Мадрид · MSS/5254'
+    date: 'Национальная библиотека Испании · 1588 г.'
+    text: 'Здесь арабским письмом записан рассказ на кастильском языке. Это другой памятник, чем арабский текст из мадридской рукописи Junta XXVII.'
+    refs: [we-bivira, we-nykl, we-garcia]
+  - id: ms-java
+    parent: manuscripts
+    role: section
+    label: 'Яванские рукописи'
+    date: 'XVIII в. · Суракарта и Джокьякарта'
+    text: 'Два списка «Серат Искандар» в музейных собраниях Индонезии различаются шифрами и датами. В обзоре А. Рохкьятмо они перечислены рядом.'
+    refs: [i-rochkyatmo, i-sudewa]
+  - id: ms-rp262
+    parent: ms-java
+    label: 'Суракарта · RP 262'
+    date: 'Музей Радья Пустака · 30 сентября 1729 г.'
+    text: 'Ранний из двух списков «Серат Искандар», указанных А. Рохкьятмо. Исследователь связывает это произведение с историей двора Картасуры.'
+    refs: [i-rochkyatmo, i-sudewa]
+  - id: ms-pba257
+    parent: ms-java
+    label: 'Джокьякарта · PB A 257'
+    date: 'Музей Сана Будая · 20 мая 1790 г.'
+    text: 'Более поздний из двух яванских списков в перечне А. Рохкьятмо. Сопоставление дат двух рукописей само по себе не устанавливает, с какого экземпляра сделана копия.'
+    refs: [i-rochkyatmo, i-sudewa]
+  - id: ms-shah-mountain
+    parent: ms-east
+    label: 'Нью-Йорк · Met 1974.290.33'
+    date: 'Около 1330–1340 гг. · Иран'
+    text: 'На листе «Шахнаме» Искандар беседует с птицей на горе. В описании Метрополитен-музея встреча предшествует разговору с Исрафилом. Миниатюра с брахманами имеет собственный номер 1974.290.32.'
+    refs: [ms-shah-bird, ms-shah-brahmins]
+
+books:
+  - id: w-a-guide
+    kind: study
+    short: 'Английские романы · A'
+    cite: '*Database of Middle English Romance*. Alexander Fragment A. Сюжет, рукопись Greaves 60 и издания.'
+    url: 'https://middleenglishromance.org.uk/romances/alexander-fragment'
+  - id: w-b-guide
+    kind: study
+    short: 'Английские романы · B'
+    cite: '*Database of Middle English Romance*. Alexander and Dindimus (Alexander Fragment B). Описание поэмы и её места в рукописи Bodley 264.'
+    url: 'https://www.middleenglishromance.org.uk/romances/alexander-and-dindimus-alexander-fragment-b'
+  - id: w-c-guide
+    kind: study
+    short: 'Английские романы · C'
+    cite: '*Database of Middle English Romance*. Wars of Alexander (Alexander Fragment C). Описание двух списков и изданий поэмы.'
+    url: 'https://www.middleenglishromance.org.uk/romances/wars-alexander-alexander-fragment-c'
+  - id: w-b-skeat
+    kind: edition
+    cite: 'Skeat W. W., ed. *Alexander and Dindimus, or, The Letters of Alexander to Dindimus, King of the Brahmans, with the Replies of Dindimus*. London, 1878. Early English Text Society, Extra Series, 31. Текст с указанием строк и листов.'
+    url: 'https://en.wikisource.org/wiki/Alexander_and_Dindimus/Text'
+  - id: ms-berlin-arlima
+    kind: edition
+    short: 'Берлин · 78 C 1'
+    cite: 'Berlin, Staatliche Museen, Kupferstichkabinett, *78 C 1*. Arlima. Описание рукописи и указатель исследований о ней.'
+    url: 'https://www.arlima.net/mss/deutschland/berlin/staatliche_museen/kupferstichkabinett/78_C_1.html'
+  - id: ms-peniarth-catalogue
+    kind: edition
+    short: 'Книга Талиесина'
+    cite: 'National Library of Wales. *The Book of Taliesin*. Peniarth MS 2. Электронная выставка и описание рукописи, первая половина XIV в.'
+    url: 'https://www.library.wales/discover-learn/digital-exhibitions/manuscripts/the-middle-ages/book-of-taliesin'
+  - id: ms-bb-catalogue
+    kind: edition
+    short: 'Баллимотская книга'
+    cite: 'Dublin, Royal Irish Academy. *MS 23 P 12 (The Book of Ballymote)*. Irish Script on Screen. Описание и цифровая копия рукописи.'
+    url: 'https://www.isos.dias.ie/RIA/RIA_MS_23_P_12.html'
+  - id: ms-br-catalogue
+    kind: edition
+    short: 'Пёстрая книга'
+    cite: 'Dublin, Royal Irish Academy. *MS 23 P 16 (An Leabhar Breac)*. Irish Script on Screen. История Филиппа и Александра начинается на с. 205.'
+    url: 'https://www.isos.dias.ie/RIA/RIA_MS_23_P_16.html'
+  - id: ms-polona
+    kind: edition
+    short: 'Польский список 1510 г.'
+    cite: 'Warszawa, Biblioteka Narodowa. *Historia Aleksandra Wielkiego, króla macedońskiego*. 1510. Электронная копия рукописи, Polona, № 616465. Ссылка приведена у Р. Зарембского.'
+    url: 'https://polona.pl/item/historia-aleksandra-wielkiego-krola-macedonskiego,NjE2NDY1/0/#item'
+  - id: ms-zagreb-note
+    kind: study
+    short: 'Загреб · транскрипция'
+    cite: 'Hercigonja E. Napomene uz transkripciju // *Hrvatska Aleksandrida*. Zagreb: Matica hrvatska, 2017. С. 75 и сл. Об источнике текста и принципах передачи рукописи R 3495.'
+    url: 'https://www.matica.hr/media/knjige/hrvatska-aleksandrida-1208/pdf/tekstoloska-napomena-eduarda-hercigonje.pdf'
+  - id: ms-umara
+    kind: edition
+    short: 'Лондон · Add MS 5928'
+    cite: 'Norwegian Institute of Philology. *Arabic Alexander Romance*. Описание рукописи Add. 5928 в программе семинара по чтению «Рассказа об Искандере».'
+    url: 'https://www.philology.no/arabic-alexander'
+  - id: i-rochkyatmo
+    kind: study
+    cite: 'Rochkyatmo A. Sastra Wulang, Sebuah Genre di dalam Sastra Jawa dan Karya Sastra Lain Sejaman // *Jumantara*. 2010. Vol. 1, no. 1. Два списка «Серат Искандар» на с. 10.'
+    url: 'https://ejournal.perpusnas.go.id/jm/article/download/00100120101/pdf/18#page=5'
+  - id: l-zwickau
+    kind: study
+    cite: 'Benenati S. (a cura di). *Geografia e storia di un mito. Traiettorie romanze della Historia de preliis Alexandri Magni tra XIII e XIV secolo*. Bologna: Bologna University Press, 2024. Filologicamente, XII. О заголовках в списке из Цвиккау см. А. Чизек, с. 46.'
+    url: 'https://ricerca.sns.it/retrieve/931c0c92-3afe-4416-92e7-9939cf65a155/d-1-505-filologicamente-xii-44d1f0f15feafa6ef601492ea4cb97a4-etumji.pdf#page=47'
+
+bridges:
+  - [w-vows, w-buik, version, [w-ritchie], '«Обеты павлина» вошли в состав шотландского переложения вместе с рассказом о набеге за припасами.']
+  - [w-hay-poem, w-buik, compare, [w-wingfield, w-ritchie, w-ashurst], 'Совпадение кратких заглавий скрывает разные шотландские поэмы и разную историю их сохранения.']
+  - [w-hay-poem, ms-40732, witness, [w-hay], 'Под шифром Add MS 40732 Британская библиотека описывает поэму Гилберта Хея. См. также указание на тома II и III издания Картрайта.']
+  - [w-taliesin, ms-peniarth, witness, [w-skene, ms-peniarth-catalogue], 'Стихотворение в Книге Талиесина узнают по первой строке Rhyfeddaf na Chiawr.']
+  - [we-irish, ms-ballymote, witness, [we-kuno, ms-bb-catalogue], 'В репертории текстов Коркского университета для «Сказаний об Александре» указаны листы 268ra–275v Баллимотской книги.']
+  - [we-irish, ms-breac, witness, [we-kuno, ms-br-catalogue], 'В описи Пёстрой книги рассказ о Филиппе и Александре указан под с. 205. Начало утрачено.']
+  - [we-irish, w-irish-letters, compare, [we-kuno, we-letters], 'В начале отдельного издания переписки Мейер отсылает к соответствующему месту в «Сказаниях», с. 69 и сл.']
+  - [w-irish-letters, ms-rawl, witness, [we-letters], 'Мейер указывает для переписки листы 99a–100b рукописи Rawlinson B 512.']
+  - [w-irish-letters, l-dindimus, compare, [we-letters, l-kuebler], 'Сопоставьте первые письма царя и Диндима в ирландском и латинском текстах.']
+  - [w-irish-letters, w-dindimus, compare, [we-letters, w-b-skeat], 'Как в двух произведениях начинается переписка царя с предводителем брахманов?']
+  - [w-prose, ms-berlin-78, witness, [ms-berlin-arlima, w-hilka], 'В каталоге Arlima и издании Хилки можно сопоставить описание берлинского списка с текстом романа.']
+  - [w-prose, ms-vu20, witness, [w-perez, w-hilka], 'Именно стокгольмскому списку французского прозаического романа посвящена глава М. Перес-Симон.']
+  - [w-norse, ms-am519, witness, [w-saga], 'Копенгагенский список воспроизведён в серии Manuscripta Nordica.']
+  - [w-swedish, ms-d4, witness, [w-jansson, w-klemming], 'Список шведского стихотворного романа моложе самого произведения на несколько десятилетий.']
+  - [w-fragment-a, ms-greaves, witness, [w-magoun, w-a-guide], 'Фрагмент A из Greaves 60 Мэгун напечатал в одном томе с другим произведением, «Александром и Диндимом».']
+  - [w-fragment-a, w-wars, compare, [w-a-guide, w-skeat], 'В обоих произведениях рассказ о юном всаднике следует за гибелью Нектанеба.']
+  - [w-dindimus, w-wars, compare, [w-b-skeat, w-skeat], 'Переписку с Диндимом можно читать и как отдельную поэму, и в составе «Войн Александра», на с. 229–245 у Скита.']
+  - [w-wars, ms-ashmole, witness, [w-c-guide, w-skeat], 'Листы 1r–97v оксфордского списка. На с. 276 издания Скит указывает, где обрывается рукопись.']
+  - [w-wars, ms-trinity-213, witness, [w-c-guide, w-skeat], 'Дублинский список сохранил отдельные фрагменты поэмы C. В старом издании его шифр D.4.12.']
+  - [ms-trinity-213, g-bucephalus, motif, [w-skeat], 'На с. 29 издания вверху стоит Dublin. Только по этому списку здесь напечатаны стихи с рассказом об укрощении коня.']
+  - [ms-ashmole, g-bucephalus, motif, [w-skeat], 'На с. 273, стихи 5582–5593, Александр прощается с умершим конём, велит построить ему гробницу и называет в его честь город.']
+  - [ms-zwickau, l-j3, witness, [we-kirsch, l-zwickau], 'Приложение к изданию Квиликина передаёт чтения конкретного списка редакции J³.']
+  - [ms-zwickau, we-quilichinus, compare, [we-kirsch], 'В одном издании напечатаны латинская поэма и прозаическая «История битв» по рукописи из Цвиккау. Такая публикация не устанавливает, что автор работал с этим списком.']
+  - [s-croatian, ms-zagreb, witness, [s-croat-ed, ms-zagreb-note], 'В примечаниях к транскрипции на с. 75 указаны загребский шифр и время создания списка.']
+  - [s-poland-names, ms-leonard, witness, [s-zarebski, ms-polona], 'В статье о двух переводах Р. Зарембский приводит адрес факсимиле рукописи 1510 года.']
+  - [i-umara, ms-5928, witness, [i-zuwiyya-umara, ms-umara], 'Сказание на арабском языке сохранилось в лондонском списке Add MS 5928. Атрибуция Умаре требует отдельного рассмотрения.']
+  - [we-aljamiado, ms-5254, witness, [we-bivira, we-nykl], 'Электронное описание и публикация текста позволяют сравнить арабскую графику с передаваемой ею испанской речью.']
+  - [i-java, ms-rp262, witness, [i-rochkyatmo, i-sudewa], 'В перечне А. Рохкьятмо, с. 10, первой стоит рукопись 1729 года из Суракарты.']
+  - [i-java, ms-pba257, witness, [i-rochkyatmo], 'Вторым в перечне «Серат Искандар» на с. 10 указан список 1790 года из Джокьякарты.']
+  - [ms-shah-mountain, i-ferdowsi, witness, [ms-shah-bird], 'Музей описывает встречу Искандара с птицей на горе как иллюстрацию к «Шахнаме» Фирдоуси.']
+  - [ms-shah-mountain, ms-shahnama, compare, [ms-shah-bird, ms-shah-brahmins], 'Два музейных номера относятся к разным листам с разными сценами. Каждый можно открыть по собственному адресу.']

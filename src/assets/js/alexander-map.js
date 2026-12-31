@@ -7,17 +7,29 @@
   const entries = Array.from(get('entries').children);
   // With JS, a native fragment must land on the canvas, not reopen the collapsed guide.
   // Without JS the very same anchors point at the printable descriptions.
+  const anchors = document.createDocumentFragment();
   for (const n of entries) {
     const anchor = document.createElement('span');
     anchor.id = n.dataset.key = n.id;
     anchor.className = 'map-anchor';
     records.set(n.id, n);
+    for (const old of n.querySelectorAll('[data-former]')) {
+      records.set(old.id, n);
+      old.remove();
+    }
     n.removeAttribute('id');
-    map.prepend(anchor);
+    anchors.append(anchor);
   }
+  map.prepend(anchors);
   const filters = get('filters'), query = get('find-book'), kind = get('kind'), branch = get('branch');
   const books = [...document.querySelectorAll('.book-list li')];
   const bookLists = [...document.querySelectorAll('.book-list')];
+  // The bibliography holds one complete citation per work. Reuse its text
+  // for search and hover without shipping it with every graph edge and cell.
+  const citations = new Map(books.map(b => ['#' + b.id, b.querySelector('.citation').textContent]));
+  for (const a of document.querySelectorAll('#entries a[href^="#ref-"], #episode-index a[href^="#ref-"]')) {
+    a.title = citations.get(a.getAttribute('href'));
+  }
   const listTitles = new Map(bookLists.map(l => [l, l.querySelector('h3').textContent.split(' · ')[0]]));
   const backToMap = get('books').querySelector('.section-head .more');
   backToMap.classList.add('map-return');
@@ -32,7 +44,7 @@
   const key = get('map-key');
   const legend = key.innerHTML;
   const modeWorks = get('show-books'), modeTree = get('show-branches'), modeLinks = get('show-links');
-  const modeGraph = get('show-graph');
+  const modeGraph = get('show-graph'), modeEpisodes = get('show-motifs');
   const network = get('network'), kindFilter = get('net-kind'), hint = get('map-hint');
   const dragHint = hint.textContent;
   const category = { edition: 'Источник', translation: 'Перевод', study: 'Исследование' };
@@ -112,7 +124,8 @@
       link.append(note);
       matches.append(link);
     }
-    if (!matches.childElementCount) matches.textContent = 'Такого узла нет. Попробуйте другое слово.';
+    if (episodes) episodes.suggestions(words, matches, hits.length && match(hits[0][1], words));
+    if (!matches.childElementCount) matches.textContent = 'Нет подходящих узлов или эпизодов. Попробуйте другое слово.';
   }
   search.addEventListener('input', findNodes);
   search.addEventListener('focus', findNodes);
@@ -162,7 +175,7 @@
   function address(n, view = mode, via = '', type = '', other = '') {
     const url = new URL(location.href);
     url.hash = n.dataset.key;
-    for (const k of ['branch', 'near', 'pick']) url.searchParams.delete(k);
+    for (const k of ['branch', 'layer', 'near', 'pick', 'topic', 'group', 'source', 'compare', 'shared', 'q', 'episode', 'reading', 'pivot']) url.searchParams.delete(k);
     for (const [k, v] of Object.entries({ view: view === 'branches' ? '' : view, via, type, with: other })) {
       if (v) url.searchParams.set(k, v);
       else url.searchParams.delete(k);
@@ -183,7 +196,7 @@
     const block = make('p', 'net-note', '');
     if (edge.row) {
       block.append(edge.row.querySelector('.reason').textContent, ' ');
-      for (const link of edge.row.querySelectorAll('.evidence')) block.append(link.cloneNode(true), ' ');
+      for (const link of edge.row.querySelectorAll('.evidence, .ep-example')) block.append(link.cloneNode(true), ' ');
     } else {
       block.textContent = edge.up ? 'К разделу, в который входит эта тема.' : 'Тема входит в выбранный раздел.';
     }
@@ -418,6 +431,14 @@
     },
   });
   modeGraph.hidden = get('all-graph').hidden = !graph;
+  const episodes = typeof createAlexanderEpisodes === 'function' && createAlexanderEpisodes({
+    get, make, norm, terms, address, visit, panel, backToMap, setTrail,
+  });
+  modeEpisodes.hidden = !episodes;
+  if (episodes) {
+    get('episode-index').hidden = true;
+    get('all-episodes').href = '?view=motifs#node-motifs';
+  }
   const pointers = new Map();
   let drag, pinch, moved = false;
   const mid = (a,b) => ({x: (a.x+b.x)/2, y: (a.y+b.y)/2});
@@ -480,7 +501,7 @@
     }
   }
   function layout({preserveCamera = false} = {}) {
-    if (mode === 'links') return;
+    if (mode === 'links' || mode === 'motifs') return;
     const oldWidth = width, oldHeight = height;
     width = sky.clientWidth;
     height = sky.clientHeight;
@@ -615,12 +636,16 @@
       }
     });
   }
-  function show(n, fit = false) {
+  function setTrail(n) {
     current = n;
+    modeWorks.replaceChildren('Работы', make('span', '', ' · ' + n.querySelectorAll('.node-refs a').length));
     const trail = get('trail');
     trail.replaceChildren(...n.querySelector('.atlas-path').cloneNode(true).childNodes);
     if (trail.firstElementChild) trail.firstElementChild.textContent = 'Обзор';
     trail.append(make('strong', '', n === entries[0] ? 'Все традиции' : n.dataset.label));
+  }
+  function show(n, fit = false) {
+    setTrail(n);
     const params = new URLSearchParams(location.search);
     plot(params.get('view'), params, fit);
   }
@@ -632,7 +657,13 @@
     const via = params.get('via'), type = params.get('type'), other = params.get('with');
     const titles = n.querySelectorAll('.node-refs a');
     const wasGraph = mode === 'graph';
-    mode = ['links', 'books'].includes(view) || (graph && view === 'graph') ? view : 'branches';
+    const reading = !!episodes && view === 'motifs';
+    mode = ['links', 'books'].includes(view) || (graph && view === 'graph') || reading ? view : 'branches';
+    if (mode !== 'motifs') episodes?.hide();
+    modeEpisodes.setAttribute('aria-pressed', String(reading));
+    get('motif-view').hidden = get('ep-find').hidden = !reading;
+    get('map-find').hidden = reading;
+    map.classList.toggle('reading-episodes', reading);
     const works = mode === 'books', links = mode === 'links';
     const graphing = mode === 'graph';
     const all = links && current === entries[0];
@@ -642,11 +673,10 @@
     modeGraph.setAttribute('aria-pressed', String(graphing));
     get('graph-filters').hidden = get('graph-summary').hidden = !graphing;
     map.classList.toggle('graphing', graphing);
-    if (graphing) map.classList.remove('stacked');
+    if (graphing || reading) map.classList.remove('stacked');
     sky.setAttribute('aria-label', graphing ?
       'Граф преданий. Стрелки выбирают узел, Enter подсвечивает связи, плюс и минус меняют масштаб.' : skyLabel);
-    modeWorks.textContent = 'Работы · ' + titles.length;
-    sky.hidden = get('zoom-tools').hidden = links;
+    sky.hidden = get('zoom-tools').hidden = links || reading;
     network.hidden = !links || all;
     crossroads.hidden = !all;
     panel.hidden = all;
@@ -658,6 +688,12 @@
     get('stars').replaceChildren();
     pointers.clear();
     drag = pinch = null;
+    if (reading) {
+      key.textContent = '● Текст   ◐ Вариант   ? Оговорка автора   ◇ По исследованию   ▣ Миниатюра';
+      hint.textContent = 'Пустая ячейка — пока нет проверенного места.';
+      episodes.show(n, params);
+      return;
+    }
     if (graphing) {
       key.innerHTML = '<i></i>Дерево <i></i>Связь <b>→</b> Передача текста <i></i>Гипотеза';
       hint.textContent = 'Приближайте кнопкой +, колёсиком с Ctrl или двумя пальцами.';
@@ -694,7 +730,21 @@
   }
 
   function switchMode(view) {
-    if (mode === view && view === 'graph') return;
+    if (mode === view && ['graph','motifs'].includes(view)) return;
+    if (view === 'motifs') {
+      const shortcut = current.querySelector('.node-episodes');
+      if (shortcut) {
+        visit(new URL(shortcut.href));
+        navigate(shortcut.hash);
+        return;
+      }
+      // A card without indexed readings opens the entire index with a
+      // matching breadcrumb, not an apparently filtered but unrelated table.
+      const all = get('node-motifs');
+      visit(address(all, 'motifs'));
+      navigate('#node-motifs');
+      return;
+    }
     visit(address(current, view));
     plot(view);
     if (map.classList.contains('enlarged')) map.scrollTop = 0;
@@ -704,6 +754,7 @@
   modeWorks.onclick = () => switchMode('books');
   modeLinks.onclick = () => switchMode('links');
   modeGraph.onclick = () => switchMode('graph');
+  modeEpisodes.onclick = () => switchMode('motifs');
   const step = () => mode === 'graph' ? 1.5 : 1.25;
   get('larger').onclick = () => zoom(scale * step());
   get('smaller').onclick = () => zoom(scale / step());
@@ -801,6 +852,18 @@
 
   function navigate(hash, initial = false) {
     const target = get(hash.slice(1));
+    // Former local descriptions now share a single topic and URL. Keep old
+    // bookmarks and both ends of a saved comparison working after a merge.
+    if (entries.includes(target)) {
+      const url = new URL(location.href);
+      url.hash = target.dataset.key;
+      for (const key of ['via', 'with', 'topic']) {
+        const id = url.searchParams.get(key);
+        const entry = id && records.get('node-' + id);
+        if (entry && slug(entry) !== id) url.searchParams.set(key, slug(entry));
+      }
+      visit(url, true);
+    }
     // pushState does not change the browser's CSS :target.
     highlighted?.classList.remove('current-book');
     highlighted?.querySelector('.map-return')?.remove();
@@ -814,16 +877,17 @@
         const rect = map.getBoundingClientRect();
         if (initial || rect.top < 0 || rect.bottom > innerHeight) map.scrollIntoView();
       }
-      const region = !crossroads.hidden ? crossroads : mode === 'links' ? network : sky;
+      const region = mode === 'motifs' ? get('ep-scroll') : !crossroads.hidden ? crossroads : mode === 'links' ? network : sky;
       region.focus({preventScroll:true});
     } else if (books.includes(target)) {
+      episodes?.hide();
       if (map.classList.contains('enlarged')) enlarge(false);
       if (target.hidden) { filters.reset(); filterBooks(); }
       highlighted = target;
       target.classList.add('current-book');
       // The note may cite a work indexed under the other endpoint. Keep a
       // direct route back to the reader's actual selection and active filter.
-      const resume = make('a', 'map-return', mode === 'links' ? 'К выбранным связям ↑' : 'К карте ↑');
+      const resume = make('a', 'map-return', mode === 'links' ? 'К выбранным связям ↑' : mode === 'motifs' ? 'К эпизоду ↑' : 'К карте ↑');
       resume.href = backToMap.href;
       target.querySelector('.backlinks').prepend(resume);
       target.scrollIntoView({block:'center'});
@@ -832,7 +896,7 @@
     } else if (hash === '#guide' || hash === '#about-atlas') target.open = true;
     else if (!hash || hash === '#map-h') show(entries[0]);
   }
-  const routes = '.atlas-examples a, #network a, .book-links a, #all-links, #all-graph, .graph-to, #cross-list a, a.map-return';
+  const routes = '.motif-to, .atlas-examples a, #network a, .book-links a, #all-links, #all-graph, .graph-to, #cross-list a, a.map-return';
   document.addEventListener('click', e => {
     const a = e.target.closest('a[href^="#"], ' + routes);
     if (!a || e.defaultPrevented || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey || e.button !== 0) return;

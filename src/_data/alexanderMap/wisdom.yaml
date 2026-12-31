@@ -1,40 +1,53 @@
 nodes:
   - id: wisdom
     parent: greek
-    label: Риторика и мудрость
-    date: Греческая и латинская традиции
-    text: 'Чему можно научиться у царя, задав ему один вопрос? Риторы сохраняли острые ответы Александра, придумывали для него собеседников и предлагали ученикам самим дать совет завоевателю. В таких сценах даже тот, кто стоит перед царём с пустыми руками, может превзойти его в споре.'
+    label: "Греческая риторика"
+    date: "Речи, упражнения и сборники изречений"
+    text: "Дион Хрисостом сочиняет беседу царя с Диогеном. В сборнике под именем Плутарха короткие реплики Александра становятся примерами остроумия. В корпусе Либания школьнику показывают, как развернуть такой ответ в целую речь. Латинские упражнения Сенеки Старшего собраны в римской ветви."
     refs: [wis-dio-volume, wis-apoph-ru, wis-gibson]
+    role: section
+  - id: g-gymnosophists
+    parent: g-early
+    label: "«Беседа с гимнософистами»"
+    date: "Греческий диалог · текст известен по папирусу II–I вв. до н. э."
+    text: 'Один мудрец за другим отвечает на вопросы Александра. В конце царь признаёт их мудрость, велит выдать им одежду и отпустить всех. Вилькен напечатал этот рассказ отдельно и сопоставил его с «Жизнью Александра» Плутарха, Мецской эпитомой и романом.'
+    refs: [wis-wilcken, wis-berlin]
   - id: wis-papyrus
-    parent: wisdom
-    label: Вопросы гимнософистам
+    parent: ms-papyri
+    label: "Берлин · P. 13044 R"
     date: II–I вв. до н. э. · греческий
     text: 'Один из древнейших свидетелей беседы Александра с индийскими мудрецами нашли в египетском Абусир-эль-Мелеке. В первых столбцах берлинского свитка царь испытывает «нагих мудрецов» вопросами. Посреди шестого столбца беседа уступает место перечням достопримечательностей и других памятных вещей.'
     refs: [wis-berlin, wis-wilcken]
   - id: wis-dio
     parent: wisdom
-    label: Диоген экзаменует царя
-    date: Дион Хрисостом · I–II вв. н. э.
+    label: "Дион Хрисостом"
+    date: "Речи о царской власти · II и IV · I–II вв."
     text: 'Во второй речи о царской власти Александр объясняет отцу Филиппу, почему правителю стоит читать Гомера. В четвёртой роли меняются. Диоген предлагает Александру доказать, что тот достоин называться сыном Зевса. Теперь мерой царского происхождения становятся свойства ума и характера.'
     refs: [wis-dio-volume, wis-dio-four]
   - id: wis-sayings
     parent: wisdom
-    label: Апофтегмы Александра
+    label: "«Изречения царей и полководцев»"
     date: Плутарховский корпус · греческий
     text: 'Парменион взял бы предложенные Дарием деньги и половину Азии, будь он Александром. Александр тоже согласился бы, будь он Парменионом. В сборнике под именем Плутарха этот обмен репликами живёт как самостоятельная апофтегма, короткий рассказ с метким ответом.'
     refs: [wis-apoph-ru, wis-babbitt]
   - id: wis-libanius
     parent: wisdom
-    label: Где сокровища царя?
-    date: Корпус Либания · IV в. н. э.
+    label: "Прогимнасмы Либания"
+    date: "Корпус Либания · хрия 1 · IV в. н. э."
     text: 'На вопрос, где он хранит сокровища, Александр указывает на друзей. В школьном упражнении из корпуса Либания этот жест становится темой хрии, краткого поучительного рассказа. Образец показывает, как похвалить героя, пересказать сцену и объяснить, чем дружба полезна в мирное и военное время.'
     refs: [wis-gibson]
   - id: wis-seneca
-    parent: wisdom
-    label: Плыть ли за Океан?
-    date: Сенека Старший · I в. н. э. · латынь
+    parent: l-authors
+    label: "Сенека Старший"
+    date: "«Суазории» · I в. н. э. · латынь"
     text: 'Суазория — учебная речь, в которой оратор даёт совет перед трудным выбором. В первой суазории Сенеки Старшего Александр раздумывает, плыть ли дальше через Океан. Один оратор напоминает о тревоге матери, другой доводит спор до вопроса о том, где природа положила предел человеческому честолюбию.'
     refs: [wis-edward, wis-labua]
+  - id: wis-theon
+    parent: wisdom
+    label: "Элий Теон · «Прогимнасмы»"
+    date: "Греческая риторика · глава о хрии"
+    text: "Теон различает короткие назидательные рассказы по тому, как именно герой отвечает на вопрос. Александр показывает на друзей, и жест входит в ответ. В сборнике под именем Либания тот же сюжет становится темой упражнения."
+    refs: [wis-kennedy, wis-gibson]
 
 books:
   - id: wis-berlin
@@ -44,7 +57,7 @@ books:
     url: 'https://berlpap.smb.museum/00468/'
   - id: wis-wilcken
     kind: edition
-    cite: 'Wilcken U. Alexander der Große und die indischen Gymnosophisten // *Sitzungsberichte der Preußischen Akademie der Wissenschaften. Philosophisch-historische Klasse*. Berlin, 1923. S. 160–183.'
+    cite: 'Wilcken U. Alexander der Große und die indischen Gymnosophisten // *Sitzungsberichte der Preußischen Akademie der Wissenschaften. Philosophisch-historische Klasse*. Berlin, 1923. S. 150–183. Греческий текст папируса на с. 161–162.'
     url: 'https://commons.wikimedia.org/wiki/File%3AWilcken_-_Alexander_der_Gro%C3%9Fe_und_die_indischen_Gymnosophisten.pdf'
   - id: wis-dio-volume
     kind: translation
@@ -80,3 +93,8 @@ books:
     kind: study
     cite: 'La Bua G. Nihil infinitum est nisi Oceanus (Sen. Suas. 1, 1). Il mare nelle declamazioni latine // *Maia*. 2015. Vol. 67, no. 2. P. 325–339.'
     url: 'https://iris.uniroma1.it/handle/11573/788548'
+  - id: wis-kennedy
+    kind: translation
+    short: 'Теон · Кеннеди 2003'
+    cite: 'Aelius Theon. The Exercises of Aelius Theon // Kennedy G. A., trans. *Progymnasmata: Greek Textbooks of Prose Composition and Rhetoric*. Atlanta: Society of Biblical Literature, 2003. P. 18. Writings from the Greco-Roman World, 10.'
+    url: 'https://www.sbl-site.org/wp-content/uploads/2024/11/KennedyProgymnasmata.pdf#page=36'
