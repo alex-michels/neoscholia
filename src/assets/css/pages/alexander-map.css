@@ -156,7 +156,7 @@
 .net-item::before { content: ""; position: absolute; left: 0; width: .9rem; top: .86rem; border-top: 1px solid var(--rule); }
 .net-item:last-child { border-color: transparent; padding-bottom: 0; }
 .net-item:last-child::before { border-left: 1px solid var(--rule); border-top: 0; border-bottom: 1px solid var(--rule); height: .86rem; top: 0; left: -1px; }
-.net-item a { text-decoration: none; }
+.net-item > a { display: block; text-decoration: none; }
 .net-item b { text-decoration: underline; text-underline-offset: .15em; }
 .atlas-fold { border-bottom: 1px solid var(--rule); padding: 1rem 0; }
 .atlas-fold summary { font: 550 var(--fs-md)/1.45 var(--font-label); color: var(--lapis); }
