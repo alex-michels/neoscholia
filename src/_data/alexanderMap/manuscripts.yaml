@@ -2,7 +2,7 @@ nodes:
   - id: manuscripts
     parent: root
     label: 'Рукописи и миниатюры'
-    date: 'XIV–XVIII вв. · коллекции'
+    date: 'Списки и отдельные листы'
     text: 'Сравните, как художник во Фландрии представляет Индию, а мастер из Герата — пир Искандара. В библиографии ссылки ведут к цифровым копиям книг, отдельным листам и музейным описаниям. После номера листа r означает лицевую сторону, v — оборот.'
     refs: [ms-politics, ms-ross, ms-ox-book, ms-getty-leaf, ms-nizami-feast]
   - id: ms-venice
@@ -17,42 +17,30 @@ nodes:
     date: 'XIV–XV вв. · французский и английский'
     text: 'За фламандской частью с французским романом (л. 3r–208v) следует английский рассказ о переписке Александра с Диндимом (л. 209–215). Перелистните книгу к самому началу. Тот же английский художник, что иллюстрировал переписку, оформил и лист 1r.'
     refs: [ms-ox-book, ms-ox-part]
-    related:
-      - id: w-dindimus
-        note: 'Среднеанглийская поэма о брахманах сохранилась именно в этой рукописи.'
   - id: ms-london
     parent: manuscripts
     label: 'Лондон · Royal 20 B XX'
     date: 'около 1420–1425 гг. · Париж'
     text: 'Два соседних листа переносят царя с неба на дно моря. На л. 76v шесть грифонов поднимают на цепях деревянную клеть с Александром. На л. 77v царя спускают под воду в бочке. В увеличенном фрагменте второй миниатюры разглядите спутников царя — кота и петуха.'
     refs: [ms-bl-record, ms-bl-flight, ms-bl-detail]
-    related:
-      - id: w-prose
-        note: 'В рукописи проиллюстрирована французская прозаическая история Александра.'
   - id: ms-paris
     parent: manuscripts
     label: 'Париж · Français 9342'
     date: '1447–1448 гг. · Монс'
     text: 'На л. 5 изображён герцог Бургундский Филипп Добрый, которому подносят книгу. Перед тем как показать деяния древнего царя, миниатюрист показывает двор читателя. У BnF доступны и этот лист с пояснениями, и цифровая копия рукописи.'
     refs: [ms-paris-book, ms-paris-front]
-    related:
-      - id: w-wauquelin
-        note: 'Фронтиспис предваряет составленную Жаном Вокленом историю Александра.'
   - id: ms-getty
     parent: manuscripts
     label: 'Гетти · Ludwig XV 8'
     date: 'около 1470–1475 гг. · Фландрия'
     text: 'На л. 204 Александр уже внутри индийского города, а его спутники остались за стеной. Художник показывает стену в разрезе, и зритель видит обе группы сразу. Мастер иллюстрировал французский перевод Квинта Курция Руфа, у которого поход царя получил собственное литературное воплощение.'
-    refs: [ms-getty-leaf, ms-getty-work]
+    refs: [ms-getty-leaf, ms-getty-work, hist-curtius]
   - id: ms-shahnama
     parent: manuscripts
     label: '«Шахнаме» · два листа'
     date: 'около 1330–1340 гг. · Иран'
     text: 'В нью-йоркском Метрополитен-музее хранятся две миниатюры к поэме Фирдоуси. На одной царь слушает брахманов, избравших простую жизнь. На второй с Искандаром говорит птица и указывает путь к вершине, где он узнает о близкой смерти.'
     refs: [ms-shah-brahmins, ms-shah-bird]
-    related:
-      - id: w-dindimus
-        note: 'В английской поэме спор царя с брахманами принимает форму переписки. Это сопоставление мотивов.'
   - id: ms-khamsa
     parent: manuscripts
     label: 'Низами · миниатюры Герата'
@@ -65,9 +53,6 @@ nodes:
     date: 'XVIII в. · церковнославянский'
     text: 'Небольшая рукопись из Российской национальной библиотеки насчитывает 178 листов и 49 миниатюр. Текст написан полууставом. В постраничной копии можно проследить, на каких поворотах рассказа переписчик оставлял место для рисунка.'
     refs: [ms-nlr-book, ms-nlr-record]
-    related:
-      - id: s-peter
-        note: 'Для сравнения — другой иллюстрированный список из собрания Петра I, ныне в Библиотеке Академии наук.'
 
 books:
   - id: ms-ross
@@ -95,6 +80,7 @@ books:
     url: 'https://digital.bodleian.ox.ac.uk/objects/ae9f6cca-ae5c-4149-8fe4-95e6eca1f73c/'
   - id: ms-ox-part
     kind: edition
+    short: "Bodl. 264 · часть II"
     cite: 'Oxford, Bodleian Library, MS. Bodl. 264, pt. II, ff. 209–215. *Alexander and Dindimus*. Около 1400 г. Biblissima, IIIF Collections.'
     url: 'https://iiif.biblissima.fr/collections/manifest/bdcc35b6b7e2c30b8f09ebd1bd7da3ebce441ce6'
   - id: ms-bl-record
@@ -144,6 +130,7 @@ books:
     url: 'https://www.metmuseum.org/art/collection/search/452658'
   - id: ms-nizami-water
     kind: edition
+    short: "Фрир · F1937.24"
     cite: 'Washington, DC, Smithsonian National Museum of Asian Art, Freer Gallery of Art, F1937.24. *The Prophets Elias and Khidr at the Fountain of Life*. Лист «Хамсе» Низами. Герат, конец XV в.'
     url: 'https://asia.si.edu/explore-art-culture/collections/search/edanmdm%3Afsg_F1937.24/'
   - id: ms-nizami-feast

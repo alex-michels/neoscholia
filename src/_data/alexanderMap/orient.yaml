@@ -10,52 +10,49 @@ nodes:
     label: 'Сирийские тексты'
     date: 'поздняя античность · сирийский'
     text: 'В сирийских рукописях рядом могут стоять длинный роман и короткая легенда о вратах. К ним примыкает стихотворная проповедь. В старом издании Баджа эти произведения собраны под одной обложкой, но у каждого своя история.'
-    refs: [o-budge, o-monferrer, o-tesei, o-song]
+    refs: [o-budge, o-monferrer, o-tesei, o-song, o-debie, o-jouanno]
   - id: o-romance
     parent: o-syriac
     label: 'Сирийский роман'
-    date: 'VI–VII вв.? · проза'
-    text: 'Биография царя от рождения до смерти перемежается посольствами, письмами и рассказами о чудесах. Особые формы имён породили гипотезу о среднеперсидском посреднике. Эта ступень передачи остаётся предметом спора.'
-    refs: [o-budge, o-monferrer, o-pahlavi, o-tesei]
-    related:
-      - id: o-geez
-        note: 'Через арабскую переработку сирийская линия романа достигает Эфиопии.'
+    date: 'Сирийская проза · датировка спорна'
+    text: 'Биография царя от рождения до смерти перемежается посольствами, письмами и рассказами о чудесах. Особые формы имён породили гипотезу о среднеперсидском посреднике. Эта ступень передачи остаётся предметом спора. В книге Мюриэль Дебье по-французски даны небольшой отрывок книги I и вся книга III.'
+    href: 'alexander.html#syriac'
+    action: 'К переводам романа'
+    refs: [o-budge, o-monferrer, o-pahlavi, o-tesei, o-debie, o-jouanno, m-chok]
   - id: o-neshana
     parent: o-syriac
     label: 'Легенда о вратах'
     date: 'VI–VII вв. · Neṣḥānā'
     text: 'Благочестивый Александр по воле Бога запирает Гога, Магога и другие народы за горным проходом. В легенде читают отклик на войны Византии с Персией в эпоху Ираклия. Томмазо Тезеи связывает более ранний слой с царствованием Юстиниана.'
-    refs: [o-tesei, o-budge, o-pigulevskaya]
-    related:
-      - id: i-quran
-        note: 'Горная преграда и народы за ней сближают сюжеты. О пути передачи спорят.'
+    href: 'alexander.html#legend'
+    action: 'К переводам легенды'
+    refs: [o-tesei, o-budge, o-pigulevskaya, o-tesei-en, o-debie]
   - id: o-memra
     parent: o-syriac
     label: 'Стихотворная проповедь'
     date: 'раннее Средневековье · Mēmrā'
     text: 'В поисках источника жизни царь узнаёт, что смертному положен предел. Проповедь приписывали Иакову Серугскому, но эта атрибуция спорна. Издание Геррита Рейнинка позволяет сопоставить три редакции поэмы.'
-    refs: [o-song, o-budge]
+    refs: [o-song, o-budge, o-debie]
   - id: o-methodius
     parent: o-syriac
     label: 'Откровение Псевдо-Мефодия'
     date: 'конец VII в. · сирийский'
     text: 'Судьба народов по ту сторону ворот определяет будущее мира. За рассказом о заточённых Александром народах следует предсказание их вторжения перед концом мира. С сирийского языка сочинение перевели на греческий, оттуда на латынь.'
-    refs: [o-apoc, o-garstad]
-    related:
-      - id: o-neshana
-        note: 'Оба текста придают эпизоду с воротами пророческое значение.'
+    refs: [o-apoc, o-garstad, o-debie]
   - id: o-armenian
     parent: orient
     label: 'Армянская «История»'
     date: 'V в.? · древнеармянский'
-    text: 'Древний армянский перевод сохранил черты раннего греческого текста. Там, где греческие списки расходятся, перевод служит самостоятельным свидетельством. Позднейшие переписчики пополняли рассказ стихами и миниатюрами.'
-    refs: [o-wolohojian, o-macfarlane, o-ms473]
+    text: 'Древний армянский перевод сохранил черты раннего греческого текста. Там, где греческие списки расходятся, перевод служит самостоятельным свидетельством. Позднейшие переписчики пополняли рассказ стихами и миниатюрами. В издании 2025 года Гоар Мурадян и Арам Топчян сопоставили две армянские редакции с греческими α и β.'
+    href: 'alexander.html#armenian'
+    action: 'К армянскому тексту и переводу'
+    refs: [o-wolohojian, o-macfarlane, o-ms473, o-mat]
   - id: o-kafas
     parent: o-armenian
     label: 'Кафы внутри прозы'
-    date: 'XIII–XVI вв. · армянский'
+    date: 'Средневековье и раннее Новое время · армянский'
     text: 'Стихотворные вставки, кафы, меняют голос повествователя. Сцену из жизни царя можно перечитать как короткое поэтическое размышление. С этой традицией связаны Хачатур Кечареци, Григорис Ахтамарци и Закария Гнунеци.'
-    refs: [o-macfarlane]
+    refs: [o-macfarlane, o-kafa-1, o-kafa-2, o-kafa-3]
   - id: o-varag
     parent: o-armenian
     label: 'Рукопись из Варага'
@@ -80,9 +77,6 @@ nodes:
     date: 'геэз · иерусалимский эпизод'
     text: 'В Эфиопии рассказ о посещении Иерусалима соседствует с христианскими речами царя и мотивами, знакомыми мусульманским читателям. Привилегии, дарованные иудеям, объясняются признанием их Бога. Сопоставлять этот эпизод можно сразу с несколькими письменными традициями.'
     refs: [o-binyam, o-ethiopic-en]
-    related:
-      - id: o-josephus
-        note: 'У Иосифа Флавия и в эфиопском романе царь оказывает почести в Иерусалиме.'
   - id: o-jewish
     parent: orient
     label: 'Еврейские предания'
@@ -105,11 +99,8 @@ nodes:
     parent: o-tamid
     label: 'Дар у врат рая'
     date: '«Тамид» 32b · притча'
-    text: 'На чаше весов маленькая кость перевешивает всё царское золото. Стоит прикрыть её землёй, как равновесие меняется. Мудрецы объясняют, что таков человеческий глаз, который не знает насыщения при жизни.'
+    text: 'В переводе трактата на Sefaria у врат Эдема царю дают человеческий глаз. Он перевешивает всё золото и серебро Александра. Только когда мудрецы прикрывают глаз землёй, чаша с богатствами опускается.'
     refs: [o-tamid-text, o-tamid-article]
-    related:
-      - id: i-abai
-        note: 'В казахской поэме Абая значение дара у ворот объясняет Аристотель.'
   - id: o-hebrew
     parent: o-jewish
     label: 'Романы на иврите'
@@ -122,9 +113,6 @@ nodes:
     date: 'с X в. · иврит'
     text: 'В некоторых списках хроники рассказ о посещении Иерусалима оброс вставками из романа. Глава 10 позволяет увидеть, как переводные приключения царя становились частью истории эпохи Второго храма. Состав эпизодов зависит от рукописи.'
     refs: [o-yosippon-ms, o-amitay]
-    related:
-      - id: o-josephus
-        note: 'Рассказ Иосифа и поздние дополнения к еврейской хронике по-разному обрамляют одну встречу.'
   - id: islam
     parent: root
     label: 'Искандер и Зу-ль-Карнайн'
@@ -173,9 +161,6 @@ nodes:
     date: 'рубеж IX–X вв. · хроника'
     text: 'Главу о походах Александра в «Истории пророков и царей» нужно искать среди рассказов о двух Дариях. Судьба персидской династии оказывается в центре рассказа о завоевателе. Это один из путей, по которому в исторический труд попадали сюжеты романа.'
     refs: [i-gad, i-hanaway]
-    related:
-      - id: i-ferdowsi
-        note: 'В обоих рассказах важны родословная Искандера и судьба Дары.'
   - id: i-mubashshir
     parent: i-arabic
     label: 'Аль-Мубашшир ибн Фатик'
@@ -193,49 +178,39 @@ nodes:
     label: 'Фирдоуси. «Шахнаме»'
     date: 'около 1010 г. · эпос'
     text: 'Мать Искандера — дочь Филиппа, отец — иранский царь Дараб. Герой растёт на Западе и идёт войной на своего единокровного брата Дару. Перед смертью Дара просит победителя взять в жёны его дочь Роушанак.'
-    refs: [i-shah, i-hanaway, i-manteghi-shah]
+    refs: [i-shah, i-hanaway, i-manteghi-shah, i-ozturk]
   - id: i-tarsusi
     parent: i-persian
     label: 'Тарсуси. «Дараб-наме»'
     date: 'XII в. · проза'
     text: 'Дочь павшего царя, Бурандухт, отказывается покориться навязанному ей жениху. Она сама ведёт войско, и от её решений зависит ход походов. Марина Гайяр предлагает заново спросить, кто главный герой этой книги.'
     refs: [i-darab-fr, i-gaillard, i-manteghi, i-darab-ru]
-    related:
-      - id: i-ferdowsi
-        note: 'Сравните, как меняется роль дочери Дары, когда рассказ переходит из эпоса в народную прозу.'
   - id: i-iskandarnama
     parent: i-persian
     label: 'Анонимная «Искандер-наме»'
     date: 'XII–XIV вв.? · народная проза'
     text: 'Под названием «Книга об Искандере» известен и анонимный прозаический роман. В рукописи, по которой Ирадж Афшар готовил издание, есть утраты в начале, середине и конце. Английский перевод Мину Саутгейт даёт выборку из этого рассказа.'
-    refs: [i-afshar, i-southgate, i-hanaway]
+    refs: [i-afshar, i-southgate, i-hanaway, i-rubanovich]
   - id: i-nizami
     parent: i-persian
     label: 'Низами. «Искендер-наме»'
     date: 'рубеж XII–XIII вв. · поэзия'
     text: 'В «Книге славы» царь побеждает врагов, но терпит неудачу в поисках живой воды. В «Книге счастья» главное место занимают его беседы с мудрецами и пророческое призвание. Две части поэмы входят в «Пятерицу» Низами.'
-    refs: [i-lipskerov, i-blois, i-manteghi]
-    related:
-      - id: o-memra
-        note: 'Поиски воды жизни и пределы человеческого могущества встречаются в обоих произведениях.'
+    href: 'alexander.html#nizami'
+    action: 'К переводам поэмы'
+    refs: [i-lipskerov, i-blois, i-manteghi, i-clarke, i-burgel, i-ozturk]
   - id: i-khusraw
     parent: i-persian
     label: 'Амир Хосров Дехлеви'
     date: '1299–1300 гг. · Дели, персидский'
     text: '«Зерцало Искандера» отвечает Низами из Дели. Теперь рядом с героем путешествий стоит изобретатель, способный понять устройство астролябии и изготовить чудесное зеркало. Вместо двух книг поэт создаёт одну.'
     refs: [i-sharma, i-mirror, i-mukunda]
-    related:
-      - id: i-nizami
-        note: 'Амир Хосров прямо обсуждает замысел предшественника и выбирает собственный набор эпизодов.'
   - id: i-watchtower
     parent: i-khusraw
     label: 'Зеркало над морем'
     date: 'список 1609 г. · миниатюра'
     text: 'В рукописи Уолтерса зеркало установлено на высокой башне. В нём якобы видно всё на шестьдесят фарсангов вокруг. Таким способом люди Искандера заранее замечают пиратов.'
     refs: [i-mirror, i-sharma]
-    related:
-      - id: i-zhufan
-        note: 'Похожую башню с зеркалом описывает китайский географ XIII века.'
   - id: i-jami
     parent: i-persian
     label: 'Джами. «Книга мудрости»'
@@ -253,33 +228,25 @@ nodes:
     label: 'Ахмеди. «Искендер-наме»'
     date: 'около 1389–1410 гг. · Анатолия'
     text: 'Поэма росла в нескольких редакциях. В рассказ об Искандере Ахмеди включил историю османских правителей. Один из поздних вариантов посвящён Сулейману Челеби, сыну Баязида I.'
-    refs: [i-unver, i-boeschoten]
+    refs: [i-unver, i-boeschoten, i-ozturk]
   - id: i-navoi
     parent: i-turkic
     label: 'Навои. «Стена Искандара»'
     date: 'XV в. · чагатайский'
     text: 'В последней поэме «Пятерицы» Алишер Навои вынес в заглавие строительство преграды. Эпизоды царской биографии перемежаются рассуждениями о справедливости и беседами с Аристотелем. Поэму можно читать рядом с сочинением Джами, современника Навои.'
     refs: [i-navoi-ru, i-toutant]
-    related:
-      - id: i-jami
-        note: 'Оба поэта переосмысляют наставления мудрецов, по-разному расставляя акценты.'
-      - id: i-barrier
-        note: 'Преграда из коранического рассказа стала заглавным образом поэмы.'
   - id: i-abai
     parent: i-turkic
     label: 'Абай. «Ескендір»'
     date: 'XIX в. · казахский'
-    text: 'Царь требует открыть ему ворота и получает странный подарок. Аристотель кладёт на весы кость, которую не перевешивают сокровища, пока на неё не падает горсть земли. В руках Абая это рассказ о губительной жадности.'
-    refs: [i-seitova, i-satpaeva]
+    text: 'У ворот царь получает странный подарок. По совету Аристотеля он велит принести весы. Кость перевешивает и сокровища, и оружие царя. Лишь когда мудрец посыпает её землёй, чаша с золотом опускается. У Абая это притча о ненасытности завоевателя.'
+    refs: [i-abai-text, i-abai-ru, i-abai-en, i-seitova, i-satpaeva]
   - id: i-india
     parent: islam
     label: 'Сикандар в Индии'
     date: 'от Делийского султаната до XX в.'
     text: 'Придворные поэты в Индии писали о Сикандаре на персидском языке. В мастерских Великих Моголов его подводное путешествие превратилось в миниатюру. Много позже спор о встрече Александра с Пором занял особое место в колониальной и индийской историографии.'
     refs: [i-vasunia, i-sharma, i-mukunda]
-    related:
-      - id: i-khusraw
-        note: 'Поэма Амира Хосрова возникла в Дели и спустя три века вошла в иллюстрированную книгу Акбара.'
   - id: i-diving
     parent: i-india
     label: 'Погружение в море'
@@ -297,7 +264,7 @@ nodes:
     label: 'Хикаят об Искандаре'
     date: 'малайский · Hikayat Iskandar Zulkarnain'
     text: 'Искандар объединяет Восток и Запад, а чужеземцы становятся родичами. Исследовательница Су Фан Нг предлагает прочесть хикаят на фоне португальского завоевания Малакки. Тогда в древних походах проступают тревоги гораздо более позднего времени.'
-    refs: [i-hussain, i-ng]
+    refs: [i-hussain, i-ng, i-candace]
   - id: i-salatin
     parent: i-malay
     label: '«Малайские летописи»'
@@ -310,9 +277,6 @@ nodes:
     date: 'яванский · список 1729 г.'
     text: 'Яванский рассказ об Искандаре известен, в частности, по дворцовой рукописи 1729 года. В конце повествования Бог укоряет героя за алчность. Отдельная история книги связана с переходом двора из Картасуры в Суракарту.'
     refs: [i-sudewa]
-    related:
-      - id: i-hikayat
-        note: 'Исследователи связывают ранний яванский рассказ с малайской повествовательной традицией.'
   - id: i-china
     parent: islam
     label: 'Два пути в Китай'
@@ -335,6 +299,7 @@ nodes:
 books:
   - id: o-budge
     kind: edition
+    parallel: true
     cite: 'Budge E. A. W., ed., trans. *The History of Alexander the Great, Being the Syriac Version of the Pseudo-Callisthenes*. Cambridge: Cambridge University Press, 1889.'
     url: 'https://syri.ac/bibliography/1976953194'
   - id: o-monferrer
@@ -351,6 +316,7 @@ books:
     url: 'https://doi.org/10.1093/oso/9780197646878.001.0001'
   - id: o-song
     kind: translation
+    parallel: true
     cite: 'Reinink G. J., ed., trans. *Das syrische Alexanderlied: Die drei Rezensionen*. 2 Bde. Corpus Scriptorum Christianorum Orientalium, Scriptores Syri 195–196. Louvain: Peeters, 1983.'
     url: 'https://catalogue.bnf.fr/ark:/12148/cb376995719'
   - id: o-apoc
@@ -359,6 +325,7 @@ books:
     url: 'https://syriaca.org/work/1779'
   - id: o-garstad
     kind: translation
+    parallel: true
     cite: 'Garstad B., ed., trans. *Apocalypse: Pseudo-Methodius. An Alexandrian World Chronicle*. Dumbarton Oaks Medieval Library 14. Cambridge, MA: Harvard University Press, 2012.'
     url: 'https://domedieval.org/books/apocalypse-pseudo-methodius-an-alexandrian-world-chronicle/'
   - id: o-wolohojian
@@ -368,7 +335,7 @@ books:
   - id: o-macfarlane
     kind: study
     cite: 'MacFarlane A. The Poetic Middle Armenian of Kafas in the Alexander Romance // *Armeniaca*. 2022. Vol. 1. P. 49–62.'
-    url: 'https://doi.org/10.30687/arm/9372-8175/2022/003'
+    url: 'https://doi.org/10.30687/arm/9372-8175/2022/01/003'
   - id: o-ms473
     kind: study
     cite: 'Alexander Romance. Varag and Aght’amar, 1536. Armenian Patriarchate of Jerusalem, MS 473 // Evans H. C., ed. *Armenia: Art, Religion, and Trade in the Middle Ages*. New York: The Metropolitan Museum of Art, 2018. Cat. 84.'
@@ -401,11 +368,13 @@ books:
     url: 'https://doi.org/10.1017/9781316711798.007'
   - id: o-yoma
     kind: edition
+    parallel: true
     short: 'Йома · 69a'
     cite: 'Вавилонский Талмуд. Йома, 69a. Александр и Шимон Праведный. Текст и переводы в электронной библиотеке Sefaria.'
     url: 'https://www.sefaria.org/Yoma.69a'
   - id: o-tamid-text
     kind: edition
+    parallel: true
     short: 'Тамид · 32a–32b'
     cite: 'Вавилонский Талмуд. Тамид, 32a–32b. Беседы Александра и его путешествие. Текст и переводы в электронной библиотеке Sefaria.'
     url: 'https://www.sefaria.org/Tamid.32'
@@ -415,10 +384,12 @@ books:
     url: 'https://www.jstor.org/stable/j.ctt13wwxb1.24'
   - id: o-london
     kind: edition
+    parallel: true
     cite: 'Van Bekkum W. J., ed., trans. *A Hebrew Alexander Romance According to MS London, Jews’ College No. 145*. Leuven: Peeters, 1992.'
     url: 'https://isdistribution.com/work/a-hebrew-alexander-romance-according-to-ms-london-jewscollege-n-145/'
   - id: o-paris
     kind: edition
+    parallel: true
     cite: 'Van Bekkum W. J., ed., trans. *A Hebrew Alexander Romance According to MS Héb. 671.5 Paris, Bibliothèque nationale*. Groningen: Styx, 1994.'
     url: 'https://catalogue.bnf.fr/ark:/12148/cb39976195v'
   - id: o-nisse
@@ -431,6 +402,7 @@ books:
     url: 'https://doi.org/10.3138/9781442661301-009'
   - id: i-quran-text
     kind: edition
+    parallel: true
     short: 'Коран · арабский текст'
     cite: '*Коран*. Сура 18 «Аль-Кахф» («Пещера»), аяты 83–98. Арабский текст и сопоставление английских переводов // The Quranic Arabic Corpus. University of Leeds.'
     url: 'https://corpus.quran.com/translation.jsp?chapter=18&verse=83'
@@ -524,10 +496,25 @@ books:
     kind: translation
     cite: 'Навои А. *Сочинения: В 10 т.* Т. 7. Стена Искандара / Пер. В. Державина. Ред. и послесл. А. Каюмова. Ташкент: Фан, 1968. 414 с.'
     url: 'https://search.rsl.ru/ru/record/01005703250'
+  - id: i-abai-text
+    kind: edition
+    cite: 'Абай Құнанбайұлы. *Ескендір*. Поэма на казахском языке // Институт Абая, КазНУ им. аль-Фараби. Электронная публикация 27 декабря 2011 г.'
+    short: 'Абай · Ескендір'
+    url: 'https://abai.kaznu.kz/?p=330'
+  - id: i-abai-ru
+    kind: translation
+    short: 'Винокуров · Искандер'
+    cite: 'Абай Кунанбаев. *Искандер* / пер. с казахского Е. Винокурова // Институт Абая, КазНУ им. аль-Фараби. Электронная публикация 13 апреля 2012 г.'
+    url: 'https://abai.kaznu.kz/rus/?p=119'
+  - id: i-abai-en
+    kind: translation
+    short: 'Shartse · Iskander'
+    cite: 'Kunanbayev A. *Iskander* / trans. O. Shartse // Институт Абая, КазНУ им. аль-Фараби. Электронная публикация 22 июня 2012 г. Английский перевод с русского также напечатан в *Selected Poems*, с. 180–184.'
+    url: 'https://abai.kaznu.kz/eng/?p=65'
   - id: i-seitova
     kind: study
-    cite: 'Сейітова А. Абай мен Низами поэмаларындағы Ескендір бейнесі // *Вестник КазНУ. Серия востоковедения*. 2009. Т. 47, № 2. Электронная версия 2016 г.'
-    url: 'https://bulletin-orientalism.kaznu.kz/index.php/1-vostok/ru/article/view/94'
+    cite: 'Сейітова А. Абай мен Низами поэмаларындағы Ескендір бейнесі // *Вестник КазНУ. Серия востоковедения*. 2009. № 2 (47). С. 127–133.'
+    url: 'https://bulletin-orientalism.kaznu.kz/index.php/1-vostok/en/article/download/94/92/'
   - id: i-satpaeva
     kind: study
     cite: 'Сатпаева Ш. Поэмы Абая Кунанбаева // *Абай*. Казахский национальный университет им. аль-Фараби. Электронная публикация.'
@@ -562,6 +549,7 @@ books:
     url: 'https://www.iranicaonline.org/articles/kamsa-amir-kosrow/'
   - id: i-mukunda
     kind: edition
+    short: "Мукунда (?) · 1597–1598"
     cite: 'Amīr Khusraw Dihlavī. *Khamsa*. Alexander Is Lowered into the Sea. Миниатюра, приписываемая Мукунде. Индия, 1597–1598. New York, The Metropolitan Museum of Art, 13.228.27.'
     url: 'https://www.metmuseum.org/art/collection/search/446561'
   - id: i-zhao
@@ -570,6 +558,7 @@ books:
     url: 'https://wellcomecollection.org/works/hxk9f992'
   - id: i-ricci
     kind: translation
+    parallel: true
     cite: 'Ricci M. *On Friendship: One Hundred Maxims for a Chinese Prince* / Trans. T. Billings. New York: Columbia University Press, 2009.'
     url: 'https://cup.columbia.edu/book/on-friendship/9780231149242/'
   - id: o-pahlavi

@@ -23,18 +23,12 @@ nodes:
     date: "Гревена · Западная Македония"
     text: "Конь царя одним прыжком перенёс его через реку Венетикос. Отпечатки подков местное предание указывает на скале у каменного моста. Величина прыжка даёт представление и о самом всаднике."
     refs: [f-taietti]
-    related:
-      - id: f-lake
-        note: "В верховьях Зеравшана след коня тоже меняет пейзаж. Там из него вырастает дерево."
   - id: f-gorgona
     parent: f-balkans
     label: "Горгона спрашивает моряков"
     date: "Новогреческие предания"
     text: "Морская дева преграждает судну путь и спрашивает, жив ли царь Александр. Ответ о его смерти грозит бурей. Избежать беды можно, уверив её, что брат жив и по-прежнему царствует."
     refs: [f-chekha, f-cook, f-mini]
-    related:
-      - id: m-fish
-        note: "В одних версиях бессмертной становится дочь царя, в других — сестра. В обоих случаях драгоценная вода достаётся кому-то другому."
   - id: f-karkavitsas
     parent: f-gorgona
     label: "Рассказ моряка"
@@ -47,9 +41,6 @@ nodes:
     date: "Картли · Армения · Каспий"
     text: "В грузинской летописи царь оставляет наместника, у Каспия его именем объясняют появление стены. Армянские рассказы о рогах Искандара обращены к другой стороне власти. Что произойдёт, если царская тайна станет известна каждому?"
     refs: [f-lerner, f-alikberov, m-khem]
-    related:
-      - id: m-barber
-        note: "В армянских записях тайну о рогах выдаёт свирель пастуха."
   - id: f-kartli
     parent: f-caucasus
     label: "Кто оставил Азона?"
@@ -62,9 +53,6 @@ nodes:
     date: "Восточный Кавказ · Дербент"
     text: "Какие ворота называли Каспийскими? У Феофана это название встречается и для Дербента на берегу моря, и для Дарьяльского прохода в горах. Каменные стены Дербента, которые предание связывало с Искандаром, относятся к сасанидскому времени, спустя много столетий после походов Александра."
     refs: [f-alikberov, m-derbent, f-kett, f-caspian]
-    related:
-      - id: m-gates
-        note: "Сказание о запертых народах могло придавать знакомым стенам всемирное значение."
   - id: f-asia
     parent: folk
     label: "Средняя Азия и Памир"
@@ -107,9 +95,6 @@ nodes:
     date: "Бадахшан и Дарваз · XIII–XIX вв."
     text: "В книге Марко Поло с Александром связывают царский род Бадахшана, а с Буцефалом — породу лошадей с особой отметиной на лбу. Много позднее родством с царём обосновывали своё право на власть правители Дарваза и Каратегина."
     refs: [f-marco, f-bol]
-    related:
-      - id: f-himalaya
-        note: "Предание о происхождении одной династии иногда распространяли на население целой долины."
   - id: f-himalaya
     parent: folk
     label: "Гиндукуш и Гималаи"
@@ -152,30 +137,24 @@ nodes:
     date: "XVIII в. · русский лубок"
     text: "С одной стороны листа изображён царь с войском, с другой — обитатели далёких гор. Под картинкой идут два столбца текста. Так на одном листе уместились дальний поход, встреча с чужеземцами и история их заточения."
     refs: [f-div, f-afnotes]
-    related:
-      - id: m-gates
-        note: "Редакторы сказок Афанасьева прослеживают путь рассказа о заточённых народах через русскую «Александрию» и лубок."
   - id: f-saratov
     parent: f-wonders
     label: "Царь всё ещё жив"
     date: "Саратовская губерния · № 318"
     text: "В записи А. Леопольдова запертые за горами народы слышат гул труб. В трубы дует ветер, а слушателям кажется, что Александр по-прежнему жив. В примечаниях к сборнику Афанасьева редакторы объясняют, как эта история связана с лубочной картинкой."
     refs: [f-afan, f-afnotes, f-kost]
-    related:
-      - id: f-gorgona
-        note: "У моряков о жизни царя спрашивает его сестра, за горами о ней судят по звуку. Сходство развязок ещё не доказывает родство рассказов."
   - id: motifs
     parent: root
     label: "Сюжеты и чудеса"
     date: "От рукописи до народного рассказа"
     text: "Кому достаётся живая вода? Кто знает, что скрыто под царским убором? Один и тот же вопрос ведёт к разным окончаниям. При сопоставлении версий важны даже небольшие перемены, от имени спутника до формы сосуда для погружения."
-    refs: [f-kost, m-khem, m-khidr, m-getty]
+    refs: [f-kost, m-khem, m-khidr, m-getty, m-grail]
   - id: m-water
     parent: motifs
     label: "В поисках живой воды"
     date: "Греческие и восточные версии"
     text: "Владыка огромного мира не может добиться бессмертия. Во время поисков источника спутники расходятся, и вода достаётся тому, кто оказался рядом в нужный миг. У разных рассказчиков это повар царя, его проводник или даже его дочь."
-    refs: [m-fried, m-khidr, f-cook]
+    refs: [m-fried, m-khidr, f-cook, m-grail]
   - id: m-fish
     parent: m-water
     label: "Рыба ускользает из рук"
@@ -188,18 +167,12 @@ nodes:
     date: "Арабские толкования и персидские поэмы"
     text: "В XVIII суре Корана рассказ о Мусе и потерянной рыбе и путешествия Зу-ль-Карнайна отделены друг от друга. Мудрого спутника Мусы толкователи называют Хизром. В персидских сказаниях Хизр ведёт Искандара через тьму и находит источник, а царь сбивается с пути. На миниатюре из Балтимора рядом с Хизром изображён Ильяс."
     refs: [m-wheeler, m-fried, m-khidr, m-walters]
-    related:
-      - id: m-barrier
-        note: "Кораническое повествование о преграде встречается позднее в той же суре."
   - id: m-horns
     parent: motifs
     label: "Тайна Двурогого"
     date: "Армения и Средняя Азия"
     text: "Прозвание Двурогий даёт рассказчику загадку. Что если под головным убором царя действительно растут рога и об этом знает лишь тот, кто стрижёт ему волосы? В узбекской сказке героя зовут Рогатым Искандером. Среди армянских записей есть версии и об одном роге."
     refs: [m-khem, f-masson, m-uzbek]
-    related:
-      - id: f-lake
-        note: "В рассказе об Искандеркуле два рога украшают шлем и помогают узнать царя."
   - id: m-barber
     parent: m-horns
     label: "Цирюльник и свирель"
@@ -217,10 +190,7 @@ nodes:
     label: "Полёт Александра"
     date: "Греческий роман · II.41"
     text: "Александр приманивает хищных птиц куском мяса. Чтобы дотянуться до него, они поднимаются всё выше, увлекая за собой царя. На какой высоте кончается область, доступная человеку? В рассказе небесный собеседник заставляет путника повернуть назад."
-    refs: [m-ascent, m-schmidt, ms-bl-flight]
-    related:
-      - id: m-dive
-        note: "По воздуху и под водой Александр движется с помощью придуманного им устройства. Каждый раз меняется точка зрения на мир."
+    refs: [m-ascent, m-schmidt, ms-bl-flight, m-grail]
   - id: m-griffins
     parent: m-flight
     label: "Два грифона"
@@ -232,7 +202,7 @@ nodes:
     label: "В прозрачной бочке"
     date: "Французские и немецкие рукописи"
     text: "Александра спускают с корабля в прозрачном сосуде. В рукописи конца XIII века из собрания Гетти подводный мир населён рыбами, морскими людьми и чудовищами. В немецкой «Всемирной хронике» для того же путешествия нашлось место среди событий мировой истории."
-    refs: [m-getty, m-enikel, m-royal]
+    refs: [m-getty, m-enikel, m-royal, m-grail]
   - id: m-animals
     parent: m-dive
     label: "Петух, кот и собака"
@@ -262,10 +232,7 @@ nodes:
     label: "Гог и Магог за горами"
     date: "Сирийские и христианские предания"
     text: "Царь преграждает проход между горами и запирает целые народы. В сирийской письменности возникает вопрос о будущем преграды. Если ворота однажды откроются, поход Александра становится частью рассказа о конце времён. В XIII веке некоторые авторы узнали в Гоге и Магоге монголов."
-    refs: [m-dickens, m-garstad, m-anderson, m-boyle]
-    related:
-      - id: m-paradise
-        note: "У ворот рая за пределами остаётся сам Александр. Здесь уже он решает, кто сможет пройти."
+    refs: [m-dickens, m-garstad, m-anderson, m-boyle, g-kaldellis]
   - id: m-barrier
     parent: m-gates
     label: "Железо между склонами"
@@ -285,7 +252,7 @@ books:
   - id: f-taietti
     kind: study
     cite: "Taietti G. D. M. Alexander the Great in Macedonian Folk Traditions // *Interface: Journal of European Languages and Literatures*. 2019. No. 8. P. 69–93."
-    url: "https://doi.org/10.6667/interface.8.2019.77"
+    url: "https://interface.org.tw/index.php/if/article/view/77"
   - id: f-cook
     kind: study
     cite: "Cook B. L. A Watery Folktale in the Alexander Romance: Alexander’s Byzantine Neraïda // *Syllecta Classica*. 2009. Vol. 20. P. 105–134."
@@ -328,6 +295,7 @@ books:
     url: "https://doi.org/10.5617/ao.4847"
   - id: f-tsar
     kind: edition
+    short: "Лубок · 1770-е"
     cite: "*Царь Александр Македонский*. Лубок. Россия, 1770-е гг. Собрание А. В. Олсуфьева. НЭБ, «Книжные памятники»."
     url: "https://kp.rusneb.ru/item/material/5dd3ea1874d5af0dd45664e2"
   - id: f-div
@@ -348,7 +316,7 @@ books:
     url: "https://doi.org/10.1086/468638"
   - id: m-walters
     kind: edition
-    short: 'У источника жизни'
+    short: "У источника жизни · 1528–1529"
     cite: "*Alexander the Great at the Fountain of Life with the Prophets Khidr and Ilyas*. Миниатюра к Низами. Baltimore, The Walters Art Museum, W.607, fol. 258b. Лист 1528–1529 гг., живопись обновлена в XVIII — начале XIX в."
     url: "https://art.thewalters.org/object/W.607.258B/"
   - id: m-ascent
@@ -361,6 +329,7 @@ books:
     url: "https://research.rug.nl/en/publications/de-luchtvaart-van-alexander-de-grote-in-de-verbeelding-der-middel/"
   - id: m-royal
     kind: edition
+    short: "Royal 20 A V · л. 71v"
     cite: "*Roman d’Alexandre en prose*. London, British Library, Royal MS 20 A V, fol. 71v. Каталог рукописей, описание сцены погружения."
     url: "https://searcharchives.bl.uk/catalog/040-002107644"
   - id: m-dickens
@@ -385,10 +354,12 @@ books:
     url: "https://doi.org/10.52853/18294073-2021.3.27-168"
   - id: m-kazis
     kind: translation
+    parallel: true
     cite: "Bonfils I. ben J. *The Book of the Gests of Alexander of Macedon: A Mediaeval Hebrew Version of the Alexander Romance* / ed. and transl. I. J. Kazis. Cambridge, MA: Mediaeval Academy of America, 1962. Medieval Academy Books, 75."
     url: "https://cdn.ymaws.com/sites/www.medievalacademy.org/resource/resmgr/maa_books_online/kazis_0075_bkmrkdpdf.pdf#page=4"
   - id: m-enikel
     kind: edition
+    short: "Эникель · ок. 1420"
     cite: "Enikel J. *Weltchronik*. Около 1420 г. Heidelberg, Universitätsbibliothek, Cod. Pal. germ. 336, fol. 152r. Миниатюра «Погружение Александра»."
     url: "https://pdimagearchive.org/images/92557afe-6b78-4878-962b-239b1d2b19b4/"
   - id: f-post

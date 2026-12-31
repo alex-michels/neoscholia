@@ -13,7 +13,9 @@
         "g-bosworth",
         "g-djurslev",
         "g-dowden",
-        "g-garcia"
+        "g-garcia",
+        "g-latyshev",
+        "g-kaldellis"
       ]
     },
     {
@@ -26,7 +28,8 @@
         "g-letters",
         "g-naw",
         "g-dream",
-        "g-merkelbach"
+        "g-merkelbach",
+        "g-psi"
       ]
     },
     {
@@ -37,7 +40,8 @@
       "text": "Бог во сне сетует фараону, что работы в его храме не окончены. Греческая запись из Мемфиса обрывается, демотические фрагменты позволяют проследить иные части рассказа. Переход от этой истории к бегству царя в Македонию остаётся гипотезой.",
       "refs": [
         "g-dream",
-        "g-ryholt"
+        "g-ryholt",
+        "g-potter-en"
       ],
       "href": "magic.html#nectanebo-dream",
       "action": "К папирусам в каталоге"
@@ -63,7 +67,8 @@
         "g-letters",
         "g-derev",
         "g-naw",
-        "g-merkelbach"
+        "g-merkelbach",
+        "g-psi"
       ]
     },
     {
@@ -77,7 +82,8 @@
         "g-jouanno",
         "g-valla",
         "g-merkelbach",
-        "g-bounoure"
+        "g-bounoure",
+        "g-latyshev"
       ]
     },
     {
@@ -89,12 +95,15 @@
       "refs": [
         "g-kroll",
         "g-haight",
+        "g-latyshev",
         "g-egunov",
         "g-naw",
         "a-mikhaylov",
         "g-attalus",
         "g-antinoopolis",
-        "g-oxford"
+        "g-oxford",
+        "ms-a-record",
+        "g-valla"
       ]
     },
     {
@@ -106,7 +115,10 @@
       "refs": [
         "g-bergson",
         "g-thiel",
-        "g-stoneman"
+        "g-stoneman",
+        "ms-l-record",
+        "g-valla",
+        "m-grail"
       ]
     },
     {
@@ -118,8 +130,12 @@
       "refs": [
         "g-franchi",
         "g-jouanno",
-        "g-franchi19"
-      ]
+        "g-franchi19",
+        "g-thiel-lambda",
+        "g-braccini"
+      ],
+      "href": "alexander.html#lambda",
+      "action": "К изданиям λ"
     },
     {
       "id": "g-epsilon",
@@ -134,7 +150,9 @@
         "g-bot",
         "g-amitay",
         "g-b17",
-        "g-franchi19"
+        "g-franchi19",
+        "g-magness",
+        "g-naw-jerusalem"
       ]
     },
     {
@@ -146,7 +164,8 @@
       "refs": [
         "g-gamma-ed",
         "g-jou-fr",
-        "g-jouanno"
+        "g-jouanno",
+        "g-valla"
       ]
     },
     {
@@ -157,7 +176,8 @@
       "text": "Буквой δ обозначают предполагаемое греческое звено в передаче романа на другие языки. Его восстанавливают по совпадениям переводных версий. Для проверки конкретного чтения нужно назвать сохранившегося свидетеля.",
       "refs": [
         "g-jouanno",
-        "g-naw"
+        "g-naw",
+        "m-chok"
       ]
     },
     {
@@ -165,7 +185,7 @@
       "parent": "greek",
       "label": "Эпизоды трёх книг",
       "date": "Сквозное чтение",
-      "text": "Три книги имеют разный состав в разных редакциях. Нумерация ниже следует древнейшей версии. Посмотрите, когда сам царь начинает рассказывать о путешествии и как меняется его образ в речи других героев.",
+      "text": "Три книги имеют разный состав в разных редакциях. Нумерацию основных сцен даём по изданию Кролля. Отдельно можно проследить судьбу писем, которые меняют адресата или обрастают новыми эпизодами.",
       "refs": [
         "g-kroll",
         "g-stoneman",
@@ -173,7 +193,8 @@
         "g-attalus",
         "g-dowden",
         "g-garcia",
-        "g-bounoure"
+        "g-bounoure",
+        "g-latyshev"
       ],
       "href": "alexander.html#syn-h",
       "action": "Сопоставить эпизоды"
@@ -187,10 +208,11 @@
       "refs": [
         "g-kroll",
         "g-jouanno",
-        "l-siem"
+        "l-siem",
+        "l-neos"
       ],
       "href": "zacher-1.html#c14",
-      "action": "Читать эпизод с комментарием"
+      "action": "Сцена у рва в эпитоме, I.14"
     },
     {
       "id": "g-darius",
@@ -224,9 +246,10 @@
       "text": "Письмо Аристотелю позволяет Александру самому выступить свидетелем чудес. Деревья Солнца и Луны предсказывают ему скорую смерть. У Юлия Валерия рассказ пространнее, а по-латыни письмо переписывали также отдельно.",
       "refs": [
         "g-kroll",
-        "g-valla",
+        "l-rosellini",
         "l-kuebler",
-        "g-letters"
+        "g-letters",
+        "g-attalus"
       ]
     },
     {
@@ -239,7 +262,9 @@
         "g-kroll",
         "g-trumpf",
         "g-franchi",
-        "g-naw"
+        "g-naw",
+        "g-pontoropoulos",
+        "i-candace"
       ]
     },
     {
@@ -316,12 +341,14 @@
       "id": "g-history",
       "parent": "greek",
       "label": "Историки и хронисты",
-      "date": "I–XII вв.",
+      "date": "I в. до н. э. — XII в.",
       "text": "Свидетельства биографа, историка похода и хрониста позволяют увидеть, как анекдот о царе меняется в новом жанре. Это точки сравнения с романом. Включение в карту не устанавливает прямого заимствования.",
       "refs": [
         "g-plutarch",
         "g-arrian",
-        "g-zonaras"
+        "g-zonaras",
+        "hist-diodorus",
+        "hist-arrian"
       ]
     },
     {
@@ -332,7 +359,9 @@
       "text": "В начале «Анабасиса» Арриан объясняет, каким свидетелям похода доверяет. У Плутарха уже в первой главе «Александра» мерилом для выбора анекдота служит характер героя. Сравните, как каждый из них говорит о происхождении царя и о признаках божественности.",
       "refs": [
         "g-arrian",
-        "g-plutarch"
+        "g-plutarch",
+        "hist-arrian",
+        "g-di-serio"
       ]
     },
     {
@@ -344,7 +373,10 @@
       "refs": [
         "g-josephus",
         "g-jouanno",
-        "g-amitay"
+        "g-amitay",
+        "g-magness",
+        "g-naw-jerusalem",
+        "s-jerusalem-study"
       ]
     },
     {
@@ -355,7 +387,9 @@
       "text": "Место Александра в истории библейских царств становится важнее географии его похода. Эпизод с первосвященником полезно читать рядом с Иосифом Флавием и византийским романом.",
       "refs": [
         "g-zonaras",
-        "g-josephus"
+        "g-fontes",
+        "g-josephus",
+        "g-kaldellis"
       ],
       "href": "chronography.html#zonaras",
       "action": "К описанию хроники"
@@ -369,8 +403,11 @@
       "refs": [
         "g-antinoopolis",
         "g-egunov",
-        "g-kroll"
-      ]
+        "g-kroll",
+        "l-neos"
+      ],
+      "href": "zacher-1.html#c19",
+      "action": "Сравнить с эпитомой, I.19"
     }
   ],
   "books": [
@@ -396,7 +433,8 @@
     {
       "id": "g-valla",
       "kind": "edition",
-      "cite": "Stoneman R. (ed.), Gargiulo T. (trad.). *Il Romanzo di Alessandro*. Vol. I–II. Milano: Fondazione Lorenzo Valla, Mondadori, 2007, 2012.",
+      "parallel": true,
+      "cite": "Stoneman R. (ed.), Gargiulo T. (trad.). *Il Romanzo di Alessandro*. Vol. I–II. Milano: Fondazione Lorenzo Valla, Mondadori, 2007, 2012. Три греческие редакции и Юлий Валерий, итальянский перевод. Книги I и II.",
       "url": "https://www.fondazionevalla.it/wp-content/catalogo/Valla-2026-Italiano.pdf#page=111",
       "short": "Stoneman, Gargiulo · 2007–2012"
     },
@@ -428,6 +466,7 @@
     {
       "id": "g-thiel",
       "kind": "edition",
+      "parallel": true,
       "cite": "Van Thiel H. (Hrsg., Übers.). *Leben und Taten Alexanders von Makedonien. Der griechische Alexanderroman nach der Handschrift L*. Darmstadt: Wissenschaftliche Buchgesellschaft, 1974.",
       "url": "https://catalogue.bnf.fr/ark%3A/12148/cb35621108s"
     },
@@ -538,8 +577,10 @@
     },
     {
       "id": "g-usak",
-      "kind": "study",
-      "cite": "Usakiewicz K. The Greek Phyllada and the Old Serbian Alexander Romance // *Colloquia Humanistica*. 2013. No. 2. Электронная публикация 2015.",
+      "kind": "translation",
+      "parallel": true,
+      "short": "Usakiewicz · 2013",
+      "cite": "Usakiewicz K. The Greek Phyllada and the Old Serbian Alexander Romance // *Colloquia Humanistica*. 2013. No. 2. Электронная публикация 2015. Избранные фрагменты греческой «Филлады» с польским переводом.",
       "url": "https://doi.org/10.11649/ch.2013.012"
     },
     {
@@ -552,6 +593,8 @@
     {
       "id": "g-arrian",
       "kind": "edition",
+      "short": "Brunt · 1976–1983",
+      "parallel": true,
       "cite": "Arrian. *Anabasis of Alexander. Indica* / ed. and trans. P. A. Brunt. Loeb Classical Library 236, 269. Cambridge, MA: Harvard University Press, 1976, 1983. Vol. I–II.",
       "url": "https://catalog.folger.edu/record/85267"
     },
@@ -589,6 +632,7 @@
     {
       "id": "g-attalus",
       "kind": "translation",
+      "parallel": true,
       "cite": "Attalus. *Alexander Romance*. Книги I–III. Греческий текст, английский перевод и параллели к армянской и сирийской версиям. Электронное издание, обращение 16.12.2026.",
       "url": "https://www.attalus.org/info/alexander.html",
       "short": "Attalus · Сопоставление версий"
@@ -642,57 +686,5 @@
       "cite": "Jouanno C. The Alexander Romance // De Temmerman K. (ed.). *The Oxford Handbook of Ancient Biography*. Oxford: Oxford University Press, 2021. P. 209–220.",
       "url": "https://doi.org/10.1093/oxfordhb/9780198703013.013.17"
     }
-  ],
-  "bridges": [
-    [
-      "g-egypt",
-      "g-father",
-      "Один египетский царь, разные рассказы о его судьбе."
-    ],
-    [
-      "g-early",
-      "g-rec",
-      "Материал, из которого могли складываться части романа."
-    ],
-    [
-      "g-beta",
-      "g-lambda",
-      "Дополнения к β видны при параллельном чтении третьей книги."
-    ],
-    [
-      "g-candace",
-      "g-lambda",
-      "Второй пересказ истории с портретом."
-    ],
-    [
-      "g-alpha",
-      "g-scenes",
-      "Общая нумерация эпизодов восходит к изданию Кролля."
-    ],
-    [
-      "g-gamma",
-      "g-epsilon",
-      "Редактор γ включает материал ε."
-    ],
-    [
-      "g-josephus",
-      "g-epsilon",
-      "Византийская переработка мотива встречи с первосвященником."
-    ],
-    [
-      "g-josephus",
-      "g-zonaras",
-      "Иудейская история в составе христианской хроники."
-    ],
-    [
-      "g-anabasis",
-      "g-father",
-      "Сопоставьте рассказы о происхождении героя."
-    ],
-    [
-      "g-race",
-      "g-beta",
-      "Некоторые чтения фрагмента ближе к β."
-    ]
   ]
 }

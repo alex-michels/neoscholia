@@ -7,7 +7,8 @@
   "scripts": {
     "build": "eleventy",
     "serve": "eleventy --serve",
-    "check": "node scripts/check-links.mjs site",
+    "test": "node --test scripts/test-alexander.mjs",
+    "check": "node scripts/check-links.mjs site && npm test",
     "audio": "node scripts/fetch-audio.mjs site"
   },
   "license": "MIT",

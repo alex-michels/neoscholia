@@ -7,9 +7,9 @@ intro:
 editor: 'Раздел ведёт: Александр Михельс, PhD (<a href="studies.html#dissertation">диссертация о «Романе об Александре»</a>)'
 facts:
   - label: Опубликовано
-    text: '<a href="zacher-1.html">Эпитома Юлия Валерия, кн. I</a> · латынь, русский и английский · версия {version:zacher-1}'
+    text: '<a href="zacher-1.html">Эпитома Юлия Валерия, кн. I</a> · латынь, русский и английский · 38 глав с озвучкой русского перевода · версия {version:zacher-1}'
   - label: Как читать
-    text: '<a href="#syn-h">Сопоставить эпизоды</a> по книгам и главам'
+    text: '<a href="#syn-h">Сопоставить эпизоды</a> по книгам и главам или <a href="alexander-map.html?view=links&amp;via=l-julius#node-g-alpha">проследить путь от греческой редакции α к эпитоме</a>'
   - label: Научный аппарат
     text: '<a href="alexander-map.html#books">Издания, переводы и исследования</a> с поиском по имени, названию и традиции'
 factsAside: true
@@ -26,7 +26,7 @@ blocks:
   - closing
 catalogue:
   title: Тексты раздела
-  note: В каждой карточке указаны проверенные издания и переводы. Охват отдельных глав и целых книг отмечен раздельно.
+  note: Выберите издание или перевод в карточке, чтобы открыть его в библиографии. В описаниях отмечено, какие книги или главы доступны.
   id: cat-h
   filterLabel: Фильтр текстов
   all: Все
@@ -39,12 +39,17 @@ catalogue:
       label: Византия
     - key: east
       label: Восток
+    - key: slavic
+      label: Славянские тексты
+    - key: west
+      label: Западная Европа
     - key: doc
       label: Документы и риторика
   empty: По этому фильтру текстов нет.
   items:
     - group: lat
       id: epitome
+      mapNode: l-epitome
       plan: 'опубликовано'
       href: zacher-1.html
       title: 'Эпитома Юлия Валерия («эпитома Цахера»), кн. I'
@@ -52,359 +57,623 @@ catalogue:
       origLang: la
       info: 'Латынь · списки с IX в. · анонимное сокращение'
       tr:
-        - 'RU и EN · книга I, версия {version:zacher-1}'
+        - { ref: l-neos, text: 'RU и EN · книга I, версия {version:zacher-1}' }
       rows:
-        - [Сверка, 'Текст Цахера 1867 года. От рассказа о Нектанебе до разрушения Фив. Разночтения с Юлием Валерием отмечены в схолиях.']
+        - [Сверка, 'Текст Цахера 1867 года. От рассказа о Нектанебе до событий в Фивах и Коринфе. Нумерация с пропусками, последняя глава — <a href="zacher-1.html#c47">I.47</a>.']
         - [Читать, '<a href="zacher-1.html#c14">Нектанеб и Александр, I.14</a>']
-        - [На карте, '<a href="alexander-map.html#node-l-epitome">Описание и библиография</a>']
     - group: grc
       id: epsilon
+      mapNode: g-epsilon
       plan: 'готовится'
       title: 'Византийская жизнь Александра, редакция ε'
       orig: 'Anonymi Byzantini Vita Alexandri regis Macedonum'
       origLang: grc
       info: 'Византия · обычно VIII в. · рукопись Q, Oxford, Barocci 17'
       tr:
-        - 'RU · главы 44.2–46.6, Н. М. Ботвинник (2007)'
+        - { ref: g-bot, text: 'RU · главы 44.2–46.6, Н. М. Ботвинник (2007)' }
       rows:
         - [Сверка, 'Издание Трумпфа (1974). Визит в Иерусалим можно сопоставить с рассказом Иосифа Флавия и Зонары.']
         - [Рукопись, 'Q — полный список. Отдельные чтения известны и за его пределами.']
-        - [На карте, '<a href="alexander-map.html#node-g-epsilon">Описание и библиография</a>']
     - group: lat
       id: julius
+      mapNode: l-julius
       plan: 'готовится'
       title: 'Юлий Валерий, «Деяния Александра Македонского», кн. III'
       orig: 'Res gestae Alexandri Macedonis translatae ex Aesopo Graeco'
       origLang: la
       info: 'IV в. · латынь · три книги'
       tr:
-        - 'FR · Ж.-П. Каллю (2010)'
-        - 'IT · тома I, II (2007, 2012)'
+        - { ref: l-brenez-1, text: 'FR · И. Бренез (2003)' }
+        - { ref: l-callu, text: 'FR · Ж.-П. Каллю (2010)' }
+        - { ref: g-valla, text: 'IT · только книги I и II в томах Valla (2007, 2012)' }
       rows:
         - [Сверка, 'Сопоставить письмо об Индии в III.17 и рассказ о Кандаке с греческой версией. Для сверки с изданием Кюблера (1888) есть исправленный текст Розеллини (2004).']
-        - [На карте, '<a href="alexander-map.html#node-l-julius">Описание и библиография</a>']
     - group: byz
       id: poem
+      mapNode: g-poem
       plan: 'готовится'
       title: 'Византийская поэма об Александре'
       orig: 'Διήγησις Ἀλεξάνδρου'
       origLang: grc
       info: 'Венеция · Marc. gr. 408 · 1388 г. в колофоне'
       tr:
-        - 'Греческий текст с английским комментарием (2014)'
+        - { ref: g-aerts, text: 'Греческий текст с английским комментарием (2014)' }
       rows:
         - [Сверка, 'В издании Аертса можно проверить чтения и комментарий к прологу, рождению и смерти героя. Английский комментарий учитывается отдельно от перевода.']
-        - [На карте, '<a href="alexander-map.html#node-g-poem">Описание и библиография</a>']
     - group: byz
       id: rimada
+      mapNode: g-rimada
       plan: 'готовится'
       title: '«Римада» Александра'
       orig: 'Διήγησις τοῦ Ἀλεξάνδρου'
       info: 'Венеция · печатная версия 1529 г. · рифмованные стихи'
       tr:
-        - 'Критическое издание Д. Холтона (1974, 2002)'
+        - { ref: g-holton, text: 'Критическое издание Д. Холтона (1974, 2002)' }
       rows:
         - [Сверка, 'Открывающие стихи о египетской мудрости стоит сравнить с прозаическим прологом. У новогреческой «Филлады» другая история печати.']
-        - [На карте, '<a href="alexander-map.html#node-g-rimada">Описание и библиография</a>']
     - group: lat
       id: metz
+      mapNode: l-metz
       plan: 'готовится'
       title: 'Мецская эпитома и «Книга о смерти и завещании Александра»'
       orig: 'Epitoma rerum gestarum Alexandri et Liber de morte eius'
       origLang: la
       info: 'Поздняя Античность · два текста из одной рукописи'
       tr:
-        - 'ES · «Книга о смерти» (2025)'
-        - 'ES · Мецская эпитома (2026)'
+        - { ref: l-brenez-2, text: 'FR · оба текста, И. Бренез (2003)' }
+        - { ref: l-callu, text: 'FR · оба текста, Ж.-П. Каллю (2010)' }
+        - { ref: l-aprile25, text: 'ES · «Книга о смерти» (2025)' }
+        - { ref: l-aprile26, text: 'ES · Мецская эпитома (2026)' }
       rows:
         - [Сверка, 'У Томаса (1966) единая нумерация параграфов. Первое произведение заканчивается на § 86. В §§ 87–123 начинается самостоятельная версия смерти Александра.']
         - [Переводы, '<a href="https://doi.org/10.19137/circe-2026-300102">§§ 1–86</a> · <a href="https://doi.org/10.19137/circe-2025-290202">§§ 87–123</a>']
-        - [На карте, '<a href="alexander-map.html#node-l-metz">Описание и библиография</a>']
     - group: grc
       id: lambda
+      mapNode: g-lambda
       plan: 'готовится'
       title: 'Редакция λ, дополнения'
       orig: 'Historia Alexandri Magni, recensio λ'
       info: 'Средневековый греческий · расширение β'
       tr:
-        - 'Книга III · текст и комментарий К. Франки (2021)'
+        - { ref: g-franchi, text: 'Книга III · текст и комментарий К. Франки (2021)' }
       rows:
         - [Сверка, 'Два рассказа о Кандаке, апофтегмы и замурованные народы. В аппарате различаются общие с β места и материал λ.']
-        - [На карте, '<a href="alexander-map.html#node-g-lambda">Описание и библиография</a>']
     - group: grc
       id: alpha
+      mapNode: g-alpha
       plan: 'готовится'
       title: 'Псевдо-Каллисфен, редакция α'
       orig: 'Βίος Ἀλεξάνδρου τοῦ Μακεδόνος'
       origLang: grc
       info: 'Около III в. н. э. · рукопись A, Parisinus gr. 1711'
       tr:
-        - 'RU · отрывки, письма и завещание'
-        - 'EN · Э. Хейт (1955)'
+        - { ref: g-latyshev, text: 'RU · разные редакции, В. В. Латышев (1890)' }
+        - { ref: g-egunov, text: 'RU · выборка из книги I, А. Н. Егунов' }
+        - { ref: g-haight, text: 'EN · Э. Хейт (1955)' }
       rows:
         - [Сверка, 'По изданию Кролля (1926) с проверкой латинского и армянского свидетельств. Для сопоставления выбран эпизод с портретом царя у Кандаки, III.18–24.']
-        - [На карте, '<a href="alexander-map.html#node-g-alpha">Описание и библиография</a>']
+        - [По-русски, '<a href="alexander-map.html#ref-g-latyshev">В. В. Латышев</a> приводит фрагменты разных редакций. У <a href="alexander-map.html#ref-g-egunov">А. Н. Егунова</a> опубликована выборка из книги I.']
     - group: byz
       id: zonaras-alexander
+      mapNode: g-zonaras
       plan: 'готовится'
       title: 'Иоанн Зонара, «Сокращение историй», кн. IV'
       orig: 'Ἐπιτομὴ ἱστοριῶν'
       origLang: grc
       info: 'XII в. · греческий · от Персии к преемникам Александра'
       tr:
-        - 'Книга IV · греческий оригинал с английскими глоссами'
+        - { ref: g-fontes, text: 'Книга IV · греческий оригинал с английскими глоссами' }
       rows:
         - [Сверка, 'Диндорф (1868). Рассказ об Иерусалиме сравнивают с Иосифом Флавием, XI.8. Полный перевод книги IV на русский в проверенной выборке не установлен.']
         - [Хроника, '<a href="chronography.html#zonaras">Зонара и его источники</a>']
-        - [На карте, '<a href="alexander-map.html#node-g-zonaras">Описание и библиография</a>']
     - group: doc
       id: royal-letters
+      mapNode: g-papyri
       plan: 'кандидат'
       title: 'Папирусные письма Александра и Дария'
       orig: 'P.Hamb. II 129 · PSI XII 1285'
       info: 'Греческий · документ и литературное письмо'
       tr:
-        - 'RU · выборка писем (2022)'
-        - 'EN · отрывки в исследовании Дж. Артур-Монтань'
+        - { ref: g-derev, text: 'RU · выборка писем (2022)' }
+        - { ref: g-letters, text: 'EN · отрывки в исследовании Дж. Артур-Монтань' }
       rows:
         - [Сверка, 'Письмо Дария в PSI 1285 сопоставляется с II.10. Для пополнения каталога переводов требуется построчная сверка колонок папируса с публикациями.']
-        - [На карте, '<a href="alexander-map.html#node-g-papyri">Описание и библиография</a>']
     - group: doc
       id: nectanebo
+      mapNode: g-egypt
       plan: 'кандидат'
       title: '«Сон Нектанеба» и «Оракул горшечника»'
       orig: 'UPZ I 81 · P. Carlsberg 562'
       info: 'Египет · греческие и демотические фрагменты'
       tr:
-        - 'EN · переводы сохранившихся фрагментов'
+        - { ref: g-dream, text: 'EN · «Сон Нектанеба», Н. Льюис' }
+        - { ref: g-potter-en, text: 'EN · «Оракул горшечника», Л. Кёнен' }
       rows:
         - [Сверка, 'Сиглы относятся к «Сну». Иная папирусная традиция лежит за «Оракулом». Его пророчество о судьбе Александрии уместно сопоставить с романом о её основателе.']
         - [См. также, '<a href="magic.html#nectanebo-dream">Сон Нектанеба</a> · <a href="alexander-map.html#node-g-potter">Оракул горшечника</a>']
-        - [На карте, '<a href="alexander-map.html#node-g-egypt">Описание и библиография</a>']
     - group: east
       id: arabic-letters
+      mapNode: l-arabic
       plan: 'нужен специалист по арабскому'
       title: 'Переписка Аристотеля и Александра'
       orig: 'Rasāʾil Arisṭāṭālīs ilā l-Iskandar'
       info: 'Арабский корпус наставлений и писем'
       tr:
-        - 'Арабский текст · М. Марот (2006)'
+        - { ref: l-maroth, text: 'Арабский текст · М. Марот (2006)' }
       rows:
         - [Сверка, 'Издатель предполагает греческий эпистолярный источник. Переводы отдельных трактатов следует проверять независимо от переводов всего собрания.']
-        - [На карте, '<a href="alexander-map.html#node-l-arabic">Описание и библиография</a>']
     - group: east
       id: syriac
+      mapNode: o-romance
       plan: 'нужен сиролог'
       title: 'Сирийский «Роман об Александре»'
       orig: 'Tašʿitā d-Aleksandros'
       info: 'Сирийский · датировка и язык посредника обсуждаются'
       tr:
-        - 'EN · Э. А. У. Бадж (1889)'
-        - 'FR · М. Дебье (2024)'
+        - { ref: o-budge, text: 'EN · Э. А. У. Бадж (1889)' }
+        - { ref: o-debie, text: 'FR · часть книги I и книга III, М. Дебье (2024)' }
       rows:
+        - [Объём, '<a href="alexander-map.html#ref-o-debie">Французское собрание</a> включает рождение и воспитание Александра и третью книгу целиком. Состав разбирает <a href="alexander-map.html#ref-o-jouanno">К. Жуанно</a>.']
         - [Сверка, 'Роман, <a href="alexander-map.html#ref-o-pigulevskaya">«Легенда»</a> и стихотворная «Песнь» принадлежат разным жанрам. Русский перевод «Легенды» нельзя автоматически учитывать как перевод романа.']
-        - [На карте, '<a href="alexander-map.html#node-o-romance">Описание и библиография</a>']
     - group: east
       id: armenian
+      mapNode: o-armenian
       plan: 'нужен арменист'
       title: 'Армянская «История Александра Македонского»'
-      orig: 'Պատմութիւն Աղեքսանդրի Մակեդոնացւոյ'
+      orig: 'Պատմութիւն Մեծին Աղեքսանդրի Մակեդոնացւոյ'
+      origLang: hy
       info: 'Древнеармянский · ранний свидетель греческой традиции'
       tr:
-        - 'EN · A. M. Wolohojian (1969)'
+        - { ref: o-wolohojian, text: 'EN · A. M. Wolohojian (1969)' }
+        - { ref: o-mat, text: 'HY · Г. Мурадян и А. Топчян (2025)' }
       rows:
+        - [Издание, '<a href="alexander-map.html#ref-o-mat">Матенадаран, Ереван, 2025</a>. Редакторы сопоставили две армянские версии с греческими α и β.']
         - [Сверка, 'Для восстановления греческого текста важна ранняя проза. В армянских списках отдельно изучаются стихотворные вставки — кафы.']
-        - [На карте, '<a href="alexander-map.html#node-o-armenian">Описание и библиография</a>']
     - group: grc
       id: beta
+      mapNode: g-beta
       plan: 'для сопоставления'
       title: 'Редакция β и рукопись L'
       orig: 'Der griechische Alexanderroman. Rezension β'
       info: 'Греческий · позднеантичная переработка'
       tr:
-        - 'DE · текст L с переводом (1974)'
-        - 'EN · сводный перевод Р. Стоунмена (1991)'
+        - { ref: g-thiel, text: 'DE · текст L с переводом (1974)' }
+        - { ref: g-stoneman, text: 'EN · сводный перевод Р. Стоунмена (1991)' }
       rows:
         - [Сверка, 'Издание Бергсона охватывает редакцию, ван Тиль печатает отдельную рукопись. Стоунмен включает материал других версий. При цитировании чудесных путешествий важно назвать источник каждого эпизода.']
-        - [На карте, '<a href="alexander-map.html#node-g-beta">Описание и библиография</a>']
     - group: grc
       id: gamma
+      mapNode: g-gamma
       plan: 'кандидат'
       title: 'Редакция γ, три книги'
       orig: 'Der griechische Alexanderroman. Rezension γ'
       info: 'Византия · соединение нескольких редакций'
       tr:
-        - 'FR · К. Жуанно (2009)'
+        - { ref: g-jou-fr, text: 'FR · К. Жуанно (2009)' }
       rows:
         - [Сверка, 'Издания фон Лауэнштайн, Энгельмана и Парте выходили по книгам в 1962–1969 гг. В третьей книге можно сопоставлять рассказы о чудесах и замурованных народах.']
-        - [На карте, '<a href="alexander-map.html#node-g-gamma">Описание и библиография</a>']
     - group: byz
       id: zeta
+      mapNode: g-zeta
       plan: 'для сопоставления'
       title: 'Редакция ζ и поздняя греческая проза'
       orig: 'Zwei mittelgriechische Prosa-Fassungen des Alexanderromans'
       info: 'Позднее Средневековье · тексты F и E'
       tr:
-        - 'Греческие издания · Лолос и Константинопулос (1983)'
+        - { ref: g-zeta-ed, text: 'Греческие издания · Лолос и Константинопулос (1983)' }
       rows:
         - [Сверка, 'Направление перевода между греческими и славянскими версиями обсуждается. Особенно показателен эпизод смотра войск, который напоминает рассказ Геродота о Ксерксе.']
-        - [На карте, '<a href="alexander-map.html#node-g-zeta">Описание и библиография</a>']
     - group: byz
       id: phyllada
+      mapNode: g-phyllada
       plan: 'для сопоставления'
       title: 'Народная книга об Александре, «Филлада»'
       orig: 'Φυλλάδα τοῦ Μεγαλέξανδρου'
       origLang: el
       info: 'Новогреческая проза · печатная традиция'
       tr:
-        - 'EN · Р. Стоунмен (2012)'
-        - 'PL · отрывки К. Усакевича'
+        - { ref: g-phyllada, text: 'EN · Р. Стоунмен (2012)' }
+        - { ref: g-usak, text: 'PL · отрывки К. Усакевича' }
       rows:
         - [Сверка, 'Позднюю печатную книгу сравнивают с сербской «Александрией» и устными рассказами. При записи сюжета важно отметить, откуда его знал рассказчик.']
-        - [На карте, '<a href="alexander-map.html#node-g-phyllada">Описание и библиография</a>']
     - group: lat
       id: itinerary
+      mapNode: l-route
       plan: 'кандидат'
       title: '«Итинерарий Александра»'
       orig: 'Itinerarium Alexandri'
       origLang: la
       info: 'IV в. · для Констанция II'
       tr:
-        - 'IT · текст, перевод и комментарий Р. Табакко (2000)'
+        - { ref: l-itinerary, text: 'IT · текст, перевод и комментарий Р. Табакко (2000)' }
+        - { ref: l-brenez-2, text: 'FR · И. Бренез (2003)' }
+        - { ref: l-callu, text: 'FR · Ж.-П. Каллю (2010)' }
       rows:
         - [Сверка, 'Римская история похода, обращённая к императору. Маршрут через Персию можно проверить по «Анабасису» Арриана.']
-        - [На карте, '<a href="alexander-map.html#node-l-route">Описание и библиография</a>']
     - group: lat
       id: preliis
+      mapNode: l-leo
       plan: 'для сопоставления'
       title: 'Лев Неаполитанский и «История битв»'
       orig: 'Historia de preliis Alexandri Magni'
       origLang: la
       info: 'X в. и позднее · перевод и три расширенных версии'
       tr:
-        - 'RU · Лев и избранные материалы (2006)'
-        - 'DE · издание перевода В. Кирша (2020)'
+        - { ref: l-gorelov, text: 'RU · Лев и избранные материалы (2006)' }
+        - { ref: l-gilhaus, text: 'DE · издание перевода В. Кирша (2020)' }
+        - { ref: l-kratz, text: 'EN · Лев и J¹, выдержки из J² и J³ (1991)' }
       rows:
+        - [Переводы, 'У <a href="alexander-map.html#ref-l-kratz">Д. Краца</a> текст Льва помещён в приложении. В основной части читайте <a href="alexander-map.html#node-l-j1">J¹</a> и отрывки из <a href="alexander-map.html#node-l-j2">J²</a> и <a href="alexander-map.html#node-l-j3">J³</a>.']
         - [Сверка, 'В синоптическом издании Бергмайстера сопоставлены первые две книги Льва и версий J¹, J², J³. Для третьей книги нужны отдельные издания редакций.']
-        - [На карте, '<a href="alexander-map.html#node-l-leo">Описание и библиография</a>']
     - group: lat
       id: dindimus
+      mapNode: l-dindimus
       plan: 'для сопоставления'
       title: 'Переписка Александра и Диндима'
       orig: 'Collatio Alexandri cum Dindimo'
       origLang: la
       info: 'Латынь · пять писем'
       tr:
-        - 'RU · Н. Горелов (2006)'
-        - 'DE · М. Штайнман (2012)'
+        - { ref: l-gorelov, text: 'RU · Н. Горелов (2006)' }
+        - { ref: l-steinmann, text: 'DE · М. Штайнман (2012)' }
       rows:
         - [Сверка, 'Отдельная переписка о жизни брахманов. Для сопоставления с романом полезны вопросы царя к обнажённым мудрецам и рассказ Палладия.']
-        - [На карте, '<a href="alexander-map.html#node-l-dindimus">Описание и библиография</a>']
     - group: lat
       id: iter
+      mapNode: l-paradise
       plan: 'для сопоставления'
       title: 'Путешествие Александра в рай'
       orig: 'Iter Alexandri Magni ad paradisum'
       origLang: la
       info: 'Латинская повесть · XII в.'
       tr:
-        - 'RU · Н. Горелов (2006)'
+        - { ref: l-gorelov, text: 'RU · Н. Горелов (2006)' }
+        - { ref: l-kratz, text: 'EN · Д. Крац (1991)' }
       rows:
         - [Сверка, 'Камень, который перевешивает сокровища, — ключ к притче о ненасытности. При сопоставлении с еврейской традицией стоит проверить, какой именно предмет герой приносит от врат.']
-        - [На карте, '<a href="alexander-map.html#node-l-paradise">Описание и библиография</a>']
+        - [Перевод, '<a href="alexander-map.html#ref-l-kratz">Д. Крац, 1991</a> · английский']
     - group: doc
       id: antinoopolis
+      mapNode: g-race
+      mapLabel: Гонка колесниц и чтения α и β
       plan: для сопоставления
       title: Папирус с изображением возниц из Антинополя
       orig: The Antinoopolis Charioteers Papyrus
       info: Иллюстрированный лист · позднеантичный греческий
       tr:
-        - Гипотеза Б. Нонгбри (2026)
-        - Русский перевод эпизода в романе · А. Н. Егунов
+        - { ref: g-antinoopolis, text: 'Гипотеза Б. Нонгбри (2026)' }
+        - { ref: g-egunov, text: 'Русский перевод эпизода в романе · А. Н. Егунов' }
       rows:
         - [Атрибуция, 'Буквы на обеих сторонах листа сопоставлены с эпизодом гонки колесниц. Перевод литературной сцены следует отличать от публикации самого фрагмента.']
-        - [На карте, '<a href="alexander-map.html#node-g-race">Гонка колесниц и чтения α и β</a>']
+    - group: lat
+      id: epistola
+      mapNode: l-india
+      mapLabel: Письмо Аристотелю
+      plan: для сопоставления
+      title: Письмо Александра Аристотелю о чудесах Индии
+      orig: Epistola Alexandri ad Aristotelem
+      origLang: la
+      info: Латынь · самостоятельная рукописная традиция
+      tr:
+        - { ref: l-gorelov, text: 'RU · Н. Горелов (2006)' }
+        - { ref: l-kratz, text: 'EN · Д. Крац (1991)' }
+        - { ref: l-callu, text: 'FR · Ж.-П. Каллю (2010)' }
+      rows:
+        - [Текст, '<a href="alexander-map.html#ref-l-kuebler">Б. Кюблер, 1888</a> · приложение к Юлию Валерию. У <a href="alexander-map.html#ref-l-pfister">Ф. Пфистера</a> письмо напечатано среди малых текстов.']
+        - [Сверка, 'Сравните предсказание деревьев с <a href="alexander-map.html#node-g-india">III.17</a> греческого романа и <a href="#old-letter">древнеанглийской версией</a>.']
+    - group: west
+      id: old-letter
+      mapNode: w-old-letter
+      mapLabel: Древнеанглийское письмо
+      plan: для сопоставления
+      title: Древнеанглийское письмо Александра Аристотелю
+      orig: The Letter of Alexander the Great to Aristotle
+      info: Список около 1000 г. · перевод латинского письма
+      tr:
+        - { ref: w-fulk, text: 'Древнеанглийский и современный английский · Р. Д. Фалк (2010)' }
+      rows:
+        - [Рукопись, '<a href="alexander-map.html#node-ms-nowell">Cotton MS Vitellius A XV</a>, л. 107r–131v, непосредственно перед «Беовульфом».']
+        - [Текст, '<a href="alexander-map.html#ref-w-fulk">Фалк, с. 34–83</a>. Отдельно о деревьях Солнца и Луны — <a href="alexander-map.html#ref-w-trees">Р. Марсден, гл. 28</a>.']
+    - group: west
+      id: french-prose
+      mapNode: w-prose
+      mapLabel: Французская проза
+      plan: для сопоставления
+      title: Старофранцузский прозаический роман
+      orig: Roman d’Alexandre en prose
+      origLang: fr
+      info: XIII в. · перевод латинской «Истории битв»
+      tr:
+        - { ref: w-hilka, text: 'Старофранцузский и латынь · А. Хилька (1920)' }
+      rows:
+        - [Издание, '<a href="alexander-map.html#ref-w-hilka">Текст берлинской рукописи</a> напечатан рядом с латинской J². Стихотворный <a href="alexander-map.html#node-w-paris">роман Александра Парижского</a> имеет другую историю.']
+        - [Маршрут, '<a href="alexander-map.html?view=links&amp;via=w-prose#node-l-j2">От J² через французскую прозу к лондонской рукописи</a>']
+    - group: west
+      id: konung
+      mapNode: w-swedish
+      mapLabel: Шведский «Король Александр»
+      plan: для сопоставления
+      title: «Король Александр»
+      orig: Konung Alexander
+      origLang: sv
+      info: Около 1380 г. · поэма на древнешведском
+      tr:
+        - { ref: w-klemming, text: 'Издание Г. Э. Клемминга (1862)' }
+      rows:
+        - [Текст, 'Уникальная рукопись D 4 в Стокгольме. <a href="alexander-map.html#ref-w-klemming">Издание</a> и <a href="alexander-map.html#ref-w-nilsson">история перевода</a>.']
+        - [Сверка, 'Сопоставьте <a href="alexander-map.html?view=links&amp;via=l-j2#node-w-swedish">шведские стихи и французскую прозу</a>. В основе обоих текстов лежит редакция J².']
+    - group: slavic
+      id: chron-alex
+      mapNode: s-chron
+      mapLabel: Хронографическая ветвь
+      plan: для сопоставления
+      title: Хронографическая Александрия
+      orig: Александрия русских хронографов
+      info: Славянский перевод в составе всемирных хроник
+      tr:
+        - { ref: s-izbornik, text: 'RU · фрагменты, О. В. Творогов, «Изборник» (1969)' }
+      rows:
+        - [Текст, '<a href="alexander-map.html#ref-s-istrin">В. М. Истрин, 1893</a>. Для чтения в составе хроники — <a href="alexander-map.html#ref-s-tvorogov">«Летописец Еллинский и Римский»</a>, т. 1.']
+        - [Эпизод, '<a href="alexander-map.html#node-s-jerusalem">Визит в Иерусалим</a> и описание одежд первосвященника позволяют различить два слоя вставок.']
+    - group: slavic
+      id: serb-alex
+      mapNode: s-serbia
+      mapLabel: Сербская ветвь
+      plan: для сопоставления
+      title: Сербская Александрия и её русские списки
+      orig: Српска Александрида
+      origLang: sr
+      info: Позднее Средневековье · южнославянская традиция
+      tr:
+        - { ref: s-lurie, text: 'RU · по русскому списку XV в. (1965)' }
+      rows:
+        - [Издания, '<a href="alexander-map.html#ref-s-serb-ed">Сербский текст, 1985</a>. Для русского списка — <a href="alexander-map.html#ref-s-lurie">«Литературные памятники», 1965</a>.']
+        - [Сверка, 'Не все промежуточные стадии перевода с греческого установлены. Сопоставьте <a href="alexander-map.html#node-g-zeta">позднюю греческую прозу</a> и <a href="alexander-map.html#node-s-rus-serb">русские списки</a>.']
+    - group: slavic
+      id: secret
+      mapNode: s-secret
+      mapLabel: Аристотелевы врата
+      plan: для сопоставления
+      title: Псевдо-Аристотель, «Тайная тайных»
+      orig: Аристотелевы врата
+      info: Восточнославянская версия наставлений Александру
+      tr:
+        - { ref: s-tt-bulanin, text: 'RU · Д. М. Буланин (2000)' }
+        - { ref: s-tt-ryan, text: 'EN · У. Райан и М. Таубе (2019)' }
+      rows:
+        - [Путь текста, 'Проследите <a href="alexander-map.html?view=links&amp;via=o-secret#node-i-secret">путь от арабского текста через иврит</a>. У латинского <a href="alexander-map.html#node-l-secret">Secretum secretorum</a> другая основа.']
+        - [Издания, '<a href="alexander-map.html#ref-s-tt-ed">М. Н. Сперанский</a>. Для чтения с переводом — <a href="alexander-map.html#ref-s-tt-bulanin">русское</a> и <a href="alexander-map.html#ref-s-tt-ryan">английское</a> издания.']
+    - group: east
+      id: legend
+      mapNode: o-neshana
+      mapLabel: Легенда и рассказ о преграде
+      plan: для сопоставления
+      title: Сирийская легенда о вратах Александра
+      orig: Neṣḥānā d-Aleksandrōs
+      info: Сирийская проза · VI–VII вв., датировка обсуждается
+      tr:
+        - { ref: o-pigulevskaya, text: 'RU · Н. В. Пигулевская (1958)' }
+        - { ref: o-tesei-en, text: 'EN · Т. Тезеи (2023)' }
+        - { ref: o-debie, text: 'FR · собрание М. Дебье (2024)' }
+      rows:
+        - [Переводы, '<a href="alexander-map.html#ref-o-pigulevskaya">Пигулевская, с. 75–97</a> · <a href="alexander-map.html#ref-o-tesei-en">Тезеи, с. 173–180</a>. Для сопоставления — <a href="alexander-map.html#node-o-memra">стихотворная проповедь</a>.']
+    - group: east
+      id: nizami
+      mapNode: i-nizami
+      mapLabel: Поиски воды жизни и беседы с мудрецами
+      plan: для сопоставления
+      title: Низами Гянджеви, «Искендер-наме»
+      orig: Šaraf-nāma · Eqbāl-nāma
+      info: Персидский язык · две поэмы в составе «Пятерицы»
+      tr:
+        - { ref: i-lipskerov, text: 'RU · К. А. Липскеров (1953), сокращённо' }
+        - { ref: i-clarke, text: 'EN · первая часть (1881)' }
+        - { ref: i-burgel, text: 'DE · Й. К. Бюргель (1991)' }
+      rows:
+        - [Переводы, 'Английская проза <a href="alexander-map.html#ref-i-clarke">Г. У. Кларка</a> передаёт «Шараф-наме». Сравните с <a href="alexander-map.html#ref-i-lipskerov">русским стихотворным</a> и <a href="alexander-map.html#ref-i-burgel">немецким прозаическим</a> переводами.']
+    - group: east
+      id: kafas
+      mapNode: o-kafas
+      mapLabel: Кафы
+      plan: для сопоставления
+      title: Армянские кафы об Александре
+      orig: Матенадаран · M7709
+      info: Стихотворные вставки в рукописи XVII века
+      tr:
+        - { ref: o-kafa-1, text: 'HY и EN · А. Макфарлейн, I (2021)' }
+        - { ref: o-kafa-2, text: 'HY и EN · часть II (2022)' }
+        - { ref: o-kafa-3, text: 'HY и EN · часть III (2023)' }
+      rows:
+        - [Публикации, 'Издание и перевод стихов об Александре из «Истории Медного города» в трёх частях — <a href="alexander-map.html#ref-o-kafa-1">I</a>, <a href="alexander-map.html#ref-o-kafa-2">II</a>, <a href="alexander-map.html#ref-o-kafa-3">III</a>.']
+        - [Рукопись, '<a href="alexander-map.html#node-ms-yerevan">Матенадаран M7709</a>']
+    - group: east
+      id: abai
+      mapNode: i-abai
+      mapLabel: Абай и предания о даре у ворот
+      plan: для сопоставления
+      title: Абай Кунанбаев, «Искандер»
+      orig: Ескендір
+      origLang: kk
+      info: Казахская поэма · XIX в.
+      tr:
+        - { ref: i-abai-ru, text: 'RU · Е. Винокуров' }
+        - { ref: i-abai-en, text: 'EN · О. Шарце, с русского' }
+      rows:
+        - [Тексты, 'На сайте Института Абая можно прочесть <a href="alexander-map.html#ref-i-abai-text">оригинал</a>, <a href="alexander-map.html#ref-i-abai-ru">русский</a> и <a href="alexander-map.html#ref-i-abai-en">английский</a> переводы.']
+        - [Сверка, 'Что перевешивает золото царя? <a href="alexander-map.html?view=links&amp;via=i-abai#node-o-eye">Сравните дар у ворот</a> в трактате «Тамид», казахской поэме и латинском «Путешествии в рай».']
 exists:
   title: Уже есть на русском
   note: Избранные русские публикации. В ряде случаев переведены отдельные эпизоды.
   items:
-    - - Псевдо-Каллисфен, редакция α — отрывки кн. I
-      - А. Н. Егунов, 1961
-    - - α III.7–16 и Палладий «О народах Индии»
-      - Таронян, 2007
-    - - Письма и завещание из α и β
-      - Деревенский, Гимадеев, 2022
-    - - Редакция ε — отрывок
-      - Ботвинник, 2007
-    - - Лев Неаполитанский, брахманский корпус, «Послание к Аристотелю», «Путешествие в рай»
-      - Н. Горелов, 2006
-    - - Сербская Александрия
-      - «Литпамятники», 1965
-    - - Хронографическая Александрия
-      - О. В. Творогов, 1969
-    - - Сирийская легенда об Александре
-      - Пигулевская, 1958
-    - - Низами, Фирдоуси, Навои, Тарсуси, «Дараб-наме»
-      - Н. Б. Кондырева, 2000 («Дараб-наме»)
-    - - Арриан, Плутарх, Курций, Диодор XVII, Юстин
-      - исторические сочинения для сравнения
+    - ['Эпитома Юлия Валерия, книга I', '<a href="zacher-1.html">Neoscholia, 38 глав с озвучкой</a>']
+    - ['Псевдо-Каллисфен, фрагменты разных редакций', '<a href="alexander-map.html#ref-g-latyshev">В. В. Латышев, 1890</a>']
+    - ['Псевдо-Каллисфен, отрывки книги I', '<a href="alexander-map.html#ref-g-egunov">А. Н. Егунов, 1961</a>']
+    - ['Индийские мудрецы и Палладий «О народах Индии»', '<a href="alexander-map.html#ref-g-taron">Г. А. Таронян, 2007</a>']
+    - ['Письма и завещание Александра', '<a href="alexander-map.html#ref-g-derev">Б. Г. Деревенский, Р. А. Гимадеев, 2022</a>']
+    - ['Редакция ε, главы 44.2–46.6', '<a href="alexander-map.html#ref-g-bot">Н. М. Ботвинник, 2007</a>']
+    - ['Лев Неаполитанский, переписка с Диндимом, послание Аристотелю и путешествие в рай', '<a href="alexander-map.html#ref-l-gorelov">Н. Горелов, 2006</a>']
+    - ['Сербская Александрия по русской рукописи XV в.', '<a href="alexander-map.html#ref-s-lurie">М. Н. Ботвинник, Я. С. Лурье, О. В. Творогов, 1965</a>']
+    - ['Хронографическая Александрия, фрагменты', '<a href="alexander-map.html#ref-s-izbornik">О. В. Творогов, 1969</a>']
+    - ['Псевдо-Аристотель, «Тайная тайных»', '<a href="alexander-map.html#ref-s-tt-bulanin">Д. М. Буланин, 2000</a>']
+    - ['Сирийская легенда о вратах', '<a href="alexander-map.html#ref-o-pigulevskaya">Н. В. Пигулевская, 1958</a>']
+    - ['Низами, «Искендер-наме», с сокращениями', '<a href="alexander-map.html#ref-i-lipskerov">К. А. Липскеров, 1953</a>']
+    - ['Навои, «Стена Искандара»', '<a href="alexander-map.html#ref-i-navoi-ru">В. Державин, 1968</a>']
+    - ['Джами, «Книга мудрости Искандара»', '<a href="alexander-map.html#ref-i-derzhavin">В. Державин, 1978</a>']
+    - ['Фирдоуси, «Шахнаме», т. 5, с начала царствования Искендера', '<a href="alexander-map.html#ref-i-shah">Ц. Б. Бану-Лахути и В. Г. Берзнев, 1984</a>']
+    - ['Тарсуси, «Дараб-наме»', '<a href="alexander-map.html#ref-i-darab-ru">Н. Б. Кондырева, 2000</a>']
+    - ['Абай Кунанбаев, «Искандер»', '<a href="alexander-map.html#ref-i-abai-ru">Е. Винокуров, электронная публикация 2012 г.</a>']
+    - ['Для сравнения с историками', '<a href="alexander-map.html#ref-hist-arrian">Арриан</a>, <a href="alexander-map.html#ref-g-plutarch">Плутарх</a>, <a href="alexander-map.html#ref-hist-curtius">Курций Руф</a>, <a href="alexander-map.html#ref-hist-diodorus">Диодор XVII</a>, <a href="alexander-map.html#ref-hist-justin">Юстин XI–XII</a>']
 studies:
   items:
     - title: 'Границы Александра в греческом романе, «Шахнаме» и древнерусской «Александрии»'
       url: studies.html#dissertation
       note: диссертация, 2015
 sources:
-  - title: 'B. Nongbri. The Antinoopolis Charioteers Papyrus, 2026'
-    href: 'https://doi.org/10.1017/S0009838826101645'
-    note: 'Гипотеза о раннем иллюстрированном кодексе романа. Статья опубликована онлайн 18 сентября.'
-  - title: 'A. M. Wolohojian. The Romance of Alexander the Great, 1969'
-    href: 'https://catalogue.bnf.fr/ark%3A/12148/cb400845176'
-    note: 'Английский перевод с армянского, описание Национальной библиотеки Франции.'
-  - title: 'Attalus. Греческий роман, текст и английский перевод'
-    href: 'https://www.attalus.org/info/alexander.html'
-    note: 'По книгам и главам, с армянскими и сирийскими параллелями.'
   - title: 'Pinakes. Роман Псевдо-Каллисфена'
     href: 'https://pinakes.irht.cnrs.fr/notices/oeuvre/6809/'
+    map: alexander-map.html#ref-g-pin
     note: 'Редакции, шифры списков и издания греческого текста.'
+  - title: 'Attalus. Греческий роман, текст и английский перевод'
+    href: 'https://www.attalus.org/info/alexander.html'
+    map: alexander-map.html#ref-g-attalus
+    note: 'По книгам и главам, с армянскими и сирийскими параллелями.'
+  - title: 'Псевдо-Каллисфен в переводе В. В. Латышева, 1890'
+    href: 'https://aristoteles.philosophy.nsc.ru/sites/default/files/text/%D0%9B%D0%B0%D1%82%D1%8B%D1%88%D0%B5%D0%B2.%20%D0%98%D0%B7%D0%B2%D0%B5%D1%81%D1%82%D0%B8%D1%8F%2C%20%D1%82%D0%BE%D0%BC%201..pdf#page=915'
+    map: alexander-map.html#ref-g-latyshev
+    note: 'Греческий текст с русским переводом, с. 897–904. Переписка с амазонками начинается на с. 901.'
+  - title: 'Б. Г. Деревенский, Р. А. Гимадеев. Письма Александра Великого, 2022'
+    href: 'https://esxatos.com/pisma-aleksandra-velikogo'
+    map: alexander-map.html#ref-g-derev
+    note: 'Библиографическое описание и содержание русского сборника.'
+  - title: 'PSI XII 1285'
+    href: 'https://psi-online.it/documents/psi%3B12%3B1285'
+    map: alexander-map.html#ref-g-psi
+    note: 'Письма из цикла об Александре. Описание папируса и история его издания.'
+  - title: 'Attalus. «Сон Нектанеба»'
+    href: 'https://www.attalus.org/egypt/nectanebo.html'
+    map: alexander-map.html#ref-g-dream
+    note: 'Английские переводы греческого и демотических фрагментов.'
+  - title: 'И. М. Константакос. Состязание Александра и Дария, 2015'
+    href: 'https://doi.org/10.13130/2282-0035/5139'
+    map: alexander-map.html#ref-g-gifts-study
+    note: 'Толкование даров в I.36–38 и параллели к рассказу.'
+  - title: 'К. Ди Серио. Переписка Александра и Олимпиады, 2026'
+    href: 'https://doi.org/10.5565/rev/karanos.185'
+    map: alexander-map.html#ref-g-di-serio
+    note: 'Свидетельства античных историков и письма в романе.'
+  - title: 'B. Nongbri. The Antinoopolis Charioteers Papyrus, 2026'
+    href: 'https://doi.org/10.1017/S0009838826101645'
+    map: alexander-map.html#ref-g-antinoopolis
+    note: 'Гипотеза о раннем иллюстрированном кодексе романа. Статья опубликована онлайн 18 сентября.'
   - title: 'Оксфорд, Barocci 17'
     href: 'https://pinakes.irht.cnrs.fr/notices/cote/47303/'
+    map: alexander-map.html#ref-g-b17
     note: 'Редакция ε в описании рукописи. Листы 1–109.'
   - title: '«Абарис», вып. 8 (2007)'
     href: 'https://610.ru/rest/abaris/8/'
+    map: alexander-map.html#ref-g-bot
     note: 'Н. М. Ботвинник, русский перевод глав 44.2–46.6.'
   - title: 'O. Amitay. The Greek Alexander Romance (Epsilon), 2025'
     href: 'https://academic.oup.com/book/59783/chapter-abstract/511056616'
+    map: alexander-map.html#ref-g-amitay
     note: 'Исследование иерусалимского эпизода и гипотеза о его происхождении.'
-  - title: 'Б. Г. Деревенский, Р. А. Гимадеев. Письма Александра Великого, 2022'
-    href: 'https://esxatos.com/pisma-aleksandra-velikogo'
-    note: 'Библиографическое описание и содержание русского сборника.'
+  - title: 'К. Навотка. Александр, Иерусалим и селевкидский «роман», 2026'
+    href: 'https://doi.org/10.84230/eos.2026.15'
+    map: alexander-map.html#ref-g-naw-jerusalem
+    note: 'Рецензия на книгу О. Амитая в журнале Eos, 24 декабря.'
   - title: 'W. J. Aerts. The Byzantine Alexander Poem, 2014'
     href: 'https://www.degruyterbrill.com/document/doi/10.1515/9781614513070/html'
+    map: alexander-map.html#ref-g-aerts
     note: 'Издание текста и комментарий к поэме из библиотеки Марчиана.'
+  - title: 'Fontes. Иоанн Зонара, книга IV'
+    href: 'https://fontes.page/texts/greek-zonaras-epitome-4/'
+    map: alexander-map.html#ref-g-fontes
+    note: 'Греческий текст с автоматическим разбором и пояснениями к словам.'
+  - title: 'R. Stoneman. The Book of Alexander the Great, 2012'
+    href: 'https://www.bloomsbury.com/us/book-of-alexander-the-great-9781848852938/'
+    map: alexander-map.html#ref-g-phyllada
+    note: 'Английский перевод новогреческой народной книги.'
   - title: 'M. Rosellini. Iuli Valeri Res gestae, 2004'
     href: 'https://catalogue.bnf.fr/ark%3A/12148/cb39269203z'
+    map: alexander-map.html#ref-l-rosellini
     note: 'Исправленное издание латинской версии.'
+  - title: 'И. Бренез. Юлий Валерий, 2003'
+    href: 'https://docnum.univ-lorraine.fr/public/UPV-M/Theses/2003/Brenez.Ingrid.LMZ0314_1.pdf#page=46'
+    map: alexander-map.html#ref-l-brenez-1
+    note: 'Том I диссертации. Латинский текст с французским переводом трёх книг. Переписку с амазонками см. на с. 376–385.'
+  - title: 'И. Бренез. «Итинерарий» и два текста Мецского сборника, 2003'
+    href: 'https://docnum.univ-lorraine.fr/public/UPV-M/Theses/2003/Brenez.Ingrid.LMZ0314_2.pdf#page=2'
+    map: alexander-map.html#ref-l-brenez-2
+    note: 'Том II. Переводы начинаются на с. 441, 581 и 641. Нумерация печатных страниц и листов PDF различается.'
+  - title: 'Ж.-П. Каллю. Юлий Валерий и четыре приложения, 2010'
+    href: 'https://www.semen-l.org/?p=3422'
+    map: alexander-map.html#ref-l-callu
+    note: 'Состав двуязычного издания и сведения о французском переводе.'
   - title: 'Arlima. Julii Valerii Epitome'
     href: 'https://www.arlima.net/il/julii_valerii_epitome.html'
+    map: alexander-map.html#ref-l-zacher
     note: 'Перечень рукописей и скан издания Ю. Цахера (1867).'
   - title: 'G. Siemoneit. Die Zacher-Epitome, 2023'
     href: 'https://www.degruyterbrill.com/document/doi/10.1515/9783111091679-012/html'
+    map: alexander-map.html#ref-l-siem
     note: 'Сокращения и расширения в эпитоме по сравнению с Юлием Валерием.'
   - title: 'Arlima. Лев Неаполитанский'
     href: 'https://www.arlima.net/il/leo_da_napoli.html'
+    map: alexander-map.html#ref-l-leo
     note: 'Издания, рукописи и переводы, включая переходы к редакциям «Истории битв».'
-  - title: 'Attalus. «Сон Нектанеба»'
-    href: 'https://www.attalus.org/egypt/nectanebo.html'
-    note: 'Английские переводы греческого и демотических фрагментов.'
-  - title: 'Fontes. Иоанн Зонара, книга IV'
-    href: 'https://fontes.page/texts/greek-zonaras-epitome-4/'
-    note: 'Греческий текст с автоматическим разбором и пояснениями к словам.'
-  - title: 'M. Maróth. The Correspondence between Aristotle and Alexander the Great, 2006'
-    href: 'https://avicenna-kkki.hu/documenta-et-monographiae/the-correspondence-between-aristotle-and-alexander-the-great/'
-    note: 'Описание арабского эпистолярного корпуса издателем.'
+  - title: 'Д. Крац. The Romances of Alexander, 1991'
+    href: 'https://www.routledge.com/The-Romances-of-Alexander/Kratz/p/book/9781041161233'
+    map: alexander-map.html#ref-l-kratz
+    note: 'Оглавление английского перевода Льва, J¹, письма об Индии, путешествия в рай и отрывков J² и J³.'
+  - title: 'Британская библиотека. Cotton MS Vitellius A XV'
+    href: 'https://searcharchives.bl.uk/catalog/041-001102975'
+    map: alexander-map.html#ref-ms-nowell-record
+    note: 'Древнеанглийское письмо Александра к Аристотелю, л. 107r–131v.'
+  - title: 'Г. Мурадян, А. Топчян. История Александра Македонского, 2025'
+    href: 'https://armunicat.nla.am/cgi-bin/koha/opac-detail.pl?biblionumber=2040297'
+    map: alexander-map.html#ref-o-mat
+    note: 'Новое издание армянского текста. Сводный каталог библиотек Армении.'
+  - title: 'A. M. Wolohojian. The Romance of Alexander the Great, 1969'
+    href: 'https://catalogue.bnf.fr/ark%3A/12148/cb400845176'
+    map: alexander-map.html#ref-o-wolohojian
+    note: 'Английский перевод с армянского, описание Национальной библиотеки Франции.'
   - title: 'M. Debié. Alexandre le Grand en syriaque, 2024'
     href: 'https://www.lesbelleslettres.com/livre/9782251454900/alexandre-le-grand-en-syriaque'
-    note: 'Тексты об Александре в сирийской традиции и их французские переводы.'
-  - title: 'R. Stoneman. The Book of Alexander the Great, 2012'
-    href: 'https://www.bloomsbury.com/us/book-of-alexander-the-great-9781848852938/'
-    note: 'Английский перевод новогреческой народной книги.'
+    map: alexander-map.html#ref-o-debie
+    note: 'Французские переводы сирийских произведений. Из романа даны отрывок книги I и книга III.'
+  - title: 'Т. Тезеи. Сирийская легенда о вратах, 2023'
+    href: 'https://doi.org/10.1093/oso/9780197646878.005.0001'
+    map: alexander-map.html#ref-o-tesei-en
+    note: 'Приложение с английским переводом легенды.'
+  - title: 'M. Maróth. The Correspondence between Aristotle and Alexander the Great, 2006'
+    href: 'https://avicenna-kkki.hu/documenta-et-monographiae/the-correspondence-between-aristotle-and-alexander-the-great/'
+    map: alexander-map.html#ref-l-maroth
+    note: 'Описание арабского эпистолярного корпуса издателем.'
+  - title: 'Александрия по русской рукописи XV века, 1965'
+    href: 'https://search.rsl.ru/ru/record/01005927778'
+    map: alexander-map.html#ref-s-lurie
+    note: 'Текст и перевод Сербской Александрии. Каталог РГБ.'
+  - title: 'У. Райан, М. Таубе. The Secret of Secrets, 2019'
+    href: 'https://press.uchicago.edu/ucp/books/book/distributed/S/bo68983175.html'
+    map: alexander-map.html#ref-s-tt-ryan
+    note: 'Восточнославянский текст, варианты и перевод на английский.'
+  - title: 'С. Торрес Прието. Александр в Иерусалиме, 2022'
+    href: 'https://hdl.handle.net/20.500.14417/3976'
+    map: alexander-map.html#ref-s-jerusalem-study
+    note: 'О двух вставках в восточнославянской традиции.'
+  - title: 'С. Торрес Прието. Александр и фантастические существа Востока, 2026'
+    href: 'https://doi.org/10.53656/bel-2026-1s-4'
+    map: alexander-map.html#ref-s-prieto-east
+    note: 'Сопоставление восточных чудес в славянских версиях.'
+  - title: 'Э. Нолан. Буцефал и Александр, 2024'
+    href: 'https://doi.org/10.6153/EXP.202412_(52).0004'
+    map: alexander-map.html#ref-g-nolan
+    note: 'Укрощение коня и его гибель в греческом романе, биографии и кастильской поэме.'
+  - title: 'И. Константакос. Путешествие и поиски в романе, 2026'
+    href: 'https://doi.org/10.5565/rev/karanos.175'
+    map: alexander-map.html#ref-m-grail
+    note: 'Полёт и погружение Александра в контексте мифов о путешествиях.'
+  - title: 'C. Chok. The Matter of Materia Medica, 2026'
+    href: 'https://doi.org/10.30682/aldro2602l'
+    map: alexander-map.html#ref-m-chok
+    note: 'Как переводили рассказ об обмене растениями. Опубликовано 22 декабря.'

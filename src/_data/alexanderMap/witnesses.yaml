@@ -1,0 +1,375 @@
+# Буква редакции и шифр списка относятся к разным уровням описания.
+nodes:
+  - id: ms-paris-a
+    parent: manuscripts
+    label: Париж · Grec 1711
+    date: Рукопись A · BnF
+    text: 'Как отличить сохранившийся текст от реконструкции? Начните с парижской рукописи A. В издании α Кролль привлекает и другие свидетельства, в том числе переводы. Не каждую напечатанную у него фразу можно прочесть в самом списке.'
+    refs: [ms-a-record, g-kroll, g-naw, o-mat]
+    href: alexander.html#alpha
+    action: К карточке редакции α
+  - id: ms-leiden
+    parent: manuscripts
+    label: Лейден · Vulc. 93
+    date: Рукопись L · XV в.
+    text: 'Чем путешествие за пределы мира в одном списке отличается от сводного текста? Ван Тиль издал роман по лейденской рукописи L с немецким переводом. Для сопоставления с другими свидетелями семьи β откройте издание Бергсона.'
+    refs: [ms-l-record, g-thiel, g-bergson, m-grail]
+    href: alexander.html#beta
+    action: К карточке редакции β
+  - id: ms-nowell
+    parent: manuscripts
+    label: Лондон · кодекс Новелла
+    date: Около 1000 г. · Cotton MS Vitellius A XV
+    text: 'У «Беовульфа» есть неожиданный сосед. Между «Чудесами Востока» и поэмой, на листах 107r–131v, переписано письмо Александра к Аристотелю. Это место письма в сборнике помогает понять, как его могли читать в Англии.'
+    refs: [ms-nowell-record, w-fulk, w-sauer]
+  - id: ms-getty-130
+    parent: manuscripts
+    label: Гетти · Ms. 130
+    date: Около 1290–1300 гг. · Франция или Бельгия
+    text: 'На л. 36 всадники вступают в бой с шестирукими людьми и трёхрогим чудовищем. На л. 52 царь исследует море. Это французский роман из приобретения 2025 года. В другом кодексе Гетти, Ludwig XV 8, художник иллюстрировал перевод Курция Руфа.'
+    refs: [ms-getty-36, m-getty, ms-getty-work]
+  - id: w-old-letter
+    parent: w-english
+    label: Древнеанглийское письмо
+    date: Древнеанглийская проза · перевод с латыни
+    text: 'Рассказчик обращается к учителю от первого лица. Среди индийских чудес есть деревья Солнца и Луны, от которых царь хочет узнать свою судьбу. По изданию Фалка можно читать рядом древнеанглийский текст и современный английский перевод.'
+    refs: [w-fulk, w-sauer, ms-nowell-record, w-trees]
+    href: alexander.html#old-letter
+    action: К изданиям письма
+  - id: g-olympias
+    parent: g-scenes
+    label: Письма Олимпиаде
+    date: Книги II и III · рассказы от первого лица
+    text: 'Кто сообщает матери о чудесах похода? В романе слово получает сам Александр. Состав рассказа меняется от редакции к редакции. В третьей книге λ царь ещё раз рассказывает о Кандаке. У историков переписка сына с матерью часто известна лишь по пересказу.'
+    refs: [g-franchi, g-thiel, g-pontoropoulos, g-di-serio, g-letters, g-braccini, g-latyshev]
+  - id: g-amazons
+    parent: g-scenes
+    label: Переписка с амазонками
+    date: Книга III.25–26
+    text: 'Чем рискует завоеватель, если вступит в бой с женщинами? Амазонки отвечают, что победа над ними не принесёт ему славы, а поражение обернётся позором. В письмах стороны договариваются об условиях мира. В переводе Латышева разговор можно прочесть на с. 901–904.'
+    refs: [g-kroll, g-latyshev, g-attalus, l-brenez-1, g-pontoropoulos, g-plutarch]
+  - id: s-jerusalem
+    parent: s-chron
+    label: Встреча в Иерусалиме
+    date: Восточнославянские хронографы · книга I
+    text: 'Почему рассказ о встрече Александра с первосвященником прерывает описание его облачения? Сусана Торрес Прието различает две вставки. Саму встречу книжники передают по хронике Георгия Амартола. В рассказ о ней позднее включают материал трактата Епифания о драгоценных камнях.'
+    refs: [s-jerusalem-study, s-istrin, g-josephus]
+  - id: g-gifts
+    parent: g-scenes
+    label: Дары Дария
+    date: Книга I, главы 36–38
+    text: 'Дарий присылает Александру плеть, мяч и золото. Для Дария это насмешка над мальчишкой, которому ещё рано воевать. Александр в ответ видит в круглом мяче всю землю, которая окажется в его руках. Иоаннис Константакос сопоставляет эту переписку с состязаниями в отгадывании загадок.'
+    refs: [g-kroll, g-gifts-study, l-kuebler, l-neos]
+    href: zacher-1.html#c36
+    action: Читать письмо Дария в эпитоме
+  - id: g-diodorus
+    parent: g-history
+    label: Диодор Сицилийский
+    date: I в. до н. э. · «Историческая библиотека», XVII
+    text: 'Книга о царствовании Александра начинается со смены власти в Македонии. Сравните с романом, где до вступления на престол герою предстоит выяснить, кто его отец. В XVII.49–51 Диодор рассказывает о походе к оракулу Аммона.'
+    refs: [hist-diodorus, hist-curtius, g-kroll]
+  - id: l-curtius
+    parent: latin
+    label: Квинт Курций Руф
+    date: Латынь · «История Александра», книги III–X
+    text: 'Из десяти книг «Истории» первые две утрачены. В книге IX царь оказывается по другую сторону городской стены без поддержки своего войска. Французский перевод Васко да Лусены позволяет проследить, как античный историк стал источником для миниатюриста XV века.'
+    refs: [hist-curtius, ms-getty-work, ms-getty-leaf, g-di-serio]
+  - id: l-justin
+    parent: latin
+    label: Юстин и Помпей Трог
+    date: Латынь · «Филиппова история», XI–XII
+    text: 'В книгах XI и XII эпитомы Юстина изложены походы и смерть Александра. Сокращено здесь сочинение Помпея Трога. В другом латинском сокращении, которое издал Цахер, исходным текстом служит роман Юлия Валерия.'
+    refs: [hist-justin, hist-curtius, l-zacher, g-di-serio]
+  - id: i-advice
+    parent: i-ahmedi
+    label: Наставления четырёх мудрецов
+    date: Османская поэма Ахмеди
+    text: 'Платон, Аристотель, Гиппократ и Сократ учат Искандера править. Из советов складывается портрет идеального государя. Фуркан Озтюрк показывает, как поэт связывает справедливость, щедрость и умение совещаться с историей османской династии.'
+    refs: [i-ozturk, i-unver]
+  - id: ms-yerevan
+    parent: manuscripts
+    label: Ереван · M7709
+    date: 'Матенадаран · XVII в.'
+    text: 'Почему стихи об Александре оказались в книге о Медном городе? Переписчик дополнил армянскую «Историю Медного города» кафами о царе. Алекс Макфарлейн сопоставляет каждое стихотворение с соседней прозой. В последней группе стихов рассказано о смерти Дария и Александра.'
+    refs: [o-kafa-1, o-kafa-2, o-kafa-3]
+  - id: m-plants
+    parent: motifs
+    label: Обмен растениями
+    date: Сирийские, арабские, персидские, латинские и славянские версии
+    text: 'Чтобы понять послание, надо знать вкус растения и действие, которое ему приписывали. Хлоя Чок сравнивает версии рассказа об обмене растениями с описаниями лекарственных веществ. То, как переводчик называет растение, влияет и на смысл ответа.'
+    refs: [m-chok]
+  - id: g-makarios
+    parent: 'greek'
+    label: Три монаха у края света
+    date: «Житие Макария Римского» · BHG 1004–1005i
+    text: 'Три монаха рассказывают, как они шли сквозь тёмный лес, встречали кентавров и людей с собачьими головами. Жюли Ван Пелт сопоставляет житие с романом. Как рассказ от лица очевидца убеждает нас в том, что мы читаем правду о невероятных существах?'
+    refs: [g-van-pelt]
+  - id: g-bucephalus
+    parent: g-scenes
+    label: Укрощение Буцефала
+    date: Книга I.13, 15, 17
+    text: 'У Плутарха Александр замечает, что конь пугается собственной тени, и поворачивает его к солнцу. В романе Буцефал ест людей, но сам признаёт в Александре хозяина. Так сбывается пророчество о наследнике Филиппа. В редакции ε у коня есть своя роль и в сцене смерти царя.'
+    refs: [g-kroll, g-valla, g-attalus, l-neos, g-plutarch, g-nolan]
+    href: zacher-1.html#c17
+    action: Читать об укрощении коня
+  - id: i-secret
+    parent: i-arabic
+    label: Сирр ал-асрар
+    date: Арабский трактат · Псевдо-Аристотель
+    text: 'Как править, кому доверять и как сохранить здоровье? Советы царю приписаны Аристотелю. Книга известна в краткой и пространной редакциях. В рукописи A 57 Национальной медицинской библиотеки США переписана лишь часть пространной версии. На л. 1 об. говорится и об искусстве управления.'
+    refs: [i-tt-nlm, s-tt-ryan, s-tt-dict]
+  - id: o-secret
+    parent: o-jewish
+    label: Сод ха-содот
+    date: Средневековый перевод на иврит
+    text: 'Краткая арабская редакция наставлений царю получила продолжение на иврите. Отсюда один из путей книги ведёт к восточным славянам. Лондонская рукопись Or 10506 гораздо моложе самого перевода. Это копия 1901 года, для которой Исаак Ласт использовал две оксфордские рукописи.'
+    refs: [o-tt-bl, s-tt-ryan, s-tt-dict]
+  - id: s-secret
+    parent: slavic
+    label: Аристотелевы врата
+    date: «Тайная тайных» · восточнославянская версия
+    text: 'Отдельные главы делятся на «врата». Среди советов правителю есть и письмо о том, как лечить Буцефала. Уильям Райан и Моше Таубе связывают перевод с Киевом XV века. Читая его, обратите внимание на вставные медицинские тексты, в том числе о ядах.'
+    refs: [s-tt-ed, s-tt-bulanin, s-tt-ryan, s-tt-dict, s-tt-alymova]
+
+books:
+  - id: l-brenez-1
+    kind: translation
+    parallel: true
+    short: 'Brenez · 2003, I'
+    cite: 'Brenez I. *Julius Valérius et le corpus alexandrin du IVᵉ siècle. Présentation et traduction, suivies d’une étude de synthèse*. Thèse de doctorat. Université de Metz, 2003. T. I. Юлий Валерий, три книги. Латинский текст и французский перевод. Перевод начинается на с. 45.'
+    url: 'https://docnum.univ-lorraine.fr/public/UPV-M/Theses/2003/Brenez.Ingrid.LMZ0314_1.pdf#page=46'
+  - id: l-brenez-2
+    kind: translation
+    parallel: true
+    short: 'Brenez · 2003, II'
+    cite: 'Brenez I. *Julius Valérius et le corpus alexandrin du IVᵉ siècle. Présentation et traduction, suivies d’une étude de synthèse*. Thèse de doctorat. Université de Metz, 2003. T. II. Латинские тексты с французскими переводами. «Итинерарий» (с. 441), Мецская эпитома (с. 581), «Книга о смерти и завещании» (с. 641).'
+    url: 'https://docnum.univ-lorraine.fr/public/UPV-M/Theses/2003/Brenez.Ingrid.LMZ0314_2.pdf#page=2'
+  - id: l-brenez-3
+    kind: study
+    short: 'Brenez · 2003, III'
+    cite: 'Brenez I. *Julius Valérius et le corpus alexandrin du IVᵉ siècle. Présentation et traduction, suivies d’une étude de synthèse*. Thèse de doctorat. Université de Metz, 2003. T. III. Étude de synthèse. Исследование латинских сочинений об Александре и оглавление всех трёх томов.'
+    url: 'https://docnum.univ-lorraine.fr/public/UPV-M/Theses/2003/Brenez.Ingrid.LMZ0314_3.pdf'
+  - id: g-nolan
+    kind: study
+    cite: 'Nolan E. The Horse Makes the Man: Bucephalus and Alexander in Art, History, and Legend // *Ex-position*. 2024. No. 52. P. 63–82.'
+    url: 'https://doi.org/10.6153/EXP.202412_(52).0004'
+  - id: w-ott
+    kind: study
+    cite: 'Ott N. H. Ulrich (Uolrîch) von Etzenbach // *Neue Deutsche Biographie*. 2016. Bd. 26. S. 602–603.'
+    url: 'https://www.deutsche-biographie.de/gnd11876358X.html#ndbcontent'
+  - id: w-nilsson
+    kind: study
+    short: 'Nilsson · Konung Alexander'
+    cite: 'Nilsson I. Konung Alexander // *Svenskt översättarlexikon*. Litteraturbanken. Электронная статья с библиографией.'
+    url: 'https://litteraturbanken.se/%C3%B6vers%C3%A4ttarlexikon/artiklar/Konung_Alexander'
+  - id: w-klemming
+    kind: edition
+    short: 'Klemming · 1862'
+    cite: 'Klemming G. E. (utg.). *Konung Alexander. En medeltids dikt från latinet vänd i svenska rim omkring år 1380*. Stockholm: Norstedt, 1862. Текст шведской поэмы.'
+    url: 'https://kansalliskirjasto.finna.fi/Record/vaari.752124?lng=sv'
+  - id: i-tt-nlm
+    kind: edition
+    short: 'NLM · A 57'
+    cite: 'Bethesda, National Library of Medicine, MS A 57. *Kitāb Sirr al-asrār*. Фрагмент пространной арабской редакции. 1848 г. Описание и снимки л. 1 об. и 7.'
+    url: 'https://www.nlm.nih.gov/hmd/arabic/physiognomy2.html'
+  - id: o-tt-bl
+    kind: edition
+    short: 'Or 10506 · 1901'
+    cite: 'London, British Library, Or 10506. *Sod ha-sodot*. Копия Исаака Ласта по двум оксфордским рукописям. 1901 г. Описание в каталоге еврейских рукописей.'
+    url: 'https://searcharchives.bl.uk/catalog/032-003431747'
+  - id: s-tt-ed
+    kind: edition
+    cite: 'Сперанский М. Н. *Из истории отреченных книг*. IV. Аристотелевы врата, или Тайная тайных. СПб., 1908. Памятники древней письменности и искусства, т. 171.'
+    url: 'https://e-lib.nsu.ru/dsweb/Get/Resource-6971/page00001.pdf/info'
+  - id: s-tt-bulanin
+    kind: translation
+    parallel: true
+    short: 'Буланин · 2000'
+    cite: 'Тайная Тайных / Подг. текста, пер. и коммент. Д. М. Буланина // *Библиотека литературы Древней Руси*. Т. 9. СПб., 2000. С. 372–423, 551–554. Древнерусский текст с переводом на современный русский язык.'
+    url: 'https://azbyka.ru/otechnik/istorija_tserkvi/biblioteka-literatury-drevnej-rusi-tom-9/22'
+  - id: s-tt-ryan
+    kind: edition
+    parallel: true
+    short: 'Ryan, Taube · 2019'
+    cite: 'Ryan W. F., Taube M. *The Secret of Secrets: The East Slavic Version. Introduction, Text, Annotated Translation, and Slavic Index*. London: Warburg Institute, 2019. Warburg Institute Studies and Texts, 7. Восточнославянский текст и английский перевод.'
+    url: 'https://press.uchicago.edu/ucp/books/book/distributed/S/bo68983175.html'
+  - id: s-tt-dict
+    kind: study
+    short: 'Буланин · Словарь'
+    cite: 'Буланин Д. М. Тайная Тайных // *Словарь книжников и книжности Древней Руси*. Вып. 2, ч. 2. Л., 1989.'
+    url: 'https://azbyka.ru/otechnik/bibliog/slovar-knizhnikov-i-knizhnosti-drevnej-rusi/694'
+  - id: s-tt-alymova
+    kind: study
+    short: 'Алымова, Караваева · 2025'
+    cite: 'Алымова Е. В., Караваева С. В. Знание и власть в «Тайная тайных» Псевдо-Аристотеля // *ΣΧΟΛΗ*. 2025. Т. 19, № 2. С. 1140–1156.'
+    url: 'https://doi.org/10.25205/1995-4328-2025-19-2-1140-1156'
+  - id: g-gifts-study
+    kind: study
+    cite: 'Konstantakos I. M. Alexander and Darius in a Contest of Wit («Alexander Romance» 1.36–38): Sources, Formation, and Storytelling Traditions // *ACME*. 2015. Vol. 68, no. 1. P. 129–156.'
+    url: 'https://doi.org/10.13130/2282-0035/5139'
+  - id: g-fontes
+    kind: edition
+    cite: 'Иоанн Зонара. *Сокращение историй*. Кн. IV // Fontes. Электронный греческий текст с автоматическим морфологическим разбором.'
+    short: 'Зонара · Fontes'
+    url: 'https://fontes.page/texts/greek-zonaras-epitome-4/'
+  - id: ms-a-record
+    kind: edition
+    short: 'BnF · Grec 1711'
+    cite: 'Paris, Bibliothèque nationale de France, *Grec 1711*. Рукопись A. IRHT, Pinakes, Diktyon 51335.'
+    url: 'https://pinakes.irht.cnrs.fr/notices/cote/51335/'
+  - id: ms-l-record
+    kind: edition
+    short: 'Leiden · Vulc. 93'
+    cite: 'Leiden, Universitaire Bibliotheken, *Vulc. 093*. Рукопись L. IRHT, Pinakes, Diktyon 38266.'
+    url: 'https://pinakes.irht.cnrs.fr/notices/cote/38266/'
+  - id: ms-nowell-record
+    kind: edition
+    short: 'Cotton Vitellius A XV'
+    cite: 'London, British Library, *Cotton MS Vitellius A XV*, ff. 94r–209v. Nowell Codex. Письмо Александра к Аристотелю, л. 107r–131v.'
+    url: 'https://searcharchives.bl.uk/catalog/041-001102975'
+  - id: ms-getty-36
+    kind: edition
+    short: 'Getty · Ms. 130, л. 36'
+    cite: 'Los Angeles, J. Paul Getty Museum, *Romance of Alexander*, Ms. 130 (2025.32), fol. 36. Франция или Бельгия, ок. 1290–1300. Бой с шестирукими людьми и одонтотиранном.'
+    url: 'https://www.getty.edu/art/collection/object/1Y9PHA'
+  - id: g-psi
+    kind: edition
+    short: 'PSI XII 1285'
+    cite: 'PSI XII 1285. *Ps. Callisthenes, Lettere del ciclo di Alessandro*. II в. н. э. Описание и история публикации папируса в PSIonline.'
+    url: 'https://psi-online.it/documents/psi%3B12%3B1285'
+  - id: o-mat
+    kind: edition
+    short: 'Матенадаран · 2025'
+    cite: '*Պատմութիւն Մեծին Աղեքսանդրի Մակեդոնացւոյ / History of Alexander the Great of Macedon*. Подг. Г. Мурадян и А. Топчян. Ереван: Матенадаран им. Месропа Маштоца, 2025. 368 с. ISBN 978-9939-897-45-5. Армянский текст.'
+    url: 'https://armunicat.nla.am/cgi-bin/koha/opac-detail.pl?biblionumber=2040297'
+  - id: o-kafa-1
+    kind: edition
+    parallel: true
+    cite: 'MacFarlane A. The City of Brass and Alexander’s Narrow Grave: Translation and Commentary of Kafas Added to Manuscript M7709. Part 1 // *Iran and the Caucasus*. 2021. Vol. 25, no. 4. P. 334–351.'
+    url: 'https://doi.org/10.1163/1573384x-20210402'
+  - id: o-kafa-2
+    kind: edition
+    parallel: true
+    short: 'MacFarlane · M7709 · 2022'
+    cite: 'MacFarlane A. The City of Brass and Alexander’s Narrow Grave: Translation and Commentary of Kafas Added to Manuscript M7709. Part 2 // *Iran and the Caucasus*. 2022. Vol. 26, no. 4. P. 345–361.'
+    url: 'https://doi.org/10.1163/1573384x-20220403'
+  - id: o-kafa-3
+    kind: edition
+    parallel: true
+    cite: 'MacFarlane A. The City of Brass and Alexander’s Narrow Grave: Translation and Commentary of Kafas Added to Manuscript M7709. Part 3 // *Iran and the Caucasus*. 2023. Vol. 27, no. 3. P. 249–264.'
+    url: 'https://doi.org/10.1163/1573384x-02703002'
+  - id: w-trees
+    kind: edition
+    cite: 'Marsden R. (ed.). The Trees of the Sun and the Moon (from The Letter of Alexander) // *The Cambridge Old English Reader*. 2nd ed. Cambridge: Cambridge University Press, 2015. Ch. 28. P. 275–280.'
+    url: 'https://www.cambridge.org/highereducation/books/the-cambridge-old-english-reader/F2667FCAEC8089571DD43E533B2273E5/the-trees-of-the-sun-and-the-moon-from-the-em-classitalicletter-of-alexander-em/B3A3C6F1ED034354654B6D162DA5E158'
+  - id: g-thiel-lambda
+    kind: study
+    cite: 'Van Thiel H. *Die Rezension λ des Pseudo-Kallisthenes*. Bonn: Habelt, 1959.'
+    url: 'https://catalogue.bnf.fr/ark%3A/12148/cb315416510'
+  - id: hist-arrian
+    kind: translation
+    cite: 'Арриан. *Поход Александра* / пер. М. Е. Сергеенко. М., Л.: Издательство АН СССР, 1962.'
+    url: 'https://elibspbiiran.ru/bible/Arrian_1962.shtml'
+  - id: hist-diodorus
+    kind: translation
+    cite: 'Диодор Сицилийский. Историческая библиотека. Кн. XVII / пер. М. Е. Сергеенко // Квинт Курций Руф. *История Александра Македонского*. М.: Издательство МГУ, 1993.'
+    url: 'https://ancientrome.ru/antlitr/t.htm?a=1454017000'
+  - id: hist-curtius
+    kind: translation
+    short: 'Курций Руф · 1993'
+    cite: 'Квинт Курций Руф. *История Александра Македонского. С приложением сочинений Диодора, Юстина, Плутарха об Александре* / отв. ред. А. А. Вигасин. М.: Издательство МГУ, 1993. 464 с.'
+    url: 'https://militera.lib.ru/h/rufus/index.html'
+  - id: hist-justin
+    kind: translation
+    cite: 'Юстин. *Эпитома сочинения Помпея Трога «Historiarum Philippicarum»* / пер. А. А. Деконского и М. И. Рижского. М.: РОССПЭН, 2005. Кн. XI–XII об Александре.'
+    url: 'https://rusist.info/book/921782'
+  - id: g-latyshev
+    kind: translation
+    parallel: true
+    cite: 'Латышев В. В. (пер.). Каллисфен. Жизнь и деяния Александра Македонского. Фрагменты // *Известия древних писателей, греческих и латинских, о Скифии и Кавказе*. Т. I. Греческие писатели. СПб., 1890. С. 897–904. Отрывки из книг I и III на греческом и русском языках.'
+    url: 'https://aristoteles.philosophy.nsc.ru/sites/default/files/text/%D0%9B%D0%B0%D1%82%D1%8B%D1%88%D0%B5%D0%B2.%20%D0%98%D0%B7%D0%B2%D0%B5%D1%81%D1%82%D0%B8%D1%8F%2C%20%D1%82%D0%BE%D0%BC%201..pdf#page=915'
+  - id: o-debie
+    kind: translation
+    cite: 'Debié M. (trad., introd., comm.). *Alexandre le Grand en syriaque. Maître des lieux, des savoirs et des temps*. Paris: Les Belles Lettres, 2024. Bibliothèque de l’Orient chrétien, 7. Из романа переведены отрывок книги I и книга III. В части об апокалиптике использованы переводы Ж. Боаса в новой редакции.'
+    url: 'https://www.lesbelleslettres.com/livre/9782251454900/alexandre-le-grand-en-syriaque'
+  - id: o-tesei-en
+    kind: translation
+    short: 'Tesei · перевод · 2023'
+    cite: 'Tesei T. English Translation of the Neṣḥānā d-Aleksandrōs // *The Syriac Legend of Alexander’s Gate*. Oxford University Press, 2023. P. 173–180. Приложение с переводом по изданию Баджа.'
+    url: 'https://doi.org/10.1093/oso/9780197646878.005.0001'
+  - id: i-clarke
+    kind: translation
+    short: 'Clarke · 1881'
+    cite: 'Neẓāmī. *The Sikandar Nāma e Bará* / trans. H. Wilberforce Clarke. London, 1881. Английский прозаический перевод «Шараф-наме». Библиография Ф. де Блуа.'
+    url: 'https://www.iranicaonline.org/articles/eskandar-nama-of-nezami/'
+  - id: i-burgel
+    kind: translation
+    short: 'Bürgel · 1991'
+    cite: 'Nizami. *Das Alexanderbuch. Iskandarname* / übers. J. C. Bürgel. Zürich, 1991. Немецкий прозаический перевод. Библиография У. Хануэя.'
+    url: 'https://www.iranicaonline.org/articles/eskandar-nama/'
+  - id: w-fulk
+    kind: edition
+    parallel: true
+    cite: 'Fulk R. D. (ed., trans.). *The Beowulf Manuscript*. Cambridge, MA: Harvard University Press, 2010. Dumbarton Oaks Medieval Library, 3. P. 34–83. Древнеанглийское письмо с переводом на современный английский.'
+    url: 'https://domedieval.org/books/the-beowulf-manuscript/'
+  - id: w-sauer
+    kind: study
+    cite: 'Sauer H. The Old English Version of Alexander’s Letter to Aristoteles and its Use of Binomials // *Studies in Medieval and Renaissance History*. Series 3, vol. 18. Arc Humanities Press, 2024. P. 95–130.'
+    url: 'https://doi.org/10.1017/9781802701401.006'
+  - id: s-jerusalem-study
+    kind: study
+    short: 'Torres Prieto · 2022b'
+    cite: 'Torres Prieto S. Alexander in Jerusalem: Scribal Innovation and Biblical Propaganda in Kyivan Rus // *Byzantinoslavica*. 2022. Vol. 80, no. 1–2. P. 163–195.'
+    url: 'https://hdl.handle.net/20.500.14417/3976'
+  - id: g-kaldellis
+    kind: study
+    cite: 'Kaldellis A. Alexander the Great in Byzantine Tradition, AD 330–1453 // Stoneman R. (ed.). *A History of Alexander the Great in World Culture*. Cambridge: Cambridge University Press, 2022. P. 216–241.'
+    url: 'https://doi.org/10.1017/9781316711798.011'
+  - id: g-magness
+    kind: study
+    cite: 'Magness J. Рец. на: Amitay O. *Alexander the Great in Jerusalem: Myth and History* // Bryn Mawr Classical Review. 2026.01.36.'
+    url: 'https://bmcr.brynmawr.edu/2026/2026.01.36/'
+  - id: g-pontoropoulos
+    kind: study
+    cite: 'Pontoropoulos A. Letters and Representations of Female Voices in Late Antique Greek Rewritings of the Alexander Romance // *Scandinavian Journal of Byzantine and Modern Greek Studies*. 2023–2024. No. 9–10. P. 101–130. Онлайн 17 апреля 2025 г.'
+    url: 'https://doi.org/10.66885/SJBMGS.27855'
+  - id: g-di-serio
+    kind: study
+    cite: 'Di Serio C. The Correspondence Between Alexander and Olympias: An Interpretive Approach Beyond Authenticity // *Karanos*. 2026. Vol. 9. P. 145–179.'
+    url: 'https://doi.org/10.5565/rev/karanos.185'
+  - id: m-grail
+    kind: study
+    cite: 'Konstantakos I. Alexander’s Grail: Travel, Quest, and Myth in the Alexander Romance // *Karanos*. 2026. Vol. 9. P. 105–144.'
+    url: 'https://doi.org/10.5565/rev/karanos.175'
+  - id: i-ozturk
+    kind: study
+    cite: 'Öztürk F. An Early Ottoman Interpretation of the Alexander Romance: Ahmedî’s İskendernâme // *Trames*. 2026. Vol. 30, no. 1. P. 93–114.'
+    url: 'https://doi.org/10.3176/tr.2026.1.05'
+  - id: i-rubanovich
+    kind: study
+    cite: 'Rubanovich J. Telling a Different Story: Redeployment of the Narrative Alexander Tradition in a Medieval Persian Dāstān // *Iranian Studies*. 2022. Vol. 55, no. 4. P. 837–856.'
+    url: 'https://doi.org/10.1017/irn.2022.2'
+  - id: o-jouanno
+    kind: study
+    cite: 'Jouanno C. Рец. на: Debié M. *Alexandre le Grand en syriaque. Maître des lieux, des savoirs et des temps* // Bryn Mawr Classical Review. 2024.09.05.'
+    url: 'https://bmcr.brynmawr.edu/2024/2024.09.05/'
+  - id: m-chok
+    kind: study
+    cite: 'Chok C. The Matter of Materia Medica: Translating the Properties of Plants in the Alexander Romance Tradition // *Aldrovandiana. Historical Studies in Natural History*. 2026. Vol. 5, no. 2. P. 197–216.'
+    url: 'https://doi.org/10.30682/aldro2602l'
+  - id: g-naw-jerusalem
+    kind: study
+    cite: 'Nawotka K. Alexander, Jerusalem and the Seleukid ‘Romance’. Рец. на книгу О. Амитая // *Eos*. 2026. Vol. 113, no. 1–2. P. 259–265.'
+    url: 'https://doi.org/10.84230/eos.2026.15'
+  - id: g-braccini
+    kind: study
+    cite: 'Braccini T. Olympias and the Others: Female Correspondence in the Byzantine Alexander Romance // *Medieval Women in Letters*. Turnhout: Brepols, 2025. P. 221–240.'
+    url: 'https://doi.org/10.1484/M.USML-EB.5.151244'
+  - id: g-van-pelt
+    kind: study
+    cite: 'Van Pelt J. The Life of Makarios the Roman (BHG 1004–1005i) and the Alexander Romance: Truth, Fiction and the Paradoxographic // *Judaica. Neue digitale Folge*. 2026. Vol. 7.'
+    url: 'https://doi.org/10.36950/jndf.2026.7'
+  - id: i-candace
+    kind: study
+    cite: 'Ng S. F. Candace in the Malay Alexander Romance // Moore K. R. (ed.). *The Intersectional Alexander the Great: Receptions and Representations in Greece and the Wider Hellenistic Continuum*. Bloomsbury Academic, 2026. P. 61–74.'
+    url: 'https://doi.org/10.5040/9781350468337.ch-004'

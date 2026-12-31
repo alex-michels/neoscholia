@@ -11,9 +11,6 @@ nodes:
     date: II–I вв. до н. э. · греческий
     text: 'Один из древнейших свидетелей беседы Александра с индийскими мудрецами нашли в египетском Абусир-эль-Мелеке. В первых столбцах берлинского свитка царь испытывает «нагих мудрецов» вопросами. Посреди шестого столбца беседа уступает место перечням достопримечательностей и других памятных вещей.'
     refs: [wis-berlin, wis-wilcken]
-    related:
-      - id: g-sages
-        note: 'Папирус позволяет читать рассказ о беседе отдельно от его места в позднейших версиях романа.'
   - id: wis-dio
     parent: wisdom
     label: Диоген экзаменует царя
@@ -26,9 +23,6 @@ nodes:
     date: Плутарховский корпус · греческий
     text: 'Парменион взял бы предложенные Дарием деньги и половину Азии, будь он Александром. Александр тоже согласился бы, будь он Парменионом. В сборнике под именем Плутарха этот обмен репликами живёт как самостоятельная апофтегма, короткий рассказ с метким ответом.'
     refs: [wis-apoph-ru, wis-babbitt]
-    related:
-      - id: g-anabasis
-        note: 'В «Жизни Александра», 29, Плутарх помещает тот же обмен репликами в рассказ о переговорах перед Гавгамелами.'
   - id: wis-libanius
     parent: wisdom
     label: Где сокровища царя?
@@ -54,11 +48,13 @@ books:
     url: 'https://commons.wikimedia.org/wiki/File%3AWilcken_-_Alexander_der_Gro%C3%9Fe_und_die_indischen_Gymnosophisten.pdf'
   - id: wis-dio-volume
     kind: translation
+    parallel: true
     short: 'Дион · речь II'
     cite: 'Dio Chrysostom. *Discourses 1–11* / transl. J. W. Cohoon. London: William Heinemann, 1932. Loeb Classical Library, 257. Or. II, On Kingship.'
     url: 'https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Dio_Chrysostom/Discourses/2%2A.html'
   - id: wis-dio-four
     kind: translation
+    parallel: true
     short: 'Дион · речь IV'
     cite: 'Dio Chrysostom. The Fourth Discourse on Kingship // *Discourses 1–11* / transl. J. W. Cohoon. London: William Heinemann, 1932. Loeb Classical Library, 257. Or. IV, особенно §§ 26–28.'
     url: 'https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Dio_Chrysostom/Discourses/4%2A.html'
@@ -68,10 +64,12 @@ books:
     url: 'https://ancientrome.ru/antlitr/t.htm?a=1438015000'
   - id: wis-babbitt
     kind: translation
+    parallel: true
     cite: 'Plutarch. Sayings of Kings and Commanders // *Moralia*. Vol. III / transl. F. C. Babbitt. London: William Heinemann, 1931. Loeb Classical Library, 245. Alexander, 11.'
     url: 'https://www.attalus.org/translate/sayings1.html'
   - id: wis-gibson
     kind: translation
+    parallel: true
     cite: 'Gibson C. A., ed. and transl. *Libanius’s Progymnasmata: Model Exercises in Greek Prose Composition and Rhetoric*. Atlanta: Society of Biblical Literature, 2008. Anecdote 1, §§ 1–6.'
     url: 'https://www.sbl-site.org/wp-content/uploads/2024/11/Gibson.pdf#page=74'
   - id: wis-edward

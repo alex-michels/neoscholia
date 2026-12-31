@@ -4,12 +4,13 @@
       "id": "latin",
       "parent": "root",
       "label": "Латинская традиция",
-      "date": "IV–XIII вв.",
+      "date": "Римская империя и Средневековье",
       "text": "На запад греческий роман пришёл по меньшей мере двумя путями. Позднеантичную версию Юлия Валерия читали и в сокращении. Через несколько столетий Лев Неаполитанский заново перевёл греческую книгу. Из его перевода выросло целое семейство «Историй битв».",
       "refs": [
         "l-wulfram",
         "l-leo",
         "l-kratz",
+        "l-brenez-3",
         "a-medieval"
       ]
     },
@@ -22,9 +23,12 @@
       "refs": [
         "l-kuebler",
         "l-rosellini",
+        "l-brenez-1",
+        "l-brenez-3",
         "l-callu",
         "l-wulfram",
-        "g-valla"
+        "g-valla",
+        "l-siem"
       ]
     },
     {
@@ -39,7 +43,7 @@
         "l-neos"
       ],
       "href": "zacher-1.html",
-      "action": "Читать книгу I"
+      "action": "Читать и слушать книгу I"
     },
     {
       "id": "l-metz",
@@ -49,6 +53,8 @@
       "text": "Имя города связано с местом хранения утраченного сборника. В нём рядом находились два разных рассказа о походах и о конце жизни Александра. Их продолжающуюся нумерацию важно отличать от нумерации книг Юлия Валерия.",
       "refs": [
         "l-thomas",
+        "l-brenez-2",
+        "l-callu",
         "l-aprile25",
         "l-aprile26"
       ]
@@ -61,6 +67,8 @@
       "text": "Сжатый рассказ сосредоточен на восточных походах Александра. Этот текст полезен для проверки деталей, которые в романе превращаются в чудесные приключения. Испанский перевод Гильермо Априле снабжён введением и примечаниями.",
       "refs": [
         "l-thomas",
+        "l-brenez-2",
+        "l-callu",
         "l-aprile26"
       ]
     },
@@ -73,6 +81,8 @@
       "refs": [
         "l-aprile25",
         "l-thomas",
+        "l-brenez-2",
+        "l-callu",
         "g-naw"
       ]
     },
@@ -83,7 +93,10 @@
       "date": "IV в. · Констанций II",
       "text": "Автор представляет путь македонского царя римскому императору, которому предстоит столкнуться с Персией. Рассказ о походе становится наставлением правителю. Сопоставьте эту задачу с советами, вложенными позднее в уста Аристотеля.",
       "refs": [
-        "l-itinerary"
+        "l-itinerary",
+        "l-brenez-2",
+        "l-brenez-3",
+        "l-callu"
       ]
     },
     {
@@ -95,6 +108,7 @@
       "refs": [
         "l-leo",
         "l-gorelov",
+        "l-gilhaus",
         "l-kratz",
         "l-syn"
       ]
@@ -104,12 +118,13 @@
       "parent": "l-leo",
       "label": "J¹ · История битв",
       "date": "Средневековая латынь",
-      "text": "Одну из расширенных редакций принято обозначать J¹. При сопоставлении с переводом Льва стоит начать с рассказов об Индии. Текст Хилки и Штеффенса позволяет опознать добавления по конкретному латинскому чтению.",
+      "text": "Одну из расширенных редакций принято обозначать J¹. При сопоставлении с переводом Льва стоит начать с рассказов об Индии. Текст Хилки и Штеффенса позволяет опознать добавления по конкретному латинскому чтению. У Д. Краца есть полный английский перевод J¹.",
       "refs": [
         "l-j1-ed",
         "l-gilhaus",
         "l-leo",
-        "l-syn"
+        "l-syn",
+        "l-kratz"
       ]
     },
     {
@@ -117,7 +132,7 @@
       "parent": "l-leo",
       "label": "J² · Редакция с Орозием",
       "date": "Средневековая латынь",
-      "text": "Составитель обращается к «Истории против язычников» Павла Орозия. Читатель получает в одном рассказе и чудесную биографию, и сведения из всемирной истории. Второе название редакции, Orosius-Rezension, указывает на этот источник.",
+      "text": "Составитель обращается к «Истории против язычников» Павла Орозия. Читатель получает в одном рассказе и чудесную биографию, и сведения из всемирной истории. Второе название редакции, Orosius-Rezension, указывает на этот источник. Английский перевод Д. Краца охватывает отрывки J².",
       "refs": [
         "l-j2-ed",
         "l-kratz",
@@ -129,12 +144,13 @@
       "parent": "l-leo",
       "label": "J³ · Третья редакция",
       "date": "Средневековая латынь",
-      "text": "Для этой группы существует отдельное издание Карла Штеффенса. Указание в каталоге рукописи одного лишь названия Historia de preliis ещё не устанавливает редакцию. Сличать следует несколько мест, особенно вставные рассказы.",
+      "text": "Для этой группы существует отдельное издание Карла Штеффенса. Указание в каталоге рукописи одного лишь названия Historia de preliis ещё не устанавливает редакцию. Сличать следует несколько мест, особенно вставные рассказы. У Д. Краца переведены отдельные места J³.",
       "refs": [
         "l-j3-ed",
         "l-j1-ed",
         "l-j2-ed",
-        "l-syn"
+        "l-syn",
+        "l-kratz"
       ]
     },
     {
@@ -159,8 +175,13 @@
         "l-pfister",
         "l-kuebler",
         "l-gorelov",
-        "l-epistle"
-      ]
+        "l-epistle",
+        "l-callu",
+        "l-kratz",
+        "w-sauer"
+      ],
+      "href": "alexander.html#epistola",
+      "action": "К изданиям письма"
     },
     {
       "id": "l-dindimus",
@@ -171,7 +192,8 @@
       "refs": [
         "l-steinmann",
         "l-pfister",
-        "l-gorelov"
+        "l-gorelov",
+        "l-kuebler"
       ]
     },
     {
@@ -183,23 +205,25 @@
       "refs": [
         "l-iter",
         "l-gorelov",
-        "a-life"
+        "a-life",
+        "l-kratz"
       ]
     },
     {
       "id": "l-secret",
       "parent": "l-small",
-      "label": "Тайная тайных",
-      "date": "Псевдо-Аристотель",
+      "label": "Secretum secretorum",
+      "date": "«Тайная тайных» · латинские версии",
       "text": "Наставления о правлении, здоровье и знании природы получили форму совета учителя ученику. Арабский «Сирр ал-асрар» читали в латинских версиях. Филипп Триполийский перевёл пространную редакцию, которую позднее снабдил глоссами Роджер Бэкон.",
       "refs": [
         "l-bacon",
-        "l-maroth"
+        "i-tt-nlm",
+        "s-tt-dict"
       ]
     },
     {
       "id": "l-arabic",
-      "parent": "l-secret",
+      "parent": "i-arabic",
       "label": "Арабская переписка",
       "date": "Аристотель и Александр",
       "text": "В собрании, изданном Миклошем Маротом, письма связывают воедино повествование и поучения, некоторые из которых ходили отдельно. Предложенная издателем реконструкция греческого романа в письмах требует отдельной аргументации.",
@@ -231,7 +255,7 @@
       "id": "l-kuebler",
       "kind": "edition",
       "cite": "Kübler B. (ed.). *Iuli Valeri Alexandri Polemi Res gestae Alexandri Macedonis translatae ex Aesopo Graeco*. Accedunt Collatio Alexandri cum Dindimo et Epistola Alexandri ad Aristotelem. Leipzig: Teubner, 1888.",
-      "url": "https://www.arlima.net/ad/collatio_alexandri_cum_dindimo.html"
+      "url": "https://books.google.com/books?id=NgDVP0wIeCMC"
     },
     {
       "id": "l-rosellini",
@@ -242,7 +266,8 @@
     {
       "id": "l-callu",
       "kind": "translation",
-      "cite": "Julius Valère. *Roman d’Alexandre* / trad. et comm. J.-P. Callu. Turnhout: Brepols, 2010.",
+      "parallel": true,
+      "cite": "Julius Valère. *Roman d’Alexandre* / trad. et comm. J.-P. Callu. Turnhout: Brepols, 2010. Латинский текст и французский перевод трёх книг. В приложении «Итинерарий», Мецская эпитома, «Книга о смерти и завещании» и письмо Аристотелю.",
       "url": "https://www.semen-l.org/?p=3422",
       "short": "Callu J.-P."
     },
@@ -261,6 +286,7 @@
     {
       "id": "l-neos",
       "kind": "translation",
+      "parallel": true,
       "cite": "Эпитома Юлия Валерия. Книга I. Латинский текст по изданию Ю. Цахера, русский и английский переводы с примечаниями // *Neoscholia*. Электронная публикация, 2026. Предварительная версия.",
       "url": "https://alex-michels.github.io/neoscholia/zacher-1.html",
       "short": "Neoscholia · кн. I"
@@ -280,6 +306,7 @@
     {
       "id": "l-itinerary",
       "kind": "edition",
+      "parallel": true,
       "cite": "Tabacco R. (ed., trad.). *Itinerarium Alexandri*. Firenze: Olschki, 2000.",
       "url": "https://catalogue.bnf.fr/ark%3A/12148/cb39085079r"
     },
@@ -298,8 +325,8 @@
     {
       "id": "l-kratz",
       "kind": "translation",
-      "cite": "Kratz D. M. (trans.). *The Medieval Alexander Romance*. Garland Library of Medieval Literature 64, Ser. B. New York, London: Garland, 1991.",
-      "url": "https://www.arlima.net/il/leo_da_napoli.html"
+      "cite": "Kratz D. M. (trans.). *The Romances of Alexander*. New York: Garland, 1991. Лев Неаполитанский, J¹, письмо Аристотелю об Индии, путешествие в рай и отрывки J² и J³.",
+      "url": "https://www.routledge.com/The-Romances-of-Alexander/Kratz/p/book/9781041161233"
     },
     {
       "id": "l-j1-ed",
@@ -325,8 +352,9 @@
     {
       "id": "l-gilhaus",
       "kind": "translation",
-      "cite": "Kirsch W. (Übers.), Gilhaus L. (Hrsg.). *Der mittellateinische Alexanderroman. Historia de preliis Alexandri Magni*. Stuttgart: Hiersemann, 2020.",
-      "url": "https://www.arlima.net/eh/historia_de_proeliis_alexandri_magni/la_version_1.html"
+      "parallel": true,
+      "cite": "Kirsch W. (Übers.), Gilhaus L. (Hrsg.). *Der mittellateinische Alexanderroman. Historia de preliis Alexandri Magni*. Stuttgart: Hiersemann, 2020. Латинский текст и немецкий перевод.",
+      "url": "https://www.hiersemann.de/Der-mittellateinische-Alexanderroman-9783777220413"
     },
     {
       "id": "l-pfister",
@@ -344,7 +372,8 @@
     {
       "id": "l-steinmann",
       "kind": "edition",
-      "cite": "Steinmann M. *Alexander der Große und die „nackten Weisen“ Indiens. Der fiktive Briefwechsel zwischen Alexander und dem Brahmanenkönig Dindimus*. Berlin: Frank & Timme, 2012.",
+      "parallel": true,
+      "cite": "Steinmann M. *Alexander der Große und die „nackten Weisen“ Indiens. Der fiktive Briefwechsel zwischen Alexander und dem Brahmanenkönig Dindimus*. Berlin: Frank & Timme, 2012. Латинский текст с немецким переводом и комментарием.",
       "url": "https://www.arlima.net/ad/collatio_alexandri_cum_dindimo.html"
     },
     {
@@ -368,6 +397,7 @@
     {
       "id": "l-alexandreis",
       "kind": "edition",
+      "parallel": true,
       "cite": "Gautier de Châtillon. *Alexandréide* / éd. M. Colker, révision, trad. et notes J.-Y. Tilliette. Turnhout: Brepols, 2022.",
       "url": "https://www.arlima.net/eh/gautier_de_chatillon/alexandreis.html"
     },
@@ -389,42 +419,5 @@
       "cite": "Bergmeister H.-J. (Hrsg.). *Die Historia de preliis Alexandri Magni (Der lateinische Alexanderroman des Mittelalters). Synoptische Edition der Rezensionen des Leo Archipresbyter und der interpolierten Fassungen J¹, J², J³ (Buch I und II)*. Meisenheim am Glan: Hain, 1975.",
       "url": "https://bmcr.brynmawr.edu/2014/2014.05.09/"
     }
-  ],
-  "bridges": [
-    [
-      "g-alpha",
-      "l-julius",
-      "Латинская переработка близка к ранней греческой версии."
-    ],
-    [
-      "g-father",
-      "l-epitome",
-      "Сцена у рва в I.14 позволяет увидеть работу эпитоматора."
-    ],
-    [
-      "g-death",
-      "l-will",
-      "Параллельные рассказы о яде и разделе державы."
-    ],
-    [
-      "g-delta",
-      "l-leo",
-      "По переводу Льва пытаются восстановить чтения утраченного греческого текста."
-    ],
-    [
-      "g-india",
-      "l-india",
-      "Вставная глава и самостоятельная латинская традиция."
-    ],
-    [
-      "g-sages",
-      "l-dindimus",
-      "Тема мудрецов развёрнута в переписку о жизни по природе."
-    ],
-    [
-      "l-route",
-      "l-secret",
-      "Разные формы наставления государю."
-    ]
   ]
 }

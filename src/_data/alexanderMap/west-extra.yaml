@@ -11,27 +11,18 @@ nodes:
     date: рукопись XV в. · арабский
     text: 'В мадридской рукописи Junta XXVII рассказ о Зу-ль-Карнайне занимает листы 1–51r. По-арабски он известен как «Хадис о Двурогом». В издании Эмилио Гарсии Гомеса рядом с арабским текстом появился испанский перевод, и за памятником закрепилось название Leyenda de Alejandro.'
     refs: [we-garcia, i-zuwiyya]
-    related:
-      - id: w-iberia
-        note: 'Два рассказа об Александре с Пиренейского полуострова можно сравнить по тому, как в них понимают предназначение царя.'
   - id: we-aljamiado
     parent: i-arabic
     label: «Рассказ о короле Александре»
     date: 1588 г. · альхамиадо
     text: 'Арабские буквы в рукописи MSS/5254 Национальной библиотеки Испании передают кастильскую речь. Переписчика из Арагона выдают местные формы, например morrán вместо morirán. В этом рассказе о подвигах царя героя называют кораническим именем Двурогий.'
     refs: [we-bivira, we-nykl]
-    related:
-      - id: we-andalus
-        note: 'Сходное письмо скрывает различие языков. В Junta XXVII текст арабский, а в MSS/5254 — романский.'
   - id: we-irish
     parent: w-celtic
     label: Ирландские сказания
     date: вероятно, XI в. · среднеирландский
     text: 'В Scéla Alaxandair историю походов Александра составили из нескольких латинских источников, в том числе из сочинения Орозия. Одна из версий дошла в Баллимотской книге, другая — в Пёстрой книге с утраченным началом. В оксфордской рукописи Rawlinson B 512 отдельно сохранились письма царя и Диндима.'
     refs: [we-kuno, we-letters, we-meyer]
-    related:
-      - id: w-dindimus
-        note: 'Один и тот же латинский сюжет о споре царя с брахманами получил ирландскую и английскую версии.'
 books:
   - id: we-kirsch
     kind: edition
@@ -39,14 +30,16 @@ books:
     url: 'https://www.arlima.net/qt/quilichino_da_spoleto/historia_alexandri_magni.html'
   - id: we-bernardinello
     kind: translation
+    parallel: true
     cite: 'Quilichino da Spoleto. *Storia di Alessandro Magno*. A cura di L. Bernardinello. Pisa: Pacini, 2021. Scrittori latini dell’Europa medievale, 15.'
     url: 'https://centroideugsu.unisi.it/wp-content/uploads/sites/60/2024/04/Storia-di-Alessandro_Def.pdf'
   - id: we-hautala
     kind: translation
     cite: 'Квиликино из Сполето. Фрагмент из «Истории сражений Александра Великого» // Хаутала Р. *От «Давида, царя Индий» до «ненавистного плебса сатаны». Антология ранних латинских сведений о татаро-монголах*. Казань: Институт истории им. Ш. Марджани АН РТ, 2015. С. 150–153.'
-    url: 'https://proshloe.com/hisbat/2020/short-list/mongolskoe-nashestvie-na-vostochnuju-evropu-1237-1242-gg/'
+    url: 'https://goldhorde.ru/wp-content/uploads/2019/01/%D0%A0%D0%BE%D0%BC%D0%B0%D0%BD-%D0%A5%D0%B0%D1%83%D1%82%D0%B0%D0%BB%D0%B0-.-%D0%9E%D1%82-%D0%94%D0%B0%D0%B2%D0%B8%D0%B4%D0%B0.pdf#page=150'
   - id: we-garcia
     kind: translation
+    parallel: true
     cite: 'García Gómez E., ed., trad. *Un texto árabe occidental de la leyenda de Alejandro según el manuscrito ár. XXVII de la Biblioteca de la Junta para Ampliación de Estudios*. Madrid: Instituto de Valencia de Don Juan, 1929.'
     url: 'https://bibliotecavirtualmadrid.comunidad.madrid/bvmadrid_publicacion/es/bib/462366.do'
   - id: we-bivira
@@ -59,6 +52,7 @@ books:
     url: 'https://www.hispanicseminary.org/lsmst/files/m-3.htm'
   - id: we-kuno
     kind: translation
+    parallel: true
     cite: 'Meyer K. Die Geschichte von Philipp und Alexander von Macedonien aus dem Lebar Brecc mit deutscher Übersetzung und mit Excerpten aus dem Buch von Ballymote. In: Stokes W., Windisch E., Hrsg. *Irische Texte*. II.2. Leipzig: Hirzel, 1887. S. 1–108.'
     url: 'https://celt.ucc.ie/MsOmit/texts.html'
   - id: we-letters

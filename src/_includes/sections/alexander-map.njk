@@ -1,32 +1,39 @@
 {%- import "ui.njk" as ui with context -%}
 {% include "sections/flight.njk" %}
+<nav class="tradition-routes" aria-label="Маршруты по карте преданий">
+  <a href="alexander-map.html?view=links#node-root">Сравнить традиции</a>
+  <a href="alexander-map.html?view=links&amp;via=m-dive#node-m-flight">Полёт и погружение</a>
+  <a href="alexander-map.html?view=links&amp;via=w-old-letter#node-l-india">Путь письма Аристотелю</a>
+</nav>
 {% macro entry(id, label) %}<a href="alexander-map.html#node-{{ id }}">{{ label | greek | safe }}</a>{% endmacro %}
 <div class="table-wrap" role="region" tabindex="0" aria-label="Сопоставление традиций по времени">
   <table class="table table--grid tradition" aria-labelledby="{{ b.id }}">
     <thead><tr><th scope="col">Время</th><th scope="col">Греческая</th><th scope="col">Латинская и западная</th><th scope="col">Восточная</th><th scope="col">Славянская</th></tr></thead>
     <tbody>
-      <tr><th scope="row">До романа</th>
-        <td>{{ entry('g-early','Царские письма и египетские рассказы') }}</td><td></td><td>{{ entry('g-josephus','Иосиф Флавий') }}</td><td></td></tr>
+      <tr><th scope="row">Античные предания и историки</th>
+        <td>{{ entry('g-early','Царские письма и египетские рассказы') }}<br>{{ entry('g-diodorus','Диодор') }}<br>{{ entry('g-history','Плутарх и Арриан') }}</td>
+        <td>{{ entry('l-curtius','Квинт Курций Руф') }}<br>{{ entry('l-justin','Юстин и Помпей Трог') }}</td>
+        <td>{{ entry('g-josephus','Иосиф Флавий') }}</td><td></td></tr>
       <tr><th scope="row">III–V вв.</th>
         <td>{{ entry('g-alpha','Редакция α') }}<br>{{ entry('g-beta','Редакция β') }}</td>
         <td>{{ entry('l-julius','Юлий Валерий') }}<br>{{ entry('l-route','Итинерарий') }}<br>{{ entry('l-metz','Мецская эпитома') }}</td>
-        <td>{{ entry('o-armenian','Армянская «История»') }}</td><td></td></tr>
+        <td>{{ entry('o-armenian','Армянская «История» (V в.?)') }}</td><td></td></tr>
       <tr><th scope="row">VI–VII вв.</th><td></td><td></td>
         <td>{{ entry('o-syriac','Сирийские роман, легенда и песнь') }}<br>{{ entry('i-quran','Зу-ль-Карнайн') }}</td><td></td></tr>
       <tr><th scope="row">VIII–X вв.</th>
         <td>{{ entry('g-epsilon','Редакция ε') }}<br>{{ entry('g-lambda','Дополнения λ') }}<br>{{ entry('g-gamma','Редакция γ') }}</td>
-        <td>{{ entry('l-epitome','Эпитома Цахера') }}<br>{{ entry('l-leo','Лев Неаполитанский') }}</td>
+        <td>{{ entry('l-epitome','Эпитома Цахера') }}<br>{{ entry('l-leo','Лев Неаполитанский') }}<br>{{ entry('ms-nowell','Кодекс Новелла (около 1000 г.)') }}</td>
         <td>{{ entry('l-arabic','Переписка Аристотеля и Александра') }}</td><td></td></tr>
       <tr><th scope="row">XI–XIII вв.</th>
         <td>{{ entry('g-zonaras','Иоанн Зонара') }}</td>
-        <td>{{ entry('l-leo','Historia de preliis') }}<br>{{ entry('w-french','Французские поэмы') }}<br>{{ entry('l-epic','Александреида') }}</td>
+        <td>{{ entry('l-j1','Historia de preliis') }}<br>{{ entry('w-french','Французские поэмы') }}<br>{{ entry('w-prose','Французская проза') }}<br>{{ entry('l-epic','Александреида') }}<br>{{ entry('l-secret','Secretum secretorum') }}</td>
         <td>{{ entry('i-ferdowsi','Фирдоуси') }}<br>{{ entry('i-nizami','Низами') }}</td>
         <td>{{ entry('s-chron','Хронографическая Александрия') }}</td></tr>
       <tr><th scope="row">XIV–XVI вв.</th>
         <td>{{ entry('g-poem','Византийская поэма') }}<br>{{ entry('g-zeta','Редакция ζ') }}<br>{{ entry('g-rimada','Римада') }}</td>
-        <td>{{ entry('w-english','Английские и шотландские версии') }}</td>
+        <td>{{ entry('w-english','Английские и шотландские версии') }}<br>{{ entry('w-swedish','Шведский роман') }}</td>
         <td>{{ entry('i-ahmedi','Ахмеди') }}<br>{{ entry('i-navoi','Навои') }}<br>{{ entry('o-kafas','Армянские кафы') }}</td>
-        <td>{{ entry('s-serbia','Сербская Александрия') }}</td></tr>
+        <td>{{ entry('s-serbia','Сербская Александрия') }}<br>{{ entry('s-secret','«Тайная тайных»') }}</td></tr>
       <tr><th scope="row">Печатные книги и записи</th>
         <td>{{ entry('g-phyllada','Филлада') }}</td><td colspan="3">{{ entry('folk','Народные предания') }} · {{ entry('motifs','Путешествующие сюжеты') }}</td></tr>
     </tbody>

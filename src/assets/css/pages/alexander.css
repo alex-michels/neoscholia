@@ -14,9 +14,58 @@
 /* первый столбец (подписи строк) остаётся на месте, когда таблицу прокручивают вбок */
 .tradition th:first-child, .syn th:first-child { position: sticky; left: 0; z-index: 1; box-shadow: 1px 0 0 var(--rule); }
 
-@media (max-width: 640px) {
-  .tradition th:first-child { width: 5.5rem; }
-  .syn tbody th { min-width: 8rem; }
+.record .chips a.chip {
+  white-space: normal; max-width: 100%; padding: .32rem .55rem;
+  color: var(--lapis); text-decoration: underline; text-underline-offset: .17em;
+  text-decoration-color: color-mix(in srgb, currentColor 45%, transparent);
+}
+.record .chips a.chip:is(:focus-visible, :hover) { color: var(--rubric); border-color: currentColor; }
+.source-list a[href^="alexander-map.html"] { white-space: nowrap; }
+.tradition-routes { display: flex; flex-wrap: wrap; gap: .55rem 1.4rem; margin-top: 1rem; font: 550 var(--fs-sm)/1.45 var(--font-label); }
+
+/* The inner width changes when the table of contents moves into a sidebar.
+   Keep both chapter numbers visible, even with no room for a wide grid. */
+@media screen {
+  @container (width < 58rem) {
+    .tradition, .tradition tbody { display: block; min-width: 0; }
+    .tradition thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+    .tradition tbody tr { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); padding-bottom: .6rem; }
+    .tradition th:first-child, .tradition tbody td { border: 0; }
+    .tradition th:first-child { grid-column: 1 / -1; position: static; width: auto; box-shadow: none; }
+    .tradition tr + tr th:first-child { border-top: 1px solid var(--rule); }
+    .tradition td:empty { display: none; }
+    .tradition td:not(:empty)::before, .syn tbody td::before {
+      display: block; font: 600 var(--fs-xs)/1.45 var(--font-label); margin-bottom: .25rem; color: var(--ink-soft);
+    }
+    .tradition td:nth-child(2)::before { content: "Греческая"; }
+    .tradition td:nth-child(3)::before { content: "Латинская и западная"; }
+    .tradition td:nth-child(4)::before { content: "Восточная"; }
+    .tradition td:nth-child(5)::before { content: "Славянская"; }
+    .tradition td[colspan]::before { content: "В разных традициях"; }
+  }
+  @container (width < 47rem) {
+    .syn, .syn thead, .syn tbody { display: block; min-width: 0; }
+    .syn tr { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .syn thead th:first-child, .syn thead th:last-child { display: none; }
+    .syn thead th:nth-child(2) { border-left: none; }
+    .syn thead th { letter-spacing: normal; font-size: var(--fs-sm); }
+    .syn tbody th:first-child, .syn tbody td:last-child {
+      position: static; grid-column: 1/-1; width: auto; min-width: 0; box-shadow: none; border: 0;
+    }
+    .syn tbody tr + tr { border-top: 1px solid var(--rule); }
+    .syn tbody th:first-child { font-size: var(--fs-lg); }
+    .syn tbody td { border: 0; line-height: 1.35; }
+    .syn tbody td:nth-child(2)::before { content: "Редакция α"; }
+    .syn tbody td:nth-child(3)::before { content: "Юлий Валерий"; }
+    .syn tbody td:last-child { padding-top: .2rem; padding-bottom: 1rem; }
+    .syn tbody td:last-child::before { content: "Другие свидетельства"; }
+    .syn a { display: inline-block; max-width: 100%; }
+  }
+  @container (width < 31rem) {
+    .tradition tbody tr { grid-template-columns: minmax(0, 1fr); }
+    .tradition tbody td { padding-block: .4rem; }
+    .tradition tbody td a { display: inline-block; padding-block: .1rem; }
+  }
 }
 @media print {
   .tradition th:first-child, .syn th:first-child { position: static; width: auto; min-width: 0; }

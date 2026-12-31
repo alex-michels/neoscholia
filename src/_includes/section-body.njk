@@ -82,13 +82,19 @@
           <p class="info">{{ c.info | greek | safe }}</p>
           {%- endif %}
           {%- if c.tr %}
-          <p class="chips">{% for t in c.tr %}<span class="chip{% if t.kind %} chip--{{ t.kind }}{% endif %}">{{ (t.text if t.text else t) | fill(pages) | greek | safe }}</span>{% endfor %}</p>
+          <p class="chips">{% for t in c.tr %}
+            {%- set label = (t.text if t.text else t) | fill(pages) | greek -%}
+            {%- if c.mapNode and t.ref %}<a class="chip" href="alexander-map.html#ref-{{ t.ref }}">{{ label | safe }}</a>
+            {%- else %}<span class="chip{% if t.kind %} chip--{{ t.kind }}{% endif %}">{{ label | safe }}</span>{% endif -%}
+          {% endfor %}</p>
           {%- endif %}
           {%- if c.href %}
           </div>
           {%- endif %}
-          {%- if c.rows %}
-          <dl>{% for r in c.rows %}<dt>{{ r[0] }}</dt><dd>{{ r[1] | greek | safe }}</dd>{% endfor %}</dl>
+          {%- if c.rows or c.mapNode %}
+          <dl>{% for r in c.rows %}<dt>{{ r[0] }}</dt><dd>{{ r[1] | greek | safe }}</dd>{% endfor %}
+            {%- if c.mapNode %}<dt>На карте</dt><dd><a href="alexander-map.html#node-{{ c.mapNode }}">{{ c.mapLabel or "Описание и библиография" }}</a></dd>{% endif -%}
+          </dl>
           {%- endif %}
         </article>
 {%- endmacro %}
@@ -221,7 +227,7 @@
         {%- for source in s.sources %}
         <li{% if source.id %} id="{{ source.id }}"{% endif %}>
           <a href="{{ source.href | escape }}">{{ source.title | escape | greek | safe }}</a>
-          {% if source.note %}<span>{{ source.note | escape | greek | safe }}</span>{% endif %}
+          {% if source.note or source.map %}<span>{{ source.note | escape | greek | safe }}{% if source.map %} <a href="{{ source.map | escape }}" aria-label="На карте · {{ source.title | escape }}">На карте</a>{% endif %}</span>{% endif %}
         </li>
         {%- endfor %}
       </ul>
