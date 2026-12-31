@@ -1,0 +1,167 @@
+/* Whole-map view. Use a single SVG viewport for marks and screen-sized text. */
+#graph-plane, .graphing #world { display: none; }
+.graphing .atlas-body { --map-h: clamp(32rem, calc(100svh - 12rem), 51rem); }
+.graphing .atlas-space {
+  display: flex; flex-direction: column;
+  background: radial-gradient(ellipse, var(--panel) 5%, color-mix(in srgb, var(--papyrus) 69%, var(--panel)));
+  container-type: inline-size;
+}
+.graphing #sky {
+  position: relative; inset: auto; flex: 1 1 0; min-height: 0;
+  touch-action: none; -webkit-tap-highlight-color: transparent;
+}
+.graphing #graph-plane { display: block; width: 100%; height: 100%; }
+#graph-empty {
+  position: absolute; inset: 0; margin: auto; max-width: 24rem; height: fit-content;
+  padding: 1.5rem; text-align: center; color: var(--ink-soft); font: var(--fs-md)/1.6 var(--font-label);
+}
+#graph-filters, .graphing .atlas-tools {
+  display: flex; align-items: center; gap: .5rem; padding: .68rem .85rem;
+  font: 550 var(--fs-sm)/1.35 var(--font-label);
+}
+#graph-filters { border-bottom: 1px solid var(--rule); }
+#graph-filters .field { font: inherit; flex: 1; min-width: 0; width: 100%; }
+#graph-filters :is(button,select) { padding: .45rem .6rem; min-height: 40px; }
+#graph-filters button { white-space: nowrap; border-radius: .55rem; background: var(--panel); border: 1px solid var(--rule); }
+#graph-filters button:disabled { opacity: .53; cursor: default; }
+#graph-filters button:not(:disabled):hover { border-color: var(--rubric); color: var(--rubric); }
+#graph-filters #graph-reset { border-color: transparent; color: var(--lapis); background: transparent; }
+#graph-filters #graph-reset:hover { text-decoration: underline; }
+#graph-filters #graph-near[aria-pressed="true"] { color: var(--panel); background: var(--rubric); border-color: var(--rubric); }
+#graph-filters select:has(option:not([value=""]):checked) {
+  color: var(--rubric); border-color: color-mix(in srgb,var(--rubric) 67%,var(--rule));
+}
+.graphing .atlas-tools { position: static; transform: none; border-top: 1px solid var(--rule); }
+#graph-summary {
+  white-space: pre; overflow: hidden; text-overflow: ellipsis; margin-right: auto;
+  font-variant-numeric: tabular-nums; min-width: 0;
+}
+.graphing #fit { min-width: 4.25rem; font-variant-numeric: tabular-nums; }
+.graphing #map-key i:first-child { border-color: var(--rule-strong); }
+.graphing #map-key i:nth-child(2) { border-color: var(--lapis); }
+.graphing #map-key i:last-child { margin-left: .85rem; border-top: 3px dotted var(--hypothesis); }
+/* Separate inks help identify the nine clusters. The list and the accessible
+   control names convey the same information without relying on colour. */
+.graphing { --hypothesis: light-dark(#884b82,#e19cda); }
+.graphing [data-branch="greek"] { --dye: light-dark(#ad4024,#ff9575); }
+.graphing [data-branch="latin"] { --dye: light-dark(#9a660b,#ecc570); }
+.graphing [data-branch="west"] { --dye: light-dark(#236855,#92dbb6); }
+.graphing [data-branch="slavic"] { --dye: light-dark(#6f5194,#ceb1ff); }
+.graphing [data-branch="orient"] { --dye: light-dark(#315d88,#9bcbff); }
+.graphing [data-branch="islam"] { --dye: light-dark(#006f76,#77d5d8); }
+.graphing [data-branch="folk"] { --dye: light-dark(#6a7220,#ccd77a); }
+.graphing [data-branch="motifs"] { --dye: light-dark(#9b4168,#f2a4d6); }
+.graphing [data-branch="manuscripts"] { --dye: light-dark(#72503a,#e4b79a); }
+
+#graph-lines { pointer-events: none; }
+.graph-wire {
+  fill: none; stroke: var(--lapis); stroke-dasharray: 4 3; vector-effect: non-scaling-stroke;
+  stroke-linecap: round; stroke-width: 1px; opacity: .29;
+}
+#graph-lines [data-type="branch"] .graph-wire {
+  stroke: var(--dye); stroke-width: 1.3px; stroke-dasharray: none; opacity: .51;
+}
+#graph-lines [data-type="hypothesis"] .graph-wire {
+  stroke: var(--hypothesis); stroke-dasharray: .7 3.8; stroke-width: 1.6px; opacity: .72;
+}
+#graph-lines .directed .graph-wire {
+  stroke: var(--rubric); stroke-width: 1.6px; opacity: .79; stroke-dasharray: none;
+}
+.graph-arrow { fill: var(--rubric); }
+.filtered #graph-lines g .graph-wire { opacity: .63; }
+.sparse #graph-lines g .graph-wire { opacity: .9; stroke-width: 1.65px; }
+#graph-plane.highlighting #graph-lines g:not(.lit) { opacity: .17; }
+#graph-plane.highlighting #graph-lines .lit .graph-wire { opacity: 1; stroke-width: 2.25px; }
+#graph-plane.highlighting #graph-lines .examined .graph-wire { stroke-width: 3.65px; }
+.graph-dot, .graph-label text { cursor: pointer; }
+.graph-dot:focus { outline: none; }
+.graph-hit { fill: transparent; }
+.graph-core { fill: var(--dye); stroke: var(--panel); stroke-width: 1.1; }
+.graph-ring { fill: none; stroke: var(--dye); stroke-width: 1.35; opacity: 0; }
+.graph-dot.section-dot .graph-core { stroke: var(--dye); fill: var(--panel); stroke-width: 2.2; }
+.graph-dot.hub .graph-core { fill: var(--dye); stroke: var(--panel); stroke-width: 1.1; }
+.graph-dot.hub .graph-ring { opacity: 1; }
+.graph-dot[data-point="root"] .graph-core { fill: light-dark(#faecdf, #362921); }
+.graph-dot image { mix-blend-mode: multiply; clip-path: circle(50%); pointer-events: none; }
+:root[data-theme="dark"] .graph-dot image { filter: invert(1); mix-blend-mode: screen; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .graph-dot image { filter: invert(1); mix-blend-mode: screen; }
+}
+.highlighting .graph-dot:not(.lit, .preview) { opacity: .33; }
+.graph-dot:is(.lit, .preview, :focus-visible) .graph-ring { opacity: 1; stroke-width: 1.8; }
+.graph-dot:is([aria-pressed="true"], .preview, :focus-visible) .graph-ring { stroke: var(--ink); stroke-width: 2.8; }
+.graph-dot:is([aria-pressed="true"], .preview) .graph-core { stroke-width: 2; }
+.graph-label path { fill: none; stroke: var(--dye); stroke-width: .8; pointer-events: none; }
+.graph-label text {
+  fill: var(--dye); font-family: var(--font-label); font-weight: 600; text-anchor: middle;
+  stroke: var(--panel); stroke-width: 4px; stroke-linejoin: round; paint-order: stroke;
+}
+.graph-label.important text { fill: var(--ink); }
+.graph-label.picked rect { fill: var(--ink); cursor: pointer; }
+.graph-label.picked text { stroke: none; fill: var(--panel); }
+.graph-label.picked path { stroke: var(--ink); stroke-width: 1.3px; }
+.graph-label.muted text { fill: var(--ink-soft); opacity: .78; }
+
+.graph-directory { font: var(--fs-sm)/1.5 var(--font-label); }
+.graph-directory h3 { font-size: 1.8rem; margin-bottom: .5rem; }
+.graph-directory p { color: var(--ink-soft); margin-bottom: .75rem; }
+.graph-branches { display: grid; }
+.graph-branches button {
+  display: flex; align-items: center; gap: .6rem; padding: .65rem .15rem;
+  border: none; border-top: 1px solid var(--rule); background: transparent;
+  text-align: left; font-size: var(--fs-sm); line-height: 1.35;
+}
+.graph-branches button::before {
+  content: ""; width: .68rem; height: .68rem; flex: none; border-radius: 50%; background: var(--dye);
+}
+.graph-branches button span { color: var(--dye); margin-left: auto; flex: none; font-variant-numeric: tabular-nums; }
+.graph-branches button:is(:hover,[aria-pressed="true"]) { color: var(--dye); text-decoration: underline; text-underline-offset: .17em; }
+.graph-branches button[aria-pressed="true"] { font-weight: 650; }
+.graph-directory .graph-counts { display: grid; margin: .5rem 0 0; color: var(--ink-soft); font-size: var(--fs-xs); }
+.graph-focus { display: flex; flex-wrap: wrap; gap: .3rem .85rem; margin: -.25rem 0 .75rem; }
+.graph-focus button {
+  font: 550 var(--fs-sm)/1.35 var(--font-label); padding: .3rem 0; background: none;
+  border: 0; color: var(--lapis); text-decoration: underline; text-underline-offset: .15em;
+}
+.graph-focus button:hover { color: var(--rubric); }
+.graph-related { font: var(--fs-sm)/1.45 var(--font-label); border-top: 1px solid var(--rule); padding: .6rem 0 .6rem .6rem; margin-left: -.6rem; }
+.graph-related .node-cross { margin: 0; }
+.graph-related:is(:hover, :focus-within) { box-shadow: inset 3px 0 var(--dye); }
+.graph-related .reason { color: var(--ink-soft); }
+.graph-to { font-weight: 600; }
+
+@container (width < 620px) {
+  #graph-filters { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .38rem; padding: .5rem; }
+  #graph-filters :is(button,select) { font-size: .84rem; padding-inline: .35rem; }
+  .graphing .atlas-tools { justify-content: center; flex-wrap: wrap; padding: .48rem .3rem; gap: .2rem .4rem; }
+  #graph-summary { flex: 0 0 100%; text-align: center; line-height: 1.8; }
+  .graphing #expand { margin: 0; }
+}
+@media (max-width: 1000px) {
+  .graphing .atlas-body { --map-h: clamp(32rem, calc(100svh - 12rem), 48rem); }
+  .graphing.enlarged .atlas-space { height: max(31rem, calc(100svh - 8.5rem)); }
+  .graph-branches { grid-template-columns: 1fr 1fr; column-gap: 1rem; }
+}
+@media (max-width: 660px) {
+  .graphing .atlas-body { --map-h: clamp(29rem, calc(100svh - 10.6rem), 46rem); }
+  .graphing.enlarged .atlas-space { height: max(30rem, calc(100svh - 10.4rem)); }
+  .graph-branches { grid-template-columns: 1fr; }
+  .graphing #trail { width: 100%; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .map-mode { gap: .08rem; }
+  .map-mode button { padding-inline: .16rem; }
+  #graph-filters :is(select,button) { min-height: 42px; }
+  .graphing .atlas-bottom { line-height: 1.65; }
+}
+@media (max-width: 360px) {
+  .map-mode button { font-size: .8rem; }
+  .graphing #fit { min-width: 3.5rem; }
+  .graphing #expand { padding-inline: .35rem; }
+  #graph-filters :is(select,button) { padding-inline: .25rem; font-size: .8125rem; }
+}
+@media (forced-colors: active) {
+  .graph-label.picked rect { fill: Highlight; }
+  .graph-label.picked text { fill: HighlightText; }
+  .graph-core, .graph-ring, #graph-lines g .graph-wire { stroke: CanvasText; }
+  .graph-dot[aria-pressed=true] .graph-ring, #graph-plane .lit .graph-wire { stroke: Highlight; }
+  .graph-label text { fill: CanvasText; stroke: Canvas; }
+}

@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
+import { runInNewContext } from 'node:vm';
 import { load } from 'js-yaml';
 import { makeAtlas } from '../lib/alexander-map.js';
 
@@ -14,6 +15,91 @@ const atlas = makeAtlas(parts, catalogue.catalogue.items);
 const nodes = new Map(atlas.nodes.map(n => [n.id, n]));
 const books = new Map(atlas.lists.flatMap(list => list.books.map(b => [b.id,b])));
 const edge = (from, to) => nodes.get(from).links.find(l => l.id === to);
+
+// Exercise the exact graph model loaded by the browser. The site's scripts
+// are classic, so run the declaration without constructing any DOM objects.
+const AtlasGraph = runInNewContext(read('src/assets/js/alexander-graph.js') + '\nAtlasGraph');
+const entries = new Map(atlas.nodes.map(n => [n.id, {dataset:{
+  key: 'node-' + n.id, branch: n.branch, parent: n.parent, label: n.label, x: n.x, y: n.y,
+}}]));
+const pairs = atlas.nodes.flatMap(n => n.links
+  .filter(e => e.direction === 'out' || (!e.direction && n.id < e.id))
+  .map(e => ({from:entries.get(n.id), edge:{...e, target:entries.get(e.id)}})));
+const graph = new AtlasGraph([...entries.values()], pairs);
+
+test('Общий граф содержит все узлы, дерево и каждую связь с источниками, включая совпадающие пары', () => {
+  const full = graph.subset('', '');
+  const tree = full.lines.filter(l => !l.edge);
+  assert.equal(full.points.length, nodes.size);
+  assert.equal(tree.length, nodes.size - 1);
+  assert.equal(full.lines.length, tree.length + atlas.connections);
+  for (const l of full.lines) {
+    if (!l.edge) assert.equal(nodes.get(l.b.id).parent, l.a.id);
+    else {
+      const e = edge(l.a.id,l.b.id);
+      assert.equal(l.type,e.type);
+      assert.ok(e.direction !== 'in');
+      assert.ok(e.books.length);
+    }
+  }
+  const both = full.lines.filter(l => l.a.id === 'l-julius' && l.b.id === 'l-epitome');
+  assert.deepEqual(new Set(both.map(l => l.type)), new Set(['branch','abridge']));
+});
+
+test('Каждый узел выделяет все входящие и исходящие линии и только своих соседей', () => {
+  for (const p of graph.points) {
+    const n = nodes.get(p.id);
+    const near = graph.subset('', '', p);
+    const ids = new Set([p.id, n.parent, ...n.children.map(c=>c.id), ...n.links.map(l=>l.id)].filter(Boolean));
+    const degree = Number(!!n.parent) + n.children.length + n.links.length;
+    assert.equal(p.lines.length, degree, p.id);
+    assert.deepEqual(new Set(near.points.map(x => x.id)), ids, p.id);
+    assert.equal(near.lines.length, degree, p.id);
+    assert.ok(near.lines.every(l => l.a === p || l.b === p));
+  }
+});
+
+test('Все сочетания фильтров сохраняют оба конца линии и корректно сужают выделение', () => {
+  const types = new Set(['','sources','between','branch',...pairs.map(p => p.edge.type)]);
+  for (const branch of ['', ...atlas.root.children.map(c => c.id)]) {
+    const inside = p => !branch || p.branch === branch;
+    for (const type of types) {
+      const result = graph.subset(branch,type);
+      const visible = new Set(result.points);
+      for (const l of graph.lines) {
+        const touches = inside(l.a) || inside(l.b);
+        const within = inside(l.a) && inside(l.b);
+        const pass = type === 'between' ? touches && !!l.edge && l.a.branch !== l.b.branch :
+          within && (!type || type === l.type || (type === 'sources' && !!l.edge));
+        assert.equal(result.lines.includes(l), pass, [branch,type,l.a.id,l.b.id].join('/'));
+        if (pass) assert.ok(visible.has(l.a) && visible.has(l.b));
+      }
+      for (const p of visible) {
+        const incident = result.lines.filter(l => l.a === p || l.b === p);
+        assert.ok(!type || incident.length > 0);
+        const subset = graph.subset(branch,type,p);
+        assert.deepEqual(new Set(subset.lines), new Set(incident));
+      }
+    }
+  }
+  assert.equal(graph.subset('greek','abridge').points.length,0);
+  assert.equal(graph.subset('latin','abridge').points.length,2);
+  assert.ok(graph.subset('greek','between').points.some(p=>p.id === 'l-julius'));
+});
+
+test('Начальное расположение воспроизводимо, узлы и портрет разделены', () => {
+  const again = makeAtlas(parts).nodes;
+  const xy = n => [n.x,n.y];
+  assert.deepEqual(again.map(xy), atlas.nodes.map(xy));
+  for (const [i,n] of atlas.nodes.entries()) {
+    assert.ok(Number.isFinite(n.x) && Number.isFinite(n.y));
+    for (const q of atlas.nodes.slice(0,i)) {
+      const distance = Math.hypot(n.x-q.x,n.y-q.y);
+      const min = q.id === 'root' ? 55 : n.id === n.branch || q.id === q.branch ? 32 : 20;
+      assert.ok(distance >= min, n.id + ' / ' + q.id);
+    }
+  }
+});
 
 test('Дерево охватывает все записи, включая рукописи и конечные темы', () => {
   assert.equal(nodes.size, Object.values(parts).flatMap(p => p.nodes || []).length);

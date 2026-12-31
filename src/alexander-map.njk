@@ -3,8 +3,8 @@ title: "Карта преданий об Александре"
 description: "Интерактивная карта Романа об Александре и народных преданий. Языки, редакции, сюжеты и научная библиография с переходами к изданиям и переводам."
 permalink: alexander-map.html
 nav: library
-styles: ["alexander-map"]
-scripts: ["alexander-map"]
+styles: ["alexander-map", "alexander-graph"]
+scripts: ["alexander-graph", "alexander-map"]
 crumbs:
   - { label: "Библиотека", href: "library.html" }
   - { label: "Роман об Александре", href: "alexander.html" }
@@ -14,11 +14,12 @@ crumbs:
 {%- set atlas = alexanderMap | makeAtlas(catalogue.alexander.catalogue.items) -%}
 <header class="atlas-head">
   <h1>Карта преданий об&nbsp;Александре</h1>
-  <p>Начните с традиции или проследите связи между текстами. Для каждой связи указаны источники.</p>
+  <p>Начните с традиции, откройте общий граф или проследите связи между текстами. Для каждого сопоставления указаны источники.</p>
   <nav aria-label="На странице">
     <a href="#guide">Путеводитель · {{ atlas.nodes.length }}</a>
     <a href="#books">Библиография · {{ atlas.count }}</a>
     <a href="?view=links#node-root" id="all-links" hidden>Все связи · {{ atlas.connections }}</a>
+    <a href="?view=graph#node-root" id="all-graph" hidden>Общий граф</a>
     <a href="#about-atlas">Как читать карту</a>
   </nav>
 </header>
@@ -29,6 +30,7 @@ crumbs:
     <div class="map-mode" role="group" aria-label="Что показать на схеме">
       <button type="button" aria-pressed="true" id="show-branches">Ветви</button>
       <button type="button" aria-pressed="false" id="show-links">Связи</button>
+      <button type="button" aria-pressed="false" id="show-graph" hidden>Граф</button>
       <button type="button" aria-pressed="false" id="show-books">Работы</button>
     </div>
     <div class="atlas-search">
@@ -39,6 +41,20 @@ crumbs:
   </div>
   <div class="atlas-body">
     <div class="atlas-space">
+      <div id="graph-filters" role="group" aria-label="Фильтры графа" hidden>
+        <select id="graph-branch" class="field" aria-label="Ветвь графа">
+          <option value="">Все ветви</option>
+          {% for n in atlas.root.children %}<option value="{{ n.id }}">{{ n.label }}</option>{% endfor %}
+        </select>
+        <select id="graph-type" class="field" aria-label="Вид связи на графе">
+          <option value="">Все линии</option>
+          <option value="sources">Все связи с источниками</option>
+          <option value="between">Между ветвями</option>
+          <option value="branch">Дерево разделов</option>
+        </select>
+        <button type="button" id="graph-near" aria-pressed="false" title="Оставить выбранный узел и его прямые связи">Только соседи</button>
+        <button type="button" id="graph-reset">Сбросить</button>
+      </div>
       <div id="crossroads" tabindex="-1" hidden>
         <div class="net-top">
           <h2>Пересечения традиций</h2>
@@ -86,12 +102,19 @@ crumbs:
         </div>
       </div>
       <div id="sky" tabindex="0" role="group" aria-label="Сеть преданий. Стрелки перемещают карту, плюс и минус меняют масштаб.">
+        <svg id="graph-plane" xmlns="http://www.w3.org/2000/svg" role="group" aria-label="Узлы и линии графа">
+          <g id="graph-lines" aria-hidden="true"></g>
+          <g id="graph-nodes"></g>
+          <g id="graph-labels" aria-hidden="true"></g>
+        </svg>
+        <p id="graph-empty" hidden>Для этой ветви нет таких связей. Выберите другой вид связи или сбросьте фильтры.</p>
         <div id="world">
           <svg id="threads" aria-hidden="true"></svg>
           <div id="stars"></div>
         </div>
       </div>
       <div class="atlas-tools" role="group" aria-label="Управление картой">
+        <a href="#focus-node" id="graph-summary" hidden></a>
         <div id="zoom-tools">
           <button type="button" id="smaller" aria-label="Отдалить" title="Отдалить">−</button>
           <button type="button" id="fit" title="Вернуть исходное положение" aria-label="Вернуть исходное положение">100%</button>
@@ -107,6 +130,16 @@ crumbs:
     <span id="map-hint">Перетаскивайте узлы. Для масштаба используйте + и −, Ctrl с колёсиком или два пальца.</span>
   </div>
   <template id="portrait"><img src="{{ 'art/alexander.webp' | asset }}" width="78" height="78" alt=""></template>
+  <template id="graph-guide">
+    <div class="graph-directory">
+      <h3>Ветви графа</h3>
+      <p>Выберите узел, чтобы подсветить связи. Числа рядом с ветвями показывают, сколько их узлов видно на графе.</p>
+      <div class="graph-branches" role="group" aria-label="Показать ветвь графа">
+        {% for n in atlas.root.children %}<button type="button" data-branch="{{ n.id }}">{{ n.label }}</button>{% endfor %}
+      </div>
+      <p class="graph-counts"></p>
+    </div>
+  </template>
 </section>
 <nav class="atlas-examples" aria-label="Примеры связей">
   <strong>Проследить связи</strong>
@@ -118,6 +151,9 @@ crumbs:
 <details id="about-atlas" class="atlas-fold">
   <summary>Как читать карту</summary>
   <p>В «Ветвях» выбранная тема выделена кругом. Сплошная линия без стрелки ведёт к разделу или его части. Стрелка идёт от основы к переводу, переработке или сокращению. Пунктир соединяет тексты для сравнения, общие мотивы и рукописные свидетельства. Гипотезы отмечены отдельно.</p>
+  <p>В режиме «Граф» вся карта видна сразу. Цвет круга обозначает ветвь. Чем ближе масштаб, тем больше подписей. Выберите узел на рисунке или через поиск. Его прямые связи выделятся, а в описании появятся пояснения и источники. «Только соседи» оставляет выбранный узел и все линии от него. Нажмите на свободное место, чтобы снять выделение.</p>
+  <p>Фильтр по ветви оставляет темы и линии внутри неё. Выберите «Между ветвями», чтобы увидеть связи с другими традициями. Дерево разделов можно смотреть отдельно. Если одна пара связана и по рубрикации, и по источникам, на графе видны две линии. Расстояние между узлами ничего не говорит о времени или степени родства текстов.</p>
+  <p>Перетаскивайте граф, меняйте масштаб кнопками, двумя пальцами или колёсиком с Ctrl. Кнопка с процентами возвращает все видимые узлы в кадр. На графе стрелки переводят фокус между узлами, Enter выбирает узел, а Shift со стрелками перемещает граф. По ссылке в адресной строке открывается тот же узел с выбранными фильтрами.</p>
   <p>В общем обзоре «Связи» открывают таблицу пересечений. На телефоне выберите две ветви из списков. Фильтр позволяет, например, оставить только переводы или гипотезы. Простое деление на разделы в подсчёт не входит.</p>
   <p>У отдельной темы в режиме «Связи» видны сразу два шага. Выберите промежуточный узел, чтобы увидеть пояснение, источники и продолжения пути. Название на втором шаге открывает новую отправную точку. Фильтр над схемой относится к первому шагу. Ссылка в адресной строке сохраняет выбор.</p>
   <p>Ветви группируют тексты по языку, среде бытования и мотиву. Сходство двух рассказов само по себе не доказывает заимствования. Даты могут относиться к созданию произведения, сохранившейся рукописи, изданию или записи рассказа. Проблемные случаи оговорены в описаниях.</p>
@@ -128,7 +164,7 @@ crumbs:
   <nav class="atlas-nav" aria-label="Ветви карты">{% for n in atlas.root.children %}<a href="#node-{{ n.id }}">{{ n.label }}</a>{% endfor %}</nav>
   <div id="entries">
     {% for n in atlas.nodes -%}
-    <article id="node-{{ n.id }}" data-parent="{{ n.parent }}" data-branch="{{ n.branch }}" data-label="{{ n.label | escape }}">
+    <article id="node-{{ n.id }}" data-parent="{{ n.parent }}" data-branch="{{ n.branch }}" data-label="{{ n.label | escape }}" data-x="{{ n.x }}" data-y="{{ n.y }}">
       <nav class="atlas-path" aria-label="Ветка">{% for p in n.path %}<a href="#node-{{ p.id }}">{{ p.label }}</a> › {% endfor %}</nav>
       <div class="node-copy">
         <p class="kicker">{{ n.date | escape | greek | safe }}</p>

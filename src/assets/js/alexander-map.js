@@ -32,6 +32,7 @@
   const key = get('map-key');
   const legend = key.innerHTML;
   const modeWorks = get('show-books'), modeTree = get('show-branches'), modeLinks = get('show-links');
+  const modeGraph = get('show-graph');
   const network = get('network'), kindFilter = get('net-kind'), hint = get('map-hint');
   const dragHint = hint.textContent;
   const category = { edition: 'Источник', translation: 'Перевод', study: 'Исследование' };
@@ -161,6 +162,7 @@
   function address(n, view = mode, via = '', type = '', other = '') {
     const url = new URL(location.href);
     url.hash = n.dataset.key;
+    for (const k of ['branch', 'near', 'pick']) url.searchParams.delete(k);
     for (const [k, v] of Object.entries({ view: view === 'branches' ? '' : view, via, type, with: other })) {
       if (v) url.searchParams.set(k, v);
       else url.searchParams.delete(k);
@@ -403,6 +405,19 @@
 
   // All coordinates live in the scene. The camera moves independently of the nodes.
   let current, positions, camera, scale, fitScale, width, height, spine;
+  const skyLabel = sky.getAttribute('aria-label');
+  const graph = typeof createAlexanderGraph === 'function' && createAlexanderGraph({
+    entries, pairs, axes, crossKinds, get, make, nodeLink, edgeText, neighbors, address, panel, backToMap,
+    follow(n, url, replace, fit) {
+      visit(url, replace);
+      show(n, fit);
+    },
+    center(p) {
+      camera = {x:width/2 - p.gx*scale, y:height/2 - p.gy*scale};
+      transform();
+    },
+  });
+  modeGraph.hidden = get('all-graph').hidden = !graph;
   const pointers = new Map();
   let drag, pinch, moved = false;
   const mid = (a,b) => ({x: (a.x+b.x)/2, y: (a.y+b.y)/2});
@@ -412,11 +427,18 @@
     return { x: e.clientX - r.left, y: e.clientY - r.top };
   };
   function transform() {
-    world.style.transform = 'translate(' + camera.x + 'px,' + camera.y + 'px) scale(' + scale + ')';
+    if (mode === 'graph') graph.paint(camera, scale);
+    else world.style.transform = 'translate(' + camera.x + 'px,' + camera.y + 'px) scale(' + scale + ')';
     get('fit').textContent = Math.round(scale / fitScale * 100) + '%';
   }
-  function zoom(target, anchor = {x: width/2, y:height/2}) {
-    const next = Math.max(.45 * fitScale, Math.min(3.5 * fitScale, target));
+  function zoom(target, anchor) {
+    if (!anchor && mode === 'graph') {
+      const p = graph.anchor();
+      if (p && p.x >= 0 && p.x <= width && p.y >= 0 && p.y <= height) anchor = p;
+    }
+    anchor ||= {x:width/2, y:height/2};
+    const limit = mode === 'graph' ? Math.min(24 * fitScale, 14) : 3.5 * fitScale;
+    const next = Math.max(.45 * fitScale, Math.min(limit, target));
     camera.x = anchor.x - (anchor.x - camera.x) * next / scale;
     camera.y = anchor.y - (anchor.y - camera.y) * next / scale;
     scale = next;
@@ -457,11 +479,31 @@
       }
     }
   }
-  function layout() {
+  function layout({preserveCamera = false} = {}) {
     if (mode === 'links') return;
+    const oldWidth = width, oldHeight = height;
     width = sky.clientWidth;
     height = sky.clientHeight;
     if (!width || !height) return;
+    if (mode === 'graph') {
+      // A longer breadcrumb can wrap to another line in full screen. Keep
+      // the zoom and the centre of the view when only the height changes.
+      const keep = preserveCamera && oldWidth === width && oldHeight && camera;
+      if (keep && oldHeight === height) return;
+      const frame = graph.frame(width,height);
+      if (keep) {
+        const next = Math.min(14, frame.scale * scale/fitScale);
+        camera.x = width/2 + (camera.x - oldWidth/2)*next/scale;
+        camera.y = height/2 + (camera.y - oldHeight/2)*next/scale;
+        scale = next;
+      } else {
+        scale = frame.scale;
+        camera = {x:frame.x, y:frame.y};
+      }
+      fitScale = frame.scale;
+      transform();
+      return;
+    }
     const narrow = width < 600;
     map.classList.toggle('stacked', narrow);
     world.classList.toggle('portrait', narrow);
@@ -573,27 +615,36 @@
       }
     });
   }
-  function show(n) {
+  function show(n, fit = false) {
     current = n;
     const trail = get('trail');
     trail.replaceChildren(...n.querySelector('.atlas-path').cloneNode(true).childNodes);
     if (trail.firstElementChild) trail.firstElementChild.textContent = 'Обзор';
     trail.append(make('strong', '', n === entries[0] ? 'Все традиции' : n.dataset.label));
+    const params = new URLSearchParams(location.search);
+    plot(params.get('view'), params, fit);
+  }
+  function plot(view, params = new URLSearchParams(), fit = false) {
+    const n = current;
     panel.replaceChildren(n.querySelector('.node-copy').cloneNode(true));
     panel.querySelectorAll('details').forEach(el => el.open = false);
     panel.scrollTop = 0;
-    const params = new URLSearchParams(location.search);
-    plot(params.get('view'), params.get('via'), params.get('type'), params.get('with'));
-  }
-  function plot(view, via, type, other) {
-    const n = current;
+    const via = params.get('via'), type = params.get('type'), other = params.get('with');
     const titles = n.querySelectorAll('.node-refs a');
-    mode = ['links', 'books'].includes(view) ? view : 'branches';
+    const wasGraph = mode === 'graph';
+    mode = ['links', 'books'].includes(view) || (graph && view === 'graph') ? view : 'branches';
     const works = mode === 'books', links = mode === 'links';
+    const graphing = mode === 'graph';
     const all = links && current === entries[0];
     modeTree.setAttribute('aria-pressed', String(mode === 'branches'));
     modeWorks.setAttribute('aria-pressed', String(works));
     modeLinks.setAttribute('aria-pressed', String(links));
+    modeGraph.setAttribute('aria-pressed', String(graphing));
+    get('graph-filters').hidden = get('graph-summary').hidden = !graphing;
+    map.classList.toggle('graphing', graphing);
+    if (graphing) map.classList.remove('stacked');
+    sky.setAttribute('aria-label', graphing ?
+      'Граф преданий. Стрелки выбирают узел, Enter подсвечивает связи, плюс и минус меняют масштаб.' : skyLabel);
     modeWorks.textContent = 'Работы · ' + titles.length;
     sky.hidden = get('zoom-tools').hidden = links;
     network.hidden = !links || all;
@@ -607,6 +658,14 @@
     get('stars').replaceChildren();
     pointers.clear();
     drag = pinch = null;
+    if (graphing) {
+      key.innerHTML = '<i></i>Дерево <i></i>Связь <b>→</b> Передача текста <i></i>Гипотеза';
+      hint.textContent = 'Приближайте кнопкой +, колёсиком с Ctrl или двумя пальцами.';
+      const changed = graph.show(n, params);
+      if (!wasGraph || changed || fit) layout();
+      else { transform(); graph.ensureVisible(); }
+      return;
+    }
     if (all) {
       key.textContent = 'Откройте пару, чтобы проследить дальнейшие связи. Номера в скобках ведут к источникам.';
       hint.textContent = 'В таблице работают стрелки и Enter.';
@@ -635,6 +694,7 @@
   }
 
   function switchMode(view) {
+    if (mode === view && view === 'graph') return;
     visit(address(current, view));
     plot(view);
     if (map.classList.contains('enlarged')) map.scrollTop = 0;
@@ -643,8 +703,10 @@
   modeTree.onclick = () => switchMode('branches');
   modeWorks.onclick = () => switchMode('books');
   modeLinks.onclick = () => switchMode('links');
-  get('larger').onclick = () => zoom(scale * 1.25);
-  get('smaller').onclick = () => zoom(scale / 1.25);
+  modeGraph.onclick = () => switchMode('graph');
+  const step = () => mode === 'graph' ? 1.5 : 1.25;
+  get('larger').onclick = () => zoom(scale * step());
+  get('smaller').onclick = () => zoom(scale / step());
   get('fit').onclick = layout;
   sky.addEventListener('wheel', e => {
     if (!e.ctrlKey && !map.classList.contains('enlarged')) return;
@@ -652,7 +714,8 @@
     zoom(scale * Math.exp(Math.max(-.35, Math.min(.35, -e.deltaY*.0025))), point(e));
   }, {passive:false});
   sky.addEventListener('keydown', e => {
-    if (['=', '+', '-'].includes(e.key)) zoom(scale * (e.key === '-' ? .8 : 1.25));
+    if (mode === 'graph' && graph.keys(e)) { e.preventDefault(); return; }
+    if (['=', '+', '-'].includes(e.key)) zoom(scale * (e.key === '-' ? 1/step() : step()));
     else if (e.key === '0') layout();
     else if (e.key.startsWith('Arrow')) {
       camera.x += e.key === 'ArrowLeft' ? 45 : e.key === 'ArrowRight' ? -45 : 0;
@@ -666,7 +729,7 @@
     if (e.button !== 0) return;
     const p = point(e);
     pointers.set(e.pointerId, p);
-    const el = e.target.closest('.star-node') || sky;
+    const el = e.target.closest('.star-node, .graph-dot, .graph-label, #graph-plane') || sky;
     el.setPointerCapture(e.pointerId);
     if (pointers.size === 1) {
       moved = false;
@@ -688,6 +751,8 @@
       zoom(scale * length / Math.max(1,pinch.distance), center);
       pinch = {mid:center, distance:length};
     } else if (drag && (moved || distance(drag.start,p) >= 5)) {
+      // The label that received pointerdown can disappear as the graph pans.
+      if (!moved && mode === 'graph') sky.setPointerCapture(e.pointerId);
       moved = true;
       if (drag.node && spine) {
         spine.remove();
@@ -728,6 +793,10 @@
     if (e.key !== 'Escape') return;
     if (!matches.hidden) { search.focus(); matches.hidden = true; }
     else if (map.classList.contains('enlarged')) { enlarge(false); expand.focus(); }
+    else if (mode === 'graph' && sky.contains(e.target)) {
+      graph.clear();
+      sky.focus({preventScroll:true});
+    }
   });
 
   function navigate(hash, initial = false) {
@@ -763,7 +832,7 @@
     } else if (hash === '#guide' || hash === '#about-atlas') target.open = true;
     else if (!hash || hash === '#map-h') show(entries[0]);
   }
-  const routes = '.atlas-examples a, #network a, .book-links a, #all-links, #cross-list a, a.map-return';
+  const routes = '.atlas-examples a, #network a, .book-links a, #all-links, #all-graph, .graph-to, #cross-list a, a.map-return';
   document.addEventListener('click', e => {
     const a = e.target.closest('a[href^="#"], ' + routes);
     if (!a || e.defaultPrevented || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey || e.button !== 0) return;
@@ -779,7 +848,8 @@
     const target = get(a.hash.slice(1));
     if (entries.includes(target) && !a.matches(routes)) {
       const inMap = map.contains(a);
-      url = address(target, inMap && mode === 'links' ? 'links' : 'branches');
+      url = inMap && mode === 'graph' ? graph.linkTo(target, matches.contains(a)) :
+        address(target, inMap && mode === 'links' ? 'links' : 'branches');
     }
     visit(url);
     navigate(a.hash);
@@ -791,6 +861,7 @@
   guide.open = false;
   if (location.hash && location.hash !== '#map-h' && !records.has(location.hash.slice(1))) show(entries[0]);
   navigate(location.hash, true);
-  new ResizeObserver(layout).observe(sky);
-  document.fonts.ready.then(layout);
+  const resize = () => layout({preserveCamera:true});
+  new ResizeObserver(resize).observe(sky);
+  document.fonts.ready.then(resize);
 })();
