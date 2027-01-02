@@ -90,3 +90,18 @@
 | 14 | minor | Список трудных мест к гл. 14 цитировал перевод до правок версии 0.1. |
 
 Исправления латинского текста по печатному изданию: гл. 2: «quaecumque» → «quaecunque» (print spelling (TEI normalised it)); гл. 18: «Nam: „Ave, inquit,» → «Nam: „Ave,“ inquit,» (closing quotation mark missing in the TEI); гл. 10: «in sinum mulieris extendit» → «in sinum mulieris [clementius] extendit» (Zacher prints the word in square brackets as spurious; the TEI dropped it); гл. 36: «lusitatio tunc congruat» → «lusitatio tuae congruat» (transcription error: the print has 'tuae'); гл. 38: «quam vis tu» → «quamvis tu» (the print has one word).
+
+## Версия 0.4 (02.01.2027)
+
+Версию 0.3 независимо отрецензировали GPT-6.3 Astra (OpenAI) и Claude Opus 5.6 (Anthropic). Все 72 пункта с доводами, источниками, решениями и правками — в [отчёте](../../reviews/2026-12/zacher.md).
+
+Исправления латинского текста по изображениям страниц издания Цахера:
+
+- гл. 4 (с. 5, строка 8): «aëreo lapide» вместо «aereo lapide»;
+- гл. 10 (с. 12, строка 13): «nec tamen ipse frontem» вместо «nec tamen ipso frontem».
+
+В гл. 3 (с. 3, строка 9) первая буква слова «consuleret» в печати заплыла и похожа на «e»; читаем «c».
+
+Отступления от печатного текста: гл. 6 (с. 8, строка 15) — «collocaveris», у Цахера опечатка «collacaveris»; гл. 4 (с. 7, строка 3) — добавлена закрывающая кавычка после «audebit».
+
+Сличение сделано по [новой расшифровке](raw/blind-transcription-2026-12.json) всех 38 страниц, выполненной без оглядки на наш текст.

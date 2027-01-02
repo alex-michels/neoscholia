@@ -1,0 +1,1600 @@
+{
+ "title": "Схолии к «Одиссее» X, 1–4",
+ "intro": "GPT-6.3 Astra — 14 замечаний, Claude Opus 5.6 — 21; после слияния и проверки 27 пунктов.",
+ "records": [
+  {
+   "id": "K01",
+   "verdict": "accept_modified",
+   "clear": true,
+   "weight": "serious",
+   "what_ru": "Од. 10.3: «весь его кругом — стена». По-русски винительный «весь его» здесь ни от чего не зависит, и фраза грамматически не складывается.",
+   "for_ru": "В греческом πᾶσαν … μιν зависит от послелога πέρι; русское «кругом» как предлог требует родительного, а как наречие ничем управлять не может. Сама схолия BQ отмечает, что глагола в стихе нет (Dindorf II 446.17: λείπει τὸ ἐστίν), так что «обтекает» или «обходит» подразумевать нельзя.",
+   "against_ru": "Построчный перевод мог намеренно сохранять порядок слов подлинника; смысл читатель угадывает.",
+   "recommendation_ru": "Исправить: «вокруг всего острова — стена». Вариант «вокруг него всего — стена» хуже: «всего» легко прочесть как «всего лишь». Цитату того же стиха в примечании π поправить так же; английский текст не менять.",
+   "alternatives": [
+    {
+     "label_ru": "существительное вместо местоимения (рекомендуется)",
+     "new_ru": "вокруг всего острова — стена",
+     "new_en": "all round it [is] a wall"
+    },
+    {
+     "label_ru": "с местоимением, ближе к μιν",
+     "new_ru": "вокруг всего него — стена",
+     "new_en": "all round it [is] a wall"
+    }
+   ],
+   "replacements": [
+    {
+     "unit": "10.3",
+     "where": "translation",
+     "lang": "ru",
+     "old": "весь его кругом — стена",
+     "new": "вокруг всего острова — стена",
+     "label": "10.3, перевод"
+    },
+    {
+     "unit": "s4",
+     "where": "note n4b",
+     "lang": "ru",
+     "old": "«весь его кругом — стена медная, несокрушимая»",
+     "new": "«вокруг всего острова — стена медная, несокрушимая»",
+     "label": "к 10.4, примечание π"
+    }
+   ],
+   "sources": [
+    {
+     "ref": "Hom. Od. 10.3 (Perseus, TEI)",
+     "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0012/tlg002/tlg0012.tlg002.perseus-grc2.xml",
+     "words": "πλωτῇ ἐνὶ νήσῳ· πᾶσαν δέ τέ μιν πέρι τεῖχος",
+     "opened": true
+    },
+    {
+     "ref": "Dindorf II 446.17",
+     "url": "https://archive.org/download/scholiagraeodyss02homeuoft/page/n49.jpg",
+     "words": "χάλκεον ἄρρηκτον] λείπει τὸ ἐστίν",
+     "opened": true
+    },
+    {
+     "ref": "Eustathius 1644, ed. Stallbaum I 362",
+     "url": "https://archive.org/download/commentariiadhom01eust/page/n371.jpg",
+     "words": "πέτρα δηλαδὴ λεία καὶ δυσανάβατος, περιβόλου δίκην τὴν νῆσον περιθέουσα",
+     "opened": true
+    }
+   ],
+   "confidence": "high",
+   "final_note": "Оставлено. Стих сверен заново по изданию Мюррея (I 344) и по Диндорфу II 446.17. Замена в n4b прочитана вместе с заменой K25: они соседствуют, но не пересекаются.",
+   "short": "Од. 10.3: неграмотная фраза «весь его кругом — стена»",
+   "original": "πᾶσαν δέ τέ μιν πέρι τεῖχος"
+  },
+  {
+   "id": "K02",
+   "verdict": "editor",
+   "clear": false,
+   "weight": "serious",
+   "what_ru": "Страница обещает все схолии Диндорфа к 10.1–4, но первый фрагмент (443.22–25, Q) не переведён: он только упомянут в аппарате и наполовину процитирован в примечании γ. Вопрос в том, давать ли его отдельной частью.",
+   "for_ru": "Диндорф поместил фрагмент в начале схолий к песни κ: «huc rettulit Buttmannus. Videtur fragmentum esse scholii longioris». Буттман тоже считал его схолией к этому стиху («Scholium aliud ad hunc versum … perperam ascriptum ad ι, 564», Addenda, с. 576). Вторая половина, о множественном числе глаголов (ср. ἀφικόμεθα), на странице нигде не передана.",
+   "against_ru": "В рукописи Q фрагмент стоит при 9.564; пропуск честно оговорён, а важная для географии мысль уже приведена в примечании γ.",
+   "recommendation_ru": "Добавить отдельной частью перед 10.1, часть 1 (Q, 443.22–25; диапазон группы станет II 443.22–444.7). Греческий текст по печати: διὸ τοὺς τόπους ἁπλῶς λέγει “Κυκλώπων δ’ ἐς γαῖαν” (106.), “Αἰολίην ῥ’ ἐς νῆσον” (κ, 1.), ποῦ δέ εἰσιν αὗται ἢ ποῦ κείμεναι οὐκέτι διασαφεῖ. πληθυντικοῖς δὲ ῥήμασι κέχρηται διὰ τὴν τῶν ἑταίρων συμπαρουσίαν (открывающая кавычка перед Αἰολίην в печати пропущена). Тогда строку аппарата заменить полной записью Диндорфа: «443.22–25 Hoc scholion in Q. adscriptum ad ι, 564. huc rettulit Buttmannus. Videtur fragmentum esse scholii longioris: quamobrem intactum reliqui διό, quod Buttm. in διὰ τί mutat.», а цитату в γ сократить до ссылки на новую часть. Замены, приложенные к этой записи, годятся при любом решении: Буттман напечатал схолию при 9.564 с пометой «immo ad κ, 1», а перенёс её Диндорф.",
+   "alternatives": [
+    {
+     "label_ru": "новая часть перед s1.1 (рекомендуется)",
+     "new_ru": "Поэтому он называет места просто: «в землю киклопов» (9.106), «на Эолийский остров» (10.1), а где они находятся или где лежат, уже не поясняет. Глаголы же он употребляет во множественном числе, потому что с ним были товарищи.",
+     "new_en": "This is why he names the places simply, 'to the land of the Cyclopes' (9.106), 'to the Aeolian island' (10.1), but where these are or where they lie he no longer makes clear. And he uses verbs in the plural because his companions were with him."
+    },
+    {
+     "label_ru": "без новой части: дополнить цитату в примечании γ",
+     "new_ru": "а «где они находятся или где лежат, уже не поясняет»; глаголы же стоят во множественном числе, «потому что с ним были товарищи»",
+     "new_en": "but 'where these are or where they lie he no longer makes clear'; and the verbs are plural 'because his companions were with him'"
+    }
+   ],
+   "replacements": [
+    {
+     "unit": "s1",
+     "where": "apparatus",
+     "lang": "grc",
+     "old": "перенесённая сюда Буттманом",
+     "new": "которую к этому стиху отнёс Буттман",
+     "label": "к 10.1, аппарат"
+    },
+    {
+     "unit": "s1",
+     "where": "note n1c",
+     "lang": "ru",
+     "old": "схолия Q, которую Буттман перенёс сюда от 9.564 (Dindorf II 443.22–25)",
+     "new": "схолия Q, приписанная в рукописи к 9.564, но отнесённая Буттманом к нашему стиху (Dindorf II 443.22–25)",
+     "label": "к 10.1, примечание γ"
+    },
+    {
+     "unit": "s1",
+     "where": "note n1c",
+     "lang": "en",
+     "old": "a Q scholion that Buttmann moved here from 9.564 (Dindorf II 443.22–25)",
+     "new": "a Q scholion entered in the manuscript at 9.564 but assigned by Buttmann to our line (Dindorf II 443.22–25)",
+     "label": "к 10.1, примечание γ"
+    }
+   ],
+   "sources": [
+    {
+     "ref": "Dindorf II 443.22–25 и аппарат",
+     "url": "https://archive.org/download/scholiagraeodyss02homeuoft/page/n46.jpg",
+     "words": "Hoc scholion in Q. adscriptum ad ι, 564. huc rettulit Buttmannus. Videtur fragmentum esse scholii longioris",
+     "opened": true
+    },
+    {
+     "ref": "Buttmann, Scholia antiqua (1821), с. 329, к 9.564",
+     "url": "https://archive.org/download/scholiaantiquain00maia/page/n346.jpg",
+     "words": "Ἑξῆς δ’ ἑζόμενοι (immo ad κ, 1.)] Διὸ (f. διατί) τοὺς τόπους ἁπλῶς λέγει",
+     "opened": true
+    },
+    {
+     "ref": "Buttmann, Addenda, с. 576",
+     "url": "https://archive.org/download/scholiaantiquain00maia/page/n593.jpg",
+     "words": "κ, 1. Scholium aliud ad hunc versum vide perperam ascriptum ad ι, 564.",
+     "opened": true
+    }
+   ],
+   "confidence": "high",
+   "final_note": "Вердикт «editor» оставлен: добавлять ли новую часть, решает редактор; сам я бы её добавил. Страница 443 и обе страницы Буттмана (329, 576) открыты заново, выписки верны. Изменена замена в аппарате: прежняя убирала слова «не переведено» и без новой части вводила бы читателя в заблуждение. Теперь три приложенные замены верны при любом решении, поэтому внесены в after.json; самой новой части там нет.",
+   "short": "Непереведённая схолия Q (443.22–25)",
+   "original": "διὸ τοὺς τόπους ἁπλῶς λέγει … Αἰολίην ῥ’ ἐς νῆσον (κ, 1.) … πληθυντικοῖς δὲ ῥήμασι κέχρηται διὰ τὴν τῶν ἑταίρων συμπαρουσίαν.",
+   "rec_label": "Добавить схолию отдельной частью и внести показанные правки",
+   "new_part": {
+    "sigla": "Q",
+    "label": "в рукописи — при 9.564, к этому стиху отнёс Буттман · 443.22–25",
+    "grc": "διὸ τοὺς τόπους ἁπλῶς λέγει “Κυκλώπων δ’ ἐς γαῖαν” (106.), “Αἰολίην ῥ’ ἐς νῆσον” (κ, 1.), ποῦ δέ εἰσιν αὗται ἢ ποῦ κείμεναι οὐκέτι διασαφεῖ. πληθυντικοῖς δὲ ῥήμασι κέχρηται διὰ τὴν τῶν ἑταίρων συμπαρουσίαν.",
+    "ru": "Поэтому он называет места просто: «в землю киклопов» (9.106), «на Эолийский остров» (10.1), а где они находятся или где лежат, уже не поясняет. Глаголы же он употребляет во множественном числе, потому что с ним были товарищи.",
+    "en": "This is why he names the places simply, 'to the land of the Cyclopes' (9.106), 'to the Aeolian island' (10.1), but where these are or where they lie he no longer makes clear. And he uses verbs in the plural because his companions were with him."
+   }
+  },
+  {
+   "id": "K03",
+   "verdict": "accept_modified",
+   "clear": true,
+   "weight": "small",
+   "what_ru": "Примечание α приписывает Буттману сопоставление с двумя местами издания Диндорфа (444.4 и 449.3). У самого Буттмана есть только «следующая схолия» и схолии к Аполлонию.",
+   "for_ru": "Buttmann 1821, с. 330: «Cf. schol. sq. et Schol. Apollon. 3, 42». Список на с. 449.3–5 взят из T, и ссылку на него добавил Диндорф, оставив в конце записи подпись BUTTM.",
+   "against_ru": "Страница точно следует аппарату Диндорфа, где вся запись подписана BUTTM.; для смысла схолии разница ничтожна.",
+   "recommendation_ru": "Назвать источником сопоставления аппарат Диндорфа. Историю с восстановленной Дидимой (приложение, с. 780) в примечание не вносить: читателю она здесь не нужна. Строку аппарата 443.26 оставить, она точно воспроизводит печать.",
+   "alternatives": [],
+   "replacements": [
+    {
+     "unit": "s1",
+     "where": "note n1a",
+     "lang": "ru",
+     "old": "Буттман сопоставляет с. 444.4 (список V) и 449.3 Диндорфа и схолии к Аполлонию Родосскому 3.42.",
+     "new": "Аппарат Диндорфа отсылает к с. 444.4 (список V), 449.3 (список T) и к схолиям к Аполлонию Родосскому 3.42.",
+     "label": "к 10.1, примечание α"
+    },
+    {
+     "unit": "s1",
+     "where": "note n1a",
+     "lang": "en",
+     "old": "Buttmann compares Dindorf pp. 444.4 (the V list) and 449.3 and the scholia on Apollonius Rhodius 3.42.",
+     "new": "Dindorf's apparatus refers to pp. 444.4 (the V list) and 449.3 (the T list) and to the scholia on Apollonius Rhodius 3.42.",
+     "label": "к 10.1, примечание α"
+    }
+   ],
+   "sources": [
+    {
+     "ref": "Buttmann, Scholia antiqua (1821), с. 330",
+     "url": "https://archive.org/download/scholiaantiquain00maia/page/n347.jpg",
+     "words": "Q. Cf. schol. sq. et Schol. Apollon. 3, 42.",
+     "opened": true
+    },
+    {
+     "ref": "Dindorf II 443, аппарат к 26",
+     "url": "https://archive.org/download/scholiagraeodyss02homeuoft/page/n46.jpg",
+     "words": "Cf. p. 444, 4. 449, 3. et schol. Apoll. Rh. 3, 42. BUTTM.",
+     "opened": true
+    },
+    {
+     "ref": "Dindorf II 449.3–5 (T)",
+     "url": "https://archive.org/download/scholiagraeodyss02homeuoft/page/n52.jpg",
+     "words": "τὰς δ’ Αἰόλου νήσους τήν τε κατὰ τὸν πορθμὸν Στρογγύλην καὶ τὰς λοιπὰς ἓξ",
+     "opened": true
+    }
+   ],
+   "confidence": "high",
+   "final_note": "Оставлено. Буттман, с. 330, и Диндорф II 443 и 449 открыты заново: у Буттмана ссылок на страницы Диндорфа нет, список на с. 449.3–5 действительно из T.",
+   "short": "Примеч. α: чья отсылка — Буттмана или Диндорфа",
+   "original": "Αἰολίαι νῆσοι πρὸς τῇ Σικελίᾳ ζ΄, Αἰόλη ἡ κατὰ τὸν πορθμὸν Στρογγύλη"
+  },
+  {
+   "id": "K04",
+   "verdict": "reject",
+   "clear": false,
+   "weight": "small",
+   "what_ru": "Предлагают добавить в примечание α, что Евстафий (1644) в таком же перечне семи островов считает Эолию отдельно от Стронгилы, а «Гикесий» — вторым именем одного из них.",
+   "for_ru": "Цитата верна: Αἰολὶς ἢ μᾶλλον Αἰολία … στρογγύλη … καλεῖται δὲ μία τούτων κατά τινας καὶ Ἱκέσιον. Это ближайшая параллель, и считает она иначе.",
+   "against_ru": "Вариант Евстафия скорее ошибка, чем самостоятельная традиция. К. Мюллер к Птолемею 3.4.8 прямо пишет, что Эолию, она же Стронгила, неудачно разделили на два острова и ради числа семь выпал Эвоним. Списки V и T («Стронгила … и остальные шесть») и схолия к Аполлонию (семь островов начиная со Стронгилы, без Эолии) подтверждают примечание.",
+   "recommendation_ru": "Оставить как есть: толкование верно и высказано осторожно, читатель в заблуждение не введён. Если редактор всё же хочет упомянуть Евстафия, хватит одной фразы: «У Евстафия (1644) Эолия и Стронгила — уже два разных острова» / 'In Eustathius (1644) Aeolia and Strongyle have become two different islands'.",
+   "alternatives": [],
+   "replacements": [],
+   "sources": [
+    {
+     "ref": "Eustathius 1644, ed. Stallbaum I 362",
+     "url": "https://archive.org/download/commentariiadhom01eust/page/n371.jpg",
+     "words": "εἰσὶ δὲ αὗται. Αἰολὶς ἢ μᾶλλον Αἰολία. ἔνθα ἴσως ἦν τὸ τοῦ Αἰόλου βασίλειον. στρογγύλη",
+     "opened": true
+    },
+    {
+     "ref": "Ptol. Geogr. 3.4.8, ed. C. Müller (1883), примеч. на с. 407",
+     "url": "https://archive.org/download/bub_gb_i_JfAAAAMAAJ/page/n426.jpg",
+     "words": "vereor ne hæc ex eo nata sint, quod ἡ Αἰολία ἡ καὶ Στρογγύλη in duas insulas male distracta sit",
+     "opened": true
+    },
+    {
+     "ref": "Dindorf II 444.4–6 (V)",
+     "url": "https://archive.org/download/scholiagraeodyss02homeuoft/page/n47.jpg",
+     "words": "τήν τε κατὰ τὸν πορθμὸν Στρογγύλην καὶ τὰς λοιπὰς ἓξ",
+     "opened": true
+    },
+    {
+     "ref": "Schol. Apoll. Rhod. 3.41, ed. Merkel–Keil, с. 451",
+     "url": "https://archive.org/download/argonauticaemend00apoluoft/page/n650.jpg",
+     "words": "εἰσὶ δὲ αἱ τοῦ Αἰόλου νῆσοι ἑπτὰ αὗται, Στρογγύλη, Εὐώνυμος, Ἱερά",
+     "opened": true
+    }
+   ],
+   "confidence": "high",
+   "final_note": "Отклонение проверено и оставлено. Место Евстафия и примечание Мюллера (с. 407) прочитаны заново: Мюллер считает разделение Эолии и Стронгилы ошибкой, а примечание α говорит о счёте в схолии Q и оговорено словом «вероятно».",
+   "short": "Примеч. α: добавить ли счёт островов у Евстафия",
+   "original": "Αἰολίαι νῆσοι πρὸς τῇ Σικελίᾳ ζ΄, Αἰόλη ἡ κατὰ τὸν πορθμὸν Στρογγύλη"
+  },
+  {
+   "id": "K05",
+   "verdict": "accept_modified",
+   "clear": false,
+   "weight": "small",
+   "what_ru": "Примечание β говорит, что Гикесии нет у Диодора, Страбона и Плиния, но умалчивает, что она есть у Птолемея, причём рядом с Эвонимом. В списке современных названий нет Панареи (Эвонима).",
+   "for_ru": "Ptol. 3.4.8 Müller (с. 408–409): Ἱκεσία νῆσος и отдельно Εὐώνυμος νῆσος. Мюллер искал её среди островков к востоку от Панареи (первым назван Базилуццо); с Базилуццо её связывает и Баррингтонский атлас (46 B4, по данным Pleiades).",
+   "against_ru": "Сказанное в примечании верно и без дополнения; отождествление с Базилуццо само предположительно, а заметка на полях не обязана быть полной.",
+   "recommendation_ru": "Дополнить одной фразой: упомянуть Птолемея и Базилуццо, вставить «Эвоним — Панареа». Без этого читатель решит, что Гикесия просто стоит на месте Эвонима. В поле источников добавить: Ptol. Geogr. 3.4.8, ed. C. Müller (1883), pp. 408–409.",
+   "alternatives": [],
+   "replacements": [
+    {
+     "unit": "s1",
+     "where": "note n1b",
+     "lang": "ru",
+     "old": "Финикусса — Филикуди; Гикесия надёжно не отождествлена.",
+     "new": "Финикусса — Филикуди, Эвоним — Панареа. Гикесия, которую Птолемей (3.4.8 Müller) называет отдельно от Эвонима, надёжно не отождествлена; возможно, это островок Базилуццо у Панареи.",
+     "label": "к 10.1, примечание β"
+    },
+    {
+     "unit": "s1",
+     "where": "note n1b",
+     "lang": "en",
+     "old": "Phoenicussa Filicudi; Hicesia has no secure identification.",
+     "new": "Phoenicussa Filicudi, Euonymus Panarea. Hicesia, which Ptolemy (3.4.8 Müller) lists separately from Euonymus, has no secure identification; it may be the islet of Basiluzzo near Panarea.",
+     "label": "к 10.1, примечание β"
+    }
+   ],
+   "sources": [
+    {
+     "ref": "Ptol. Geogr. 3.4.8, ed. C. Müller (1883), с. 408 и примеч.",
+     "url": "https://archive.org/download/bub_gb_i_JfAAAAMAAJ/page/n427.jpg",
+     "words": "Octo unus Ptolemæus habet, octavam addens Ἱκεσίαν … intelligi potest una ex exiguis insulis … Basiluzzo",
+     "opened": true
+    },
+    {
+     "ref": "То же, с. 409",
+     "url": "https://archive.org/download/bub_gb_i_JfAAAAMAAJ/page/n428.jpg",
+     "words": "Εὐώνυμος νῆσος … Hodie Panaria",
+     "opened": true
+    },
+    {
+     "ref": "Pleiades 452336 (по Barrington Atlas 46 B4; сам атлас не открывал)",
+     "url": "https://pleiades.stoa.org/places/452336",
+     "words": "BAtlas 46 B4 Hikesia Nesos/Basilidin Ins. … Isola di Basiluzzo",
+     "opened": true
+    },
+    {
+     "ref": "Livius.org, Aeolian Islands",
+     "url": "https://www.livius.org/articles/place/aeolian-islands-isole-eolie/",
+     "words": "Euonymos (Panarea)",
+     "opened": true
+    }
+   ],
+   "confidence": "high",
+   "final_note": "Оставлено. Птолемей (Müller, с. 407–409) открыт заново: Ἱκεσία νῆσος и Εὐώνυμος νῆσος названы порознь, Базилуццо стоит первым среди возможных островков. Pleiades мне не открылся (защита от роботов); отождествление держится и на одном Мюллере, поэтому оно подано со словом «возможно». В строку источников добавить: Ptol. Geogr. 3.4.8, ed. C. Müller (1883), pp. 407–409.",
+   "short": "Примеч. β: Гикесия у Птолемея, Эвоним — Панареа",
+   "original": "Ἱκεσία",
+   "source_add": {
+    "note": "n1b",
+    "text": "Ptol. Geogr. 3.4.8, ed. C. Müller (1883), pp. 407–409: https://archive.org/download/bub_gb_i_JfAAAAMAAJ/page/n427.jpg",
+    "label": "β"
+   }
+  },
+  {
+   "id": "K06",
+   "verdict": "accept",
+   "clear": true,
+   "weight": "small",
+   "what_ru": "В русском примечании γ фамилия Папе набрана смешанно: кириллическая «П» и латинские «ape».",
+   "for_ru": "Коды знаков: U+041F U+0061 U+0070 U+0065. На экране выходит «Паре», поиск по слову «Папе» его не находит.",
+   "against_ru": "Возразить нечего.",
+   "recommendation_ru": "Исправить на «Папе». Других смешанных написаний в переводе, примечаниях и аппарате проверка не нашла.",
+   "alternatives": [],
+   "replacements": [
+    {
+     "unit": "s1",
+     "where": "note n1c",
+     "lang": "ru",
+     "old": "По словарю Пape",
+     "new": "По словарю Папе",
+     "label": "к 10.1, примечание γ"
+    }
+   ],
+   "sources": [
+    {
+     "ref": "Проверка кодов знаков в опубликованном тексте, примеч. n1c",
+     "url": "",
+     "words": "U+041F U+0061 U+0070 U+0065",
+     "opened": true
+    }
+   ],
+   "confidence": "high",
+   "final_note": "Оставлено. После всех замен смешанных написаний в тексте нет: проверено скриптом.",
+   "short": "Примеч. γ: латинские буквы в фамилии Папе",
+   "original": "ἐκτετοπισμένην"
+  },
+  {
+   "id": "K07",
+   "verdict": "accept",
+   "clear": true,
+   "weight": "small",
+   "what_ru": "Примечание δ, английский текст: Фукидид будто бы сам называет киклопов и лестригонов древнейшими жителями Сицилии. У него стоит λέγονται, и русский текст («по Фукидиду … называли») это сохраняет.",
+   "for_ru": "Thuc. 6.2.1: παλαίτατοι μὲν λέγονται …, ὧν ἐγὼ οὔτε γένος ἔχω εἰπεῖν …· ἀρκείτω δὲ ὡς ποιηταῖς τε εἴρηται. В примечании о древних сомнениях эта оговорка существенна; к тому же русский и английский сейчас расходятся.",
+   "against_ru": "Глагол «names» можно понять и как «упоминает».",
+   "recommendation_ru": "Исправить только английский текст, по образцу русского.",
+   "alternatives": [],
+   "replacements": [
+    {
+     "unit": "s1",
+     "where": "note n1d",
+     "lang": "en",
+     "old": "Thucydides (6.2.1) names the Cyclopes and Laestrygonians as the earliest inhabitants of part of Sicily",
+     "new": "according to Thucydides (6.2.1), the Cyclopes and Laestrygonians were said to be the earliest inhabitants of part of Sicily",
+     "label": "к 10.1, примечание δ"
+    }
+   ],
+   "sources": [
+    {
+     "ref": "Thuc. 6.2.1 (Perseus, TEI)",
+     "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0003/tlg001/tlg0003.tlg001.perseus-grc2.xml",
+     "words": "παλαίτατοι μὲν λέγονται ἐν μέρει τινὶ τῆς χώρας Κύκλωπες καὶ Λαιστρυγόνες οἰκῆσαι, ὧν ἐγὼ οὔτε γένος ἔχω εἰπεῖν",
+     "opened": true
+    }
+   ],
+   "confidence": "high",
+   "final_note": "Оставлено. Фукидид 6.2.1 прочитан заново: λέγονται и оговорка ὧν ἐγὼ οὔτε γένος ἔχω εἰπεῖν.",
+   "short": "Примеч. δ, английский текст: Фукидид передаёт молву",
+   "original": "παλαίτατοι μὲν λέγονται ἐν μέρει τινὶ τῆς χώρας Κύκλωπες καὶ Λαιστρυγόνες οἰκῆσαι (Thuc. 6.2.1)"
+  },
+  {
+   "id": "K08",
+   "verdict": "accept_modified",
+   "clear": false,
+   "weight": "small",
+   "what_ru": "ὡς δὲ Ἀκουσίλαος Ἡσιόνης τῆς Ὠκεανοῦ καὶ Προμηθέως переведено «Гесиона, дочь Океана и [жена] Прометея». Естественнее понимать: Девкалион был сыном Гесионы, дочери Океана, и Прометея.",
+   "for_ru": "Так переводит К. Мюллер: «natus est ex Hesione, Oceani filia, et ex Prometheo» (FHG I 101). Так же понимал и сам автор конъектуры καί: по Велькеру, Акусилай выводит Девкалиона «von diesem Paar» (Trilogie, с. 12). Нынешний перевод требует понимать τῆς в двух разных смыслах.",
+   "against_ru": "Мифологический итог тот же: Гесиона — жена Прометея у Эсхила (Prom. 555–560), и статья «Девкалион» в RE пересказывает Акусилая словами «Gattin des Prometheus»; слово взято в скобки как добавленное.",
+   "recommendation_ru": "Исправить перевод, скобками отметив «был сыном». Имя Девкалиона в скобках нужно и для того, чтобы следующее «Он женился на Пирре» не отнесли к Прометею. Примечание ε менять не надо: ссылка на Эсхила остаётся верной.",
+   "alternatives": [],
+   "replacements": [
+    {
+     "unit": "s2.1",
+     "where": "translation",
+     "lang": "ru",
+     "old": "по Гесиоду — Проноя, по Акусилаю — Гесиона, дочь Океана и [жена] Прометея.",
+     "new": "по Гесиоду — Проноя; по Акусилаю же, [Девкалион был сыном] Гесионы, дочери Океана, и Прометея.",
+     "label": "10.2, часть 1, перевод"
+    },
+    {
+     "unit": "s2.1",
+     "where": "translation",
+     "lang": "en",
+     "old": "according to Hesiod Pronoe, according to Acusilaus Hesione, daughter of Oceanus and [wife] of Prometheus.",
+     "new": "according to Hesiod Pronoe; but according to Acusilaus [Deucalion was the son] of Hesione, daughter of Oceanus, and of Prometheus.",
+     "label": "10.2, часть 1, перевод"
+    }
+   ],
+   "sources": [
+    {
+     "ref": "Acusilaus fr. 7, C. Müller, FHG I, с. 101",
+     "url": "https://archive.org/download/fragmentahistori01unse/page/n200.jpg",
+     "words": "secundum Acusilaum natus est ex Hesione, Oceani filia, et ex Prometheo",
+     "opened": true
+    },
+    {
+     "ref": "Welcker, Die Aeschylische Trilogie, с. 12 и примеч. 14",
+     "url": "https://archive.org/download/dieaeschylische00welcgoog/page/n29.jpg",
+     "words": "indem er von diesem Paar den Deukalion herleitet; Ἡσιόνης τῆς Ὠκεανοῦ καὶ (statt τοῦ) Προμηθέως",
+     "opened": true
+    },
+    {
+     "ref": "Dindorf II 444.10–11 и аппарат",
+     "url": "https://archive.org/download/scholiagraeodyss02homeuoft/page/n47.jpg",
+     "words": "καὶ Π. Welckerus pro τοῦ Π.",
+     "opened": true
+    },
+    {
+     "ref": "Hesiodi carmina, ed. Rzach (1908), fr. 3",
+     "url": "https://archive.org/download/hesiodicarmina00hesi/page/n140.jpg",
+     "words": "ὡς δὲ Ἀκουσίλαος, Ἡσιόνης τῆς Ὠκεανοῦ καὶ Προμηθέως",
+     "opened": true
+    },
+    {
+     "ref": "E. Bianchelli, источники к Gantz, с. 164 (Univ. of Georgia)",
+     "url": "https://open.online.uga.edu/gantzmythsources/chapter/p-164-2/",
+     "words": "according to Akousilaos he is the son of Hesione, daughter of Okeanos, and of Prometheus",
+     "opened": true
+    }
+   ],
+   "confidence": "high",
+   "final_note": "Оставлено. Мюллер (FHG I 101) и Велькер (с. 12, примеч. 14) открыты заново: у первого «natus est ex Hesione, Oceani filia, et ex Prometheo», у второго καί вместо τοῦ. Примечание ε с новым переводом согласуется.",
+   "short": "Мать Девкалиона по Акусилаю: снять «[жена]»",
+   "original": "Προμηθέως μὲν ἦν υἱὸς, μητρὸς δὲ … ὡς δὲ Ἀκουσίλαος Ἡσιόνης τῆς Ὠκεανοῦ καὶ Προμηθέως"
+  },
+  {
+   "id": "K09",
+   "verdict": "accept",
+   "clear": false,
+   "weight": "small",
+   "what_ru": "λόγῳ δὲ Δευκαλίωνος переведено «а по имени — Девкалиона» / 'by name'. По смыслу антитезы Эллин только считался сыном Девкалиона.",
+   "for_ru": "LSJ, λόγος: λόγῳ в противоположность ἔργῳ, «in pretence» (Hdt. 1.205; Pl. R. 361b). У Евстафия та же пара: γόνῳ μέν φασι Διὸς εἶναι, λόγῳ δὲ Δευκαλίωνος. По-английски «номинально» — in name, а не by name.",
+   "against_ru": "Статья «Девкалион» в RE поясняет место через πατὴρ κατ’ ἐπίκλησιν, «отец по имени»; рядом с «по рождению» читатель поймёт и нынешний текст.",
+   "recommendation_ru": "Исправить: «а сыном Девкалиона лишь считался» / 'but only in name the son of Deucalion'. Русский и английский тогда говорят одно и то же.",
+   "alternatives": [
+    {
+     "label_ru": "рекомендуется",
+     "new_ru": "а сыном Девкалиона лишь считался",
+     "new_en": "but only in name the son of Deucalion"
+    },
+    {
+     "label_ru": "ближе к букве",
+     "new_ru": "а на словах — Девкалиона",
+     "new_en": "but in word the son of Deucalion"
+    }
+   ],
+   "replacements": [
+    {
+     "unit": "s2.1",
+     "where": "translation",
+     "lang": "ru",
+     "old": "а по имени — Девкалиона",
+     "new": "а сыном Девкалиона лишь считался",
+     "label": "10.2, часть 1, перевод"
+    },
+    {
+     "unit": "s2.1",
+     "where": "translation",
+     "lang": "en",
+     "old": "but by name the son of Deucalion",
+     "new": "but only in name the son of Deucalion",
+     "label": "10.2, часть 1, перевод"
+    }
+   ],
+   "sources": [
+    {
+     "ref": "LSJ s.v. λόγος (открытые данные Perseus)",
+     "url": "https://raw.githubusercontent.com/PerseusDL/lexica/master/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng12.xml",
+     "words": "λόγῳ in pretence, Hdt. 1.205, Pl. R. 361b",
+     "opened": true
+    },
+    {
+     "ref": "Eustathius 1644, ed. Stallbaum I 362",
+     "url": "https://archive.org/download/commentariiadhom01eust/page/n371.jpg",
+     "words": "ὃν Ἕλληνα γόνῳ μέν φασι Διὸς εἶναι, λόγῳ δὲ Δευκαλίωνος",
+     "opened": true
+    },
+    {
+     "ref": "RE s.v. Deukalion (Wikisource)",
+     "url": "https://de.wikisource.org/wiki/RE:Deukalion",
+     "words": "D. galt als πατὴρ κατ’ ἐπίκλησιν",
+     "opened": true
+    }
+   ],
+   "confidence": "high",
+   "final_note": "Оставлено. LSJ (λόγῳ «in pretence», Hdt. 1.205; Pl. R. 361b) и Евстафий 1644 прочитаны заново. Русский и английский тексты теперь говорят одно и то же.",
+   "short": "λόγῳ: «по имени» или «лишь считался»",
+   "original": "Ἕλλην γόνῳ μὲν ἦν Διὸς, λόγῳ δὲ Δευκαλίωνος"
+  },
+  {
+   "id": "K10",
+   "verdict": "accept_modified",
+   "clear": false,
+   "weight": "small",
+   "what_ru": "В тексте стоит «по Гесиоду — Проноя», в примечании сказано, что это имя — конъектура Диндорфа. Не сказано, что другая схолия, к Аполлонию Родосскому 3.1086, называет матерью Девкалиона в «Каталоге» Гесиода Пандору.",
+   "for_ru": "Схолия к Аполлонию Родосскому 3.1086 (Wellauer II 144) прямо ссылается на первую книгу «Каталога»: Девкалион — сын Прометея и Пандоры. Имя «Проноя» держится на конъектуре, поэтому читателю важно знать о прямо противоречащем ей сообщении.",
+   "against_ru": "Примечание уже длинное, конъектура в нём названа, а Пандора в схолии к Аполлонию сама вызывает сомнения: в «Трудах и днях» она жена Эпиметея, и статья RE о Девкалионе считает испорченными оба места.",
+   "recommendation_ru": "Добавить одно придаточное сразу после слов о конъектуре, без суждения о порче текста: это мнение отдельных исследователей, и для краткого примечания оно не нужно. В строку источников внести: schol. Ap. Rhod. 3.1086, ed. Wellauer II 144.",
+   "alternatives": [],
+   "replacements": [
+    {
+     "unit": "s2",
+     "where": "note n2a",
+     "lang": "ru",
+     "old": "и πρυνείης (Q);",
+     "new": "и πρυνείης (Q), а схолия к Аполлонию Родосскому 3.1086 со ссылкой на «Каталог» Гесиода называет матерью Девкалиона Пандору;",
+     "label": "к 10.2, примечание ε"
+    },
+    {
+     "unit": "s2",
+     "where": "note n2a",
+     "lang": "en",
+     "old": "and πρυνείης (Q);",
+     "new": "and πρυνείης (Q), while the scholion on Apollonius Rhodius 3.1086, citing Hesiod's Catalogue, names Pandora as Deucalion's mother;",
+     "label": "к 10.2, примечание ε"
+    }
+   ],
+   "sources": [
+    {
+     "ref": "Schol. Apoll. Rhod. 3.1086, ed. Wellauer (Leipzig 1828) II 144",
+     "url": "https://archive.org/download/apolloniirhodiia00apol/page/n459.jpg",
+     "words": "Ὅτι Προμηθέως καὶ Πανδώρας υἱὸς Δευκαλίων, Ἡσίοδος ἐν πρώτῳ Καταλόγων φησί",
+     "opened": true
+    },
+    {
+     "ref": "RE s.v. Deukalion",
+     "url": "https://de.wikisource.org/wiki/RE:Deukalion",
+     "words": "aber auch Πανδώρας kann für die Gattin des Prometheus kaum richtig sein",
+     "opened": true
+    },
+    {
+     "ref": "Dindorf II 444, apparatus ad 10",
+     "url": "https://archive.org/download/scholiagraeodyss02homeuoft/page/n47.jpg",
+     "words": "Προνόης correxi pro πρυνόης quod est in H., vel πρυνείης, quod habet Q.",
+     "opened": true
+    }
+   ],
+   "confidence": "medium",
+   "final_note": "Вердикт оставлен, формулировка изменена: «у Гесиода» могло прозвучать как прямое утверждение, теперь сказано, что схолия ссылается на «Каталог» (Wellauer II 144 открыт заново: Ἡσίοδος ἐν πρώτῳ Καταλόγων φησί). В строку источников добавить это издание.",
+   "short": "Примеч. ε: Пандора — мать Девкалиона по другой схолии",
+   "original": "ὡς δὲ Ἡσίοδος Προνόης",
+   "source_add": {
+    "note": "n2a",
+    "text": "schol. Ap. Rhod. 3.1086, ed. Wellauer (1828) II 144: https://archive.org/download/apolloniirhodiia00apol/page/n459.jpg",
+    "label": "ε"
+   }
+  },
+  {
+   "id": "K11",
+   "verdict": "accept_modified",
+   "clear": false,
+   "weight": "small",
+   "what_ru": "Примечание сопоставляет версию Асклепиада (Одиссей прибыл к Эолу, сыну Посейдона) с Диодором 4.67. Но в 5.7.6–7 тот же Диодор говорит, что Одиссей прибыл к Эолу, сыну Гиппота.",
+   "for_ru": "Диодор 5.7.7: «это тот Эол, к которому, по мифу, прибыл Одиссей», а в 5.7.6 этот Эол назван сыном Гиппота. Без этого читатель решит, что Диодор поддерживает Асклепиада именно в том, о чём спорит схолия.",
+   "against_ru": "О генеалогии в примечании сказано верно: у Диодора в 4.67 Одиссей не упомянут, и примечание этого не приписывает.",
+   "recommendation_ru": "Добавить короткую оговорку к последней фразе о Диодоре. Более длинная редакция не нужна.",
+   "alternatives": [],
+   "replacements": [
+    {
+     "unit": "s2",
+     "where": "note n2b",
+     "lang": "ru",
+     "old": "и основал Липару.",
+     "new": "и основал Липару; однако в 5.7.6–7 сам Диодор приводит Одиссея к Эолу, сыну Гиппота.",
+     "label": "к 10.2, примечание ϛ"
+    },
+    {
+     "unit": "s2",
+     "where": "note n2b",
+     "lang": "en",
+     "old": "and founded Lipara.",
+     "new": "and founded Lipara; in 5.7.6–7, however, Diodorus himself has Odysseus come to Aeolus son of Hippotes.",
+     "label": "к 10.2, примечание ϛ"
+    }
+   ],
+   "sources": [
+    {
+     "ref": "Diod. 5.7.6–7 (Greek)",
+     "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A2008.01.0540%3Abook%3D5%3Achapter%3D7",
+     "words": "Αἴολον τὸν Ἱππότου … οὗτός ἐστι πρὸς ὃν μυθολογοῦσι τὸν Ὀδυσσέα κατὰ τὴν πλάνην ἀφικέσθαι",
+     "opened": true
+    },
+    {
+     "ref": "Diod. 4.67.3–6, transl. Oldfather",
+     "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/4D*.html",
+     "words": "Now Aeolus took possession of the islands in the Tyrrhenian Sea which are called after him",
+     "opened": true
+    }
+   ],
+   "confidence": "high",
+   "final_note": "Оставлено. Диодор 5.7.6–7 прочитан по-гречески: Одиссей прибывает к Эолу, сыну Гиппота; в 4.67 Одиссей не упомянут. В строку источников добавить Diod. 5.7.6–7. Замечание Якоби, на котором стоит вся остальная часть n2b, проверить не удалось: статья в ZPE 87 мне не открылась.",
+   "short": "Примеч. о трёх Эолах: второе место Диодора",
+   "original": "πρὸς τοῦτον δέ φησιν ὁ Ἀσκληπιάδης τὸν Ὀδυσσέα ἐλθεῖν τὸν ἐκ Ποσειδῶνος. φυλάσσει δὲ Ὅμηρος τὸ εἰπεῖν ἐξ Ἱππότου.",
+   "source_add": {
+    "note": "n2b",
+    "text": "Diod. 5.7.6–7: https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A2008.01.0540%3Abook%3D5%3Achapter%3D7",
+    "label": "ϛ"
+   }
+  },
+  {
+   "id": "K12",
+   "verdict": "accept",
+   "clear": true,
+   "weight": "small",
+   "what_ru": "Слова ἐφρόντισε μᾶλλον εἰδέναι переведены «больше всего заботился о том, чтобы знать», то есть превосходной степенью. В греческом стоит сравнительная, и английский перевод (took particular care) этому соответствует, а русский нет.",
+   "for_ru": "μᾶλλον — сравнительная степень, «более, особенно» (LSJ, μάλα II); «больше всего» было бы μάλιστα. После правки русский и английский тексты говорят одно и то же.",
+   "against_ru": "Второго члена сравнения нет, и «больше всего» можно понять как простое разговорное усиление; смысл рассказа не меняется.",
+   "recommendation_ru": "Заменить на «особенно заботился»: это точно передаёт сравнительную степень без второго члена и совпадает с английским.",
+   "alternatives": [],
+   "replacements": [
+    {
+     "unit": "s2.4",
+     "where": "translation",
+     "lang": "ru",
+     "old": "больше всего заботился о том, чтобы знать о ветрах",
+     "new": "особенно заботился о том, чтобы знать о ветрах",
+     "label": "10.2, часть 4, перевод"
+    }
+   ],
+   "sources": [
+    {
+     "ref": "LSJ s.v. μάλα II",
+     "url": "https://lsj.gr/wiki/μάλα",
+     "words": "Comp. μᾶλλον … more, rather",
+     "opened": true
+    },
+    {
+     "ref": "Dindorf II 445.1",
+     "url": "https://archive.org/download/scholiagraeodyss02homeuoft/page/n48.jpg",
+     "words": "ἐφρόντισε μᾶλλον εἰδέναι περὶ τῶν ἀνέμων χάριν τῶν ναυτιλλομένων",
+     "opened": true
+    }
+   ],
+   "confidence": "high",
+   "final_note": "Оставлено. Греческий текст (Диндорф II 445.1) и LSJ сверены: μᾶλλον — сравнительная степень.",
+   "short": "μᾶλλον: «особенно», а не «больше всего»",
+   "original": "ἐφρόντισε μᾶλλον εἰδέναι περὶ τῶν ἀνέμων"
+  },
+  {
+   "id": "K13",
+   "verdict": "accept",
+   "clear": true,
+   "weight": "small",
+   "what_ru": "В аппарате Диндорфа к 444.23 подпись BUTTM. стоит сразу после ссылки на Цеца, а замечание о поздней руке в P идёт после неё и принадлежит Диндорфу. Страница подпись опускает и приписывает замечание Буттману; наоборот, подписанные Буттманом ссылки к 445.6 и 445.15 отданы Диндорфу.",
+   "for_ru": "Диндорф II 444, аппарат к 23: «…ad Lycophr. 738. BUTTM. Duo similia…»; у самого Буттмана (1821, с. 331, примеч. 2) о руке здесь ничего нет. Записи к 445.6 и 445.15 в печати подписаны BUTTM. и дословно совпадают с его примечаниями 3 и 4.",
+   "against_ru": "По существу Буттман тоже отличал эту руку: в примечании к 10.305 (с. 346, примеч. 3; Диндорф II 467) он пишет, что обе тамошние приписки сделаны той же рукой, что и «лоскут Цеца» к 10.2, и совсем не той, что настоящие схолии.",
+   "recommendation_ru": "Вернуть подпись в аппарат и исправить авторство в η и θ. То же исправление в ι (фр. 202 — ссылка Буттмана) внесено в замену к K17; если K17 не принять, в ι всё равно надо заменить «Диндорф приводит» на «Буттман (в аппарате Диндорфа) приводит». Опечатку additamen-to страница исправила разумно.",
+   "alternatives": [],
+   "replacements": [
+    {
+     "unit": "s2",
+     "where": "apparatus",
+     "lang": "grc",
+     "old": "ad Lycophr. 738. Duo similia additamenta",
+     "new": "ad Lycophr. 738. BUTTM. Duo similia additamenta",
+     "label": "к 10.2, аппарат"
+    },
+    {
+     "unit": "s2",
+     "where": "note n2d",
+     "lang": "ru",
+     "old": "По замечанию Буттмана (в аппарате Диндорфа), приписка вписана в P поздней рукой, а текст до слов «Иокаста Эолида» взят из комментария Цеца к Ликофрону (738);",
+     "new": "По замечанию Диндорфа, приписка сделана в P поздней рукой. Текст до слов «Иокаста Эолида», как указал Буттман (в аппарате Диндорфа), взят из комментария Цеца к Ликофрону (738);",
+     "label": "к 10.2, примечание η"
+    },
+    {
+     "unit": "s2",
+     "where": "note n2d",
+     "lang": "en",
+     "old": "As Buttmann noted (in Dindorf's apparatus), the addition was written into P by a later hand, and the text up to 'Iocastus son of Aeolus' was taken from Tzetzes' commentary on Lycophron (738);",
+     "new": "Dindorf notes that the addition was written into P by a later hand. The text up to 'Iocastus son of Aeolus' was taken, as Buttmann pointed out (in Dindorf's apparatus), from Tzetzes' commentary on Lycophron (738);",
+     "label": "к 10.2, примечание η"
+    },
+    {
+     "unit": "s2",
+     "where": "note n2e",
+     "lang": "ru",
+     "old": "(в P Πρωκρέοντα) и отсылает к «Суде»",
+     "new": "(в P Πρωκρέοντα), а Буттман (в аппарате Диндорфа) отсылает к «Суде»",
+     "label": "к 10.2, примечание θ"
+    },
+    {
+     "unit": "s2",
+     "where": "note n2e",
+     "lang": "en",
+     "old": "(P has Πρωκρέοντα) and refers to the Suda",
+     "new": "(P has Πρωκρέοντα); Buttmann (in Dindorf's apparatus) refers to the Suda",
+     "label": "к 10.2, примечание θ"
+    }
+   ],
+   "sources": [
+    {
+     "ref": "Dindorf II 444, apparatus ad 23",
+     "url": "https://archive.org/download/scholiagraeodyss02homeuoft/page/n47.jpg",
+     "words": "e Tzetzæ Comm. ad Lycophr. 738. BUTTM. Duo similia additamen-to notabimus … Sunt autem hæc omnia in P. scripta a manu recentiore",
+     "opened": true
+    },
+    {
+     "ref": "Dindorf II 445, apparatus ad 6 and 15",
+     "url": "https://archive.org/download/scholiagraeodyss02homeuoft/page/n48.jpg",
+     "words": "Vid. fr. Orph. 53. … BUTTM. … Vid. fr. 202. ex hoc Tzetzæ loco et ad Lycophr. 45. BUTTM.",
+     "opened": true
+    },
+    {
+     "ref": "Buttmann, Scholia antiqua in Homeri Odysseam (Berlin 1821) 331 nn. 2–4",
+     "url": "https://archive.org/download/scholiaantiquain00maia/page/n348.jpg",
+     "words": "Sumptum hoc scholium usque ad vocem Αἰολίδαο e Tzetzae Comm. ad Lycophr. 738. unde variantes aliquas lectiones allevi",
+     "opened": true
+    },
+    {
+     "ref": "Buttmann 1821, 346 n. 3",
+     "url": "https://archive.org/download/scholiaantiquain00maia/page/n363.jpg",
+     "words": "a manu longe diversa ab illa quae vera illa scholia scripsit, sed eadem quae pannum illum Tzetzae",
+     "opened": true
+    }
+   ],
+   "confidence": "high",
+   "final_note": "Вердикт оставлен. Подписи BUTTM. на с. 444 и 445 проверены заново по снимкам. Изменена замена в n2e: слова «в том же аппарате» ни к чему не отсылали, потому что аппарат в примечании раньше не назван. В n2d «приписка вписана» исправлено на «приписка сделана».",
+   "short": "Аппарат к 444.23: вернуть подпись Буттмана, исправить авторство",
+   "original": "Sumtum hoc scholium usque ad vocem Αἰολίδαο e Tzetzæ Comm. ad Lycophr. 738. BUTTM. Duo similia additamen-to notabimus infra ad 305. Sunt autem hæc omnia in P. scripta a manu recentiore."
+  },
+  {
+   "id": "K14",
+   "verdict": "accept_modified",
+   "clear": false,
+   "weight": "serious",
+   "what_ru": "Подпись к 10.2, часть 5, и примечание η вслед за Буттманом говорят, что рассказ «Ведь Одиссей…» взят из другого источника. На деле это почти дословно следующее примечание того же Цеца, к стиху 739 Ликофрона.",
+   "for_ru": "У Цеца (Müller II 763–764; Scheer II 237.28–238.6) сразу за стихом Каллимаха идёт тот же рассказ, от «встречных ветров» до «уносимый ветрами». Расхождения мелкие: χρυσόν — χρυσίον, ὑπέστρεψεν… φερόμενος — ἀνεπόρευσεν… φορούμενος. В Палатинской рукописи (л. 81r) обе части написаны подряд, без перерыва.",
+   "against_ru": "Мнение Буттмана передано верно, и aliunde может означать «из другого места», не обязательно другого автора. Конец в P расходится с печатными текстами Цеца, поэтому говорить о полном тождестве нельзя.",
+   "recommendation_ru": "Оставить мнение Буттмана, смягчить «источник» до «места» и добавить, что это почти дословно примечание Цеца к 739; перечень разночтений в примечании не нужен. Исправить подпись к 10.2, часть 5 и её сиглу: по Диндорфу, вся приписка сделана поздней рукой (замена P на «P, поздняя рука» относится к полю sigla). В строку источников внести Müller II 763–764 и Scheer II 237–238.",
+   "alternatives": [],
+   "replacements": [
+    {
+     "unit": "s2",
+     "where": "note n2d",
+     "lang": "ru",
+     "old": "Буттман считает выдержкой из другого источника, относящейся к содержанию всей песни; Диндорф",
+     "new": "Буттман счёл выдержкой из другого места, относящейся к содержанию всей песни, но текст почти дословно совпадает со следующим примечанием Цеца (к ст. 739); Диндорф",
+     "label": "к 10.2, примечание η"
+    },
+    {
+     "unit": "s2",
+     "where": "note n2d",
+     "lang": "en",
+     "old": "Buttmann regards as excerpted from elsewhere and belonging to the argument of the whole book; Dindorf",
+     "new": "Buttmann regarded as excerpted from elsewhere and belonging to the argument of the whole book, but the text agrees almost word for word with Tzetzes' next note (on line 739); Dindorf",
+     "label": "к 10.2, примечание η"
+    },
+    {
+     "unit": "s2.5",
+     "where": "label",
+     "lang": "ru",
+     "old": "конец приписки, по Буттману — из другого источника",
+     "new": "конец приписки: комментарий Цеца к Ликофрону, 739",
+     "label": "10.2, часть 5, подпись"
+    },
+    {
+     "unit": "s2.5",
+     "where": "sigla",
+     "lang": "grc",
+     "old": "P",
+     "new": "P, поздняя рука",
+     "field": "sigla",
+     "label": "10.2, часть 5, сиглы"
+    }
+   ],
+   "sources": [
+    {
+     "ref": "Tzetzes on Lycophron 739, ed. Müller (Leipzig 1811) II 763–764",
+     "url": "https://archive.org/download/isaakioukaiioann02tzetuoft/page/n258.jpg",
+     "words": "739. Παλινστροβήτοις] Ὁ γὰρ Ὀδυσσεὺς τοὺς ἐναντίους ἀνέμους ἐγκεκλεισμένους ἔχων ἐν τῷ ἀσκῷ, μόνῳ δὲ ναυτιλλόμενος τῷ Ζεφύρῳ",
+     "opened": true
+    },
+    {
+     "ref": "Scheer, Lycophronis Alexandra II (Berlin 1908) 237.28–238.6",
+     "url": "https://archive.org/download/lycophronisalexa02lycouoft/page/n307.jpg",
+     "words": "κοπιάσας ὡς ἀεὶ τὸν πόδα τῆς νηὸς ἔχων ἐκαθεύδησεν … πάλιν ὑπέστρεψεν ἄκων τοῖς ἀνέμοις φερόμενος",
+     "opened": true
+    },
+    {
+     "ref": "Buttmann 1821, 332 n. 1 (= Dindorf II 445, apparatus ad 16)",
+     "url": "https://archive.org/download/scholiaantiquain00maia/page/n349.jpg",
+     "words": "Quae hinc sequuntur aliunde excerpta et ab hoc scholio aliena spectant ad argumentum hujus libri",
+     "opened": true
+    },
+    {
+     "ref": "Heidelberg, Cod. Pal. graec. 45, f. 81r, outer margin",
+     "url": "https://digi.ub.uni-heidelberg.de/diglitData/image/cpgraec45/3/081r.jpg",
+     "words": "αἰολίδαο· ὁ γὰρ ὀδυσσεὺς … ἀνέμοις φορούμενος (abbreviations expanded)",
+     "opened": true
+    }
+   ],
+   "confidence": "high",
+   "final_note": "Вердикт оставлен, фраза о стихе 739 сделана яснее (раньше «почти дословно следующее примечание» читалось двояко). Обе печатные редакции Цеца (Scheer II 237.28–238.6; Müller II 763–764) прочитаны заново: рассказ начинается словами ὁ γὰρ Ὀδυσσεύς сразу после стиха Каллимаха, расхождения с P мелкие. Последняя замена относится к полю sigla, а не к греческому тексту. Рукопись Pal. graec. 45 я сам не открывал. В строку источников добавить Scheer и Müller.",
+   "short": "Рассказ о мехе — это Цец к Ликофрону 739",
+   "original": "ὁ γὰρ Ὀδυσσεὺς … ἐννέα νυχθήμερα … ὡς ἀεὶ τὸν πόδα τῆς νηὸς ἔχων … ἀντιπνόως ταραξάντων τὸ πέλαγος",
+   "source_add": {
+    "note": "n2d",
+    "text": "Tzetzes on Lycophron 739, ed. Müller (1811) II 763–764: https://archive.org/download/isaakioukaiioann02tzetuoft/page/n258.jpg ; ed. Scheer (1908) II 237.28–238.6: https://archive.org/download/lycophronisalexa02lycouoft/page/n307.jpg",
+    "label": "η"
+   }
+  },
+  {
+   "id": "K15",
+   "verdict": "accept_modified",
+   "clear": false,
+   "weight": "small",
+   "what_ru": "Примечание сопоставляет Эола-знатока погоды с Диодором и Полибием, но не с Палефатом 17, где Эол, как и в схолии, — астроном, назвавший Одиссею восходы светил и ветры, которые при них подуют.",
+   "for_ru": "Палефат 17 (18) Festa: «вероятно, Эол, став астрономом, сказал Одиссею сроки и при каких восходах какие ветры подуют». Издатель Цеца Шеер указывает на это место на полях как раз к нашему тексту (II 237).",
+   "against_ru": "Две параллели в примечании уже есть, а перечень не обязан быть полным. Кроме того, Шеер наряду с Палефатом указывает схолии к Дионисию Периэгету 461, где есть и предвидение ветров, и Иокаст, и стих Каллимаха, так что назвать Палефата «ближайшей параллелью» без оговорок нельзя.",
+   "recommendation_ru": "Добавить Палефата одной скобкой в начало перечня, без слов «ближайшая параллель» и без медной стены: она относится к другому примечанию. В строку источников внести: Palaeph. 17 (Festa, p. 25).",
+   "alternatives": [],
+   "replacements": [
+    {
+     "unit": "s2",
+     "where": "note n2d",
+     "lang": "ru",
+     "old": "Ср. Диодор 5.7.7 (Эол ввёл",
+     "new": "Ср. Палефат 17 (Эол, вероятно, был астрономом и назвал Одиссею ветры, которые подуют при восходе тех или иных светил), Диодор 5.7.7 (Эол ввёл",
+     "label": "к 10.2, примечание η"
+    },
+    {
+     "unit": "s2",
+     "where": "note n2d",
+     "lang": "en",
+     "old": "Cf. Diodorus 5.7.7 (Aeolus introduced",
+     "new": "Cf. Palaephatus 17 (Aeolus was probably an astronomer and told Odysseus which winds would blow at the rising of particular stars), Diodorus 5.7.7 (Aeolus introduced",
+     "label": "к 10.2, примечание η"
+    }
+   ],
+   "sources": [
+    {
+     "ref": "Palaephatus 17 (18), ed. Festa, Mythographi Graeci III 2 (Leipzig 1902) p. 25",
+     "url": "https://archive.org/download/mythographigrae00heragoog/mythographigrae00heragoog.pdf",
+     "words": "εἰκὸς δὲ ἀστρολόγον γενόμενον Αἴολον φράσαι Ὀδυσσεῖ τοὺς χρόνους καὶ καθ’ ἃς ἐπιτολὰς ἄνεμοί τινες πνευσοῦνται",
+     "opened": true
+    },
+    {
+     "ref": "Scheer II 237, margin to lines 7–8",
+     "url": "https://archive.org/download/lycophronisalexa02lycouoft/page/n306.jpg",
+     "words": "κ 2 *sch. DP 461 Palaeph. 18",
+     "opened": true
+    },
+    {
+     "ref": "Schol. Dion. Per. 461, Geographi Graeci Minores II 449 Müller",
+     "url": "https://archive.org/download/geographigraeci05mlgoog/page/n529.jpg",
+     "words": "Αἴολος ἀνὴρ ἐγένετο πολυχρόνιός τε καὶ ναυτικώτατος, προϊδεῖν ἀνέμους ἱκανός … Ἰόκαστος τὸ Ῥήγιον ἔκτισε",
+     "opened": true
+    }
+   ],
+   "confidence": "medium",
+   "final_note": "Вердикт оставлен, вставка сокращена и сделана глаже: n2d вырастает сразу от трёх замен (K13, K14, K15) и становится самым длинным примечанием. Это единственная из трёх, от которой можно отказаться без ущерба для верности. Палефат (Festa, с. 25) прочитан заново. В строку источников добавить: Palaeph. 17 (Festa, p. 25).",
+   "short": "Эол-астроном: добавить Палефата 17",
+   "original": "ὢν μὲν ἀστρονομικώτατος … ἐφρόντισε μᾶλλον εἰδέναι περὶ τῶν ἀνέμων",
+   "source_add": {
+    "note": "n2d",
+    "text": "Palaephatus 17, ed. Festa (1902), p. 25: https://archive.org/details/mythographigrae00heragoog",
+    "label": "η"
+   }
+  },
+  {
+   "id": "K16",
+   "verdict": "accept_modified",
+   "clear": false,
+   "weight": "small",
+   "what_ru": "Примечание объясняет рецепт с кожей дельфина только перекличкой с бычьим мехом у Гомера (10.19). Оно не сообщает, что, по Евстафию, и сам мех Эола некоторые считали кожей дельфина.",
+   "for_ru": "Евстафий 1645.58–60 (Stallbaum I 365): у тех, кто видел в мехе колдовство, рассказывается, что мех Эола был кожей дельфина. Это прямо связывает рецепт с Эолом и объясняет следующую фразу схолии — о его искусстве в магии.",
+   "against_ru": "Схолия понятна и без этого, а Евстафий — современник Цеца, а не его источник.",
+   "recommendation_ru": "Добавить одно короткое предложение: без него дельфин в рассказе об Эоле остаётся необъяснённым. В строку источников внести: Eust. 1645.58–60 (Stallbaum I 365).",
+   "alternatives": [],
+   "replacements": [
+    {
+     "unit": "s2",
+     "where": "note n2f",
+     "lang": "ru",
+     "old": "тот же глагол стоит здесь о дельфине.",
+     "new": "тот же глагол стоит здесь о дельфине. По Евстафию (1645.58–60), те, кто видел в мехе колдовство, считали кожей дельфина и сам мех Эола.",
+     "label": "к 10.2, примечание ι"
+    },
+    {
+     "unit": "s2",
+     "where": "note n2f",
+     "lang": "en",
+     "old": "the same verb is used here of the dolphin.",
+     "new": "the same verb is used here of the dolphin. According to Eustathius (1645.58–60), those who saw sorcery in the bag held that Aeolus' bag itself was a dolphin's skin.",
+     "label": "к 10.2, примечание ι"
+    }
+   ],
+   "sources": [
+    {
+     "ref": "Eustathius 1645.58–60, ed. Stallbaum I 365.2–4",
+     "url": "https://archive.org/download/commentariiadhom01eust/page/n374.jpg",
+     "words": "γοητείαν τινὰ ὑπονοήσαντες εἶναι. παρ’ οἷς καὶ ᾄδεται ὁ ῥηθεὶς τοῦ Αἰόλου ἀσκὸς δελφῖνος εἶναι δέρμα",
+     "opened": true
+    },
+    {
+     "ref": "Scheer II 237, margin to line 21",
+     "url": "https://archive.org/download/lycophronisalexa02lycouoft/page/n306.jpg",
+     "words": "? (Eust. Od. I 365 4. 18)",
+     "opened": true
+    }
+   ],
+   "confidence": "high",
+   "final_note": "Оставлено. Место Евстафия (Stallbaum I 365) прочитано заново: παρ’ οἷς καὶ ᾄδεται … ἀσκὸς δελφῖνος εἶναι δέρμα. В строку источников добавить Eust. 1645.58–60.",
+   "short": "Мех Эола — кожа дельфина (Евстафий)",
+   "original": "ὡς ἐάν τις δελφῖνα ποιήσῃ ἀσκὸν, ἐκδείρας αὐτὸν",
+   "source_add": {
+    "note": "n2f",
+    "text": "Eust. 1645.58–60, ed. Stallbaum I 365: https://archive.org/download/commentariiadhom01eust/page/n374.jpg",
+    "label": "ι"
+   }
+  },
+  {
+   "id": "K17",
+   "verdict": "accept_modified",
+   "clear": true,
+   "weight": "small",
+   "what_ru": "Для стиха Каллимаха о Регии дан только старый номер (фр. 202), и он приписан Диндорфу. Современный номер — фр. 618 по изданию Пфайффера, а ссылка на фр. 202 в аппарате подписана Буттманом.",
+   "for_ru": "Испано-греческий словарь DGE в статье Αἰολίδης ссылается на Call. Fr. 618 именно для родительного на -αο и для Иокаста, то есть для этого стиха; база MANTO приводит «Callimachus fr. 618 Pfeiffer» при Регии, основанном Иокастом. Для остальных фрагментов в примечаниях современный номер указан.",
+   "against_ru": "Само издание Пфайффера открыть законно не удалось; номер подтверждён по двум справочникам, а не по странице издания.",
+   "recommendation_ru": "Дать современный номер первым, старый оставить в скобках с именем Буттмана. Два независимых справочника совпадают, поэтому номер можно печатать; в строке источников честно указать DGE s.v. Αἰολίδης.",
+   "alternatives": [],
+   "replacements": [
+    {
+     "unit": "s2",
+     "where": "note n2f",
+     "lang": "ru",
+     "old": "Стих Каллимаха Диндорф приводит как фр. 202 по старой нумерации (его же цитирует Цец к Ликофрону 45).",
+     "new": "Стих Каллимаха — фр. 618 Pfeiffer (фр. 202 по старой нумерации, которой следует Буттман в аппарате Диндорфа); Цец цитирует его и к Ликофрону 45.",
+     "label": "к 10.2, примечание ι"
+    },
+    {
+     "unit": "s2",
+     "where": "note n2f",
+     "lang": "en",
+     "old": "Dindorf cites the line of Callimachus as fr. 202 in the old numbering (Tzetzes quotes it also on Lycophron 45).",
+     "new": "The line of Callimachus is fr. 618 Pfeiffer (fr. 202 in the old numbering, followed by Buttmann in Dindorf's apparatus); Tzetzes quotes it also on Lycophron 45.",
+     "label": "к 10.2, примечание ι"
+    }
+   ],
+   "sources": [
+    {
+     "ref": "DGE s.v. Αἰολίδης (reproduced at lsj.gr)",
+     "url": "https://lsj.gr/wiki/Αἰολίδης",
+     "words": "gen. sg. … -ᾱο Call.Fr.618 … Yocasto, Call.Fr.618",
+     "opened": true
+    },
+    {
+     "ref": "MANTO, entry Rhegion (Italy)",
+     "url": "https://resource.manto.unh.edu/8254006",
+     "words": "Founded by Iocastos son of Aiolos … Mentioned by … Callimachus fr. 618 Pfeiffer",
+     "opened": true
+    },
+    {
+     "ref": "Dindorf II 445, apparatus ad 15",
+     "url": "https://archive.org/download/scholiagraeodyss02homeuoft/page/n48.jpg",
+     "words": "Καλλίμαχος] Vid. fr. 202. ex hoc Tzetzæ loco et ad Lycophr. 45. BUTTM.",
+     "opened": true
+    }
+   ],
+   "confidence": "high",
+   "final_note": "Вердикт оставлен, фраза сделана короче и глаже. DGE и MANTO проверены заново, оба дают фр. 618; издание Пфайффера не открыто. В строку источников добавить: DGE s.v. Αἰολίδης.",
+   "short": "Каллимах: современный номер фрагмента, 618 Pfeiffer",
+   "original": "Ῥήγιον ἄστυ λιπὼν Ἰοκάστου Αἰολίδαο",
+   "source_add": {
+    "note": "n2f",
+    "text": "number of the Callimachus fragment after DGE s.v. Αἰολίδης: https://lsj.gr/wiki/Αἰολίδης",
+    "label": "ι"
+   }
+  },
+  {
+   "id": "K18",
+   "verdict": "accept_modified",
+   "clear": true,
+   "weight": "small",
+   "what_ru": "Подозрение спутников, что золото и серебро лежат в мехе, снабжено ссылкой на стих 35. Но там сказано лишь, что Одиссей везёт их домой; о мехе говорится в стихах 44–45.",
+   "for_ru": "Od. 10.44–45: «посмотрим, что это такое, сколько золота и серебра в мехе» (ἀσκῷ ἔνεστιν). В стихе 35 мех не назван.",
+   "against_ru": "Стих 35 начинает тот же разговор, и читатель, открыв текст, дойдёт до 45 сам.",
+   "recommendation_ru": "Дополнить ссылку: «35, 44–45». Слово «особенно» и стих 36 не нужны.",
+   "alternatives": [],
+   "replacements": [
+    {
+     "unit": "s2",
+     "where": "note n2g",
+     "lang": "ru",
+     "old": "что в мехе золото и серебро (35)",
+     "new": "что в мехе золото и серебро (35, 44–45)",
+     "label": "к 10.2, примечание κ"
+    },
+    {
+     "unit": "s2",
+     "where": "note n2g",
+     "lang": "en",
+     "old": "that the bag held gold and silver (35)",
+     "new": "that the bag held gold and silver (35, 44–45)",
+     "label": "к 10.2, примечание κ"
+    }
+   ],
+   "sources": [
+    {
+     "ref": "Hom. Od. 10.35, 44–45, ed. Murray (Loeb 1919) I 346",
+     "url": "https://archive.org/download/odyssey01home/page/n365.jpg",
+     "words": "χρυσόν τε καὶ ἄργυρον οἴκαδ’ ἄγεσθαι … ὅσσος τις χρυσός τε καὶ ἄργυρος ἀσκῷ ἔνεστιν",
+     "opened": true
+    }
+   ],
+   "confidence": "high",
+   "final_note": "Оставлено. Стихи 35 и 44–45 прочитаны заново: ἀσκῷ ἔνεστιν стоит в ст. 45.",
+   "short": "Золото в мехе: ссылка на ст. 44–45",
+   "original": "οἱ φίλοι δὲ τούτου λύουσι τὸν ἀσκὸν χρυσίον νομίσαντες ἔχειν."
+  },
+  {
+   "id": "K19",
+   "verdict": "accept_modified",
+   "clear": false,
+   "weight": "small",
+   "what_ru": "Примечание называет «шкот» гомеровским термином, словно значение πούς в 10.32 бесспорно. Схолии к этому стиху толкуют слово иначе: как канат, поворачивающий рей, или как рулевое весло.",
+   "for_ru": "Диндорф II 449.28–31: Q и V дают «канат, поворачивающий рей, или рулевое весло», H — «рулевое весло». LSJ (πούς II.2) отделяет 10.32 от бесспорных «шкотов» (5.260) с пометой «возможно, о руле» и ссылкой на схолии.",
+   "against_ru": "«Шкот» — принятый перевод (Мюррей, комментарий Дикинсонского колледжа), канат для поворота рея близок к нему по смыслу, а пересказ Цеца к выбору значения ничего не добавляет.",
+   "recommendation_ru": "Перевод «шкот» оставить, а последнюю фразу заменить: вместо оправдания («а не отступление от Гомера») сообщить, как слово понимали схолиасты. На странице о схолиях это полезнее, и по длине выходит столько же.",
+   "alternatives": [],
+   "replacements": [
+    {
+     "unit": "s2",
+     "where": "note n2g",
+     "lang": "ru",
+     "old": "«Шкот» (πούς) — гомеровский морской термин из того же места, а не отступление от Гомера.",
+     "new": "Πούς («шкот») — слово самого Гомера; схолии к 10.32 толкуют его как канат, поворачивающий рей, или как рулевое весло (Dindorf II 449.28–31).",
+     "label": "к 10.2, примечание κ"
+    },
+    {
+     "unit": "s2",
+     "where": "note n2g",
+     "lang": "en",
+     "old": "'Sheet' (πούς) is Homer's own nautical term in this passage, not a departure from Homer.",
+     "new": "Πούς ('sheet') is Homer's own word; the scholia on 10.32 explain it as the rope that turns the yard or as the steering oar (Dindorf II 449.28–31).",
+     "label": "к 10.2, примечание κ"
+    }
+   ],
+   "sources": [
+    {
+     "ref": "Schol. Od. 10.32, Dindorf II 449.28–31",
+     "url": "https://archive.org/download/scholiagraeodyss02homeuoft/page/n52.jpg",
+     "words": "πόδα νηὸς] τὸν μεταγωγὸν τοῦ κέρατος κάλων· ἢ τὸ πηδάλιον. Q.V. … τὸ πηδάλιον ἐνεχείρισα. H.",
+     "opened": true
+    },
+    {
+     "ref": "LSJ s.v. πούς II.2",
+     "url": "https://lsj.gr/wiki/πούς",
+     "words": "perhaps of the rudder or steering-paddle, αἰεὶ γὰρ πόδα νηὸς ἐνώμων Od.10.32 (cf. Sch.ad loc.)",
+     "opened": true
+    },
+    {
+     "ref": "Dickinson College Commentaries, Od. 10.32",
+     "url": "https://dcc.dickinson.edu/homer-odyssey/x-1-45",
+     "words": "πόδα νηὸς: the mainsheet (lit., “the foot of the ship”)",
+     "opened": true
+    }
+   ],
+   "confidence": "high",
+   "final_note": "Оставлено. Схолии к 10.32 (Диндорф II 449.28–31) и LSJ (πούς II.2) открыты заново: Q и V дают канат для поворота рея или рулевое весло, H — рулевое весло.",
+   "short": "πούς: «шкот» и толкования схолиастов",
+   "original": "ὡς ἀεὶ τὸν πόδα τῆς νηὸς ἔχων",
+   "source_add": {
+    "note": "n2g",
+    "text": "schol. Od. 10.32, Dindorf II 449.28–31: https://archive.org/download/scholiagraeodyss02homeuoft/page/n52.jpg",
+    "label": "κ"
+   }
+  },
+  {
+   "id": "K20",
+   "verdict": "accept_modified",
+   "clear": false,
+   "weight": "small",
+   "what_ru": "В 10.3, часть 1 ἐμπλεομένην передано как «куда плавают» / 'sailed to', то есть остров оказывается целью плавания. Ниже та же схолия приводит отдельное толкование προσπλεομένῃ ὑπ’ ἀνθρώπων, «к которому подплывают люди», и в переводе два мнения сливаются.",
+   "for_ru": "По LSJ (ἐμπλέω 3) страдательный залог говорится о море, по которому ходят суда: πελάγη ναυσὶν ἐμπλεόμενα; προσπλέω — «плыть к». Сама схолия поясняет ἐμπλεομένην словами ἐν πλεομένοις τόποις κειμένην, а Евстафий (1644.48–50) прямо разводит два мнения: ἡ κειμένη ἐν πλεομένοις τόποις … κατ’ ἄλλους δὲ φράσαι, ἡ προσπλεομένη ὑπ’ ἀνθρώπων.",
+   "against_ru": "Сразу за спорными словами стоит пояснение «то есть остров, лежащий в судоходных местах», так что общий смысл читатель получает верный; «куда плавают» по-русски может означать и просто «посещаемый кораблями».",
+   "recommendation_ru": "Исправить, но короче, чем предложено: «где плавают» / 'where people sail'. Это передаёт приставку ἐν- и отличает толкование от «к которому подплывают люди». Перевод πλεομένην в 10.3, часть 3 («куда плавают») не трогать: там другое слово, без ἐν-, и довод о негостеприимстве прежних мест к нему подходит.",
+   "alternatives": [
+    {
+     "label_ru": "кратко, по приставке ἐν- (рекомендуется)",
+     "new_ru": "Некоторые [понимают] «где плавают»",
+     "new_en": "Some [take it as] 'where people sail'"
+    },
+    {
+     "label_ru": "развёрнуто, с восполненным словом «остров»",
+     "new_ru": "Некоторые [понимают] «[остров], в водах которого ходят суда»",
+     "new_en": "Some [take it as] '[an island] in whose waters ships sail'"
+    }
+   ],
+   "replacements": [
+    {
+     "unit": "s3.1",
+     "where": "translation",
+     "lang": "ru",
+     "old": "Некоторые [понимают] «куда плавают»",
+     "new": "Некоторые [понимают] «где плавают»",
+     "label": "10.3, часть 1, перевод"
+    },
+    {
+     "unit": "s3.1",
+     "where": "translation",
+     "lang": "en",
+     "old": "Some [take it as] 'sailed to'",
+     "new": "Some [take it as] 'where people sail'",
+     "label": "10.3, часть 1, перевод"
+    }
+   ],
+   "sources": [
+    {
+     "ref": "Dindorf II 445.24–25",
+     "url": "https://archive.org/download/scholiagraeodyss02homeuoft/page/n48.jpg",
+     "words": "ἔνιοι μὲν τὴν ἐμπλεομένην, οἷον τὴν ἐν πλεομένοις τόποις κειμένην νῆσον",
+     "opened": true
+    },
+    {
+     "ref": "Dindorf II 446.3–4",
+     "url": "https://archive.org/download/scholiagraeodyss02homeuoft/page/n49.jpg",
+     "words": "ἐν δὲ ἄλλῳ, προσπλεομένῃ ὑπ’ ἀνθρώπων",
+     "opened": true
+    },
+    {
+     "ref": "Eustathius 1644.48–50, ed. Stallbaum I 363",
+     "url": "https://archive.org/download/commentariiadhom01eust/page/n372.jpg",
+     "words": "ἡ κειμένη ἐν πλεομένοις τόποις καὶ διὰ τοῦτο γνωριζομένοις. κατ’ ἄλλους δὲ φράσαι, ἡ προσπλεομένη ὑπ’ ἀνθρώπων",
+     "opened": true
+    },
+    {
+     "ref": "LSJ s.v. ἐμπλέω 3",
+     "url": "https://atlas.perseus.tufts.edu/dictionaries/entry/urn:cite2:scaife-viewer:dictionaries.v1:lsj-n34397/",
+     "words": "Pass., of the sea, πελάγη ναυσὶν ἐμπλεόμενα Ph. 1.28",
+     "opened": true
+    },
+    {
+     "ref": "LSJ s.v. προσπλέω",
+     "url": "https://atlas.perseus.tufts.edu/dictionaries/entry/urn:cite2:scaife-viewer:dictionaries.v1:lsj-n89969/",
+     "words": "sail towards or against",
+     "opened": true
+    }
+   ],
+   "confidence": "medium",
+   "final_note": "Оставлено. LSJ (ἐμπλέω 3) и Евстафий 1644 прочитаны заново; «где плавают» отличает это толкование от «к которому подплывают люди» и согласуется с пояснением схолиаста. Перевод πλεομένην в s3.3 не меняется.",
+   "short": "ἐμπλεομένην: «где плавают», а не «куда плавают»",
+   "original": "τὴν ἐμπλεομένην, οἷον τὴν ἐν πλεομένοις τόποις κειμένην νῆσον … προσπλεομένῃ ὑπ’ ἀνθρώπων"
+  },
+  {
+   "id": "K21",
+   "verdict": "accept_modified",
+   "clear": true,
+   "weight": "serious",
+   "what_ru": "Примечание ν относит ко второй схолии Q (10.3, часть 2) слово περιφερομένῃ и добавление Евстафия о землетрясениях. Но περιφερομένῃ стоит в предыдущей схолии (445.26), а во второй у Аристарха — περιφορητῇ.",
+   "for_ru": "У Диндорфа (с. 446) это две разные записи аппарата: к 445.26 — «παραφερομένην dixit Eustathius p. 1644, 52. qui addit ἢ συνεχείᾳ σεισμῶν…», к 446.7 — «Hoc quoque scholion verbis leviter mutatis excerpsit Eustathius». У самого Евстафия слова о землетрясениях поясняют φορητήν и переходят в ὡς ποτὲ μὲν ἐν δεξιοῖς ὁρᾶσθαι, то есть пересказывают первую схолию.",
+   "against_ru": "Сами греческие слова и ссылка на Евстафия верны, а он действительно соединяет обе схолии: из второй у него ἡ περιπλεομένη κύκλῳ и μὴ ἐρριζῶσθαι.",
+   "recommendation_ru": "Исправить одной вставкой: сказать, что Евстафий соединяет эту схолию с предыдущей, и дать при περιφερομένῃ ссылку 445.26. Предложенные длинные замены не нужны. В строке источника примечания пометку «reported by Dindorf, not checked in Eustathius» можно снять: место сверено по изд. Штальбаума, I, с. 363 (Eust. 1644.50–55).",
+   "alternatives": [],
+   "replacements": [
+    {
+     "unit": "s3.2",
+     "where": "note n3c",
+     "lang": "ru",
+     "old": "Евстафий пересказывает эту схолию с небольшими изменениями; вместо «перемещающемся» (περιφερομένῃ) он говорит παραφερομένην и добавляет:",
+     "new": "Евстафий пересказывает эту схолию с небольшими изменениями, соединяя её с предыдущей; вместо стоящего там «перемещающемся» (περιφερομένῃ, 445.26) он говорит παραφερομένην и добавляет:",
+     "label": "10.3, часть 2, примечание ν"
+    },
+    {
+     "unit": "s3.2",
+     "where": "note n3c",
+     "lang": "en",
+     "old": "Eustathius reproduces this scholion with slight changes; for 'moving about' (περιφερομένῃ) he has παραφερομένην and adds",
+     "new": "Eustathius reproduces this scholion with slight changes, combining it with the preceding one; where that one has 'moving about' (περιφερομένῃ, 445.26), he has παραφερομένην and adds",
+     "label": "10.3, часть 2, примечание ν"
+    }
+   ],
+   "sources": [
+    {
+     "ref": "Dindorf II 446, apparatus ad 445.26 and 446.7",
+     "url": "https://archive.org/download/scholiagraeodyss02homeuoft/page/n49.jpg",
+     "words": "P. 445, 26. περιφερομένῃ] παραφερομένῃ T. Et παραφερομένην dixit Eustathius … 7. Ἄλλως] Hoc quoque scholion … excerpsit Eustathius",
+     "opened": true
+    },
+    {
+     "ref": "Dindorf II 446.9–10",
+     "url": "https://archive.org/download/scholiagraeodyss02homeuoft/page/n49.jpg",
+     "words": "ὁ δὲ Ἀρίσταρχος περιφορητῇ· οἰκειότερον γάρ φησι μὴ ἐρριζῶσθαι τῶν ἀνέμων νῆσον",
+     "opened": true
+    },
+    {
+     "ref": "Eustathius 1644.50–55, ed. Stallbaum I 363",
+     "url": "https://archive.org/download/commentariiadhom01eust/page/n372.jpg",
+     "words": "Ἀρίσταρχος δέ φασι πλωτὴν λέγει φορητὴν καὶ οἷον παραφερομένην ἢ συνεχείᾳ σεισμῶν ἢ ἄλλως ὁπωσοῦν, ὡς ποτὲ μὲν ἐν δεξιοῖς",
+     "opened": true
+    }
+   ],
+   "confidence": "high",
+   "final_note": "Вердикт оставлен. Аппарат на с. 446 и Евстафий (Stallbaum I 363) открыты заново: περιφερομένῃ стоит в 445.26, а во второй схолии — περιφορητῇ. Английская фраза перестроена: «there» было неясно. Из строки источника можно убрать «not checked in Eustathius» и поставить Eust. 1644.50–55 (Stallbaum I 363).",
+   "short": "Примеч. ν: Евстафий соединяет две схолии",
+   "original": "οἷον περιφερομένῃ, ὡς ποτὲ μὲν ἐν τοῖς δεξιοῖς μέρεσι (445.26, s3.1); ὁ δὲ Ἀρίσταρχος περιφορητῇ (446.9-10, s3.2)",
+   "source_add": {
+    "note": "n3c",
+    "text": "Eust. 1644.50–55, ed. Stallbaum I 363: https://archive.org/download/commentariiadhom01eust/page/n372.jpg",
+    "label": "ν"
+   }
+  },
+  {
+   "id": "K22",
+   "verdict": "accept_modified",
+   "clear": true,
+   "weight": "small",
+   "what_ru": "В английском переводе 10.3, часть 2 добавлено «Aristarchus, however, [reads] 'carried about'». О критике текста так говорят, когда у него другое чтение; здесь же Аристарх толкует πλωτῇ, а не меняет его. В русском переводе этой трудности нет.",
+   "for_ru": "В первой схолии сказано прямо: πλωτῇ ἀντὶ τοῦ φορητῇ (445.26), у Евстафия — πλωτὴν λέγει φορητήν и οὕτω νοεῖν; LSJ (πλωτός) тоже пишет «as expld. by Aristarch.». В комментарии Монро к «Одиссее» «Aristarchus read» означает чтение, а толкование вводится словами «Aristarchus took…»; на самой странице «reads» в примечаниях ε и ζ тоже относится к чтениям рукописей.",
+   "against_ru": "Глагол read в английском может значить и «понимать, истолковывать», а в 10.3, часть 1 рядом стоит ясное [takes], так что внимательный читатель не ошибётся.",
+   "recommendation_ru": "Заменить на [takes it as]: этот оборот уже принят в 10.3, часть 1 и 10.3, часть 3, поэтому он лучше обеих предложенных формулировок. Русский текст не менять.",
+   "alternatives": [],
+   "replacements": [
+    {
+     "unit": "s3.2",
+     "where": "translation",
+     "lang": "en",
+     "old": "Aristarchus, however, [reads] 'carried about'",
+     "new": "Aristarchus, however, [takes it as] 'carried about'",
+     "label": "10.3, часть 2, перевод"
+    }
+   ],
+   "sources": [
+    {
+     "ref": "Dindorf II 445.25–26",
+     "url": "https://archive.org/download/scholiagraeodyss02homeuoft/page/n48.jpg",
+     "words": "ὁ δὲ Ἀρίσταρχος πλωτῇ ἀντὶ τοῦ φορητῇ, οἷον περιφερομένῃ",
+     "opened": true
+    },
+    {
+     "ref": "Eustathius 1644, ed. Stallbaum I 363",
+     "url": "https://archive.org/download/commentariiadhom01eust/page/n372.jpg",
+     "words": "οἱ μὲν περὶ Ἀρίσταρχον φασὶν οἰκειότερον εἶναι οὕτω νοεῖν",
+     "opened": true
+    },
+    {
+     "ref": "LSJ s.v. πλωτός",
+     "url": "https://atlas.perseus.tufts.edu/dictionaries/entry/urn:cite2:scaife-viewer:dictionaries.v1:lsj-n84031/",
+     "words": "epith. of the island of Aeolus, Od. 10.3, i.e. (as expld. by Aristarch. ap. Eust.) floating",
+     "opened": true
+    },
+    {
+     "ref": "D. B. Monro, Homer's Odyssey, Books XIII–XXIV (Oxford 1901), p. 484 and on 14.12 (scan text, not page image)",
+     "url": "https://archive.org/details/homersodyssey00homeiala",
+     "words": "Aristarchus read … where the manuscripts have …; Aristarchus took τὸ μέλαν to be the bark",
+     "opened": true
+    }
+   ],
+   "confidence": "high",
+   "final_note": "Оставлено. [takes it as] совпадает с соседними частями s3.1 и s3.3; русский текст затруднения не вызывает.",
+   "short": "Аристарх, английский текст: не [reads], а [takes it as]",
+   "original": "ὁ δὲ Ἀρίσταρχος περιφορητῇ"
+  },
+  {
+   "id": "K23",
+   "verdict": "accept_modified",
+   "clear": true,
+   "weight": "small",
+   "what_ru": "В примечании ξ слова T πῶς κεῖται («как расположен») переданы как «где лежит остров», хотя в переводе 10.3, часть 3 стоит «как». На этой подмене отчасти держится сопоставление со схолией к 10.1, где спрашивается именно «где» (ποῦ).",
+   "for_ru": "Диндорф II 446.12: ἵνα μὴ ζητῶμεν πῶς κεῖται; II 443.23: ποῦ δέ εἰσιν αὗται ἢ ποῦ κείμεναι. Примечание расходится с переводом на той же странице.",
+   "against_ru": "Мысль близка и при точной передаче: в обоих местах поэт намеренно оставляет положение острова неясным, а примечание говорит лишь «близко».",
+   "recommendation_ru": "Продолжить цитату словами перевода 10.3, часть 3 («как [остров] расположен») и на этом остановиться. Оговорка о «как» и «где» не нужна: слово «близко» достаточно осторожно, а ποῦ читатель видит в примечании γ.",
+   "alternatives": [],
+   "replacements": [
+    {
+     "unit": "s3.3",
+     "where": "note n3d",
+     "lang": "ru",
+     "old": "«рассказывает чудо, чтобы мы не допытывались», где лежит остров, — близко",
+     "new": "«рассказывает чудо, чтобы мы не допытывались, как [остров] расположен», — близко",
+     "label": "10.3, часть 3, примечание ξ"
+    },
+    {
+     "unit": "s3.3",
+     "where": "note n3d",
+     "lang": "en",
+     "old": "'tells a marvel so that we should not inquire' where the island lies, is close",
+     "new": "'tells a marvel so that we should not inquire how it is situated', is close",
+     "label": "10.3, часть 3, примечание ξ"
+    }
+   ],
+   "sources": [
+    {
+     "ref": "Dindorf II 446.12",
+     "url": "https://archive.org/download/scholiagraeodyss02homeuoft/page/n49.jpg",
+     "words": "καὶ ἴσως τερατεύεται, ἵνα μὴ ζητῶμεν πῶς κεῖται",
+     "opened": true
+    },
+    {
+     "ref": "Dindorf II 443.23–24",
+     "url": "https://archive.org/download/scholiagraeodyss02homeuoft/page/n46.jpg",
+     "words": "ποῦ δέ εἰσιν αὗται ἢ ποῦ κείμεναι οὐκέτι διασαφεῖ",
+     "opened": true
+    }
+   ],
+   "confidence": "high",
+   "final_note": "Оставлено. πῶς κεῖται (446.12) проверено по снимку; цитата в примечании теперь дословно повторяет перевод s3.3 на обоих языках.",
+   "short": "Примеч. ξ: «как расположен», а не «где лежит»",
+   "original": "ἵνα μὴ ζητῶμεν πῶς κεῖται"
+  },
+  {
+   "id": "K24",
+   "verdict": "accept_modified",
+   "clear": false,
+   "weight": "small",
+   "what_ru": "В примечании ο приведён «независимый перевод» без указания, чей он. Читатель примет его за опубликованный перевод, на который забыли сослаться, хотя это один из двух переводов, сделанных для самой страницы.",
+   "for_ru": "Ни в тексте примечания, ни в строке источника (Диндорф и Od. 10.4) перевод не назван; объяснение находится в другом месте страницы. Английское «The independent translation reads…» с определённым артиклем особенно похоже на ссылку на чужое издание.",
+   "against_ru": "Помета «расхождение переводов» и раздел о том, как сделан текст, объясняют происхождение цитаты, а правило проекта требует отмечать существенные расхождения двух переводов.",
+   "recommendation_ru": "Не удалять цитату и не заменять её Евстафием, а назвать перевод: «Один из двух независимых переводов, сведённых в этом тексте». Слова Евстафия (1644.1–3) приведены верно и поддерживают второе понимание, но обе возможности в примечании уже названы, и без этой ссылки читатель ничего существенного не теряет.",
+   "alternatives": [
+    {
+     "label_ru": "назвать перевод (рекомендуется)",
+     "new_ru": "Один из двух независимых переводов, сведённых в этом тексте, понимает так: «из-за гладкости её поверхности со всех сторон».",
+     "new_en": "One of the two independent translations merged in this text has 'because its surface is smooth all around'."
+    },
+    {
+     "label_ru": "вместо цитаты — параллель из Евстафия (расхождение переводов тогда останется только в помете)",
+     "new_ru": "Ко второму пониманию близок Евстафий (1644.1–3): «может быть, это и есть медная стена, то есть гладкая и труднодоступная скала».",
+     "new_en": "Eustathius (1644.1–3) comes close to the second: 'perhaps this is the bronze wall, namely a rock, smooth and hard to climb'."
+    }
+   ],
+   "replacements": [
+    {
+     "unit": "s4.1",
+     "where": "note n4a",
+     "lang": "ru",
+     "old": "Независимый перевод понимает так:",
+     "new": "Один из двух независимых переводов, сведённых в этом тексте, понимает так:",
+     "label": "10.4, часть 1, примечание ο"
+    },
+    {
+     "unit": "s4.1",
+     "where": "note n4a",
+     "lang": "en",
+     "old": "The independent translation reads 'because",
+     "new": "One of the two independent translations merged in this text has 'because",
+     "label": "10.4, часть 1, примечание ο"
+    }
+   ],
+   "sources": [
+    {
+     "ref": "Dindorf II 446.15–16",
+     "url": "https://archive.org/download/scholiagraeodyss02homeuoft/page/n49.jpg",
+     "words": "ἀπρόσβατον γάρ ἐστι διὰ τὴν περὶ αὐτὸ λειότητα",
+     "opened": true
+    },
+    {
+     "ref": "Eustathius 1644.1–3, ed. Stallbaum I 362",
+     "url": "https://archive.org/download/commentariiadhom01eust/page/n371.jpg",
+     "words": "καὶ ἴσως τοῦτό ἐστι τὸ χάλκεον τεῖχος, πέτρα δηλαδὴ λεία καὶ δυσανάβατος, περιβόλου δίκην τὴν νῆσον περιθέουσα",
+     "opened": true
+    }
+   ],
+   "confidence": "medium",
+   "final_note": "Оставлено. Из пояснения к самому вопросу известно, что это второй перевод, сделанный для этой же страницы; назвать его достаточно, удалять не нужно.",
+   "short": "Примеч. ο: чей «независимый перевод»",
+   "original": "διὰ τὴν περὶ αὐτὸ λειότητα"
+  },
+  {
+   "id": "K25",
+   "verdict": "accept_modified",
+   "clear": true,
+   "weight": "small",
+   "what_ru": "В примечании π сказано, что «в ст. 3–4 нет глагола», но в ст. 4 есть ἀναδέδρομε («вздымается»). Без глагола только предложение о стене, и именно к нему относится λείπει τὸ ἐστίν.",
+   "for_ru": "Od. 10.4: λισσὴ δ’ ἀναδέδρομε πέτρη; лемма схолии B Q — χάλκεον ἄρρηκτον (Диндорф II 446.17), то есть слова о стене. Примечание противоречит стиху, напечатанному выше.",
+   "against_ru": "Цитата в скобках показывает, какое предложение имеется в виду, поэтому смысл замечания понятен и так.",
+   "recommendation_ru": "Ограничить утверждение словами о стене; пояснять ἀναδέδρομε отдельно не нужно. Цитату в скобках следует согласовать с переводом ст. 10.3, если он будет изменён (K01).",
+   "alternatives": [],
+   "replacements": [
+    {
+     "unit": "s4.2",
+     "where": "note n4b",
+     "lang": "ru",
+     "old": "в ст. 3–4 нет глагола (",
+     "new": "в словах о стене (ст. 3–4) нет глагола (",
+     "label": "10.4, часть 2, примечание π"
+    },
+    {
+     "unit": "s4.2",
+     "where": "note n4b",
+     "lang": "en",
+     "old": "lines 3–4 have no verb (",
+     "new": "the clause about the wall (lines 3–4) has no verb (",
+     "label": "10.4, часть 2, примечание π"
+    }
+   ],
+   "sources": [
+    {
+     "ref": "Od. 10.3–4, ed. Murray (Loeb 1919) I 344",
+     "url": "https://archive.org/download/odyssey01home/page/n363.jpg",
+     "words": "πᾶσαν δέ τέ μιν πέρι τεῖχος χάλκεον ἄρρηκτον, λισσὴ δ’ ἀναδέδρομε πέτρη",
+     "opened": true
+    },
+    {
+     "ref": "Dindorf II 446.17",
+     "url": "https://archive.org/download/scholiagraeodyss02homeuoft/page/n49.jpg",
+     "words": "χάλκεον ἄρρηκτον] λείπει τὸ ἐστίν",
+     "opened": true
+    }
+   ],
+   "confidence": "high",
+   "final_note": "Оставлено. В ст. 4 есть глагол ἀναδέδρομε (Мюррей I 344). Вместе с заменой K01 фраза читается правильно.",
+   "short": "Примеч. π: в ст. 4 глагол есть",
+   "original": "πᾶσαν δέ τέ μιν πέρι τεῖχος / χάλκεον ἄρρηκτον, λισσὴ δ’ ἀναδέδρομε πέτρη (Od. 10.3-4)"
+  },
+  {
+   "id": "K26",
+   "verdict": "accept",
+   "clear": true,
+   "weight": "small",
+   "what_ru": "В аппарате к 444.15 чтение H и Q напечатано как αἰόλος (ударение прилагательного), а у Диндорфа стоит αἴολος, то есть имя.",
+   "for_ru": "На увеличенном снимке с. 444 ясно видно αἴολος: придыхание и острое ударение над йотой, над омикроном знака нет.",
+   "against_ru": "На перевод это не влияет; возразить по существу нечего.",
+   "recommendation_ru": "Исправить: это описка в цитате из аппарата.",
+   "alternatives": [],
+   "replacements": [
+    {
+     "unit": "s2",
+     "where": "apparatus",
+     "lang": "grc",
+     "old": "αἰόλος. ἄλλος δέ ἐστιν ὁ ἕλληνος παῖς",
+     "new": "αἴολος. ἄλλος δέ ἐστιν ὁ ἕλληνος παῖς",
+     "label": "к 10.2, аппарат"
+    }
+   ],
+   "sources": [
+    {
+     "ref": "Dindorf II 444, apparatus ad 15",
+     "url": "https://archive.org/download/scholiagraeodyss02homeuoft/page/n47.jpg",
+     "words": "15. Αἴολος—Ἱππότου παῖς] αἴολος. ἄλλος δέ ἐστιν ὁ ἕλληνος παῖς",
+     "opened": true
+    }
+   ],
+   "confidence": "high",
+   "final_note": "Оставлено. На снимке с. 444 ясно видно αἴολος.",
+   "short": "Аппарат к 444.15: αἴολος, а не αἰόλος",
+   "original": "αἴολος. ἄλλος δέ ἐστιν ὁ ἕλληνος παῖς (444.15, apparatus)"
+  },
+  {
+   "id": "K27",
+   "verdict": "accept_modified",
+   "clear": true,
+   "weight": "small",
+   "what_ru": "Два расхождения греческого текста с печатью: в 10.1, часть 3 (в версии 0.3 — часть 4), стоит ἕξ вместо печатного ἓξ, в 10.2, часть 1 — Προνόης вместо печатного Προνοής, исправленного молча.",
+   "for_ru": "На с. 444 ясно видны ἓξ (стк. 5; так же на с. 449.4) и Προνοής (стк. 10); в аппарате к той же строке Диндорф пишет «Προνόης correxi». Страница в остальном воспроизводит акцентуацию печати.",
+   "against_ru": "По нынешним правилам перед запятой пишут ἕξ, а исправление явной опечатки можно не оговаривать.",
+   "recommendation_ru": "ἓξ вернуть по печати без пометы. Προνόης в тексте оставить, а в конце записи аппарата к 444.10 указать опечатку, по-русски и в скобках, как на странице сделаны другие такие пояснения: иначе читатель, сверяя со сканом, примет верную форму за ошибку страницы.",
+   "alternatives": [],
+   "replacements": [
+    {
+     "unit": "s1.3",
+     "where": "original",
+     "lang": "grc",
+     "old": "τὰς λοιπὰς ἕξ, Διδύμην",
+     "new": "τὰς λοιπὰς ἓξ, Διδύμην",
+     "label": "10.1, часть 3, греческий текст"
+    },
+    {
+     "unit": "s2",
+     "where": "apparatus",
+     "lang": "grc",
+     "old": "in Πρυλείης mutandum videbatur Welckero.",
+     "new": "in Πρυλείης mutandum videbatur Welckero. (В самом тексте у Диндорфа опечатка: Προνοής.)",
+     "label": "к 10.2, аппарат"
+    }
+   ],
+   "sources": [
+    {
+     "ref": "Dindorf II 444.5 и 444.10, текст",
+     "url": "https://archive.org/download/scholiagraeodyss02homeuoft/page/n47.jpg",
+     "words": "καὶ τὰς λοιπὰς ἓξ, Διδύμην … ὡς δὲ Ἡσίοδος Προνοής",
+     "opened": true
+    },
+    {
+     "ref": "Dindorf II 444, аппарат к 10",
+     "url": "https://archive.org/download/scholiagraeodyss02homeuoft/page/n47.jpg",
+     "words": "Προνόης correxi pro πρυνόης quod est in H.",
+     "opened": true
+    },
+    {
+     "ref": "Dindorf II 449.4",
+     "url": "https://archive.org/download/scholiagraeodyss02homeuoft/page/n52.jpg",
+     "words": "καὶ τὰς λοιπὰς ἓξ, Διδύμην",
+     "opened": true
+    }
+   ],
+   "confidence": "high",
+   "final_note": "Вердикт оставлен. ἓξ и Προνοής проверены по снимку с. 444. Изменено место пометы: в середине латинской записи русская вставка разрывала слова Диндорфа, теперь она стоит в конце, в скобках.",
+   "short": "Два знака в греческом тексте: ἓξ и Προνόης",
+   "original": "λοιπὰς ἕξ,"
+  }
+ ],
+ "found": {
+  "K01": [
+   "GPT-6.3 Astra",
+   "Claude Opus 5.6"
+  ],
+  "K02": [
+   "GPT-6.3 Astra"
+  ],
+  "K03": [
+   "GPT-6.3 Astra"
+  ],
+  "K04": [
+   "Claude Opus 5.6"
+  ],
+  "K05": [
+   "Claude Opus 5.6"
+  ],
+  "K06": [
+   "GPT-6.3 Astra"
+  ],
+  "K07": [
+   "Claude Opus 5.6"
+  ],
+  "K08": [
+   "GPT-6.3 Astra",
+   "Claude Opus 5.6"
+  ],
+  "K09": [
+   "Claude Opus 5.6"
+  ],
+  "K10": [
+   "Claude Opus 5.6"
+  ],
+  "K11": [
+   "Claude Opus 5.6"
+  ],
+  "K12": [
+   "Claude Opus 5.6"
+  ],
+  "K13": [
+   "GPT-6.3 Astra",
+   "Claude Opus 5.6"
+  ],
+  "K14": [
+   "GPT-6.3 Astra",
+   "Claude Opus 5.6"
+  ],
+  "K15": [
+   "Claude Opus 5.6"
+  ],
+  "K16": [
+   "Claude Opus 5.6"
+  ],
+  "K17": [
+   "Claude Opus 5.6"
+  ],
+  "K18": [
+   "GPT-6.3 Astra"
+  ],
+  "K19": [
+   "GPT-6.3 Astra"
+  ],
+  "K20": [
+   "GPT-6.3 Astra",
+   "Claude Opus 5.6"
+  ],
+  "K21": [
+   "GPT-6.3 Astra",
+   "Claude Opus 5.6"
+  ],
+  "K22": [
+   "GPT-6.3 Astra",
+   "Claude Opus 5.6"
+  ],
+  "K23": [
+   "Claude Opus 5.6"
+  ],
+  "K24": [
+   "GPT-6.3 Astra",
+   "Claude Opus 5.6"
+  ],
+  "K25": [
+   "GPT-6.3 Astra",
+   "Claude Opus 5.6"
+  ],
+  "K26": [
+   "Claude Opus 5.6"
+  ],
+  "K27": [
+   "GPT-6.3 Astra",
+   "Claude Opus 5.6"
+  ]
+ }
+}

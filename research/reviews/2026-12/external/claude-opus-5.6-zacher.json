@@ -1,0 +1,2271 @@
+{
+  "reviewer": {
+    "model": "Claude Opus 5.6",
+    "provider": "Anthropic",
+    "date": "2026-12-31",
+    "web_access": true,
+    "subagents": "The first pass (own reading, collation, comparison with the translation, check of the notes and the introduction, consistency) was made by five separate agents of the same model: chapters 1–20; chapters 21–47; notes 1–34 with the introduction; notes 35–71; consistency of terms and language. The second pass and the final text of the review were made by another agent, who had written none of the findings: it re-read every finding against the original and the published words, reopened the deciding source where it could, dropped, merged or corrected what did not hold, and read all 38 units again. It started no further agents."
+  },
+  "units": [
+    {
+      "id": "ch1",
+      "ru": "ok",
+      "en": "ok",
+      "own_reading_differs": ""
+    },
+    {
+      "id": "ch2",
+      "ru": "ok",
+      "en": "ok",
+      "own_reading_differs": ""
+    },
+    {
+      "id": "ch3",
+      "ru": "ok",
+      "en": "ok",
+      "own_reading_differs": ""
+    },
+    {
+      "id": "ch4",
+      "ru": "F11",
+      "en": "F11, F12, F13",
+      "own_reading_differs": "I took 'pretium ... variatum' as the precious material and 'congruentiam' as the match of the nativities (see F11, F12). 'Suam constellationem' = his own nativity: the Russian 'собственному расположению светил' is vague, but note n8 explains it; no finding."
+    },
+    {
+      "id": "ch5",
+      "ru": "ok",
+      "en": "ok",
+      "own_reading_differs": ""
+    },
+    {
+      "id": "ch6",
+      "ru": "ok",
+      "en": "ok",
+      "own_reading_differs": ""
+    },
+    {
+      "id": "ch7",
+      "ru": "F16",
+      "en": "ok",
+      "own_reading_differs": ""
+    },
+    {
+      "id": "ch8",
+      "ru": "ok",
+      "en": "ok",
+      "own_reading_differs": ""
+    },
+    {
+      "id": "ch9",
+      "ru": "ok",
+      "en": "ok",
+      "own_reading_differs": ""
+    },
+    {
+      "id": "ch10",
+      "ru": "F20, F21",
+      "en": "F21",
+      "own_reading_differs": "I kept Zacher's bracketed [clementius]; the page leaves it out and says so in note n18. Both are defensible."
+    },
+    {
+      "id": "ch11",
+      "ru": "F23",
+      "en": "F23",
+      "own_reading_differs": "I marked percunctatus as ambiguous, with the passive 'being questioned' first; the page takes it as active (F23). The dictionaries allow both; the context favours the passive."
+    },
+    {
+      "id": "ch12",
+      "ru": "ok",
+      "en": "ok",
+      "own_reading_differs": ""
+    },
+    {
+      "id": "ch13",
+      "ru": "F26",
+      "en": "F26",
+      "own_reading_differs": "Same construal; the page leaves the reference of 'ille' (Alexander) open (F26)."
+    },
+    {
+      "id": "ch14",
+      "ru": "ok",
+      "en": "F28",
+      "own_reading_differs": "'Noveras' = 'you knew' (F28). 'Non simili affectu quo solitus' may also mean 'not with his usual affection' (Lewis & Short s.v. affectus: 'disposition, mood' and 'love, fondness' [checked]); the published 'frame of mind' is the general sense and is right enough. No finding."
+    },
+    {
+      "id": "ch15",
+      "ru": "ok",
+      "en": "F30",
+      "own_reading_differs": ""
+    },
+    {
+      "id": "ch17",
+      "ru": "F31",
+      "en": "ok",
+      "own_reading_differs": "Same construal of 'hactenus claudi iussit'; only the Russian wording is awkward (F31)."
+    },
+    {
+      "id": "ch18",
+      "ru": "F32",
+      "en": "F32",
+      "own_reading_differs": ""
+    },
+    {
+      "id": "ch19",
+      "ru": "ok",
+      "en": "F34",
+      "own_reading_differs": ""
+    },
+    {
+      "id": "ch20",
+      "ru": "ok",
+      "en": "ok",
+      "own_reading_differs": ""
+    },
+    {
+      "id": "ch21",
+      "ru": "ok",
+      "en": "ok",
+      "own_reading_differs": "I left open whether 'dissicit' is 'scatters' or 'cuts down'; the published 'scattered' follows the spelling variant of disicit and is right."
+    },
+    {
+      "id": "ch22",
+      "ru": "F37",
+      "en": "F35, F36, F37",
+      "own_reading_differs": "'quid commerueris': my 'what fault you committed' against the published English 'what you have deserved'; the dictionary and the Greek decide for my reading (F35). 'Habeo scire' as 'I must know' agrees."
+    },
+    {
+      "id": "ch23",
+      "ru": "ok",
+      "en": "ok",
+      "own_reading_differs": ""
+    },
+    {
+      "id": "ch24",
+      "ru": "ok",
+      "en": "ok",
+      "own_reading_differs": ""
+    },
+    {
+      "id": "ch25",
+      "ru": "ok",
+      "en": "ok",
+      "own_reading_differs": ""
+    },
+    {
+      "id": "ch26",
+      "ru": "ok",
+      "en": "ok",
+      "own_reading_differs": "I had 'about' or 'in all' for 'admodum' with the numeral; with an exact number the published 'fully' is right (Georges: 'mindestens wohl an die, im ganzen')."
+    },
+    {
+      "id": "ch29",
+      "ru": "ok",
+      "en": "ok",
+      "own_reading_differs": ""
+    },
+    {
+      "id": "ch30",
+      "ru": "ok",
+      "en": "ok",
+      "own_reading_differs": ""
+    },
+    {
+      "id": "ch34",
+      "ru": "ok",
+      "en": "ok",
+      "own_reading_differs": ""
+    },
+    {
+      "id": "ch35",
+      "ru": "F40",
+      "en": "ok",
+      "own_reading_differs": "'nomini suo addidit': I had 'added to his name (dominion), or renamed'; the published 'added to his rule' is right (Greek alpha 1.35 ὑπηκόους δὲ ἔσχε τὰς ἔγγιστα πόλεις, Kroll p. 39)."
+    },
+    {
+      "id": "ch36",
+      "ru": "ok",
+      "en": "ok",
+      "own_reading_differs": ""
+    },
+    {
+      "id": "ch37",
+      "ru": "ok",
+      "en": "F42",
+      "own_reading_differs": ""
+    },
+    {
+      "id": "ch38",
+      "ru": "ok",
+      "en": "ok",
+      "own_reading_differs": "I had 'beset, furnished' for 'consitum'; the published 'furnished' is acceptable and note n59 explains it."
+    },
+    {
+      "id": "ch39",
+      "ru": "F44, F46",
+      "en": "F44, F46",
+      "own_reading_differs": "I too first took 'boni consulas' as 'take in good part'; the Greek and the usage of this text show 'you will do well' (F44). 'Satrapas' as subject of 'submergere': agreed."
+    },
+    {
+      "id": "ch40",
+      "ru": "ok",
+      "en": "ok",
+      "own_reading_differs": ""
+    },
+    {
+      "id": "ch41",
+      "ru": "ok",
+      "en": "ok",
+      "own_reading_differs": "I had 'chariots' for the second 'currus'; the published singular is explained in note n64 from Valerius and the Greek, and is acceptable."
+    },
+    {
+      "id": "ch42",
+      "ru": "ok",
+      "en": "ok",
+      "own_reading_differs": ""
+    },
+    {
+      "id": "ch46",
+      "ru": "F49, F51",
+      "en": "F49",
+      "own_reading_differs": "I first took 'boni consules' as 'take in good part', like the published version; see F49. 'E suis' belongs with 'armatos' (armed men of their own) rather than with 'muris'; no difference to the sense."
+    },
+    {
+      "id": "ch47",
+      "ru": "ok",
+      "en": "ok",
+      "own_reading_differs": ""
+    }
+  ],
+  "collation": [
+    {
+      "unit": "ch4",
+      "file": "aereo lapide",
+      "print": "aëreo lapide (with diaeresis on the e: 'of air, air-coloured')",
+      "page_line": "p. 5, l. 8",
+      "image": "https://archive.org/download/juliivaleriiepi00zachgoog/page/n24.jpg",
+      "certainty": "high"
+    },
+    {
+      "unit": "ch6",
+      "file": "collocaveris",
+      "print": "colla-caveris (misprint of the edition across the line end; the file corrects it silently)",
+      "page_line": "p. 8, ll. 15-16",
+      "image": "https://archive.org/download/juliivaleriiepi00zachgoog/page/n27.jpg",
+      "certainty": "high"
+    },
+    {
+      "unit": "ch4",
+      "file": "audebit.“ Tum illa",
+      "print": "audebit. Tum illa (closing quotation mark missing in the print; supplied by the file)",
+      "page_line": "p. 7, l. 3",
+      "image": "https://archive.org/download/juliivaleriiepi00zachgoog/page/n26.jpg",
+      "certainty": "high"
+    }
+  ],
+  "findings": [
+    {
+      "id": "F01",
+      "unit": "introduction",
+      "where": "introduction",
+      "severity": "major",
+      "kind": "error",
+      "category": "language-ru",
+      "original": "",
+      "quote": "от Нектанеба до разрушения Фив и Коринфа",
+      "problem": "The subtitle says, in its natural reading, that Corinth was destroyed as well as Thebes: in \"до разрушения Фив и Коринфа\" both genitives depend on \"разрушения\". In ch. 47 Corinth is not destroyed; Alexander presides over games there and allows Thebes to be rebuilt.",
+      "evidence": [
+        "Latin, ch. 47 [checked]: \"Alexander Corinthum adgreditur. Sed forte acciderat sollemne certamen apud illos agitari, petieruntque Alexandrum, uti adesset atque illi certamini praesideret\"",
+        "The introduction itself has it right [checked]: \"Завершается книга разрушением Фив и сценой с кулачным бойцом Клитомахом в Коринфе\""
+      ],
+      "fix_ru": "от Нектанеба до разрушения Фив и игр в Коринфе",
+      "fix_en": "",
+      "confidence": "high",
+      "second_pass": "confirmed"
+    },
+    {
+      "id": "F02",
+      "unit": "introduction",
+      "where": "introduction",
+      "severity": "major",
+      "kind": "error",
+      "category": "note-fact",
+      "original": "praeterque haec Ammoni deo coronam smaragdis ac margaritis etiam toreumatis pretiosiorem (Epitome 3,18)",
+      "quote": "names Ammon only in the story of Alexander’s conception (chs. 4, 7, 8, 10) and never as his father",
+      "problem": "The sentence describes the whole Epitome and is false for it. (1) Ammon is named once more in Book III, ch. 18, where Candace sends a crown 'for the god Ammon'. (2) 'Never as his father' is too strong: in ch. 8 the god who says 'Excepisti, o mulier, ex me filium vindicem' is identified as 'deus est Libyae, Ammon nomine', and in chs. 4 and 10 Olympias is promised, and claims, a union with Ammon. Siemoneit, who is the source, says only that Ammon is never EXPLICITLY called Alexander's father; the introduction has dropped the word (and Siemoneit's own count, three places, overlooks 1,8 and 3,18). The Russian has the same error («называет Аммона по имени лишь в рассказе о зачатии Александра (гл. 4, 7, 8, 10) и ни разу — его отцом»).",
+      "evidence": [
+        "Zacher 1867, p. 56, ll. 3–5 (Epitome 3,18; ch. 19 begins only at l. 13), page image: 'Ammoni deo coronam smaragdis ac margaritis etiam toreumatis pretiosiorem' [checked]",
+        "Zacher 1867, pp. 10–11 (Epitome 1,8): 'Excepisti, o mulier, ex me filium vindicem' … 'deus est Libyae, Ammon nomine' [checked]",
+        "Siemoneit 2023, p. 213: Ammon named 'genau dreimal' (1,4; 1,7; 1,10) and 'nie explizit als Alexanders Vater' [checked] (opened in the first pass; not reopened in the second)"
+      ],
+      "fix_ru": "в первой книге называет Аммона по имени лишь в рассказе о зачатии Александра (гл. 4, 7, 8, 10; ещё раз — в III 18, где Кандака посылает Аммону венец) и нигде прямо не называет его отцом Александра",
+      "fix_en": "in Book I names Ammon only in the story of Alexander’s conception (chs. 4, 7, 8, 10; he appears once more in III 18, where Candace sends a crown for him) and never explicitly calls him Alexander’s father",
+      "confidence": "high",
+      "second_pass": "modified"
+    },
+    {
+      "id": "F03",
+      "unit": "introduction",
+      "where": "introduction",
+      "severity": "major",
+      "kind": "error",
+      "category": "note-fact",
+      "original": "",
+      "quote": "in 1835, Angelo Mai had printed the text from Vatican manuscripts but left out the story of Nectanebo and Olympias",
+      "problem": "Reads as if Mai had printed the whole Epitome with one gap. Mai (1835) printed the full Julius Valerius and took only pieces of the Epitome from Vatican manuscripts to fill the gaps in it: 1,1–5; 1,11–17; 2,8–18. The omission itself (end of ch. 5 to ch. 10, as indecent) is correct. The Russian has the same error («А. Май напечатал текст по ватиканским рукописям, но опустил…»).",
+      "evidence": [
+        "Kübler 1888, praef. p. XXV, page image: 'in ea lacunae, quae initio libri primi et in medio libro secundo hiabant, ex Epitomae codicibus nonnullis Vaticanis expletae' [checked]",
+        "Zacher 1867, pp. V and VIII–IX: R = Mai's Vatican text of the Epitome for 1,1–5. 11–17 and 2,8–18 [checked] (text layer of the scan)",
+        "Zacher 1867, p. 8, apparatus to l. 2, page image: from 'vidit enim' to the end of ch. 10 Mai left out the text of R as 'historia parum decens' [checked]",
+        "Siemoneit 2023, p. 209 n. 47 (the omission) [checked] (opened in the first pass; not reopened in the second)"
+      ],
+      "fix_ru": "Ещё раньше, в 1835 г., А. Май, издавая самого Юлия Валерия, восполнил пробелы в начале первой и в середине второй книги отрывками эпитомы по ватиканским рукописям, но опустил как непристойную историю Нектанеба и Олимпиады, с конца гл. 5 по гл. 10",
+      "fix_en": "Earlier, in 1835, Angelo Mai, editing Julius Valerius himself, had filled the gaps at the beginning of Book I and in the middle of Book II with pieces of the Epitome from Vatican manuscripts, but left out the story of Nectanebo and Olympias, from the end of ch. 5 to ch. 10, as indecent",
+      "confidence": "high",
+      "second_pass": "confirmed"
+    },
+    {
+      "id": "F04",
+      "unit": "introduction",
+      "where": "introduction",
+      "severity": "minor",
+      "kind": "error",
+      "category": "note-fact",
+      "original": "",
+      "quote": "Zacher used only seven of the roughly eighty manuscripts, although the oldest ones",
+      "problem": "The seven (H L A B C D E) are not 'the oldest ones': H and L are 9th c., A and E 10th c., but B is 12th c. and D probably too, and C is only Perizonius' copy of a 12th-c. Oxford manuscript, down to ch. 5. Zacher also used three more sources at second hand and in part (Pa, Pb, and the Vatican manuscripts printed by Mai, R). Same in the Russian («хотя и древнейшие»).",
+      "evidence": [
+        "Zacher 1867, pp. V–IX, description of the manuscripts H L A B C D E Pa Pb R [checked] (text layer of the scan)"
+      ],
+      "fix_ru": "Цахер использовал лишь семь из примерно восьмидесяти рукописей (среди них древнейшие) и ещё несколько — частично и по чужим сличениям",
+      "fix_en": "Zacher used only seven of the roughly eighty manuscripts (the oldest among them), and a few more in part and at second hand",
+      "confidence": "high",
+      "second_pass": "confirmed"
+    },
+    {
+      "id": "F05",
+      "unit": "ch1",
+      "where": "note n1",
+      "severity": "major",
+      "kind": "error",
+      "category": "inconsistency",
+      "original": "Denique mundialia elementa ei parebant",
+      "quote": "So the only comparison is with the Greek",
+      "problem": "Not so, and against the introduction, which itself says that for the opening chapters the expanded Oxford reworking is also a source of the Latin text. The Oxford epitome (Zacher's C, Cillié's O) keeps fuller wording exactly in chs. 1–3, and Kübler says it is of great use for the text of Valerius. The reader is told that no other Latin evidence exists. Same in the Russian («Поэтому сравнивать можно только с греческим»). Note n5 has the consequence: it sets the wandering through many nations and Pella against the Latin as features of the Greek, although the Oxford text has both in Latin, so that they probably stood in Valerius. (The Oxford text has no oracle, so the 'cannot be known' of n5 stands.)",
+      "evidence": [
+        "Zacher 1867, p. 1 app., page image: 'Tantum denique sacricola pericia calluisse fertur ut mundialia quoque ei parerent elementa C.' [checked]",
+        "Zacher 1867, p. 3 app., page image: C 'collectis … quae sibi erant preciosarum opum in peregrina profectus est lustratisque inuisitatioribus terris appulit in Macedoniae locum cui pella ex veteri nomen est' [checked]",
+        "Kroll 1926, p. 3, ll. 6–7: πολλὰ δὲ περινοστήσας ἔθνη εἰς Πέλλην τῆς Μακεδονίας παρεγένετο [checked]",
+        "Kübler 1888, praef. p. XXV, page image: 'Pleniorem Epitomae formam exhibet Codex Oxoniensis … ad librum Iulii Valerii emendandum multum conferre' [checked]",
+        "Cillié 1905, De Iulii Valerii epitoma Oxoniensi, pp. 1–2, the same readings of O; no oracle [checked] (text layer of the scan)"
+      ],
+      "fix_ru": "Поэтому сравнивать можно с греческим, а отчасти — с расширенной оксфордской переработкой эпитомы, где в гл. 1–3 местами сохранился более полный латинский текст. (К схолии 5 добавить: странствие по чужим землям и Пелла есть и в оксфордской переработке, так что у Валерия они, вероятно, были.)",
+      "fix_en": "So the comparison is with the Greek and, here and there, with the expanded Oxford reworking of the Epitome, which keeps a fuller Latin text at some places in chs. 1–3. (Add to note 5: the wandering through foreign lands and Pella are also in the Oxford reworking, so Valerius probably had them.)",
+      "confidence": "high",
+      "second_pass": "modified"
+    },
+    {
+      "id": "F06",
+      "unit": "ch1",
+      "where": "note n1",
+      "severity": "minor",
+      "kind": "error",
+      "category": "note-fact",
+      "original": "",
+      "quote": "the Turin palimpsest begins only at ‘longe celebratior’ in ch. 4",
+      "problem": "The palimpsest did contain chs. 1–2; those pages are damaged and cannot be read. What begins at 'longe celebratior' is the legible text. The difference matters: the text of Valerius for chs. 1–3 was there and is lost through damage. Same in the Russian.",
+      "evidence": [
+        "Kübler 1888, praef. p. XIV, page image, fol. VIII a–b: 'nihil cognovi; continebant finem capitis primi et initium capitis alterius libri I' [checked]",
+        "Kübler 1888, praef. p. XVI, page image, fol. XXXV c–d: 'paene lacera sunt nec legi possunt; continebant caput primum libri I' [checked]",
+        "Kübler 1888, p. 2 app., page image: 'A verbis longe celebratior incipiunt ea, quae legi in codice rescripto Taurinensi' [checked]"
+      ],
+      "fix_ru": "Туринский палимпсест читается лишь со слов «longe celebratior» в гл. 4; листы с гл. 1–2 повреждены и не читаются",
+      "fix_en": "the Turin palimpsest is legible only from ‘longe celebratior’ in ch. 4; its leaves with chs. 1–2 are too damaged to read",
+      "confidence": "high",
+      "second_pass": "confirmed"
+    },
+    {
+      "id": "F07",
+      "unit": "ch1",
+      "where": "note n1",
+      "severity": "minor",
+      "kind": "error",
+      "category": "note-fact",
+      "original": "praecantamina loquebatur, quibus vocaret deos superos inferosque",
+      "quote": "The figures also come alive in the Armenian version, but not in α",
+      "problem": "Incomplete in a way that misleads: Kroll refers to β too for the living figures, and gives β with the Armenian for the invocation of powers above and below ('the gods of spells, the spirits of the air and the demons under the earth'). The note presents the living figures as standing apart from the whole Greek tradition except the Armenian, and the powers below as peculiar to the Latin. All three differences from α (spring water, living figures, powers below) have the same parallels, β and the Armenian. Same in the Russian («Фигурки оживают и в армянской версии, но не в α»).",
+      "evidence": [
+        "Kroll 1926, p. 1 app. to l. 14, page image: 'post λεκ. add. Arm. (cf. Val. B′) καὶ ἔμπνοα ἐγίγνετο τὰ ἀνθρωπάρια … in B′ Arm. invocat θεοὺς τῶν ἐπῳδῶν καὶ τὰ ἀέρια πνεύματα καὶ τοὺς καταχθονίους δαίμονας'; to l. 12: 'πηγαῖον pro ὀμβρίου Arm. B′ Val.' [checked]"
+      ],
+      "fix_ru": "Фигурки оживают и в армянской версии, и, по аппарату Кролля, сходно в β; обе призывают также подземных демонов; в α нет ни того, ни другого",
+      "fix_en": "The figures also come alive in the Armenian version and, according to Kroll’s apparatus, similarly in β, and both invoke the demons under the earth as well; α has neither",
+      "confidence": "high",
+      "second_pass": "confirmed"
+    },
+    {
+      "id": "F08",
+      "unit": "ch2",
+      "where": "note n3",
+      "severity": "minor",
+      "kind": "error",
+      "category": "reference",
+      "original": "",
+      "quote": "Ps.-Call. α 1.2 (Kroll 1926, p. 2)",
+      "problem": "Three page references to Kroll are not exact. n3: the scout and his Roman name, on which the note rests, stand on p. 1 (from l. 18); only the king's smile and answer are on p. 2. n21: α 1.11 stands wholly on p. 11 (ll. 6–21), not on 'pp. 10–11'. n22: α 1.12 begins at p. 12, l. 1, so 'pp. 11–13' should be 'pp. 12–13'.",
+      "evidence": [
+        "Kroll 1926, p. 1, ll. 18–21, and p. 2, page images [checked]",
+        "Kroll 1926, p. 11, ll. 6–21, page image: ch. 11 begins at l. 6 and ends at l. 21 [checked]",
+        "Kroll 1926, p. 12, l. 1, page image: ch. 12 begins 'Τοῦ δὲ [τοκετοῦ] χρόνου' [checked]"
+      ],
+      "fix_ru": "n3: Ps.-Call. α 1.2 (Kroll 1926, pp. 1–2); n21: Ps.-Call. α 1.11 (Kroll 1926, p. 11); n22: Ps.-Call. α 1.12 (Kroll 1926, pp. 12–13 with app.)",
+      "fix_en": "n3: Ps.-Call. α 1.2 (Kroll 1926, pp. 1–2); n21: Ps.-Call. α 1.11 (Kroll 1926, p. 11); n22: Ps.-Call. α 1.12 (Kroll 1926, pp. 12–13 with app.)",
+      "confidence": "high",
+      "second_pass": "modified"
+    },
+    {
+      "id": "F09",
+      "unit": "ch2",
+      "where": "note n4",
+      "severity": "minor",
+      "kind": "editor",
+      "category": "note-fact",
+      "original": "Alanos",
+      "quote": "Where the Latin has ‘Alans’ (an anachronism for the 4th century BC), manuscript A (α) and the β manuscript L have ζαλβοί",
+      "problem": "The note leaves the impression that 'Alans' is a peculiarity of the Latin. Kroll's apparatus gives Alans for the Syriac version too, and Ἀζανοί for the Armenian and β. This points to a reading of the Greek source, not to a Latin change. Russian: «На месте «аланов» (анахронизм для IV в. до н. э.) рукопись A (α) и лейденская рукопись L (β) дают ζαλβοί».",
+      "evidence": [
+        "Kroll 1926, p. 2 app., page image: 'ζαλβοὶ AL Ἀζανοί Arm. B′ Alanos Val. Syr.' [checked]"
+      ],
+      "fix_ru": "«Аланы» (анахронизм для IV в. до н. э.) есть и в сирийской версии; рукописи A (α) и L дают ζαλβοί, армянская версия и β — Ἀζανοί",
+      "fix_en": "‘Alans’ (an anachronism for the 4th century BC) stands in the Syriac version too; manuscripts A (α) and L have ζαλβοί, the Armenian version and β Ἀζανοί",
+      "confidence": "high",
+      "second_pass": "confirmed"
+    },
+    {
+      "id": "F10",
+      "unit": "ch4",
+      "where": "original",
+      "severity": "minor",
+      "kind": "error",
+      "category": "original-text",
+      "original": "Iovem quippe viseres aereo lapide nuncupatum",
+      "quote": "Jupiter designated by an ‘aerial’ stone",
+      "problem": "The Latin of the file has 'aereo'; Zacher prints 'aëreo' with a diaeresis. The two spellings are two words: aëreus = aerius 'of the air', aereus 'of bronze'. Without the diaeresis the Latin on the page reads as 'a bronze stone' and seems to contradict the translation, which correctly follows 'aëreo'. All letters are the same, only the sign is lost, hence minor. Correct the Latin; the translation stays as it is.",
+      "evidence": [
+        "Zacher 1867, p. 5, l. 8 [checked] (page image, enlarged): 'aëreo lapide'",
+        "Lewis & Short [checked]: 'aerĕus (trisyl.) ... aes. Made of copper' against 'āĕrĕus, a, um, v. aërius'",
+        "Ps.-Callisthenes α 1.4, Kroll p. 5 [checked]: τὸν Δία αἰθερίτου λίθου"
+      ],
+      "fix_ru": "",
+      "fix_en": "",
+      "confidence": "high",
+      "second_pass": "confirmed"
+    },
+    {
+      "id": "F11",
+      "unit": "ch4",
+      "where": "both",
+      "severity": "minor",
+      "kind": "editor",
+      "category": "construal",
+      "original": "Auro enim et ebore variatum pretium cum sui operis admiratione contenderat.",
+      "quote": "For its costliness, variegated with gold and ivory, vied with the admiration roused by the workmanship.",
+      "problem": "The rendering keeps the Latin word order of ideas but gives a 'costliness variegated with gold and ivory' (Russian: 'её ценность, расцвеченная золотом и слоновой костью'), which is hardly intelligible in either language. Meant is the precious material, gold alternating with ivory, which rivalled the admirable workmanship. 'For' / 'Ведь' also hangs in the air, because the epitomator cut the clause it explained; the translation may drop it or keep it, but should not suggest that the sentence explains the name 'pinax'.",
+      "evidence": [
+        "Julius Valerius 1,4, Kuebler p. 3 [checked]: before this sentence stands 'opus adeo fabre absolutum, ut artifex manus certasse putaretur cum bino eloquentiae testimonio' (opus is Kuebler's supplement); 'enim' refers to that",
+        "Lewis & Short s.v. pretium [checked]: 'worth, value, price'; s.v. vario [checked]: 'to diversify, variegate'"
+      ],
+      "fix_ru": "Её драгоценный материал, золото вперемежку со слоновой костью, соперничал с восхищением, которое вызывала сама работа.",
+      "fix_en": "Its precious material, gold alternating with ivory, vied with the admiration roused by the workmanship.",
+      "confidence": "medium",
+      "second_pass": "confirmed"
+    },
+    {
+      "id": "F12",
+      "unit": "ch4",
+      "where": "en",
+      "severity": "minor",
+      "kind": "editor",
+      "category": "inconsistency",
+      "original": "tu intuere, quaeso, meam et Philippi congruentiam",
+      "quote": "at the agreement between me and Philip",
+      "problem": "In English 'the agreement between me and Philip' is first of all a pact or contract. Olympias asks the astrologer to look at how her stars and Philip's match. The Russian says so with a supplement ('на согласие [звёзд] — моих и Филипповых'); the English has no supplement, and the two versions say different things.",
+      "evidence": [
+        "Lewis & Short s.v. congruentia [checked]: 'agreement, harmony, congruity, symmetry' (no sense 'contract')",
+        "Julius Valerius 1,4, Kuebler p. 3 [checked]: after the same words Nectanabus answers 'Quin ergo deprome vel tuam vel Philippi genituram', so nativities are compared",
+        "Ps.-Callisthenes α 1.4, Kroll p. 5 [checked]: εἰ συναστρεῖ (of nativities)"
+      ],
+      "fix_ru": "",
+      "fix_en": "at how [the stars of] Philip and myself agree",
+      "confidence": "medium",
+      "second_pass": "confirmed"
+    },
+    {
+      "id": "F13",
+      "unit": "ch4",
+      "where": "en",
+      "severity": "minor",
+      "kind": "editor",
+      "category": "inconsistency",
+      "original": "es Nectanabus ille matheseos sciens?",
+      "quote": "versed in mathesis",
+      "problem": "The bare 'mathesis' is unclear to an English reader, who will think of mathematics if of anything, so the queen's question loses its sense: she asks whether he is the astrologer (cf. ch. 3 'astrologum se professus'). The Russian supplies the sense in brackets («„математики“ [астрологии]»); the English text does not, there is no margin note, and the explanation stands only in the glossary.",
+      "evidence": [
+        "Lewis & Short s.v. mathesis: 'The mathematics ... (late Lat.)'; 'Astrology: mathesin scire, Spart. Hadr. 16' [checked]",
+        "Glossary of the page: 'mathesis (astrology)' [checked]"
+      ],
+      "fix_ru": "",
+      "fix_en": "versed in mathesis [astrology]",
+      "confidence": "medium",
+      "second_pass": "modified"
+    },
+    {
+      "id": "F14",
+      "unit": "ch6",
+      "where": "note n12",
+      "severity": "minor",
+      "kind": "error",
+      "category": "note-fact",
+      "original": "Praecursor tibi deus ipse aderit … explora vultum illum, quem iam in somnio praevidisti, si is erit",
+      "quote": "in the epitome all that remains of it is the instruction to check whether the face is the one seen in the dream",
+      "problem": "Two statements of the note are not exact. (1) The first member of the Greek series, the god coming as a serpent, also remains in the Epitome, as the same note says a sentence earlier; and the check of the face answers to a separate phrase of the Armenian and β, 'again you see the god whom you saw in the dream', not to the series of transformations. (2) 'Valerius’ preceding sentence (‘Aderit tamen ipse etiam ad te deus’)' is not the preceding one: it stands in Nectanebo's first answer (Kübler p. 5, l. 8), and the queen's consent and promise (ll. 8–15) come between it and 'Praecursor tibi dei mox aderit' (l. 16). A conflation is still possible, but over a change of speaker. The Russian has both («от него остался лишь наказ проверить, тот ли это лик, что был во сне»; «стяжение с предыдущей фразой Валерия»).",
+      "evidence": [
+        "Kroll 1926, p. 7, ll. 7–10 and app. to l. 13, page image: πάλιν ὁρᾷς τὸν θεόν, ὃν εἶδες ἐν ὀνείρῳ (Arm. β) [checked]",
+        "Zacher 1867, p. 8 (Epitome 1,6), page image: 'nam sedenti superveniet draco reptabundus' [checked]",
+        "Kübler 1888, p. 5, ll. 8–17 [checked] (text layer of the scan)"
+      ],
+      "fix_ru": "(1) в эпитоме от него остался лишь змей; наказу проверить, тот ли это лик, отвечает другая фраза армянской версии и β («ты снова видишь бога, которого видела во сне»). (2) стяжение с более ранней фразой Валерия, из предыдущей реплики Нектанеба",
+      "fix_en": "(1) in the Epitome only the serpent remains of it; the instruction to check the face answers to another phrase, in the Armenian version and β (‘again you see the god whom you saw in the dream’). (2) a conflation with an earlier sentence of Valerius, from Nectanebo’s previous speech",
+      "confidence": "high",
+      "second_pass": "modified"
+    },
+    {
+      "id": "F15",
+      "unit": "ch7",
+      "where": "note n13",
+      "severity": "minor",
+      "kind": "error",
+      "category": "language-en",
+      "original": "",
+      "quote": "and then enters to the woman himself",
+      "problem": "\"Enters to the woman\" is not English, and \"the woman himself\" invites a misreading. The Russian says that Nectanebo then goes in to her in person («а затем сам входит к женщине»).",
+      "evidence": [
+        "Iul. Val. 1,7, ed. Kübler, p. 6 (scan text) [checked]: \"Et is intrat ad feminam\""
+      ],
+      "fix_ru": "",
+      "fix_en": "and then goes in to the woman in person",
+      "confidence": "high",
+      "second_pass": "confirmed"
+    },
+    {
+      "id": "F16",
+      "unit": "ch7",
+      "where": "ru",
+      "severity": "minor",
+      "kind": "editor",
+      "category": "inconsistency",
+      "original": "solo oculo ad superventum opinati dei curiose intendebat",
+      "quote": "с любопытством следила за появлением мнимого бога",
+      "problem": "Russian and English give different senses of curiose: \"с любопытством\" (curiously) and \"intently\". The first sense of the word is \"with care, attentively\"; and in ch. 6 Olympias has been told to examine the face (\"explora vultum illum\"), so she watches closely as she was bidden. \"Curiously\" is possible, but it is the special sense; the two languages should agree, and the English choice is the better founded.",
+      "evidence": [
+        "Lewis & Short, s.v. curiosus [checked]: \"careful, diligent, thoughtful\" as the general sense; \"curious, inquisitive\" in particular",
+        "Georges, s.v. curiose, zeno.org/Georges-1913 [checked]: \"mit großer Sorgfalt, mit großem Interesse, … mit großer Aufmerksamkeit\"; only under II \"neugierig\"",
+        "Latin, ch. 6 [checked]: \"explora vultum illum, quem iam in somnio praevidisti, si is erit\""
+      ],
+      "fix_ru": "внимательно следила за появлением мнимого бога",
+      "fix_en": "",
+      "confidence": "medium",
+      "second_pass": "confirmed"
+    },
+    {
+      "id": "F17",
+      "unit": "ch8",
+      "where": "note n16",
+      "severity": "major",
+      "kind": "error",
+      "category": "note-fact",
+      "original": "Tum interpretes … quippe cum biblus nullibi gentium nisi in nostra tellure gignatur",
+      "quote": "Valerius too has one interpreter (‘Tum interpres’), but in the epitome the interpreters (plural; only manuscripts L and Vc read ‘interpres’) say ‘except in our land’, as if they were Egyptians themselves.",
+      "problem": "Two errors in one sentence, in both languages (Russian: «а в эпитоме толкователи (во множественном числе; лишь рукописи L и Vc дают «interpres») говорят «кроме нашей земли», словно сами египтяне»). (1) The contrast is false: 'except in our land' is not the Epitome's own; Valerius' single interpreter says exactly the same, and the Epitome copied him. The change from 'in Egypt' to 'in our land' lies between the Greek and Valerius. (2) Vc is not a manuscript of the Epitome but the Paris manuscript (no. 4880) of the full Julius Valerius, as note n31 of the same page explains. Among Zacher's Epitome manuscripts only L has 'interpres'.",
+      "evidence": [
+        "Kübler 1888, p. 7, ll. 28–29, page image: 'Et haec biblo, quippe cum biblus ista vel carta nullibi gentium nisi in nostra tellure gignatur' [checked]",
+        "Kroll 1926, p. 9, ll. 11–12, page image: οὐδαμοῦ γὰρ βίβλος γεννᾶται εἰ μὴ ἐν Αἰγύπτῳ [checked]",
+        "Zacher 1867, p. 11, apparatus to l. 3, page image: 'interpres LVc. Reponderunt interpretes D.'; to l. 7: 'nullibi LVc.' [checked]",
+        "Zacher 1867, p. IX: 'Vc = Paris, kaiserliche bibliothek, no. 4880', in the list introduced by 'der vollständige text des Julius Valerius' [checked]",
+        "Note n31 of the published page: 'the Turin palimpsest and the Paris manuscript, Zacher’s Va and Vc' [checked]"
+      ],
+      "fix_ru": "У Валерия тоже один толкователь («Tum interpres»), и уже у него папирус растёт «нигде, кроме нашей земли», словно он сам египтянин; эпитома повторяет эти слова, но вкладывает их в уста нескольких толкователей (из её рукописей «interpres» даёт лишь L).",
+      "fix_en": "Valerius too has one interpreter (‘Tum interpres’), and in him papyrus already grows nowhere ‘except in our land’, as if he were an Egyptian himself; the Epitome repeats these words but gives them to several interpreters (of its manuscripts only L reads ‘interpres’).",
+      "confidence": "high",
+      "second_pass": "modified"
+    },
+    {
+      "id": "F18",
+      "unit": "ch8",
+      "where": "note n16",
+      "severity": "minor",
+      "kind": "editor",
+      "category": "inconsistency",
+      "original": "mulieris virginal contegere biblo",
+      "quote": "‘sews up’ Olympias’ womb with papyrus",
+      "problem": "The Greek has τὴν φύσιν αὐτῆς, the genitals, not the womb. The English translation of the same passage has 'private parts', and the glossary fixes that rendering; the note contradicts it. The Russian «лоно» agrees with the Russian text. The source line should also add ll. 11–12, where the words quoted about Egypt stand.",
+      "evidence": [
+        "Kroll 1926, p. 9, ll. 3–4 (τὴν φύσιν αὐτῆς Νειλῴᾳ βίβλῳ καταρράπτειν) and ll. 11–12, page image [checked]"
+      ],
+      "fix_ru": "",
+      "fix_en": "‘sews up’ Olympias’ private parts with papyrus (and in the source line: Kroll 1926, p. 9, ll. 3–4, 7, 11–12)",
+      "confidence": "high",
+      "second_pass": "modified"
+    },
+    {
+      "id": "F19",
+      "unit": "ch8",
+      "where": "note n16",
+      "severity": "minor",
+      "kind": "editor",
+      "category": "inconsistency",
+      "original": "",
+      "quote": "only manuscripts L and Vc read ‘interpres’",
+      "problem": "The notes use manuscript sigla without a key, and the same letters mean different books. L is the Leiden manuscript of Ps.-Callisthenes in n4, n24 and n66, but the Leiden manuscript of the Epitome (Voss. lat. Q. 20) in n16 and n46; A is the Paris manuscript of the Greek α in n4, n24 and n48, but an Epitome manuscript in n46; B is Greek in n24 and n66, but an Epitome manuscript in n18 and n46; H, T and P (n18, n27, n40) are not explained. Zacher can use the letters twice because he prints a key. A short list of sigla in the introduction, or a word at each place ('the Epitome manuscript L'), is needed. The error in F17 shows that the confusion has already done harm.",
+      "evidence": [
+        "Zacher 1867, p. IX, page image: 'A = Paris, kaiserliche bibliothek, no. 1711' for the Greek text; Va, Vb, Vc for the full Valerius [checked]",
+        "Zacher 1867, pp. V–VI: 'L = Leiden … Vossii Q. 20', 'A = Leiden … Vossii Q. 29', 'B = Leiden … Bibl. Publ. no. 20' for the Epitome; p. X: 'L = Leiden … Cod. Vulcanii no. 93' for the Greek [checked] (text layer of the scan)"
+      ],
+      "fix_ru": "(добавить во вступление) Сиглы. Рукописи эпитомы у Цахера: H, L, A, B, C, D, E. Полный Валерий: Туринский палимпсест (Va у Цахера, T у Кюблера), Амброзианский кодекс (Vb, A), Парижская рукопись (Vc, P). Греческий роман: A (α), L, B, C (β).",
+      "fix_en": "(add to the introduction) Sigla. Epitome manuscripts in Zacher: H, L, A, B, C, D, E. Full Valerius: Turin palimpsest (Zacher’s Va, Kübler’s T), Ambrosianus (Vb, A), Paris manuscript (Vc, P). Greek Romance: A (α), L, B, C (β).",
+      "confidence": "high",
+      "second_pass": "confirmed"
+    },
+    {
+      "id": "F20",
+      "unit": "ch10",
+      "where": "ru",
+      "severity": "minor",
+      "kind": "error",
+      "category": "inconsistency",
+      "original": "tricliniumque penetrat (ch. 10); inruens triclinium regis (ch. 20)",
+      "quote": "проникает в пиршественный зал",
+      "problem": "The same word triclinium, both times the dining hall of the same palace, is \"пиршественный зал\" in ch. 10 and \"триклиний\" in ch. 20 (\"ворвавшись в царский триклиний\"). The glossary gives \"триклиний\" as the form; the English has \"dining hall\" in both places. The two scenes (Nectanebo’s and Alexander’s entry into Philip’s feast) lose a verbal link that the Latin has.",
+      "evidence": [
+        "Lewis & Short, s.v. triclinium [checked]: \"a room for eating in, a dining-room, supper-room\"",
+        "Glossary [checked]: \"триклиний (пиршественный зал) | dining hall\"; ch. 20 ru \"ворвавшись в царский триклиний\""
+      ],
+      "fix_ru": "проникает в триклиний",
+      "fix_en": "",
+      "confidence": "high",
+      "second_pass": "confirmed"
+    },
+    {
+      "id": "F21",
+      "unit": "ch10",
+      "where": "both",
+      "severity": "minor",
+      "kind": "editor",
+      "category": "name-term",
+      "original": "Interim agebat Philippus cum muliere coniugaliter",
+      "quote": "Филипп жил с женщиной как супруг",
+      "problem": "mulier is here Philip’s wife, and coniugaliter says that he lived with her as married people do. With \"с женщиной\" (EN \"lived with the woman as husband and wife\") the sentence sounds as if the king lived with some unmarried woman, the opposite of what is meant. In narrative \"женщина / the woman\" for Olympias is tolerable where she is spoken of alone (chs. 7, 9, 12, 14), but not in a sentence about the marriage itself.",
+      "evidence": [
+        "Lewis & Short, s.v. mulier [checked]: \"In partic., a wife, opp. to a maid\"",
+        "Georges, s.v. mulier, zeno.org/Georges-1913 [checked]: \"insbes. … das Eheweib, die Ehefrau, Frau\"",
+        "Latin, ch. 10 [checked]: the next sentence but one has \"coniugem acrius increpanti\" of the same person"
+      ],
+      "fix_ru": "Филипп жил с женой в супружестве",
+      "fix_en": "Philip lived with his wife in wedlock",
+      "confidence": "medium",
+      "second_pass": "confirmed"
+    },
+    {
+      "id": "F22",
+      "unit": "ch10",
+      "where": "note n18",
+      "severity": "minor",
+      "kind": "editor",
+      "category": "note-fact",
+      "original": "[clementius]",
+      "quote": "from where it probably intruded here",
+      "problem": "'Probably' is not supported. The Epitome's own ch. 6, which has the same serpent, lacks the word, so a scribe would have had to know the full Valerius. And the oldest manuscript, H (9th c.), has 'dementius' at this place, which is hardly anything but a misreading of 'clementius' (cl/d); so the word is attested in H as well as in B and may be original. Same in the Russian («откуда оно, вероятно, и попало сюда»).",
+      "evidence": [
+        "Zacher 1867, p. 13 app., page image: 'clementius B. dementius H. fehlt LADEVc.' [checked]",
+        "Zacher 1867, p. 8 (Epitome 1,6), page image: 'superveniet draco reptabundus', without clementius [checked]",
+        "Kübler 1888, p. 5, ll. 17–18: 'draco clementius reptabundus' [checked] (text layer of the scan)"
+      ],
+      "fix_ru": "откуда оно, возможно, и попало сюда; впрочем, «dementius» в H — скорее всего, испорченное «clementius», так что слово может быть и исконным",
+      "fix_en": "from where it may have come here; but ‘dementius’ in H is most likely a misreading of ‘clementius’, so the word may also be original",
+      "confidence": "medium",
+      "second_pass": "modified"
+    },
+    {
+      "id": "F23",
+      "unit": "ch11",
+      "where": "both",
+      "severity": "minor",
+      "kind": "editor",
+      "category": "construal",
+      "original": "super re visa sciscitans illum. At ille percunctatus respondit",
+      "quote": "He, having made inquiry, replied",
+      "problem": "The king has just questioned the diviner ('sciscitans illum'), and 'At ille percunctatus respondit' follows at once: 'he, being asked, replied'. The passive use of percontatus is attested. The published version (also in Russian: 'Тот, расспросив [обо всём], ответил') takes it as deponent and has the diviner ask in his turn, of which nothing is said; the Russian needs a supplement to make this work. The deponent is grammatically possible, so this is a question for the editor. Neither Julius Valerius nor the Greek has the word.",
+      "evidence": [
+        "Lewis & Short s.v. perconto [checked]: 'percontor, ātus, in pass. signif.: de ovium dentibus opiliones percontantur, are questioned', Gell. 16, 6, 11; 'percontato pretio, App. M. 1, p. 113, 14'",
+        "Georges s.v. perconto [checked]: 'im Passiv de ovium dentibus opiliones percontantur, Gell.: percontato pretio, Apul.'",
+        "Julius Valerius 1,11, Kuebler p. 10 [checked]: the king 'aperit rem visitatam', Antipho 'infit regem docere'; no question by the diviner",
+        "Ps.-Callisthenes α 1.11, Kroll p. 11 [checked]: ὁ δὲ πρὸς τοῦτο εἶπεν"
+      ],
+      "fix_ru": "Тот на расспросы ответил",
+      "fix_en": "He, being questioned, replied",
+      "confidence": "medium",
+      "second_pass": "confirmed"
+    },
+    {
+      "id": "F24",
+      "unit": "ch12",
+      "where": "note n22",
+      "severity": "minor",
+      "kind": "editor",
+      "category": "note-fact",
+      "original": "gallus et semivir erit qui nascetur",
+      "quote": "Valerius, and the epitome after him, reduce it to three short utterances; Kroll connects the ‘gallus and half-man’ with the reference to castration in the Greek.",
+      "problem": "(1) The note credits the shortening to Valerius. Kroll says that the chapter is much shortened in β and the Armenian too, and that in all three Nectanebo's speech is broken twice by narrative; so the short form most likely stood in Valerius' Greek source. (2) Kroll does not mention castration: he attaches Valerius' words to l. 12, the corrupt words for the child of that hour. The castration in the story of Kronos (ll. 9–10) belongs to the same hour, but the link is the note's own inference and should be marked as such. (3) 'Partly in verse' («частью в стихах») is not said on the cited pages of Kroll and needs a source. Russian: «У Валерия, а за ним и в эпитоме она сведена к трём коротким репликам; «галла и полумужа» Кролль сближает с упоминанием оскопления в греческом тексте».",
+      "evidence": [
+        "Kroll 1926, p. 12 app., page image: 'caput valde contractum in B′ Arm. Val., in quibus oratio Nectanebi bis narratione interrumpitur' [checked]",
+        "Kroll 1926, p. 12, text ll. 9–12 and app. to l. 12, page image: 'Huc traho Val. gallus et semivir erit qui nascetur (cf. B′)' [checked]",
+        "Kroll 1926, pp. 12–13 with app., page images: no statement about verse [checked]"
+      ],
+      "fix_ru": "У Валерия, как и в β и в армянской версии, она сведена к коротким репликам, прерываемым рассказом; эпитома следует Валерию. «Галла и полумужа» Кролль относит к испорченным греческим словам о ребёнке, рождённом в час Кроноса (с. 12, стк. 12); чуть выше там говорится об оскоплении.",
+      "fix_en": "In Valerius, as in β and the Armenian version, it is reduced to short utterances broken up by narrative; the Epitome follows Valerius. Kroll refers the ‘gallus and half-man’ to the corrupt Greek words about the child born at the hour of Kronos (p. 12, l. 12); a castration is mentioned just before.",
+      "confidence": "high",
+      "second_pass": "modified"
+    },
+    {
+      "id": "F25",
+      "unit": "ch13",
+      "where": "note n25",
+      "severity": "minor",
+      "kind": "error",
+      "category": "note-fact",
+      "original": "musicus Alcippus, geometricae Menecles, oratoriae Anaximenes",
+      "quote": "In Valerius (and likewise in the Greek α) the teachers are named with their places of origin: Alcippus of Lemnos, Menecles of the Peloponnese, Anaximenes son of Aristocles of Lampsacus",
+      "problem": "The bracket and the list together say that α has these three men. It has only the first. In α the geometer is Menippus of the Peloponnese and the rhetorician Aristomenes of Athens; Anaximenes son of Aristocles of Lampsacus comes from Valerius, β and the Armenian. Only the habit of naming the home town is common to both. Same in the Russian («так и в греческом α»).",
+      "evidence": [
+        "Kroll 1926, p. 14, ll. 6–8, page image: μουσικῆς δὲ Λήμνιος Ἄλκιππος, γεωμετρίας Πελοποννήσιος Μένιππος, ῥητορικοῦ δὲ λόγου Ἀθηναῖος Ἀριστομένης; app. to l. 7: 'scr. Ἀναξιμένης Ἀριστοκλέους Λαμψακηνὸς ex Arm. B′ Val.' [checked]",
+        "Kübler 1888, p. 12, ll. 25–28 [checked] (text layer of the scan)"
+      ],
+      "fix_ru": "У Валерия учителя названы с указанием родины: Алкипп — лемносец, Менекл — пелопоннесец, Анаксимен, сын Аристокла, — из Лампсака (в греческом α родина тоже указана, но геометр там Менипп, а ритор — афинянин Аристомен)",
+      "fix_en": "In Valerius the teachers are named with their places of origin: Alcippus of Lemnos, Menecles of the Peloponnese, Anaximenes son of Aristocles of Lampsacus (the Greek α also gives places of origin, but there the geometer is Menippus and the rhetorician Aristomenes of Athens)",
+      "confidence": "high",
+      "second_pass": "confirmed"
+    },
+    {
+      "id": "F26",
+      "unit": "ch13",
+      "where": "both",
+      "severity": "minor",
+      "kind": "editor",
+      "category": "construal",
+      "original": "philosophiae Aristoteles ille Milesius. Erat quidem ille ad omnes litteras peritus, et sibi quisque ludus imperiale quiddam erat meditamentum.",
+      "quote": "He was indeed skilled in all letters",
+      "problem": "'Ille' is Alexander, but in both versions the sentence follows directly on Aristotle (Russian: 'философии — тот самый Аристотель «Милетский». Он был сведущ во всех науках'), so that 'he' is read as the philosopher until the next clause. The rendering is not wrong, but the reference has to be guessed; in ch. 14 the page supplies names in brackets in just such cases.",
+      "evidence": [
+        "Julius Valerius 1,13, Kuebler p. 13 [checked]: 'Igitur ad Alexandrum mens recurrat. Erat quidem ille ad omnes litteras iam peritus, et sibi quisque ludus in puero imperiale aliquid fuerat meditamentum'; the epitomator cut the words that made the reference clear"
+      ],
+      "fix_ru": "[Александр] был сведущ во всех науках",
+      "fix_en": "[Alexander] was indeed skilled in all letters",
+      "confidence": "high",
+      "second_pass": "confirmed"
+    },
+    {
+      "id": "F27",
+      "unit": "ch13",
+      "where": "note n24",
+      "severity": "minor",
+      "kind": "editor",
+      "category": "note-fact",
+      "original": "et si equi fuisse Laomedonti eiusmodi praedicantur",
+      "quote": "So the Pegasus comparison goes back to the Greek source, and the mention of Laomedon probably does too",
+      "problem": "The reasoning is good and is supported by Raabe's Greek retroversion of the Armenian, but the note does not tell the reader that it departs from Kroll, whom it cites here: his apparatus records the clause on Laomedon as an addition of Valerius ('Val. qui add.'), and quotes from the Armenian only Pegasus and Arion. Kroll's apparatus also gives the king's own grooms for β and the Armenian, so 'in Valerius the horse is brought by Philip's own grooms' is not peculiar to Valerius either. Same in the Russian («а упоминание Лаомедонта, по-видимому, тоже»).",
+      "evidence": [
+        "Kroll 1926, p. 14 app. to ll. 14–15, page image: 'ἱπποφορβίας B′ Val. Arm.' … 'in B′ Arm. equisones oratione directa utuntur, dicentes equum κάλλει (καὶ τάχει add. Arm.) διαφέροντα τοῦ Πηγάσου … cf. Val. qui add.: et si equi fuisse Laomedontis eiusmodi praedicantur' [checked]",
+        "Armenian text, Venice 1842, p. 16, § 31, and Raabe 1896, p. 9 with n. 3: ὑπὸ Λαομέδοντος ἀγόμενον, with reference to Il. 23, 345 ff., page images [checked]"
+      ],
+      "fix_ru": "а упоминание Лаомедонта, по-видимому, тоже (так и у Раабе, 1896, с. 9), хотя Кролль считает его добавлением Валерия. Конюхи Филиппа вместо правителей Каппадокии есть уже в β и в армянской версии",
+      "fix_en": "and the mention of Laomedon probably does too (so also Raabe 1896, p. 9), although Kroll records it as an addition of Valerius. Philip’s own grooms, instead of the rulers of Cappadocia, are already in β and the Armenian version",
+      "confidence": "high",
+      "second_pass": "confirmed"
+    },
+    {
+      "id": "F28",
+      "unit": "ch14",
+      "where": "en",
+      "severity": "minor",
+      "kind": "error",
+      "category": "mistranslation",
+      "original": "Conquerendum tibi erat de arte, quam noveras.",
+      "quote": "You ought to have complained about the art that you had known.",
+      "problem": "The perfect tenses of nosco have present sense (novi 'I know'), so noveras is 'you knew', not 'you had known'. The English suggests a skill once possessed and since lost, which spoils the taunt: the art he has right now did not warn him. The Russian ('которое ты знал') is right.",
+      "evidence": [
+        "Lewis & Short s.v. nosco [checked]: 'Tempp. perf., to have become acquainted with, to have learned, to know: si me novisti minus ...', 'Lepidum pulchre noram, Cic. Fam. 10, 23, 1'",
+        "Julius Valerius 1,14, Kuebler p. 15 [checked]: 'Conquerendum igitur tibi est de arte ista, quam noveras' (the same form after a present, so no reference to an earlier past)"
+      ],
+      "fix_ru": "",
+      "fix_en": "You ought to have complained about the art that you knew.",
+      "confidence": "high",
+      "second_pass": "confirmed"
+    },
+    {
+      "id": "F29",
+      "unit": "ch15",
+      "where": "note n28",
+      "severity": "minor",
+      "kind": "error",
+      "category": "note-fact",
+      "original": "",
+      "quote": "Since his horse in ch. 13 is unnamed, the name Bucephalus is first heard in the oracle itself",
+      "problem": "Reads as an effect of the abridgement. In Valerius it is the same: the horse has no name in 1,13 and is first called Bucephalus in the oracle, 1,15. The Russian («В гл. 13 конь у него безымянный») makes the false contrast plainer still.",
+      "evidence": [
+        "Kübler 1888, pp. 13–14 (1,13, no name) and p. 16 (1,15, oracle) [checked] (text layer of the scan)"
+      ],
+      "fix_ru": "Как и у Валерия, в гл. 13 конь ещё безымянный, и имя Буцефал впервые звучит в самом оракуле",
+      "fix_en": "As in Valerius, the horse is still unnamed in ch. 13, and the name Bucephalus is first heard in the oracle itself",
+      "confidence": "high",
+      "second_pass": "confirmed"
+    },
+    {
+      "id": "F30",
+      "unit": "ch15",
+      "where": "en",
+      "severity": "minor",
+      "kind": "editor",
+      "category": "inconsistency",
+      "original": "Philippus Delphos mittit … responsumque accepit",
+      "quote": "sent to Delphi and received an answer in these terms",
+      "problem": "The English treats the historic present in two ways. In chs. 4–14 it is often kept (\"he brings out a board\", \"Nectanebo searches for herbs\", \"the king orders Antiphon … to be summoned\", \"throws him headlong\"). From ch. 15 to ch. 47 every narrative present is turned into a past: mittit \"sent\" (15), educit, circumducit \"led\", \"rode\" (17), resalutat \"did not return\" (18), discumbit \"reclined\" (20), procumbit \"fell down\" (21), denegant \"refused\" (35), praeficit \"set\" (36), capessunt \"took to flight\" (41), scribit \"wrote\" (42), mittunt \"sent\" (47). The Latin does not change its manner at ch. 15, and the Russian keeps the present throughout. The break reads like a change of translator. Either way is good English; one should be chosen for the whole book.",
+      "evidence": [
+        "Latin and English compared chapter by chapter [checked]; e.g. ch. 14 \"praecipitat\" = \"throws him headlong\", ch. 17 \"animal educit … tergum quadrupedis insultat\" = \"led the animal out … leapt onto the beast’s back\"",
+        "Russian of the same places [checked]: ch. 15 \"посылает в Дельфы и получает\", ch. 17 \"выводит животное … вскакивает\""
+      ],
+      "fix_ru": "",
+      "fix_en": "sends to Delphi and receives an answer in these terms",
+      "confidence": "high",
+      "second_pass": "confirmed"
+    },
+    {
+      "id": "F31",
+      "unit": "ch17",
+      "where": "ru",
+      "severity": "minor",
+      "kind": "editor",
+      "category": "language-ru",
+      "original": "quem ob vehementiam et saevitudinem dentium hactenus claudi rex pater iussit",
+      "quote": "велел до сих пор держать взаперти",
+      "problem": "In Russian 'до сих пор' does not combine with the perfective 'велел' and a bare infinitive: the reader takes it as 'ordered to go on keeping' or stumbles. The sense is that by the king's order the horse has been kept locked up until now.",
+      "evidence": [
+        "Zacher 1867, p. 21 [checked]: 'hactenus claudi rex pater iussit'; the same words in Julius Valerius 1,17, Kuebler p. 19 [checked]"
+      ],
+      "fix_ru": "до сих пор велит держать взаперти",
+      "fix_en": "",
+      "confidence": "medium",
+      "second_pass": "confirmed"
+    },
+    {
+      "id": "F32",
+      "unit": "ch18",
+      "where": "both",
+      "severity": "minor",
+      "kind": "editor",
+      "category": "omission",
+      "original": "petiit ut sibi Pisas adire liceret gratia quadrigis certandi",
+      "quote": "позволить ему отправиться в Пису",
+      "problem": "Neither the text nor the notes on chs. 18–19 say that Pisa in Elis is the place of the Olympic games, although the introduction speaks of 'the contest at Olympia' and the glossary knows it («Писа (Олимпия)»). In English 'asked to be allowed to go to Pisa' will be read as the Italian city, the more so since Alexander does go to Italy in ch. 29. One clause in note n32 or n33 is enough.",
+      "evidence": [
+        "Published units ch18 and ch19 with notes n32–n34, introduction and glossary entry 'Pisae; Elis' [checked]",
+        "Lewis & Short s.v. Pisa: 'a city of Elis, on the Alpheus, near which the Olympic games were celebrated' [checked]",
+        "Kübler 1888, pp. 22–23 (1,19): the priest of Olympian Zeus at the contest [checked] (text layer of the scan)"
+      ],
+      "fix_ru": "(добавить к схолии 32) Писа — город в Элиде близ Олимпии; речь идёт об Олимпийских играх.",
+      "fix_en": "(add to note 32) Pisa is a town in Elis close to Olympia; the Olympic games are meant.",
+      "confidence": "high",
+      "second_pass": "modified"
+    },
+    {
+      "id": "F33",
+      "unit": "ch18",
+      "where": "note n32",
+      "severity": "minor",
+      "kind": "error",
+      "category": "inconsistency",
+      "original": "",
+      "quote": "у Винцента из Бове",
+      "problem": "Uniformity: names and terms that differ from one part of the page to another. (1) Vincent of Beauvais is «Винцент» in n32 but «Винсент» in the introduction. (2) The nurse's Greek name is 'Lanice' in n25 but 'Lanike' in the glossary. (3) The work is 'the Epitome' in the introduction and in n5 and n31–n69, but 'the epitome' in n1, n9–n27 and n71; likewise 'the Romance' (introduction, n15) and 'the romance' (n38, n68, n71). (4) The recension of the Greek is «редакция» in the introduction but «рецензия β» in n39. (5) n39 writes «α 1,22» where all the other notes write «α 1.22». (6) Angelo Mai is «Май» in the introduction but «Маи» in n59. Each is a trifle; together they show that the two halves of the notes were not brought to one form.",
+      "evidence": [
+        "All notes, introduction and glossary, ru and en, searched for these words [checked]"
+      ],
+      "fix_ru": "(1) у Винсента из Бове; (4) «редакция β»; (5) «α 1.22»; (6) в схолии 59: «на печатный текст Мая», «ошибся ли Май»",
+      "fix_en": "(2) glossary: Lanice (Λανίκη); (3) the Epitome, the Romance throughout",
+      "confidence": "high",
+      "second_pass": "modified"
+    },
+    {
+      "id": "F34",
+      "unit": "ch19",
+      "where": "en",
+      "severity": "minor",
+      "kind": "editor",
+      "category": "inconsistency",
+      "original": "corona redimitus repatriat Macedoniam",
+      "quote": "returned home to Macedonia crowned with the wreath",
+      "problem": "The victor’s corona is a \"crown\" in ch. 18 (\"out of desire for the crown\"), in ch. 20 (\"wearing his crown\", \"moved the crown onto his father’s head\") and in ch. 47, and the glossary has \"victor’s crown\", but in ch. 19 it is \"the wreath\". It is one and the same object in three successive chapters, and an English reader will take the wreath of ch. 19 and the crown of ch. 20 for two things. (The Russian has \"венок\" in all these places.)",
+      "evidence": [
+        "Lewis & Short, s.v. corona [checked]: \"a garland, chaplet, wreath … As emblem of royalty, a crown\"",
+        "Glossary [checked]: \"quadrigae; corona … victor’s crown\"; chs. 18, 20 and 47 en [checked]"
+      ],
+      "fix_ru": "",
+      "fix_en": "returned home to Macedonia wearing the victor’s crown",
+      "confidence": "high",
+      "second_pass": "modified"
+    },
+    {
+      "id": "F35",
+      "unit": "ch22",
+      "where": "en",
+      "severity": "minor",
+      "kind": "error",
+      "category": "mistranslation",
+      "original": "Quamvis enim ipsa clam habeas quid commerueris",
+      "quote": "you yourself keep secret what you have deserved",
+      "problem": "'Commereo' here has its bad sense, 'to be guilty of, to commit (a fault)': Olympias hides what she did wrong, not what she has deserved (a penalty). The same verb a few lines earlier (Quid enim uterque commeruimus) is rightly rendered 'how have we both offended'. As it stands the English says something else and the next words ('of which you have me as witness') lose their point. The Russian ('чем ты это заслужила', by what you deserved it) is acceptable.",
+      "evidence": [
+        "Georges 1913, s.v. commereo II 'begehen, verschulden', with 'quid commerui aut peccavi?' Ter. (zeno.org) [checked]",
+        "Greek alpha 1.22, Kroll p. 22, ll. 8-9: εἰ γὰρ ἐκεῖνον λανθάνει τὸ ἁμάρτημα, ἀλλ᾽ ἐγὼ μέντοι ἔλεγχός σοι ἔσομαι ('the sin') [checked]",
+        "Zacher p. 25, ll. 2-4 [checked]"
+      ],
+      "fix_ru": "",
+      "fix_en": "you yourself keep secret what wrong you have done",
+      "confidence": "high",
+      "second_pass": "confirmed"
+    },
+    {
+      "id": "F36",
+      "unit": "ch22",
+      "where": "en",
+      "severity": "minor",
+      "kind": "error",
+      "category": "language-en",
+      "original": "cuius memet testem habes, qui tibi suadeo, ut te reddas marito",
+      "quote": "of which you have me as witness — I who urge you to return to your husband",
+      "problem": "The apposition is broken: \"me\" (object) is taken up by \"I who urge\", which then hangs without a verb. The Latin relative clause \"qui tibi suadeo\" depends directly on \"memet\".",
+      "evidence": [
+        "Latin, ch. 22 [checked]"
+      ],
+      "fix_ru": "",
+      "fix_en": "of which I am the witness, I who urge you to return to your husband",
+      "confidence": "high",
+      "second_pass": "confirmed"
+    },
+    {
+      "id": "F37",
+      "unit": "ch22",
+      "where": "both",
+      "severity": "minor",
+      "kind": "editor",
+      "category": "inconsistency",
+      "original": "Quaeso, mi mater, ne movearis super his, quae in te rex maritus egerat",
+      "quote": "не гневайся на то, что сделал против тебя царь, твой муж",
+      "problem": "The Russian speaks of anger, the English of distress ('do not be troubled about what the king your husband has done against you'). 'Moveri' by itself is neutral (to be stirred, upset); the Greek source has 'do not be indignant', which supports the Russian. The two versions should say the same thing.",
+      "evidence": [
+        "Greek alpha 1.22, Kroll p. 22, l. 7: Μὴ ἀγανάκτει μῆτερ ἐπὶ τοῖς γενομένοις σοι ὑπὸ Φιλίππου [checked]",
+        "Georges 1913, s.v. moveo, 'jmd. geistig erregen', passive 'einen Eindruck erleiden' (zeno.org) [checked]"
+      ],
+      "fix_ru": "",
+      "fix_en": "do not be angry at what the king your husband has done against you",
+      "confidence": "medium",
+      "second_pass": "confirmed"
+    },
+    {
+      "id": "F38",
+      "unit": "ch24",
+      "where": "note n43",
+      "severity": "major",
+      "kind": "error",
+      "category": "note-fact",
+      "original": "Qui cum per internuntios adtemptaret et mulier consentiret, scilicet ut deserto Philippo ad illum transnuberet",
+      "quote": "Сходная порча есть в Амброзианском кодексе Валерия: там «idque» вместо «neque id» (аппарат Кюблера).",
+      "problem": "The note leaves out the decisive fact, which stands in the same apparatus one entry earlier. The Ambrosianus of Valerius has not merely 'a similar corruption' (English: 'A similar corruption is in the Ambrosian manuscript of Valerius, which reads ‘idque’ for ‘neque id’'): it has the very words of the Epitome, 'et mulier consentiret, ut … transnuberet', and then 'idque' for 'neque id'. In that manuscript Olympias consents and Pausanias gets his wish. The reader must think that the consent arose in the Epitome, whereas the epitomator reproduces a text of Valerius that already had it. The introduction has the same misjudgement: it gives 'suddenly “consents”' as an example of how the cuts change the meaning, with 'a similar corruption occurs in one manuscript of the full Valerius'; the change of meaning is not due to the cuts.",
+      "evidence": [
+        "Kübler 1888, p. 27, apparatus to l. 19, page image: 'ecquid T. et quid P. et A. consentiret, ut — transnuberet A.'; to l. 20: 'neque id P. Mai². idque A.' [checked]",
+        "Zacher 1867, p. 26, apparatus to l. 13, page image: 'et mulier HLABDE Mai ed. Fcf. adtemptasset ecquid mulier Mai ed. Rom.' [checked]",
+        "Kroll 1926, p. 23, l. 16, page image: οὐ κατένευσεν ἡ Ὀλυμπιὰς ἐν τούτῳ [checked]"
+      ],
+      "fix_ru": "То же самое стоит в Амброзианском кодексе самого Валерия: «et mulier consentiret, ut… transnuberet», а дальше «idque» вместо «neque id» (аппарат Кюблера). Значит, эпитоматор не изменил рассказ, а повторил уже испорченный текст Валерия; верное «ecquid» сохранил Туринский палимпсест. (Во вступлении вместо «сходная порча есть и в одной из рукописей полного Валерия»: «но это не вина эпитоматора: так стоит уже в Амброзианской рукописи полного Валерия».)",
+      "fix_en": "The same words stand in the Ambrosian manuscript of Valerius itself: ‘et mulier consentiret, ut … transnuberet’, followed by ‘idque’ for ‘neque id’ (Kübler’s apparatus). So the epitomator did not change the story but repeated a text of Valerius that was already corrupt; the Turin palimpsest keeps the correct ‘ecquid’. (In the introduction, for ‘a similar corruption occurs in one manuscript of the full Valerius’: ‘but this is not the epitomator’s doing: the Ambrosian manuscript of the full Valerius already has it’.)",
+      "confidence": "high",
+      "second_pass": "modified"
+    },
+    {
+      "id": "F39",
+      "unit": "ch35",
+      "where": "note n53",
+      "severity": "minor",
+      "kind": "error",
+      "category": "reference",
+      "original": "σάτυρος … σὰ Τύρος",
+      "quote": "The ‘sa-Tyros’ pun (σάτυρος → σὰ Τύρος, ‘Tyre is yours’) is Plutarch’s (Alex. 24.8–9)",
+      "problem": "The Greek words are not Plutarch's. In Plutarch the seers divide the name and say \"σὴ γενήσεται Τύρος\" (\"Tyre will be yours\"). The form σὰ Τύρος, printed in the note as Plutarch's, is in Artemidorus 4.24, who gives the interpretation to Aristander; Kroll's apparatus, too, writes it without naming Plutarch. RU has the same error.",
+      "evidence": [
+        "Plutarch, Alexander 24.5 Loeb/Perseus (= 24.8–9 Teubner): \"οἱ δὲ μάντεις τοὔνομα διαιροῦντες οὐκ ἀπιθάνως ἔφασαν αὐτῷ· σὴ γενήσεται Τύρος\" [checked]",
+        "Artemidorus 4.24 (ed. Pack): \"τὸ γὰρ ‘Σάτυρος’ ὄνομα εἰς τὸ ‘σὰ Τύρος’ διαλαβὼν\" (Aristander) [checked]",
+        "Kroll 1926, p. 40, apparatus to l. 8: \"unum ad satyrum pertinens (σὰ Τύρος)\" [checked]"
+      ],
+      "fix_ru": "Игра «са-Тирос» (σάτυρος → σὰ Τύρος, «Тир твой») в этом виде — у Артемидора (4, 24), который приписывает толкование Аристандру; у Плутарха (Alex. 24, 8–9) прорицатели, разделив слово, говорят «σὴ γενήσεται Τύρος» («твоим будет Тир»)",
+      "fix_en": "The ‘sa-Tyros’ pun (σάτυρος → σὰ Τύρος, ‘Tyre is yours’) has this form in Artemidorus (4.24), who ascribes the interpretation to Aristander; in Plutarch (Alex. 24.8–9) the seers divide the word and say ‘σὴ γενήσεται Τύρος’ (‘Tyre will be yours’)",
+      "confidence": "high",
+      "second_pass": "confirmed"
+    },
+    {
+      "id": "F40",
+      "unit": "ch35",
+      "where": "ru",
+      "severity": "minor",
+      "kind": "error",
+      "category": "name-term",
+      "original": "missisque internuntiis litteras eis huiuscemodi iussit deferri",
+      "quote": "отправив посредников",
+      "problem": "The internuntii here are messengers who carry Alexander’s ultimatum; three sentences later the Latin itself calls them \"legatos\" (RU \"послов\"). \"Посредники\" in Russian are mediators between two parties, which these are not. The word fits ch. 24, where go-betweens approach Olympias, but not here. The English distinguishes the two places correctly (\"go-betweens\" in ch. 24, \"messengers\" in ch. 35).",
+      "evidence": [
+        "Lewis & Short, s.v. internuntius [checked]: \"a mediator, messenger, go-between\"",
+        "Georges, s.v. internuntius, zeno.org/Georges-1913 [checked]: \"Zwischenträger … Unterhändler … Bote, Botin, Vermittler\"",
+        "Iul. Val., ed. Kübler, same episode (scan text) [checked]: \"Missis igitur internuntiis litteras dat Tyriis perferendas\"; Kübler’s text also uses internuntios for the Persian envoys of the ch. 37 episode (\"corripi internuntios iubet crucibusque subfigi\")"
+      ],
+      "fix_ru": "отправив посланцев",
+      "fix_en": "",
+      "confidence": "high",
+      "second_pass": "confirmed"
+    },
+    {
+      "id": "F41",
+      "unit": "ch35",
+      "where": "note n53",
+      "severity": "minor",
+      "kind": "error",
+      "category": "reference",
+      "original": "",
+      "quote": "Kroll, p. 40, app. к стр. 8",
+      "problem": "In Russian \"стр.\" is the usual abbreviation of \"страница\", so this sends the reader to page 8. Line 8 is meant (EN \"app. to l. 8\"). The other Russian notes write \"с. 3, к строкам 10–18\" (n5) and give the editor’s name in Russian.",
+      "evidence": [
+        "English of n53 [checked]: \"Kroll, p. 40, app. to l. 8\"; n5 ru [checked]"
+      ],
+      "fix_ru": "Кролль, с. 40, аппарат к строке 8",
+      "fix_en": "",
+      "confidence": "high",
+      "second_pass": "confirmed"
+    },
+    {
+      "id": "F42",
+      "unit": "ch37",
+      "where": "en",
+      "severity": "minor",
+      "kind": "error",
+      "category": "language-en",
+      "original": "quae arrogantiae quidem vanitatisque habent testimonium, non confidentiae probationem",
+      "quote": "They bear witness to arrogance and vanity, not proof of confidence.",
+      "problem": "The second member has no verb that fits it: one cannot \"bear proof\", so the sentence reads as \"bear witness … not to proof of confidence\". The Latin has one verb for two parallel objects (\"habent testimonium … probationem\"). The Russian solves it with two verbs («свидетельствуют … а вовсе не доказывают»).",
+      "evidence": [
+        "Latin, ch. 37 [checked]"
+      ],
+      "fix_ru": "",
+      "fix_en": "They give evidence of arrogance and vanity, not proof of confidence.",
+      "confidence": "high",
+      "second_pass": "confirmed"
+    },
+    {
+      "id": "F43",
+      "unit": "ch38",
+      "where": "note n59",
+      "severity": "minor",
+      "kind": "error",
+      "category": "inconsistency",
+      "original": "consitum",
+      "quote": "в Миланской рукописи Валерия",
+      "problem": "This is the manuscript that notes n40, n43, n51 and n68 call \"Амброзианский кодекс\" (EN \"the Ambrosianus\", \"the Ambrosian manuscript\"): Milan, Ambrosiana, P. 49 sup., Zacher’s Vb. Under two names in one set of notes it looks like two manuscripts. The English has the same split (\"the Milan manuscript of Valerius\").",
+      "evidence": [
+        "Zacher 1867, p. IX, page image: 'Vb = Mailand, Ambrosiana, Part. sup. P. 49' [checked]",
+        "Zacher 1867, p. 31, apparatus: 'hisce viribus consitum Vb.' [checked] (text layer of the scan)",
+        "Notes n40, n43, n51, n68 of the published page [checked]"
+      ],
+      "fix_ru": "в Амброзианском кодексе Валерия",
+      "fix_en": "in the Ambrosianus of Valerius",
+      "confidence": "high",
+      "second_pass": "confirmed"
+    },
+    {
+      "id": "F44",
+      "unit": "ch39",
+      "where": "both",
+      "severity": "minor",
+      "kind": "error",
+      "category": "mistranslation",
+      "original": "Boni igitur consulas, et quam primum cum exercitu potentissimo eidem obviabis",
+      "quote": "Прими же это благосклонно и как можно скорее выступи против него с могущественнейшим войском",
+      "problem": "The dictionary sense of 'boni consulere' ('take in good part') is not its sense in Valerius and his epitomator, who use it as a formula of advice, 'act rightly, be well advised, you will do well to ...', followed by the action advised. Here it renders Greek 'καλῶς οὖν ποιήσεις ... παραγενόμενος'. The satraps do not ask the king to take their words kindly; they tell him that he will do well to come at once. English: 'Take this, then, in good part, and as soon as possible go to meet him with a most powerful army'. The same formula recurs in ch. 46 (F49).",
+      "evidence": [
+        "Greek alpha 1.39, Kroll p. 44, ll. 13–14: καλῶς οὖν ποιήσεις ἐν τάχει παραγενόμενος [ἐν τάχει] μετὰ δυνάμεως πλείστης [checked]",
+        "The Epitome itself, II 1, Zacher p. 38, ll. 11–12: 'ut sciatis vos boni consulturos, si praeceptis nostris libenter operam commodetis' (you will be acting well if you obey; 'take in good part' is impossible) [checked]",
+        "Epitome II 6, Zacher p. 42, ll. 3–5: 'uti boni consulerent, et navibus derelictis armisque amissis amicitiae suae potius quam armorum caperent experimentum' [checked]",
+        "Valerius, Kübler 1888, 27,3; 31,27; 52,7; 63,8; 68,11; 81,8; 83,25; 85,9: in all eight places 'do well, act rightly' fits, 'take in good part' in none [checked] (text layer of the scan)",
+        "Georges 1913, s.v. consulo, 'boni consulere, für gut achten, gut aufnehmen' (the usual sense, which the published version follows) [checked]"
+      ],
+      "fix_ru": "Так что ты поступишь правильно, если как можно скорее выступишь против него с могущественнейшим войском",
+      "fix_en": "You will do well, then, to go to meet him as soon as possible with a most powerful army",
+      "confidence": "high",
+      "second_pass": "confirmed"
+    },
+    {
+      "id": "F45",
+      "unit": "ch39",
+      "where": "note n60",
+      "severity": "minor",
+      "kind": "error",
+      "category": "note-fact",
+      "original": "satrapas quidem et classem eius una cum nautis ponto submergere, militesque cunctos ferro vinctos ad rubri maris ulteriora transduci",
+      "quote": "Эпитоматор оставил только порку и пурпурную одежду",
+      "problem": "\"Only\" is not true (EN: \"The epitomator keeps only the thrashing and the purple robe\"). The Epitome also keeps the return to the mother, the order to sink the fleet, the order to send the soldiers in irons beyond the Red Sea, and the satraps' reply; the next note, n61, discusses the last three. The remark holds only for the treatment of the youth himself.",
+      "evidence": [
+        "Zacher 1867, pp. 32–33 (ch. 39): the clauses quoted above and \"At satrapae respondent regi talia …\" [checked]",
+        "Kübler 1888, p. 51, ll. 19–30: thrashing, purple, knucklebones and rattles, Persian tutor, fleet, soldiers, horses [checked]"
+      ],
+      "fix_ru": "Из того, что должно быть с самим юношей, эпитоматор оставил порку, пурпурную одежду и возвращение матери; приказ о флоте и войске и ответ сатрапов он сохранил в сокращении",
+      "fix_en": "Of what is to be done with the youth himself the epitomator keeps the thrashing, the purple robe and the return to his mother; the order about the fleet and the soldiers and the satraps’ reply he keeps in short form",
+      "confidence": "medium",
+      "second_pass": "confirmed"
+    },
+    {
+      "id": "F46",
+      "unit": "ch39",
+      "where": "both",
+      "severity": "minor",
+      "kind": "editor",
+      "category": "name-term",
+      "original": "militesque cunctos ferro vinctos ad rubri maris ulteriora transduci",
+      "quote": "переправить за Красное море",
+      "problem": "In ancient usage 'rubrum mare' also covers the Persian Gulf and the Indian Ocean, and it is there that the Persian king settled deported peoples. «За Красное море» / 'transported to the far side of the Red Sea' sends the modern reader to the sea between Egypt and Arabia. No note warns of this, although the glossary itself gives «Красное (Эритрейское) море». Also 'ulteriora' with a genitive is rendered 'the further parts of' in ch. 34 (Aegypti ulteriora), here 'beyond'.",
+      "evidence": [
+        "Georges 1913, s.v. ruber II A: 'rubrum mare, das Rote Meer, der Arabische u. Persische Meerbusen' [checked]",
+        "Greek alpha 1.39, Kroll p. 44, ll. 5-6: ἀναπέμψατε εἰς ἐρυθρὰν θάλασσαν οἰκῆσαι ('send them to the Red Sea to live there') [checked]",
+        "Herodotus 3.93 (Godley, LacusCurtius): the islands of 'the southern sea' where the king settles the people called 'removed' [checked]; the Greek there has ἐν τῇ Ἐρυθρῇ θαλάσσῃ [from memory]"
+      ],
+      "fix_ru": "переправить в дальние края Красного [Эритрейского] моря",
+      "fix_en": "transported to the further parts of the Red [Erythraean] Sea",
+      "confidence": "medium",
+      "second_pass": "confirmed"
+    },
+    {
+      "id": "F47",
+      "unit": "ch41",
+      "where": "note n64",
+      "severity": "minor",
+      "kind": "error",
+      "category": "note-fact",
+      "original": "amisso curru",
+      "quote": "так в греческом α 1.41 («τὸ μὲν ἅρμα καταλείψας», «оставив колесницу») и в другом, независимом переводе.",
+      "problem": "The note supports 'leaving the chariot' by 'another, independent translation' without saying whose, of what text or where. A reader cannot check it, it is missing from the source line, and it clashes with the introduction, which says that, as far as could be established, the Epitome has not been translated into a modern language before. An unnamed translation proves nothing about 'amisso curru' in any case; the Greek parallel is enough by itself. In the English the sentence also has no verb ('So the Greek α 1.41 (…) and another, independent translation.').",
+      "evidence": [
+        "Note n64, ru, en and source line: no translator, title or year [checked]",
+        "Introduction of the same page: 'the Epitome has not been translated into a modern language before' [checked]",
+        "Kroll 1926, p. 47 (α 1.41), page image: τὸ μὲν ἅρμα καταλείψας [checked]"
+      ],
+      "fix_ru": "так в греческом α 1.41 («τὸ μὲν ἅρμα καταλείψας», «оставив колесницу»).",
+      "fix_en": "The Greek α 1.41 has this sense (‘τὸ μὲν ἅρμα καταλείψας’, ‘leaving the chariot’).",
+      "confidence": "high",
+      "second_pass": "modified"
+    },
+    {
+      "id": "F48",
+      "unit": "ch42",
+      "where": "note n67",
+      "severity": "major",
+      "kind": "error",
+      "category": "note-fact",
+      "original": "peragrata omni Achaia multisque civitatibus adquisitis",
+      "quote": "«Achaia peragrata» есть у Валерия, но, как отмечает Цахер, нет в греческом тексте.",
+      "problem": "As it stands the statement is false (English: '‘Achaia peragrata’ is in Valerius but, as Zacher notes, not in the Greek'). Zacher's 'Fehlt im griechischen texte' holds only for the manuscripts he had at this place, LBC; he says himself, a few lines earlier, that a leaf of A is torn out here. In the text of α that the page uses throughout (Kroll 1.42) the march to Achaia, the many cities and the 170,000 men are there: Kroll restores them from the Armenian version, because the leaves of A are lost, and records that β omits exactly this passage. So Valerius most probably has Achaia from his Greek source and did not add it. Not critical, because the note is right about the surviving Greek manuscripts; but the reader is misled about α and about Valerius.",
+      "evidence": [
+        "Kroll 1926, p. 48, ll. 8–10 (α 1.42.4), page image: ἐπορεύθη εἰς τὴν Ἀχαΐαν· καὶ παραγενόμενος ἐκεῖ πολλὰς πόλεις ὑπέταξε, καὶ ἐκεῖθεν στρατιὰν συλλέξας μυριάδων ιζʹ [checked]",
+        "Kroll 1926, p. 48, apparatus: '9 Achaiam et sqq. ad 10 ιζʹ om. B′'; p. 47, apparatus to l. 13: leaves are lost in A, the text is supplied 'ex B′ Arm.' [checked]",
+        "Zacher 1867, p. 35, apparatus to l. 2: 'LBC. (in A ist hier ein blatt ausgerissen)'; to l. 5: 'Fehlt im griechischen texte' [checked]",
+        "Kübler 1888, p. 56, ll. 17–20, page image: 'Achaia peragrata multisque praeterea civitatibus receptis aut quaesitis etiam centum et septuaginta milia collegit' [checked]"
+      ],
+      "fix_ru": "Поход через Ахайю Валерий, по-видимому, взял из греческого источника. Помета Цахера «нет в греческом тексте» верна для рукописей LBC (β это место опускает); в A здесь утрачены листы, но Кролль восстанавливает рассказ по армянской версии: Александр «отправился в Ахайю», «покорил много городов» и собрал там 170 000 воинов (α 1.42, с. 48).",
+      "fix_en": "Valerius seems to have taken the march through Achaia from his Greek source. Zacher’s remark ‘not in the Greek text’ holds for the manuscripts LBC (β omits the passage); in A leaves are lost here, but Kroll restores the story from the Armenian version: Alexander ‘went to Achaia’, ‘subdued many cities’ and gathered 170,000 men there (α 1.42, p. 48).",
+      "confidence": "high",
+      "second_pass": "modified"
+    },
+    {
+      "id": "F49",
+      "unit": "ch46",
+      "where": "both",
+      "severity": "minor",
+      "kind": "error",
+      "category": "mistranslation",
+      "original": "Boni igitur consules, et ab hac tam sacrilega actione quiesces!",
+      "quote": "Прими же это благосклонно и отступись от столь святотатственного деяния!",
+      "problem": "The same formula as in ch. 39 (F44): not 'take this in good part' (English: 'Take this in good part, then, and desist from so sacrilegious a deed!') but 'do what is right, be well advised', joined to the action urged ('and desist'). The two futures (consules, quiesces) are parallel polite commands. In both Valerius and the Epitome the phrase has this sense wherever it occurs.",
+      "evidence": [
+        "Valerius I 52, Kübler p. 63, ll. 8–9: 'Boni igitur consules ac facesses ab hac tam sacrilega voluntate' [checked] (text layer of the scan)",
+        "Epitome II 1, Zacher p. 38, ll. 11–12: 'vos boni consulturos, si praeceptis nostris libenter operam commodetis' [checked]",
+        "Greek alpha 1.39 καλῶς οὖν ποιήσεις for the same Latin formula, Kroll p. 44, ll. 13–14 [checked]",
+        "The other places in Valerius: Kübler 27,3; 31,27; 52,7; 68,11; 81,8; 83,25; 85,9 [checked] (text layer of the scan)"
+      ],
+      "fix_ru": "Поступи же благоразумно и отступись от столь святотатственного деяния!",
+      "fix_en": "Do what is right, then, and desist from so sacrilegious a deed!",
+      "confidence": "high",
+      "second_pass": "modified"
+    },
+    {
+      "id": "F50",
+      "unit": "ch46",
+      "where": "note n68",
+      "severity": "minor",
+      "kind": "error",
+      "category": "note-fact",
+      "original": "invehitur Alexander Thebas eamque diripere festinat",
+      "quote": "убитых было больше шести тысяч, проданных в рабство — больше тридцати тысяч",
+      "problem": "The figures are given under Arrian 1.7–9 and Plutarch, Alexander 11. Arrian has no figures, and Plutarch's Greek says that those sold were \"about thirty thousand\"; only the dead were \"more than six thousand\". \"More than thirty thousand\" comes from the Loeb translation of Plutarch or from Diodorus 17.14.1, who speaks of captives and is not cited. EN has the same (\"more than thirty thousand sold as slaves\").",
+      "evidence": [
+        "Plutarch, Alexander 11.12 (11.6 in Perseus), Greek text: 'ἀπέδοτο τοὺς ἄλλους περὶ τρισμυρίους γενομένους· οἱ δὲ ἀποθανόντες ὑπὲρ ἑξακισχιλίους ἦσαν' [checked]",
+        "Diodorus 17.14.1 (Loeb translation): 'Over six thousand Thebans perished, more than thirty thousand were captured' [checked]",
+        "Arrian, Anabasis 1.8.8 and 1.9.9–10: slaughter and enslavement without numbers [checked]"
+      ],
+      "fix_ru": "убитых было больше шести тысяч, проданных в рабство — около тридцати тысяч",
+      "fix_en": "more than six thousand were killed and about thirty thousand sold as slaves",
+      "confidence": "high",
+      "second_pass": "confirmed"
+    },
+    {
+      "id": "F51",
+      "unit": "ch46",
+      "where": "ru",
+      "severity": "minor",
+      "kind": "error",
+      "category": "language-ru",
+      "original": "",
+      "quote": "Псевдо-Каллисфен α 1.46 and 1.46a",
+      "problem": "An English \"and\" stands in the Russian line of parallels above the chapter.",
+      "evidence": [
+        "parallels of ch. 46 [checked]"
+      ],
+      "fix_ru": "Псевдо-Каллисфен α 1.46 и 1.46a",
+      "fix_en": "",
+      "confidence": "high",
+      "second_pass": "confirmed"
+    },
+    {
+      "id": "F52",
+      "unit": "ch47",
+      "where": "note n71",
+      "severity": "minor",
+      "kind": "error",
+      "category": "note-fact",
+      "original": "sollemne certamen apud illos agitari",
+      "quote": "а у Валерия и в эпитоме — лишь «торжественное состязание» (sollemne certamen)",
+      "problem": "For Valerius the quotation is cut short and \"only\" is wrong: he has \"sollemne certamen gymnicum\", an athletic contest. It is the epitomator who dropped \"gymnicum\". EN has the same (\"Valerius and the epitome have only ‘a solemn contest’\").",
+      "evidence": [
+        "Kübler 1888, p. 64, ll. 18–19, page image: \"forte acciderat sollemne certamen gymnicum apud illos agitari\" [checked]",
+        "Zacher 1867, ch. 47: \"Sed forte acciderat sollemne certamen apud illos agitari\" [checked]"
+      ],
+      "fix_ru": "а у Валерия — «торжественное гимническое состязание» (sollemne certamen gymnicum), в эпитоме — лишь «торжественное состязание» (sollemne certamen)",
+      "fix_en": "Valerius has ‘a solemn athletic contest’ (sollemne certamen gymnicum), the Epitome only ‘a solemn contest’ (sollemne certamen)",
+      "confidence": "high",
+      "second_pass": "confirmed"
+    },
+    {
+      "id": "F53",
+      "unit": "glossary",
+      "where": "apparatus",
+      "severity": "minor",
+      "kind": "error",
+      "category": "name-term",
+      "original": "genituramque filium ultorem omnium (ch. 4); genituramque filium vindicem (ch. 5)",
+      "quote": "constellatio, genitura",
+      "problem": "The glossary lists 'genitura' as an astrological term of the text ('Astrological terms'; «гороскоп, натальная карта; рождение», 'nativity, horoscope'). The noun genitura does not occur in Book I. The two places that have the letters, 'genituramque' in chs. 4 and 5, are the future participle of gigno in the accusative with -que ('and that you/she would bear a son'), and the translations render them so. The entry is a ghost word. Its Russian form for constellatio («гороскоп, натальная карта») is not used either: ch. 4 has «собственному расположению светил», while «гороскоп» in the same chapter means the marker of the ascendant. No reader of the translation is misled, only a user of the glossary, hence minor.",
+      "evidence": [
+        "Latin of all 38 chapters, searched for \"genitur\" [checked]: only \"misceri te deo, genituramque filium ultorem omnium\" (ch. 4) and \"foetam se et utero gravem genituramque filium vindicem\" (ch. 5)",
+        "Lewis & Short, s.v. genitura [checked]: a noun, \"In astrology, one’s natal star or constellation, nativity\"; it cannot govern \"filium\" here",
+        "Lewis & Short, s.v. constellatio [checked]: \"a collection of stars supposed to exert an influence upon human affairs\""
+      ],
+      "fix_ru": "constellatio — расположение светил (гороскоп)",
+      "fix_en": "constellatio — nativity (horoscope)",
+      "confidence": "high",
+      "second_pass": "modified"
+    },
+    {
+      "id": "F54",
+      "unit": "glossary",
+      "where": "apparatus",
+      "severity": "minor",
+      "kind": "error",
+      "category": "inconsistency",
+      "original": "carmenque indicit (ch. 5); at vero horoscopus lygdinus erat (ch. 4); caneretque melos regi (ch. 46); hastili subiecto (ch. 8)",
+      "quote": "заклинания; заговор",
+      "problem": "The glossary promises forms that the translation does not use. (1) praecantamina \"заклинания\", carmen \"заговор\": ch. 5 has \"произносит заклинание\" for carmen, so the Russian does not keep the two words apart, though the English does (\"incantations\", \"spell\"). (2) hastile \"древко (копьё)\": ch. 8 has \"копьём\" twice, and the note to the same entry says that hastile means \"spear\"; \"древко\" should not stand first. (3) horoscopus, EN \"horoscopus (ascendant)\": ch. 4 has \"the horoscope\". (4) melos, EN \"song\": ch. 46 has \"a tune\", and \"song\" there stands for carmen. The translations are right in all four places; the glossary has to be brought into line with them.",
+      "evidence": [
+        "Lewis & Short, s.v. carmen [checked]: \"a form of incantation\"; s.v. melos [checked]: \"a tune, air, strain, song, lay\"",
+        "Chs. 1, 4, 5, 8 and 46, ru and en [checked]"
+      ],
+      "fix_ru": "praecantamina; carmen — заклинания; заклинание. hastile — копьё (древко). melos — напев",
+      "fix_en": "horoscopus — horoscope (ascendant). tibiae; melos — pipes (auloi); tune",
+      "confidence": "high",
+      "second_pass": "confirmed"
+    },
+    {
+      "id": "F55",
+      "unit": "glossary",
+      "where": "apparatus",
+      "severity": "minor",
+      "kind": "error",
+      "category": "reference",
+      "original": "Methona civitas",
+      "quote": "Russian form as in Plutarch's Alexander.",
+      "problem": "In the entry Methona the reference is wrong: Plutarch’s Alexander does not name the city. In the Russian translation of Botvinnik and Perelmuter the form \"Мефона\" occurs only in an editorial comment on ch. 3 (Philip’s lost eye), not in Plutarch. The form itself is correct.",
+      "evidence": [
+        "Plutarch, Alexander, Greek text (Perseus), searched for 'Μεθών': no occurrence [checked]",
+        "Плутарх, Александр, пер. М. Н. Ботвинника и И. А. Перельмутера (ancientrome.ru), whole text searched: «Мефон-» only in the commentary, «по Диодору (XVI, 34), во время осады Мефоны в прибрежной Македонии» [checked]"
+      ],
+      "fix_ru": "",
+      "fix_en": "Usual Russian form (e.g. in the commentary to the Russian translation of Plut. Alex. 3).",
+      "confidence": "high",
+      "second_pass": "confirmed"
+    },
+    {
+      "id": "F56",
+      "unit": "glossary",
+      "where": "apparatus",
+      "severity": "minor",
+      "kind": "error",
+      "category": "reference",
+      "original": "virginal",
+      "quote": "EN 'private parts' in the translation (v0.2 review; v0.3 comparison).",
+      "problem": "Working remarks of the project have been left in the published glossary (also under \"annulus aureus; hastile\": \"(v0.3 comparison)\"). They refer to versions and comparisons that the reader does not know and say nothing about the word.",
+      "evidence": [
+        "Glossary entries \"virginal\" and \"annulus aureus; hastile\" [checked]"
+      ],
+      "fix_ru": "",
+      "fix_en": "(delete the sentence, and \"(v0.3 comparison)\" under hastile)",
+      "confidence": "high",
+      "second_pass": "modified"
+    },
+    {
+      "id": "F57",
+      "unit": "glossary",
+      "where": "apparatus",
+      "severity": "minor",
+      "kind": "error",
+      "category": "reference",
+      "original": "habena Scythica; pila; loculi cum aureis",
+      "quote": "Greek σκύτη, σφαῖρα, χρυσίον",
+      "problem": "The glossary quotes the Greek word for the strap in the plural (σκύτη). Greek alpha has the singular σκῦτος throughout, and the Latin habena is singular too.",
+      "evidence": [
+        "Greek alpha 1.36, Kroll p. 40, ll. 18, 25-26: σκῦτος καὶ σφαῖραν καὶ κιβωτόν; ἔπεμψά σοι σκῦτος καὶ σφαῖραν καὶ χρυσίον; τὸ μὲν οὖν σκῦτος [checked]"
+      ],
+      "fix_ru": "",
+      "fix_en": "Greek σκῦτος, σφαῖρα, χρυσίον",
+      "confidence": "high",
+      "second_pass": "confirmed"
+    }
+  ],
+  "notes": [
+    {
+      "id": "n1",
+      "verdict": "partly wrong",
+      "sources_opened": [
+        "Kroll 1926, p. 1 with app. (page image)",
+        "Kübler 1888, praef. pp. XIV, XVI, XXV; p. 2 app. (page image)",
+        "Zacher 1867, pp. 1, 3 app. (page image)",
+        "Cillié 1905, pp. 1–2 (text layer of the scan)"
+      ],
+      "comment": "F05, F06, F07. The rest is right: rainwater, bronze basin, angels and Ammon in α; spring water in Arm. and β."
+    },
+    {
+      "id": "n2",
+      "verdict": "verified",
+      "sources_opened": [
+        "Kroll 1926, p. 1, l. 15 (page image)",
+        "Preisendanz 1928, PGM I, pp. 76–81 (PGM IV 154–285) (text layer of the scan)"
+      ],
+      "comment": "No findings. The papyrus has the bowl rite with rainwater for the heavenly gods and spring water for the dead (PGM IV 224 ff.), which would also suit note n1."
+    },
+    {
+      "id": "n3",
+      "verdict": "verified",
+      "sources_opened": [
+        "Kroll 1926, pp. 1–2 with app. (page image)"
+      ],
+      "comment": "F08 (page reference only)"
+    },
+    {
+      "id": "n4",
+      "verdict": "verified",
+      "sources_opened": [
+        "Kroll 1926, p. 2 app. (page image)"
+      ],
+      "comment": "F09 (incomplete, not wrong)"
+    },
+    {
+      "id": "n5",
+      "verdict": "verified",
+      "sources_opened": [
+        "Kroll 1926, p. 3 with app. (page image)",
+        "Kübler 1888, p. 2 app. (page image)",
+        "Kübler 1888, p. 44 (text layer of the scan)",
+        "Zacher 1867, p. 3 app. (page image)",
+        "Cillié 1905, pp. 1–2 (text layer of the scan)"
+      ],
+      "comment": "F05 (the Oxford reworking not used); otherwise right"
+    },
+    {
+      "id": "n6",
+      "verdict": "verified",
+      "sources_opened": [
+        "Kroll 1926, p. 3 (page image)"
+      ],
+      "comment": "The remark on linen as priestly dress has no source of its own, but fits α's 'Egyptian prophet'."
+    },
+    {
+      "id": "n7",
+      "verdict": "verified",
+      "sources_opened": [
+        "Kübler 1888, pp. 2–4 (text layer of the scan)"
+      ],
+      "comment": "No findings."
+    },
+    {
+      "id": "n8",
+      "verdict": "verified",
+      "sources_opened": [
+        "Kübler 1888, p. 3 (text layer of the scan)"
+      ],
+      "comment": "No findings."
+    },
+    {
+      "id": "n9",
+      "verdict": "verified",
+      "sources_opened": [
+        "Kübler 1888, p. 4 (text layer of the scan)"
+      ],
+      "comment": "No findings."
+    },
+    {
+      "id": "n10",
+      "verdict": "verified",
+      "sources_opened": [
+        "Preisendanz 1928, PGM I, pp. 82–89 (PGM IV 296–466) (text layer of the scan)"
+      ],
+      "comment": "Two figures, name with mother's name on the breast, spell: all there; no bed, lamps or herbal juice. Preisendanz supplements 'or clay' after 'wax'; the papyrus has only wax, as the note says."
+    },
+    {
+      "id": "n11",
+      "verdict": "verified",
+      "sources_opened": [
+        "Kübler 1888, pp. 4–5 (text layer of the scan)",
+        "Kroll 1926, p. 7, ll. 11–13 with app. (page image)"
+      ],
+      "comment": "No findings."
+    },
+    {
+      "id": "n12",
+      "verdict": "partly wrong",
+      "sources_opened": [
+        "Kübler 1888, p. 5 (text layer of the scan)",
+        "Kroll 1926, p. 7 with app. (page image)"
+      ],
+      "comment": "F14"
+    },
+    {
+      "id": "n13",
+      "verdict": "verified",
+      "sources_opened": [
+        "Kübler 1888, pp. 5–6 (text layer of the scan)",
+        "Kroll 1926, p. 7 app. (page image)"
+      ],
+      "comment": "F15 (English wording only)"
+    },
+    {
+      "id": "n14",
+      "verdict": "verified",
+      "sources_opened": [
+        "Kübler 1888, pp. 6–7 (text layer of the scan)"
+      ],
+      "comment": "No findings."
+    },
+    {
+      "id": "n15",
+      "verdict": "verified",
+      "sources_opened": [
+        "Plutarch, Alexander 2, Greek text, Perseus"
+      ],
+      "comment": "Quotation and content right. Section numbers follow the Teubner division (2.4–5); Perrin's edition counts 2.2–3."
+    },
+    {
+      "id": "n16",
+      "verdict": "partly wrong",
+      "sources_opened": [
+        "Kroll 1926, p. 9 with app. (page image)",
+        "Kübler 1888, p. 7 (page image)",
+        "Kübler 1888, p. 8 with app. (text layer of the scan)",
+        "Zacher 1867, pp. 10–11 app. (page image)"
+      ],
+      "comment": "F17, F18, F19"
+    },
+    {
+      "id": "n17",
+      "verdict": "verified",
+      "sources_opened": [
+        "Kübler 1888, p. 8 (text layer of the scan)"
+      ],
+      "comment": "No findings."
+    },
+    {
+      "id": "n18",
+      "verdict": "overstated",
+      "sources_opened": [
+        "Zacher 1867, pp. 12–13 app. (page image)",
+        "Kübler 1888, p. 5 (text layer of the scan)",
+        "Kübler 1888, p. 9 app. ('sed auctiorem T. seductiorem P.') (page image)"
+      ],
+      "comment": "F22. Everything on 'sed auctiorem' is right."
+    },
+    {
+      "id": "n19",
+      "verdict": "verified",
+      "sources_opened": [
+        "Kübler 1888, pp. 9–10 (text layer of the scan)",
+        "Plutarch, Alexander 2 and 3, Greek text, Perseus"
+      ],
+      "comment": "No findings."
+    },
+    {
+      "id": "n20",
+      "verdict": "verified",
+      "sources_opened": [
+        "Kübler 1888, pp. 10–11 (text layer of the scan)",
+        "Zacher 1867, p. 14 (text layer of the scan)"
+      ],
+      "comment": "No findings."
+    },
+    {
+      "id": "n21",
+      "verdict": "verified",
+      "sources_opened": [
+        "Kroll 1926, p. 11 (page image)"
+      ],
+      "comment": "F08 (page reference only)"
+    },
+    {
+      "id": "n22",
+      "verdict": "overstated",
+      "sources_opened": [
+        "Kroll 1926, pp. 12–13 with app. (page image)",
+        "Kübler 1888, p. 11 (text layer of the scan)"
+      ],
+      "comment": "F24; page reference: F08"
+    },
+    {
+      "id": "n23",
+      "verdict": "verified",
+      "sources_opened": [
+        "Kroll 1926, p. 13, ll. 10–12 (page image)"
+      ],
+      "comment": "No findings. The galli as castrated priests of Cybele: common knowledge, no source given."
+    },
+    {
+      "id": "n24",
+      "verdict": "verified",
+      "sources_opened": [
+        "Kroll 1926, p. 14 with app. (page image)",
+        "Müller 1846, Ps.-Call. p. 13 with nn. 21–24 (page image)",
+        "Armenian text, Venice 1842, p. 16, § 31 (page image)",
+        "Raabe 1896, p. 9 with nn. 2–3 (Greek retroversion of § 31) (page image)",
+        "Zacher 1867, p. 17 app. (page image)",
+        "Kübler 1888, pp. 12–14 (text layer of the scan)"
+      ],
+      "comment": "F27 (departure from Kroll not marked). The Armenian has the comparison with Pegasus and Arion and the garbled Laomedon; Raabe reads Λαομέδοντος (Il. 23, 345 ff.), which supports the note's guess."
+    },
+    {
+      "id": "n25",
+      "verdict": "partly wrong",
+      "sources_opened": [
+        "Kübler 1888, p. 12 (text layer of the scan)",
+        "Zacher 1867, p. 16 app. (text layer of the scan)",
+        "Kroll 1926, p. 14 with app. (page image)"
+      ],
+      "comment": "F25. The left eye, Lanice and 'of Miletus' are right; spelling of Lanice: F33."
+    },
+    {
+      "id": "n26",
+      "verdict": "verified",
+      "sources_opened": [
+        "Kübler 1888, pp. 14–16 (text layer of the scan)"
+      ],
+      "comment": "No findings."
+    },
+    {
+      "id": "n27",
+      "verdict": "verified",
+      "sources_opened": [
+        "Zacher 1867, p. 20 app. (page image)",
+        "Kübler 1888, p. 16 with app. (text layer of the scan)"
+      ],
+      "comment": "No findings."
+    },
+    {
+      "id": "n28",
+      "verdict": "overstated",
+      "sources_opened": [
+        "Kübler 1888, pp. 13–14, 16 (text layer of the scan)"
+      ],
+      "comment": "F29; the rest agrees."
+    },
+    {
+      "id": "n29",
+      "verdict": "verified",
+      "sources_opened": [
+        "Kübler 1888, pp. 16–19 (text layer of the scan)"
+      ],
+      "comment": "No findings."
+    },
+    {
+      "id": "n30",
+      "verdict": "verified",
+      "sources_opened": [
+        "Kübler 1888, pp. 19–20 (text layer of the scan)",
+        "Plutarch, Alexander 6, Greek text, Perseus"
+      ],
+      "comment": "No findings."
+    },
+    {
+      "id": "n31",
+      "verdict": "verified",
+      "sources_opened": [
+        "Zacher 1867, p. 21 app. (page image)",
+        "Kübler 1888, p. 20 (text layer of the scan)"
+      ],
+      "comment": "No findings."
+    },
+    {
+      "id": "n32",
+      "verdict": "verified",
+      "sources_opened": [
+        "Zacher 1867, p. 22 app. (text layer of the scan)",
+        "Kübler 1888, p. 21 (text layer of the scan)"
+      ],
+      "comment": "No factual error; F33 (Винцент / Винсент); F32 proposes to add Pisa here."
+    },
+    {
+      "id": "n33",
+      "verdict": "verified",
+      "sources_opened": [
+        "Kübler 1888, pp. 20–22 (text layer of the scan)",
+        "Kübler 1888, p. 22 app. (page image)",
+        "Kroll 1926, p. 19 (page image)"
+      ],
+      "comment": "Right, only cautious: the Greek α 1.18 (Kroll p. 19, ll. 18–19: ἐν τῇ πατρίδι Ἀκαρνάνων δόρατί σε λήψομαι) confirms 'with the spear' and explains 'Acernaniae' ('in Acarnania'). The parallel could be added."
+    },
+    {
+      "id": "n34",
+      "verdict": "verified",
+      "sources_opened": [
+        "Kübler 1888, pp. 22–23 (text layer of the scan)",
+        "Kroll 1926, p. 19 (page image)"
+      ],
+      "comment": "No findings."
+    },
+    {
+      "id": "n35",
+      "verdict": "verified",
+      "sources_opened": [
+        "Iulius Valerius, ed. Kübler 1888, pp. 23–24 (p. 24 image, p. 23 scan text)",
+        "Zacher 1867, p. 23 (image)"
+      ],
+      "comment": "All quotations and both omissions agree."
+    },
+    {
+      "id": "n36",
+      "verdict": "verified",
+      "sources_opened": [
+        "Plutarch, Alexander 9.4–5 (Greek, Perseus)"
+      ],
+      "comment": "Attalus is θεῖος of the bride; Alexander takes Olympias εἰς Ἤπειρον. The year 337 is not in Plutarch; it is the accepted date."
+    },
+    {
+      "id": "n37",
+      "verdict": "verified",
+      "sources_opened": [
+        "Iulius Valerius, ed. Kübler 1888, p. 24 (image)"
+      ],
+      "comment": "Jibe, taunt, Centaurs and Lapiths, Ulixes: all agree."
+    },
+    {
+      "id": "n38",
+      "verdict": "verified",
+      "sources_opened": [
+        "Plutarch, Alexander 9.4–5 (Greek, Perseus)",
+        "Iulius Valerius, ed. Kübler 1888, p. 24, ll. 11–13 (image)"
+      ],
+      "comment": "Agrees, including the omitted labitur."
+    },
+    {
+      "id": "n39",
+      "verdict": "verified",
+      "sources_opened": [
+        "Ps.-Callisthenes α, ed. Kroll 1926, p. 22 with apparatus to l. 8 (image)"
+      ],
+      "comment": "Quotation of α and the addition of β agree. Form of the reference and «рецензия»: F33."
+    },
+    {
+      "id": "n40",
+      "verdict": "verified",
+      "sources_opened": [
+        "Iulius Valerius, ed. Kübler 1888, pp. 24–25 with apparatus to p. 25, l. 3 (images)",
+        "Ps.-Callisthenes α, ed. Kroll 1926, p. 22 (image)"
+      ],
+      "comment": "iudex T. P., vindex A., as stated."
+    },
+    {
+      "id": "n41",
+      "verdict": "verified",
+      "sources_opened": [
+        "Iulius Valerius, ed. Kübler 1888, p. 27 (image), p. 26 (scan text)",
+        "Ps.-Callisthenes α, ed. Kroll 1926, pp. 22–23 (images)"
+      ],
+      "comment": "Agrees."
+    },
+    {
+      "id": "n42",
+      "verdict": "verified",
+      "sources_opened": [
+        "Diodorus 16.34.5 (Loeb translation, LacusCurtius)",
+        "Herodotus 6.48 (Greek, Perseus)"
+      ],
+      "comment": "Agrees."
+    },
+    {
+      "id": "n43",
+      "verdict": "partly wrong",
+      "sources_opened": [
+        "Iulius Valerius, ed. Kübler 1888, p. 27 with apparatus to ll. 19–20 (image)",
+        "Zacher 1867, p. 26 with apparatus to l. 13 (image)",
+        "Ps.-Callisthenes α, ed. Kroll 1926, p. 23, l. 16 (image)"
+      ],
+      "comment": "F38. What is said about Valerius and the Greek is right, but 'a similar corruption' is false by understatement: the Ambrosianus has the same words as the Epitome."
+    },
+    {
+      "id": "n44",
+      "verdict": "verified",
+      "sources_opened": [
+        "Diodorus 16.92–94 (Loeb translation, LacusCurtius)",
+        "Iulius Valerius, ed. Kübler 1888, p. 27 (image), p. 28 (scan text)"
+      ],
+      "comment": "Agrees."
+    },
+    {
+      "id": "n45",
+      "verdict": "verified",
+      "sources_opened": [
+        "Iulius Valerius, ed. Kübler 1888, pp. 28–30 (p. 30 image, pp. 28–29 scan text)",
+        "Ps.-Callisthenes α, ed. Kroll 1926, p. 25 (image)",
+        "Zacher 1867, p. 27 (image)"
+      ],
+      "comment": "Agrees. An editor may add that in Greek α 1.25 Alexander also leaps on to the statue itself (εἰς τὸν … ἀνδριάντα), so the wording of the Epitome happens to be the older picture."
+    },
+    {
+      "id": "n46",
+      "verdict": "verified",
+      "sources_opened": [
+        "Iulius Valerius, ed. Kübler 1888, p. 30 with apparatus to l. 22 (image)",
+        "Zacher 1867, pp. 27–28 with apparatus (images)"
+      ],
+      "comment": "The sum 15,000 + 8,000 + 2,700 + 800 = 26,500 is right; \"octo\" is in L and \"octingentos\" in A, B (and Vb), as stated."
+    },
+    {
+      "id": "n47",
+      "verdict": "verified",
+      "sources_opened": [
+        "Arrian, Anabasis 1.11.3 (Greek, Perseus)",
+        "Plutarch, Alexander 15.1 (Greek, Perseus)"
+      ],
+      "comment": "Agrees."
+    },
+    {
+      "id": "n48",
+      "verdict": "verified",
+      "sources_opened": [
+        "Ps.-Callisthenes α, ed. Kroll 1926, p. 26, l. 15 with apparatus (image)",
+        "Iulius Valerius, ed. Kübler 1888, p. 31 (scan text)",
+        "Zacher 1867, p. 28 (image)"
+      ],
+      "comment": "Agrees."
+    },
+    {
+      "id": "n49",
+      "verdict": "verified",
+      "sources_opened": [
+        "Pliny, NH 3.57 (Latin, LacusCurtius)",
+        "Arrian, Anabasis 7.15.5–6 (Greek, Perseus)",
+        "Zacher 1867, p. 28, apparatus, quoting Memnon (image)"
+      ],
+      "comment": "Agrees. Memnon was read only as quoted by Zacher, which is what the note itself says."
+    },
+    {
+      "id": "n50",
+      "verdict": "verified",
+      "sources_opened": [
+        "Iulius Valerius, ed. Kübler 1888, pp. 31–33 (scan text)",
+        "Zacher 1867, scan text of the whole book for Ammon"
+      ],
+      "comment": "Agrees. \"Vanishes from the story\" is true of Book I after ch. 24 only; Ammon returns in the Epitome in 3,18 (Zacher p. 56): see F02."
+    },
+    {
+      "id": "n51",
+      "verdict": "verified",
+      "sources_opened": [
+        "Iulius Valerius, ed. Kübler 1888, p. 44 with apparatus to l. 7 (image)",
+        "Zacher 1867, p. 29 (scan text)"
+      ],
+      "comment": "Agrees. The marginal correction has \"egyptii regni veste dignum eum duxerunt\", without \"et sede\": the agreement covers \"veste … regni dignum duxerunt\" only."
+    },
+    {
+      "id": "n52",
+      "verdict": "verified",
+      "sources_opened": [
+        "Diodorus 16.51.1 (Loeb translation, LacusCurtius)"
+      ],
+      "comment": "Agrees."
+    },
+    {
+      "id": "n53",
+      "verdict": "partly wrong",
+      "sources_opened": [
+        "Iulius Valerius, ed. Kübler 1888, pp. 45–47 (pp. 46–47 images, p. 45 scan text)",
+        "Ps.-Callisthenes α, ed. Kroll 1926, p. 40 with apparatus to l. 8 (image)",
+        "Plutarch, Alexander 24–26 (Greek, Perseus)",
+        "Arrian, Anabasis 2.15.6–2.16.7; 2.24; 3.1 (Greek, Perseus)",
+        "Curtius 4.2.15; 4.4.17 (Latin, LacusCurtius)",
+        "Artemidorus 4.24 (ed. Pack, First1KGreek)"
+      ],
+      "comment": "F39; F41 (Russian form of a reference). Everything else is right."
+    },
+    {
+      "id": "n54",
+      "verdict": "verified",
+      "sources_opened": [
+        "Iulius Valerius, ed. Kübler 1888, p. 46 (image)",
+        "Zacher 1867, pp. 29–30 (p. 30 image)"
+      ],
+      "comment": "Agrees."
+    },
+    {
+      "id": "n55",
+      "verdict": "verified",
+      "sources_opened": [
+        "Zacher 1867, p. 30, ll. 18–19 (image)",
+        "Iulius Valerius, ed. Kübler 1888, p. 47, ll. 25–26 (image)",
+        "the public TEI file of the Zacher Epitome (GitHub, qlat/zacher-epitome)"
+      ],
+      "comment": "Print has \"tuae congruat aetatulae\", the TEI file \"tunc congruat aetatulae\"."
+    },
+    {
+      "id": "n56",
+      "verdict": "verified",
+      "sources_opened": [
+        "Iulius Valerius, ed. Kübler 1888, pp. 47–48 (p. 47 image, p. 48 scan text)",
+        "Zacher 1867, pp. 30–31 (images)"
+      ],
+      "comment": "Agrees."
+    },
+    {
+      "id": "n57",
+      "verdict": "verified",
+      "sources_opened": [
+        "Iulius Valerius, ed. Kübler 1888, pp. 48–49 (scan text)",
+        "Zacher 1867, p. 31 (image)"
+      ],
+      "comment": "Agrees."
+    },
+    {
+      "id": "n58",
+      "verdict": "verified",
+      "sources_opened": [
+        "Iulius Valerius, ed. Kübler 1888, pp. 50–51 (images)",
+        "Zacher 1867, p. 31 (image)"
+      ],
+      "comment": "Agrees."
+    },
+    {
+      "id": "n59",
+      "verdict": "verified",
+      "sources_opened": [
+        "Zacher 1867, p. 31 with apparatus to l. 24 (image), p. IX on the siglum Vb (scan text)",
+        "Iulius Valerius, ed. Kübler 1888, p. 50 with apparatus (image)"
+      ],
+      "comment": "Agrees. F43 (name of the manuscript), F33 (spelling of Mai). D has \"tot tribubus — consitum\", so \"all manuscripts\" is right for consitum."
+    },
+    {
+      "id": "n60",
+      "verdict": "overstated",
+      "sources_opened": [
+        "Iulius Valerius, ed. Kübler 1888, pp. 51–52 (p. 51 image, p. 52 scan text)",
+        "Zacher 1867, pp. 32–33 (scan text)"
+      ],
+      "comment": "F45; everything else agrees."
+    },
+    {
+      "id": "n61",
+      "verdict": "verified",
+      "sources_opened": [
+        "Iulius Valerius, ed. Kübler 1888, p. 51, ll. 26–27 (image)",
+        "Zacher 1867, pp. 32–33 with apparatus (scan text)"
+      ],
+      "comment": "Agrees."
+    },
+    {
+      "id": "n62",
+      "verdict": "verified",
+      "sources_opened": [
+        "Iulius Valerius, ed. Kübler 1888, pp. 52–53 (scan text)"
+      ],
+      "comment": "Agrees."
+    },
+    {
+      "id": "n63",
+      "verdict": "verified",
+      "sources_opened": [
+        "Arrian, Anabasis 4.10.5–4.12.5 (Greek, Perseus)",
+        "Ps.-Callisthenes α, ed. Kroll 1926, p. 45 (scan text)"
+      ],
+      "comment": "Agrees."
+    },
+    {
+      "id": "n64",
+      "verdict": "unverifiable",
+      "sources_opened": [
+        "Iulius Valerius, ed. Kübler 1888, pp. 53–56 (p. 56 image, the rest scan text)",
+        "Ps.-Callisthenes α, ed. Kroll 1926, p. 47, ll. 5 and 7 (image)"
+      ],
+      "comment": "F47. Only the appeal to an unnamed 'other, independent translation' cannot be verified (note, source line and introduction searched for it); all statements about Valerius and the Greek agree."
+    },
+    {
+      "id": "n65",
+      "verdict": "verified",
+      "sources_opened": [
+        "Arrian, Anabasis 2.11.9; 3.11.6–7; 3.13.1 (Greek, Perseus)",
+        "Iulius Valerius, ed. Kübler 1888, p. 53 (scan text)"
+      ],
+      "comment": "Agrees."
+    },
+    {
+      "id": "n66",
+      "verdict": "verified",
+      "sources_opened": [
+        "Iulius Valerius, ed. Kübler 1888, p. 56 with apparatus to l. 12 (image)",
+        "Zacher 1867, p. 35, apparatus to l. 2 (image)",
+        "Ps.-Callisthenes α, ed. Kroll 1926, p. 48 (image)",
+        "Arrian, Anabasis 1.11.3 (Greek, Perseus)"
+      ],
+      "comment": "Agrees."
+    },
+    {
+      "id": "n67",
+      "verdict": "partly wrong",
+      "sources_opened": [
+        "Iulius Valerius, ed. Kübler 1888, pp. 56–61 (p. 56 image, the rest scan text)",
+        "Zacher 1867, p. 35, apparatus to l. 5 (image)",
+        "Ps.-Callisthenes α, ed. Kroll 1926, p. 47 (apparatus to l. 13) and p. 48, ll. 8–10 with apparatus (images)"
+      ],
+      "comment": "F48. Zacher is quoted correctly, but Achaia stands in the α of Kroll (1.42), restored from the Armenian; the rest agrees."
+    },
+    {
+      "id": "n68",
+      "verdict": "partly wrong",
+      "sources_opened": [
+        "Iulius Valerius, ed. Kübler 1888, p. 62 with apparatus to l. 3 (image), p. 61 (scan text)",
+        "Zacher 1867, p. 35 (image)",
+        "Arrian, Anabasis 1.7.2; 1.8.8; 1.9 (Greek, Perseus)",
+        "Plutarch, Alexander 11.6 (= 11.12) and 13 (Greek, Perseus; ed. Sintenis, p. 160, image)",
+        "Diodorus 17.14.1; 19.53–54 (Loeb translation, LacusCurtius)"
+      ],
+      "comment": "F50. One figure is not what Plutarch says; the rest agrees."
+    },
+    {
+      "id": "n69",
+      "verdict": "verified",
+      "sources_opened": [
+        "Iulius Valerius, ed. Kübler 1888, pp. 62–64 (pp. 62, 64 images, p. 63 scan text)",
+        "Ps.-Callisthenes α, ed. Kroll 1926, p. 54, l. 19 (image)"
+      ],
+      "comment": "Agrees."
+    },
+    {
+      "id": "n70",
+      "verdict": "verified",
+      "sources_opened": [
+        "Iulius Valerius, ed. Kübler 1888, p. 64 (image)",
+        "Ps.-Callisthenes α, ed. Kroll 1926, p. 62 (image)",
+        "Zacher 1867, pp. 36–37 (scan text)"
+      ],
+      "comment": "Agrees. Kroll's ἀνακτίσουσι comes from Byz.; MS A has ἀνακτήσωσι: the future sense is not affected."
+    },
+    {
+      "id": "n71",
+      "verdict": "partly wrong",
+      "sources_opened": [
+        "Pausanias 6.15.3–5 (Greek, Perseus)",
+        "Ps.-Callisthenes α, ed. Kroll 1926, p. 62, ll. 14–15 (image)",
+        "Iulius Valerius, ed. Kübler 1888, p. 64, ll. 17–19 (image)"
+      ],
+      "comment": "F52. Valerius is quoted incompletely; the rest agrees. The Olympic victory of 216 (Ol. 141) is in Paus. 6.15.4, the Isthmian one in 6.15.3."
+    }
+  ],
+  "introduction": [
+    {
+      "claim": "Subtitle: Book I runs «от Нектанеба до разрушения Фив и Коринфа»",
+      "verdict": "wrong",
+      "sources_opened": [
+        "Zacher 1867, pp. 35–38 (ch. 46–47)"
+      ],
+      "comment": "F01: Corinth is not destroyed."
+    },
+    {
+      "claim": "Anonymous Latin abridgement of the Res gestae of Julius Valerius, an early fourth-century translation of Ps.-Callisthenes α",
+      "verdict": "verified",
+      "sources_opened": [
+        "Zacher 1867, p. III (text layer of the scan)",
+        "Kübler 1888, praef. p. VII (text layer of the scan)",
+        "Siemoneit 2023, pp. 199–200 (first pass only)"
+      ],
+      "comment": "Zacher: before 340; Kübler: 270–330."
+    },
+    {
+      "claim": "Named after Julius Zacher, first and only complete edition, Halle 1867",
+      "verdict": "verified",
+      "sources_opened": [
+        "Siemoneit 2023, p. 199 (first pass only)",
+        "Zacher 1867, title and preface (text layer of the scan)"
+      ],
+      "comment": ""
+    },
+    {
+      "claim": "Mai printed the text in 1835 from Vatican manuscripts but left out the Nectanebo story",
+      "verdict": "partly wrong",
+      "sources_opened": [
+        "Kübler 1888, praef. p. XXV (page image)",
+        "Zacher 1867, pp. V, VIII–IX (text layer of the scan)",
+        "Siemoneit 2023, p. 209 n. 47 (first pass only)"
+      ],
+      "comment": "F03"
+    },
+    {
+      "claim": "Time and place unknown; oldest manuscripts early 9th c. = terminus ante quem; may be older than usually dated",
+      "verdict": "verified",
+      "sources_opened": [
+        "Siemoneit 2023, pp. 199 n. 3, 200 (first pass only)",
+        "Zacher 1867, pp. IV–V (text layer of the scan)"
+      ],
+      "comment": "Jakobi 2019, 85 is known to me only through Siemoneit."
+    },
+    {
+      "claim": "Shelfmarks: The Hague, KB, 74 J 9 and Leiden, Voss. lat. Q 20",
+      "verdict": "unverifiable",
+      "sources_opened": [
+        "Zacher 1867, p. V (Hague no. 830; Voss. Q 20) (text layer of the scan)"
+      ],
+      "comment": "The Leiden shelfmark agrees with Zacher. Zacher has the old number 830 for The Hague; I found no source joining it to 74 J 9 (library catalogue did not load, web search gave nothing)."
+    },
+    {
+      "claim": "'Usual dating to the eighth or ninth century'",
+      "verdict": "unverifiable",
+      "sources_opened": [
+        "Siemoneit 2023, p. 199 n. 3 (first pass only)"
+      ],
+      "comment": "I did not find the source of the 'usual' dating; no reference is given for it apart from the terminus ante quem."
+    },
+    {
+      "claim": "Italian origin proposed and disputed",
+      "verdict": "unverifiable",
+      "sources_opened": [
+        "Zacher 1867, p. V (text layer of the scan)"
+      ],
+      "comment": "No source is named. Zacher only thinks manuscript H was probably written in Italy, which is a different claim. A reference is needed."
+    },
+    {
+      "claim": "Full Valerius in a few incomplete manuscripts, the Epitome in about eighty; it replaced the original",
+      "verdict": "verified",
+      "sources_opened": [
+        "Siemoneit 2023, p. 199 with n. 2 (first pass only)",
+        "Zacher 1867, pp. III–IV (text layer of the scan)",
+        "Kübler 1888, praef. pp. IX–XXIV (text layer of the scan)"
+      ],
+      "comment": ""
+    },
+    {
+      "claim": "For the opening chapters the Epitome with its Oxford reworking is the only source of the Latin text",
+      "verdict": "verified",
+      "sources_opened": [
+        "Kübler 1888, praef. p. XXV and p. 2 app. (page image)",
+        "Cillié 1905, pp. 1–2 (text layer of the scan)"
+      ],
+      "comment": "Right; it is note n1 that contradicts it: F05."
+    },
+    {
+      "claim": "Used by Vincent of Beauvais",
+      "verdict": "verified",
+      "sources_opened": [
+        "Zacher 1867, p. IV and app. passim (text layer of the scan)"
+      ],
+      "comment": ""
+    },
+    {
+      "claim": "Used by Helinand of Froidmont",
+      "verdict": "unverifiable",
+      "sources_opened": [],
+      "comment": "Two web searches gave only general pages; no source is named in the introduction."
+    },
+    {
+      "claim": "Alberic goes back to the Epitome or the full Valerius; through him Lamprecht",
+      "verdict": "unverifiable",
+      "sources_opened": [],
+      "comment": "Not checked at a source; the wording is cautious."
+    },
+    {
+      "claim": "Several scholars think Thomas of Kent used it",
+      "verdict": "unverifiable",
+      "sources_opened": [
+        "Search result summaries only"
+      ],
+      "comment": "No scholar is named. Plausible, but not confirmed at a source."
+    },
+    {
+      "claim": "Buntz: 'the most popular and most widespread version' until the 12th c.",
+      "verdict": "verified",
+      "sources_opened": [
+        "Siemoneit 2023, p. 199 (first pass only)"
+      ],
+      "comment": "'die beliebteste und am meisten verbreitete Version des Alexanderstoffes'."
+    },
+    {
+      "claim": "Cut to about a third, cuts increasing; opening of Book I little shortened; wording kept, syntax towards Vulgar Latin",
+      "verdict": "verified",
+      "sources_opened": [
+        "Siemoneit 2023, pp. 208, 214, 216 (first pass only)",
+        "Zacher 1867, pp. XII–XIII (text layer of the scan)"
+      ],
+      "comment": ""
+    },
+    {
+      "claim": "Battles, speeches, pagan rites and Alexander's flaws are cut",
+      "verdict": "verified",
+      "sources_opened": [
+        "Siemoneit 2023, pp. 210–213 (first pass only)"
+      ],
+      "comment": ""
+    },
+    {
+      "claim": "Ammon named only in chs. 4, 7, 8, 10 and never as Alexander's father",
+      "verdict": "partly wrong",
+      "sources_opened": [
+        "Zacher 1867, p. 56 (page image)",
+        "Zacher 1867, pp. 10–11 (page image)",
+        "Siemoneit 2023, p. 213 (first pass only)"
+      ],
+      "comment": "F02: named once more in 3,18; 'never explicitly' would be right."
+    },
+    {
+      "claim": "'Harmlos-Fassung'; Christian setting, perhaps world chronicles",
+      "verdict": "verified",
+      "sources_opened": [
+        "Siemoneit 2023, pp. 214, 216 (first pass only)"
+      ],
+      "comment": ""
+    },
+    {
+      "claim": "Thebes (ch. 46): Siemoneit's example",
+      "verdict": "verified",
+      "sources_opened": [
+        "Siemoneit 2023, pp. 212–213 (first pass only)"
+      ],
+      "comment": "Kübler 1888, pp. 61–62 (scan text) has the demand for a thousand soldiers and the refusal, as said."
+    },
+    {
+      "claim": "Lysias' joke replaced by a general phrase (ch. 21)",
+      "verdict": "verified",
+      "sources_opened": [
+        "Kübler 1888, p. 24 (text layer of the scan)",
+        "Zacher 1867, p. 23 (text layer of the scan)"
+      ],
+      "comment": ""
+    },
+    {
+      "claim": "Pausanias: Olympias 'consents' (ch. 24); similar corruption in one manuscript of the full Valerius",
+      "verdict": "partly wrong",
+      "sources_opened": [
+        "Kübler 1888, p. 27 app. (text layer of the scan)",
+        "Zacher 1867, p. 26 app. (page image)"
+      ],
+      "comment": "F38: the Ambrosianus has the same words as the Epitome, not 'a similar corruption', so the change is not due to the cuts."
+    },
+    {
+      "claim": "Contents of Book I; it ends with Thebes and 'the boxer Clitomachus at Corinth'",
+      "verdict": "verified",
+      "sources_opened": [
+        "Zacher's text, chs. 1–47"
+      ],
+      "comment": "Clitomachus enters for wrestling first, then for the cestus and boxing (ch. 47); 'boxer' is short but not wrong."
+    },
+    {
+      "claim": "Chapter numbers from Müller 1846; gaps; chs. 27–28 absent from Valerius as well",
+      "verdict": "verified",
+      "sources_opened": [
+        "Zacher 1867, p. XII (text layer of the scan)",
+        "Kübler 1888, pp. 30–31 (margin XXVI, then XXIX) (text layer of the scan)",
+        "Original text, list of chapters"
+      ],
+      "comment": ""
+    },
+    {
+      "claim": "No modern critical edition; Zacher worked in haste and made few corrections",
+      "verdict": "verified",
+      "sources_opened": [
+        "Zacher 1867, pp. XII–XIII (text layer of the scan)",
+        "Siemoneit 2023, p. 199–205 (first pass only)"
+      ],
+      "comment": ""
+    },
+    {
+      "claim": "Zacher used only seven manuscripts, although the oldest ones",
+      "verdict": "partly wrong",
+      "sources_opened": [
+        "Zacher 1867, pp. V–IX (text layer of the scan)"
+      ],
+      "comment": "F04"
+    },
+    {
+      "claim": "Oxford and Montpellier versions and the Liegnitz reworking not considered",
+      "verdict": "verified",
+      "sources_opened": [
+        "Siemoneit 2023, p. 199 n. 6 (first pass only)"
+      ],
+      "comment": "Siemoneit sets the Liegnitz text apart as a reworking of the Res gestae; the introduction's wording allows for that."
+    },
+    {
+      "claim": "TEI transcription by Siemoneit, licence CC0",
+      "verdict": "verified",
+      "sources_opened": [
+        "Siemoneit 2023, p. 205 n. 35 (first pass only)"
+      ],
+      "comment": "The transcription is confirmed; the licence itself I did not check."
+    },
+    {
+      "claim": "Not translated into a modern language before",
+      "verdict": "unverifiable",
+      "sources_opened": [],
+      "comment": "Stated with due caution ('as far as we could establish'); not searched further, to avoid meeting the published page. Note n64 seems to contradict it: F47."
+    }
+  ],
+  "contamination": "No published page of this translation, no repository and no earlier review was opened or met in the searches. The working session did contain, before the task began, an index of the project's own notes and a list of changed files; it was not used and has no bearing on any finding. One search result list contained a link to an unauthorised copy of a modern book; it was not opened.",
+  "summary": "The translation is reliable: in 38 chapters no passage was found where the sense of the story is reversed, no sentence is missing, and nothing is invented; supplied words are nearly always bracketed. All 57 findings that survived the second pass are of severity major (7) or minor (50); none is critical. The major ones lie outside the translation proper: six are statements of the introduction and the notes, one is the Russian subtitle, which says that Corinth was destroyed. The one real error of construal in the text is the formula 'boni consulere' in chs. 39 and 46: it means 'you will do well to', not 'take in good part'; both languages have it. The other remarks on the text are small: two English slips of verbal sense (noveras in ch. 14, commerueris in ch. 22), some places where Russian and English say different things, and a break in the English use of tenses at ch. 15. The recurrent weakness of the notes is the comparison of versions: features are given as peculiar to the Epitome or to the Latin that already stand in Valerius (n16, n28, n43), in β and the Armenian (n1, n4, n22, n24), or in the α of Kroll (n67). In several cases the deciding fact stands in the very apparatus that the note cites. Most notes are nevertheless right: of 71, 57 are verified, 9 partly wrong, 4 overstated and 1 unverifiable, and none is wrong as a whole. An editor should look first at the subtitle, then at n67, n43, n16 and n1, then at the three sentences of the introduction on Mai, on Zacher's manuscripts and on Ammon. The collation of the Latin with Zacher's print found one lost sign that matters (aëreo, ch. 4); the two other differences are silent corrections of misprints. The manuscript sigla need a key: the same letters stand for different books. The glossary needs one more reading: it has a ghost word (genitura), forms that the translation does not use, and working remarks that were never meant for the reader. Not checked at a source: the claims on Helinand, Alberic, Lamprecht and Thomas of Kent, the shelfmark 74 J 9, the Italian origin and the 'usual' dating; Siemoneit 2023 was read in the first pass, but could not be reopened in the second."
+}

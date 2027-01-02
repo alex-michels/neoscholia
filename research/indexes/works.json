@@ -1088,6 +1088,12 @@
     "page": "odyssey-10",
     "anchor": "n2f",
     "label": ""
+   },
+   {
+    "locus": "5.7.6–7",
+    "page": "odyssey-10",
+    "anchor": "n2b",
+    "label": ""
    }
   ]
  },
@@ -1111,6 +1117,12 @@
     "page": "synopsis-musicae",
     "anchor": "n90",
     "label": "прим. 90"
+   },
+   {
+    "locus": "3.93",
+    "page": "zacher-1",
+    "anchor": "n60",
+    "label": ""
    }
   ]
  },
@@ -1435,6 +1447,18 @@
     "page": "odyssey-10",
     "anchor": "n3b",
     "label": ""
+   },
+   {
+    "locus": "9.106",
+    "page": "odyssey-10",
+    "anchor": "s1",
+    "label": ""
+   },
+   {
+    "locus": "10.35–45",
+    "page": "odyssey-10",
+    "anchor": "n2g",
+    "label": ""
    }
   ]
  },
@@ -1692,6 +1716,18 @@
     "page": "odyssey-10",
     "anchor": "n1d",
     "label": ""
+   },
+   {
+    "locus": "10.32",
+    "page": "odyssey-10",
+    "anchor": "n2g",
+    "label": ""
+   },
+   {
+    "locus": "9.564",
+    "page": "odyssey-10",
+    "anchor": "s1",
+    "label": ""
    }
   ]
  },
@@ -1865,6 +1901,18 @@
    },
    {
     "locus": "738",
+    "page": "odyssey-10",
+    "anchor": "n2d",
+    "label": ""
+   },
+   {
+    "locus": "739",
+    "page": "odyssey-10",
+    "anchor": "s2",
+    "label": ""
+   },
+   {
+    "locus": "739",
     "page": "odyssey-10",
     "anchor": "n2d",
     "label": ""
@@ -2240,9 +2288,15 @@
     "label": "приложение, Σ 10.85"
    },
    {
-    "locus": "1644.52",
+    "locus": "1644.50–55",
     "page": "odyssey-10",
     "anchor": "n3c",
+    "label": ""
+   },
+   {
+    "locus": "1645.58–60",
+    "page": "odyssey-10",
+    "anchor": "n2f",
     "label": ""
    }
   ]
@@ -2694,13 +2748,13 @@
   "wikidata": "",
   "loci": [
    {
-    "locus": "202 (старая нумерация)",
+    "locus": "618 Pf. (202 старой нумерации)",
     "page": "odyssey-10",
     "anchor": "s2",
     "label": ""
    },
    {
-    "locus": "202 (старая нумерация)",
+    "locus": "618 Pf. (202 старой нумерации)",
     "page": "odyssey-10",
     "anchor": "n2f",
     "label": ""
@@ -4538,6 +4592,80 @@
     "page": "zacher-1",
     "anchor": "text",
     "locus": "Книга I"
+   }
+  ]
+ },
+ {
+  "id": "ptol-geogr",
+  "author_id": "claudius-ptolemy",
+  "ru": "География",
+  "en": "Geography",
+  "orig": "Γεωγραφικὴ ὑφήγησις",
+  "abbr": "Ptol. Geogr.",
+  "wikidata": "",
+  "loci": [
+   {
+    "locus": "3.4.8",
+    "page": "odyssey-10",
+    "anchor": "n1b",
+    "label": ""
+   }
+  ]
+ },
+ {
+  "id": "palaeph-incred",
+  "author_id": "palaephatus",
+  "ru": "О невероятном",
+  "en": "On Unbelievable Tales",
+  "orig": "Περὶ ἀπίστων",
+  "abbr": "Palaeph.",
+  "wikidata": "",
+  "loci": [
+   {
+    "locus": "17",
+    "page": "odyssey-10",
+    "anchor": "n2d",
+    "label": ""
+   }
+  ]
+ },
+ {
+  "id": "schol-ap-rhod",
+  "author_id": "anon",
+  "ru": "Схолии к Аполлонию Родосскому",
+  "en": "Scholia on Apollonius Rhodius",
+  "orig": "Scholia in Apollonium Rhodium",
+  "abbr": "schol. Ap. Rhod.",
+  "wikidata": "",
+  "loci": [
+   {
+    "locus": "3.42",
+    "page": "odyssey-10",
+    "anchor": "n1a",
+    "label": ""
+   },
+   {
+    "locus": "3.1086",
+    "page": "odyssey-10",
+    "anchor": "n2a",
+    "label": ""
+   }
+  ]
+ },
+ {
+  "id": "artem-oneir",
+  "author_id": "artemidorus",
+  "ru": "Сонник",
+  "en": "Oneirocritica",
+  "orig": "Ὀνειροκριτικά",
+  "abbr": "Artem.",
+  "wikidata": "",
+  "loci": [
+   {
+    "locus": "4.24",
+    "page": "zacher-1",
+    "anchor": "n53",
+    "label": ""
    }
   ]
  }

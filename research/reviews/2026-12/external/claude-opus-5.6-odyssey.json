@@ -1,0 +1,727 @@
+{
+ "reviewer": {
+  "model": "Claude Opus 5.6",
+  "provider": "Anthropic",
+  "date": "2026-12-31",
+  "web_access": true,
+  "subagents": "The review was divided among agents. One made the stage 1 reading and collation and compared the translation with the original (7 findings), a second checked the notes (15 findings); a third, who had written none of these findings, tried to refute each of them against the page images and sources, reread every unit and wrote this file. A few places that no finding of weight depends on were opened only by the first two (Prometheus Bound 555-560, Apollodorus 1.7.2-3, the scholion on Apollonius Rhodius 3.42, Tzetzes on Lycophron 45, Dindorf II 454, the English rendering cited in F09). Of 22 findings 1 was dropped, 2 on the same point were merged into F01, and 1 was added."
+ },
+ "units": [
+  {
+   "id": "10.1",
+   "ru": "ok",
+   "en": "ok",
+   "own_reading_differs": ""
+  },
+  {
+   "id": "10.2",
+   "ru": "ok",
+   "en": "ok",
+   "own_reading_differs": ""
+  },
+  {
+   "id": "10.3",
+   "ru": "F04",
+   "en": "ok",
+   "own_reading_differs": "No difference of sense; the Russian phrase is ungrammatical."
+  },
+  {
+   "id": "10.4",
+   "ru": "ok",
+   "en": "ok",
+   "own_reading_differs": ""
+  },
+  {
+   "id": "s1.1",
+   "ru": "ok",
+   "en": "ok",
+   "own_reading_differs": "None: both take Aeole and Strongyle as one island, which the number seven and the lists of V and T require."
+  },
+  {
+   "id": "s1.2",
+   "ru": "ok",
+   "en": "ok",
+   "own_reading_differs": "None in sense. The Russian and the English turn the identification in opposite directions ('call the Acragantines Lotus-eaters' / 'call the Lotus-eaters the Acragantines'); both are possible, and Eustathius 1644 has both turns."
+  },
+  {
+   "id": "s1.3",
+   "ru": "ok",
+   "en": "ok",
+   "own_reading_differs": "None: the verb is supplied in brackets in the same way."
+  },
+  {
+   "id": "s2.1",
+   "ru": "F08, F09",
+   "en": "F08, F09",
+   "own_reading_differs": "Stage 1 took καὶ Προμηθέως as Deucalion's father, the published version as the husband of Hesione; the first is more natural, but the point is not settled. λόγῳ is 'nominally', not 'by name'."
+  },
+  {
+   "id": "s2.2",
+   "ru": "ok",
+   "en": "ok",
+   "own_reading_differs": "None: φυλάσσει = 'keeps to' (LSJ s.v. φυλάσσω B.3, B.6)."
+  },
+  {
+   "id": "s2.3",
+   "ru": "ok",
+   "en": "ok",
+   "own_reading_differs": "None: the ambiguity of οὗ is kept."
+  },
+  {
+   "id": "s2.4",
+   "ru": "F12",
+   "en": "ok",
+   "own_reading_differs": "μᾶλλον is a comparative; the Russian makes it a superlative, the English does not."
+  },
+  {
+   "id": "s2.5",
+   "ru": "F01 (label only)",
+   "en": "ok",
+   "own_reading_differs": "None in the translation. The label repeats Buttmann's mistaken view of the source."
+  },
+  {
+   "id": "s3.1",
+   "ru": "F17",
+   "en": "F17",
+   "own_reading_differs": "ἐμπλεομένην: 'sailed in', not 'sailed to'. The rest agrees, including τὸ πρότερον = προσπλεομένη."
+  },
+  {
+   "id": "s3.2",
+   "ru": "ok",
+   "en": "F18",
+   "own_reading_differs": "None in construal."
+  },
+  {
+   "id": "s3.3",
+   "ru": "ok",
+   "en": "ok",
+   "own_reading_differs": ""
+  },
+  {
+   "id": "s4.1",
+   "ru": "ok",
+   "en": "ok",
+   "own_reading_differs": ""
+  },
+  {
+   "id": "s4.2",
+   "ru": "ok",
+   "en": "ok",
+   "own_reading_differs": ""
+  },
+  {
+   "id": "s4.3",
+   "ru": "ok",
+   "en": "ok",
+   "own_reading_differs": "δίκην ἐπέχουσα: 'extending like' (published) or 'holding the place of' (stage 1); the published version is defensible."
+  }
+ ],
+ "collation": [
+  {
+   "unit": "s1.3",
+   "file": "ἕξ",
+   "print": "ἓξ (grave before a comma, the custom of the edition, which the file keeps elsewhere: Ἱερὰν, υἱὸς); no change of sense",
+   "page_line": "Dindorf II 444.5",
+   "image": "https://archive.org/download/scholiagraeodyss02homeuoft/page/n47.jpg",
+   "certainty": "high"
+  },
+  {
+   "unit": "s2.1",
+   "file": "Προνόης",
+   "print": "Προνοής, an accent misprint of the edition; Dindorf's own apparatus to 444.10 has Προνόης, so the file is right to correct it, but does so silently",
+   "page_line": "Dindorf II 444.10",
+   "image": "https://archive.org/download/scholiagraeodyss02homeuoft/page/n47.jpg",
+   "certainty": "high"
+  }
+ ],
+ "findings": [
+  {
+   "id": "F01",
+   "unit": "s2.5",
+   "where": "note n2d",
+   "severity": "major",
+   "kind": "error",
+   "category": "reference",
+   "original": "ὁ γὰρ Ὀδυσσεὺς τοὺς ἐναντίους ἀνέμους ἐγκεκλεισμένους ἔχων ἐν τῷ ἀσκῷ … ἄκων τοῖς ἀνέμοις φορούμενος",
+   "quote": "Рассказ, начинающийся словами «Ведь Одиссей…», Буттман считает выдержкой из другого источника, относящейся к содержанию всей песни",
+   "problem": "The note (EN: \"The narrative beginning 'For Odysseus…' Buttmann regards as excerpted from elsewhere and belonging to the argument of the whole book\") and the label of s2.5 (\"конец приписки, по Буттману — из другого источника · 445.16–23\") report Buttmann's opinion correctly but do not say that it is mistaken. The passage is, almost word for word, Tzetzes' very next note, on Lycophron 739 (lemma παλινστροβήτοις). The whole bracket 444.23-445.23 is therefore one continuous excerpt from Tzetzes on Lycophron 738-739, and the reader is told the opposite. It also explains the otherwise pointless 'Ведь' / 'For': γάρ belonged to the explanation of Lycophron's word. Three more places have to follow: (1) the label of s2.5, ready text: «конец приписки: Цец к Ликофрону, 739 (Буттман считал источник другим) · 445.16–23»; (2) apparatus entry 445.16, where a remark in brackets is needed; (3) note n2g, which calls the passage only a paraphrase of Homer. The siglum of s2.5 is given as plain P, that of s2.4 as P, later hand, although Dindorf prints one siglum for the whole bracket and says that all of it is in the later hand.",
+   "evidence": [
+    "Tzetzes on Lycophron 739, ed. Müller (Leipzig 1811) II 763-764: \"739. Παλινστροβήτοις] Ὁ γὰρ Ὀδυσσεὺς τοὺς ἐναντίους ἀνέμους ἐγκεκλεισμένους ἔχων ἐν τῷ ἀσκῷ, μόνῳ δὲ ναυτιλλόμενος τῷ Ζεφύρῳ, ἐννέα νυχθήμερα πλεύσας, τῷ δεκάτῳ τὴν ἑαυτοῦ πατρίδα, καὶ πυρπολοῦντάς τινας θεασάμενος, κοπιάσας, ὡς ἀεὶ τὸν πόδα τῆς νηὸς ἔχων, ἐκαθεύδησεν … ἄκων τοῖς ἀνέμοις φερόμενος\"; it follows directly on the verse of Callimachus, as in P. https://archive.org/download/isaakioukaiiann00mlgoog/page/n825.jpg [checked]",
+    "The same note in Scheer, Lycophronis Alexandra II (Berlin 1908) 237.28-238.6, without γάρ: https://archive.org/download/lycophronisalexa02lycouoft/page/n306.jpg and n307.jpg [checked]",
+    "Buttmann, Scholia antiqua in Homeri Odysseam (Berlin 1821) 332 n. 1: \"Quae hinc sequuntur aliunde excerpta et ab hoc scholio aliena spectant ad argumentum hujus libri\" [checked]",
+    "Dindorf II 445, apparatus ad 16 (the same words, signed BUTTM.), and 444, ad 23: \"Sunt autem hæc omnia in P. scripta a manu recentiore\" [checked]"
+   ],
+   "fix_ru": "Рассказ, начинающийся словами «Ведь Одиссей…», Буттман счёл выдержкой из другого источника, относящейся к содержанию всей песни; на деле он почти дословно взят из следующего примечания того же Цеца — к Ликофрону 739 (к слову παλινστροβήτοις; Müller II 763–764, Scheer II 237–238)",
+   "fix_en": "The narrative beginning 'For Odysseus…' Buttmann regarded as excerpted from elsewhere and belonging to the argument of the whole book; in fact it is, almost word for word, Tzetzes' next note, on Lycophron 739 (on the word παλινστροβήτοις; Müller II 763–764, Scheer II 237–238)",
+   "confidence": "high",
+   "second_pass": "modified"
+  },
+  {
+   "id": "F02",
+   "unit": "s3.2",
+   "where": "note n3c",
+   "severity": "major",
+   "kind": "error",
+   "category": "note-fact",
+   "original": "οἷον περιφερομένῃ, ὡς ποτὲ μὲν ἐν τοῖς δεξιοῖς μέρεσι (445.26, s3.1); ὁ δὲ Ἀρίσταρχος περιφορητῇ (446.9-10, s3.2)",
+   "quote": "Евстафий пересказывает эту схолию с небольшими изменениями; вместо «перемещающемся» (περιφερομένῃ) он говорит παραφερομένην и добавляет: «то ли от непрерывных землетрясений, то ли как-то иначе» (ἢ συνεχείᾳ σεισμῶν ἢ ἄλλως ὁπωσοῦν).",
+   "problem": "The note assigns to the second Q scholion (s3.2) a variant and an addition that belong to the first one (s3.1). The word περιφερομένῃ does not occur in s3.2, where Aristarchus' gloss is περιφορητῇ; it stands at 445.26, and Dindorf reports παραφερομένην of Eustathius in his entry on 445.26, as the page's own apparatus shows. In Eustathius the words about earthquakes gloss Aristarchus' φορητή and lead into 'seen now on the right', i.e. they paraphrase s3.1; his paraphrase of s3.2 is the sentence before. The first half of the published sentence (Eustathius reproduces the second scholion) is right. The English has the same error: 'for 'moving about' (περιφερομένῃ) he has παραφερομένην and adds …'.",
+   "evidence": [
+    "Dindorf II 446, apparatus: \"P. 445, 26. περιφερομένῃ] παραφερομένῃ T. Et παραφερομένην dixit Eustathius p. 1644, 52. qui addit ἢ συνεχείᾳ σεισμῶν ἢ ἄλλως ὁπωσοῦν\"; ad 446.7: \"Hoc quoque scholion verbis leviter mutatis excerpsit Eustathius\": https://archive.org/download/scholiagraeodyss02homeuoft/page/n49.jpg [checked]",
+    "Eustathius 1644.50-51, ed. Stallbaum I 363: \"ἡ περιπλεομένη κύκλῳ καὶ μὴ κατὰ τὰς ἄλλας οὖσα πλήρης ὑφάλων πετρῶν\" (= s3.2); then 1644.51-53: \"Ἀρίσταρχος δέ φασι πλωτὴν λέγει φορητὴν καὶ οἷον παραφερομένην ἢ συνεχείᾳ σεισμῶν ἢ ἄλλως ὁπωσοῦν, ὡς ποτὲ μὲν ἐν δεξιοῖς ὁρᾶσθαι μέρεσι\" (= s3.1): https://archive.org/download/commentariiadhom01eust/page/n372.jpg [checked]"
+   ],
+   "fix_ru": "Евстафий (1644.50–51) пересказывает эту схолию с небольшими изменениями. Толкование Аристарха он передаёт по первой схолии (445.26): вместо «перемещающемся» (περιφερομένῃ) у него παραφερομένην (в T παραφερομένῃ) с добавлением «то ли от непрерывных землетрясений, то ли как-то иначе» (ἢ συνεχείᾳ σεισμῶν ἢ ἄλλως ὁπωσοῦν, 1644.52).",
+   "fix_en": "Eustathius (1644.50–51) reproduces this scholion with slight changes. Aristarchus' interpretation he gives after the first scholion (445.26): for 'moving about' (περιφερομένῃ) he has παραφερομένην (T: παραφερομένῃ) and adds 'either through continual earthquakes or in some other way' (ἢ συνεχείᾳ σεισμῶν ἢ ἄλλως ὁπωσοῦν, 1644.52).",
+   "confidence": "high",
+   "second_pass": "confirmed"
+  },
+  {
+   "id": "F03",
+   "unit": "s4.2",
+   "where": "note n4b",
+   "severity": "major",
+   "kind": "error",
+   "category": "note-fact",
+   "original": "πᾶσαν δέ τέ μιν πέρι τεῖχος / χάλκεον ἄρρηκτον, λισσὴ δ’ ἀναδέδρομε πέτρη (Od. 10.3-4)",
+   "quote": "в ст. 3–4 нет глагола («весь его кругом — стена медная, несокрушимая»)",
+   "problem": "False as worded, in both languages (EN: 'lines 3–4 have no verb'). Line 4 has a finite verb, ἀναδέδρομε, which the page itself translates ('вздымается', 'rises up'). Only the clause about the wall lacks one, and it is there that the scholiast supplies ἐστίν. The quotation in brackets shows what is meant, but the statement contradicts the text printed above it. (The Russian quotation also repeats the phrase criticised in F04; the fix uses the corrected wording.)",
+   "evidence": [
+    "Od. 10.3-4 in the text printed on the page and in Murray's edition (Perseus) [checked]: \"λισσὴ δ’ ἀναδέδρομε πέτρη\"",
+    "Dindorf II 446.17: \"χάλκεον ἄρρηκτον] λείπει τὸ ἐστίν\", i.e. the remark is made on the wall: https://archive.org/download/scholiagraeodyss02homeuoft/page/n49.jpg [checked]"
+   ],
+   "fix_ru": "в словах о стене (ст. 3–4) нет глагола («вокруг него всего — стена медная, несокрушимая»; ἀναδέδρομε, «вздымается», относится уже к скале)",
+   "fix_en": "the clause about the wall (lines 3–4) has no verb ('all round it a wall of bronze, unbreakable'; ἀναδέδρομε, 'rises up', belongs to the rock)",
+   "confidence": "high",
+   "second_pass": "confirmed"
+  },
+  {
+   "id": "F04",
+   "unit": "10.3",
+   "where": "ru",
+   "severity": "minor",
+   "kind": "error",
+   "category": "language-ru",
+   "original": "πᾶσαν δέ τέ μιν πέρι τεῖχος",
+   "quote": "весь его кругом — стена",
+   "problem": "The Russian copies the Greek accusative πᾶσαν … μιν, but nothing in the Russian sentence governs 'весь его', and 'кругом' as a preposition takes the genitive. The phrase is ungrammatical. In Greek the accusative depends on the postposed πέρι. The English 'all round it [is] a wall' is right. Note n4b quotes the same words and has to follow (see F03).",
+   "evidence": [
+    "Od. 10.3 (Murray, Perseus) [checked]: πέρι with the accent thrown back is the preposition of μιν (sc. νῆσον), with which πᾶσαν agrees"
+   ],
+   "fix_ru": "вокруг него всего — стена",
+   "fix_en": "",
+   "confidence": "medium",
+   "second_pass": "confirmed"
+  },
+  {
+   "id": "F05",
+   "unit": "s1.1",
+   "where": "note n1a",
+   "severity": "minor",
+   "kind": "editor",
+   "category": "omission",
+   "original": "Αἰολίαι νῆσοι πρὸς τῇ Σικελίᾳ ζ΄, Αἰόλη ἡ κατὰ τὸν πορθμὸν Στρογγύλη",
+   "quote": "при счёте «семь» отдельным островом не считается; вероятно, так названа сама Стронгила как остров Эола",
+   "problem": "The interpretation is possible, the note marks it as probable, and the lists in V (444.4-6) and T (449.3-5), 'Strongyle and the remaining six', support it. But the nearest parallel counts the other way and is not mentioned: Eustathius gives the same seven from 'the ancients' with Aeolia as an island of its own beside Strongyle, and takes 'Hicesion' as only a second name of one of them. The reader should know that the list was also read as Aeolia, Strongyle, Didyme, Hiera, Lipara, Ericodes, Phoenicodes. (EN of the quoted words: 'is not counted among the seven; it probably names Strongyle itself as Aeolus' island'.)",
+   "evidence": [
+    "Eustathius 1644.33-36, ed. Stallbaum I 362: \"οἱ δὲ παλαιοὶ νήσους Αἰόλου ἑπτὰ ἱστοροῦσι πρὸς τῇ Σικελίᾳ. εἰσὶ δὲ αὗται. Αἰολὶς ἢ μᾶλλον Αἰολία. ἔνθα ἴσως ἦν τὸ τοῦ Αἰόλου βασίλειον. στρογγύλη. Διδύμη. ἱερά. λιπάρα … ἐρεικώδης. καὶ φοινικώδης. καλεῖται δὲ μία τούτων κατά τινας καὶ Ἱκέσιον\": https://archive.org/download/commentariiadhom01eust/page/n371.jpg [checked]",
+    "Dindorf II 444.4-6 (V) and 449.3-5 (T): \"τήν τε κατὰ τὸν πορθμὸν Στρογγύλην καὶ τὰς λοιπὰς ἓξ\" [checked]"
+   ],
+   "fix_ru": "при счёте «семь» отдельным островом не считается; вероятно, так названа сама Стронгила как остров Эола (но Евстафий, 1644.33–36, в таком же перечне семи островов считает Эолию отдельно от Стронгилы, а «Гикесий» — вторым именем одного из них)",
+   "fix_en": "is not counted among the seven; it probably names Strongyle itself as Aeolus' island (but Eustathius, 1644.33–36, in the same list of seven counts Aeolia separately from Strongyle and takes 'Hicesion' as a second name of one of them)",
+   "confidence": "high",
+   "second_pass": "confirmed"
+  },
+  {
+   "id": "F06",
+   "unit": "s1.1",
+   "where": "note n1b",
+   "severity": "minor",
+   "kind": "editor",
+   "category": "omission",
+   "original": "Ἱκεσία",
+   "quote": "Гикесия надёжно не отождествлена.",
+   "problem": "The statement (EN: 'Hicesia has no secure identification') may be defended, but it has no source and leaves out two things a reader needs: the island is not peculiar to the scholia, since Ptolemy lists Ἱκεσία separately from Euonymus; and there is a current identification with the islet Basiluzzo near Panarea (Barrington Atlas). The modern name of Euonymus, Panarea, which the note's own source gives, is missing from the list of modern names, although the note discusses that island.",
+   "evidence": [
+    "Ptolemy, Geogr. 3.4.8, ed. C. Müller (Paris 1883) pp. 408-409: Ἱκεσία νῆσος and, separately, Εὐώνυμος νῆσος; Müller's note: \"Octo unus Ptolemæus habet, octavam addens Ἱκεσίαν\"; \"intelligi potest una ex exiguis insulis quæ ab Euonymo (h. Panaria) ortum versus sunt, Basiluzzo …\" [checked]",
+    "Pleiades 452336: \"BAtlas 46 B4 Hikesia Nesos/Basilidin Ins.\", modern location Isola di Basiluzzo; Pleiades 452324: Euonymus = Panarea [checked; the atlas itself was not opened]",
+    "Livius.org, Aeolian Islands (the source named in the note): \"Euonymos (Panarea)\" [checked]"
+   ],
+   "fix_ru": "Эвоним — Панареа. Гикесия (Ἱκεσία) названа, отдельно от Эвонима, и у Птолемея (3.4.8 Müller); в Баррингтонском атласе (46 B4) она отождествлена с островком Базилуццо близ Панареи, но Мюллер допускал лишь, что это один из малых островков к востоку от неё (ср. примеч. α).",
+   "fix_en": "Euonymus is Panarea. Hicesia (Ἱκεσία) is also listed, separately from Euonymus, by Ptolemy (3.4.8 Müller); the Barrington Atlas (46 B4) identifies it with the islet Basiluzzo near Panarea, but Müller allowed only that it may be one of the small islands east of it (cf. note α).",
+   "confidence": "medium",
+   "second_pass": "modified"
+  },
+  {
+   "id": "F07",
+   "unit": "s1.2",
+   "where": "note n1d",
+   "severity": "minor",
+   "kind": "error",
+   "category": "inconsistency",
+   "original": "παλαίτατοι μὲν λέγονται ἐν μέρει τινὶ τῆς χώρας Κύκλωπες καὶ Λαιστρυγόνες οἰκῆσαι (Thuc. 6.2.1)",
+   "quote": "Thucydides (6.2.1) names the Cyclopes and Laestrygonians as the earliest inhabitants of part of Sicily",
+   "problem": "The English makes Thucydides assert what he only reports (λέγονται); he adds that he knows neither their race nor where they came from and leaves the matter to the poets. The Russian ('по Фукидиду … называли') keeps the reserve, so the two notes differ. In a note on ancient doubts about this very geography the reserve matters.",
+   "evidence": [
+    "Thuc. 6.2.1 (Perseus) [checked]: \"παλαίτατοι μὲν λέγονται … ὧν ἐγὼ οὔτε γένος ἔχω εἰπεῖν οὔτε ὁπόθεν ἐσῆλθον ἢ ὅποι ἀπεχώρησαν: ἀρκείτω δὲ ὡς ποιηταῖς τε εἴρηται\""
+   ],
+   "fix_ru": "",
+   "fix_en": "according to Thucydides (6.2.1), the Cyclopes and Laestrygonians were said to be the earliest inhabitants of part of Sicily",
+   "confidence": "high",
+   "second_pass": "confirmed"
+  },
+  {
+   "id": "F08",
+   "unit": "s2.1",
+   "where": "both",
+   "severity": "minor",
+   "kind": "error",
+   "category": "mistranslation",
+   "original": "Ἕλλην γόνῳ μὲν ἦν Διὸς, λόγῳ δὲ Δευκαλίωνος",
+   "quote": "а по имени — Девкалиона",
+   "problem": "λόγῳ opposed to γόνῳ means 'in word, nominally': Hellen only passed for the son of Deucalion. 'По имени' and the English 'but by name the son of Deucalion' say what he was called. The contrast with 'по рождению' / 'by birth' lets a careful reader guess the sense, so the slip is small, but the English idiom for it is 'in name', not 'by name'. English words to be replaced: 'but by name the son of Deucalion'.",
+   "evidence": [
+    "LSJ s.v. λόγος: \"λόγῳ in pretence, Hdt. 1.205, Pl. R. 361b\" (Perseus) [checked]",
+    "Eustathius 1644, ed. Stallbaum I 362, has the same pair: \"γόνῳ μέν φασι Διὸς εἶναι, λόγῳ δὲ Δευκαλίωνος\" [checked]; RE s.v. Deukalion, col. 264 (Wikisource), explains it: Deucalion \"galt als πατὴρ κατ’ ἐπίκλησιν\" [checked]"
+   ],
+   "fix_ru": "а сыном Девкалиона лишь считался",
+   "fix_en": "but only in name the son of Deucalion",
+   "confidence": "medium",
+   "second_pass": "modified"
+  },
+  {
+   "id": "F09",
+   "unit": "s2.1",
+   "where": "both",
+   "severity": "minor",
+   "kind": "editor",
+   "category": "construal",
+   "original": "ὡς δὲ Ἀκουσίλαος Ἡσιόνης τῆς Ὠκεανοῦ καὶ Προμηθέως",
+   "quote": "по Акусилаю — Гесиона, дочь Океана и [жена] Прометея",
+   "problem": "The supplement '[жена]' / '[wife]' makes Προμηθέως depend on Hesione. More naturally both genitives depend on the idea 'son of': according to Acusilaus Deucalion was the son of Hesione, daughter of Oceanus, and of Prometheus. One article τῆς can hardly mean 'daughter of' with the first genitive and 'wife of' with the second. The mythological result is the same, and καί is itself Welcker's conjecture, so this is a question of construction for the editor. English words to be replaced: 'according to Acusilaus Hesione, daughter of Oceanus and [wife] of Prometheus'.",
+   "evidence": [
+    "Published English rendering of the scholion at sententiaeantiquae.com (tag Acusilaus): \"Acusilaos claims he was the son of the Oceanid Hesione and Prometheus\" [checked]",
+    "RE s.v. Deukalion, col. 262-263 (Wikisource): Tzetzes on Lycophron 1283 names \"seine Eltern Hesione und Prometheus\"; the same article paraphrases Acusilaus with \"Gattin des Prometheus\", which is why this is not called an error [checked]"
+   ],
+   "fix_ru": "а по Акусилаю, он сын Гесионы, дочери Океана, и Прометея",
+   "fix_en": "and according to Acusilaus he was the son of Hesione, daughter of Oceanus, and of Prometheus",
+   "confidence": "medium",
+   "second_pass": "confirmed"
+  },
+  {
+   "id": "F10",
+   "unit": "s2.1",
+   "where": "note n2a",
+   "severity": "minor",
+   "kind": "editor",
+   "category": "omission",
+   "original": "ὡς δὲ Ἡσίοδος Προνόης",
+   "quote": "Начало схолии Q — главный источник для Гесиода, фр. 4 M–W, и Акусилая, FGrHist 2 F 34 (мать Девкалиона).",
+   "problem": "The note says rightly that Προνόης is a conjecture, but not that another scholion gives a different mother from the same Hesiodic poem: Pandora. Without this the reader takes 'according to Hesiod Pronoe' as the only testimony, although the name is conjectural and contradicted. Both places are thought to be corrupt, so the second one has to be reported with caution.",
+   "evidence": [
+    "Schol. Apoll. Rhod. 3.1086, ed. Wellauer (Leipzig 1828) II 144: \"Ὅτι Προμηθέως καὶ Πανδώρας υἱὸς Δευκαλίων, Ἡσίοδος ἐν πρώτῳ Καταλόγων φησί\" [checked]",
+    "RE s.v. Deukalion, col. 262 (Wikisource): Πανδώρας \"kann für die Gattin des Prometheus kaum richtig sein\"; Dindorf's Προνόη, proposed \"ohne Rücksicht auf\" this fragment, is rejected there [checked]",
+    "The scholion on Apollonius is Hes. fr. 2 M-W [from memory]"
+   ],
+   "fix_ru": "Начало схолии Q — главный источник для Гесиода, фр. 4 M–W, и Акусилая, FGrHist 2 F 34 (мать Девкалиона). Другая схолия — к Аполлонию Родосскому, 3.1086 — сообщает, что в первой книге «Каталога» Гесиода Девкалион был сыном Прометея и Пандоры; имя матери, вероятно, испорчено в обоих местах.",
+   "fix_en": "The opening of the Q scholion is the main source for Hesiod fr. 4 M–W and Acusilaus FGrHist 2 F 34 (Deucalion's mother). Another scholion, on Apollonius Rhodius 3.1086, reports that Hesiod in the first book of the Catalogue made Deucalion the son of Prometheus and Pandora; the mother's name is probably corrupt in both places.",
+   "confidence": "medium",
+   "second_pass": "modified"
+  },
+  {
+   "id": "F11",
+   "unit": "s2.2",
+   "where": "note n2b",
+   "severity": "minor",
+   "kind": "editor",
+   "category": "omission",
+   "original": "πρὸς τοῦτον δέ φησιν ὁ Ἀσκληπιάδης τὸν Ὀδυσσέα ἐλθεῖν τὸν ἐκ Ποσειδῶνος. φυλάσσει δὲ Ὅμηρος τὸ εἰπεῖν ἐξ Ἱππότου.",
+   "quote": "и этот Эол занял острова в Тирренском море, названные по нему Эолийскими, и основал Липару.",
+   "problem": "What the note says about the genealogy is right. But the scholion asks to which Aeolus Odysseus came, and on this question the same Diodorus sides with Homer against Asclepiades: in 5.7.6-7 it is Aeolus son of Hippotes who comes to Lipara and receives Odysseus. Citing only 4.67 leaves the impression that Diodorus supports Asclepiades; note n2d uses 5.7.7 without saying whose son this Aeolus is.",
+   "evidence": [
+    "Diod. 5.7.6-7, transl. Oldfather (LacusCurtius) [checked]: \"Aeolus, the son of Hippotes, came to Lipara with certain companions … This is the Aeolus to whom, the myth relates, Odysseus came in the course of his wanderings\"",
+    "Diod. 4.67.3-6 (LacusCurtius) [checked]: as the note reports it; Odysseus is not mentioned there"
+   ],
+   "fix_ru": "и этот Эол занял острова в Тирренском море, названные по нему Эолийскими, и основал Липару. Однако в другом месте (5.7.6–7) тот же Диодор говорит, что Одиссей прибыл к Эолу, сыну Гиппота, — как у Гомера.",
+   "fix_en": "and this Aeolus took the islands in the Tyrrhenian Sea, named Aeolian after him, and founded Lipara. Elsewhere, however (5.7.6–7), Diodorus himself says that it was to Aeolus son of Hippotes that Odysseus came, as in Homer.",
+   "confidence": "high",
+   "second_pass": "confirmed"
+  },
+  {
+   "id": "F12",
+   "unit": "s2.4",
+   "where": "ru",
+   "severity": "minor",
+   "kind": "error",
+   "category": "mistranslation",
+   "original": "ἐφρόντισε μᾶλλον εἰδέναι περὶ τῶν ἀνέμων",
+   "quote": "больше всего заботился о том, чтобы знать о ветрах",
+   "problem": "μᾶλλον is a comparative ('more, more thoroughly'), at most 'particularly'; 'больше всего' says that the winds were Aeolus' chief concern, which would be μάλιστα. The English 'took particular care to know about the winds' is right, so the two versions say different things.",
+   "evidence": [
+    "LSJ s.v. μάλα II: \"Comp. μᾶλλον … more, rather\" (Perseus) [checked]"
+   ],
+   "fix_ru": "особенно заботился о том, чтобы знать о ветрах",
+   "fix_en": "",
+   "confidence": "medium",
+   "second_pass": "modified"
+  },
+  {
+   "id": "F13",
+   "unit": "s2.4",
+   "where": "note n2d",
+   "severity": "minor",
+   "kind": "error",
+   "category": "reference",
+   "original": "Sumtum hoc scholium usque ad vocem Αἰολίδαο e Tzetzæ Comm. ad Lycophr. 738. BUTTM. Duo similia additamen-to notabimus infra ad 305. Sunt autem hæc omnia in P. scripta a manu recentiore.",
+   "quote": "По замечанию Буттмана (в аппарате Диндорфа), приписка вписана в P поздней рукой, а текст до слов «Иокаста Эолида» взят из комментария Цеца к Ликофрону (738)",
+   "problem": "The remark about the later hand is Dindorf's, not Buttmann's: in the print the signature BUTTM. stands directly after 'ad Lycophr. 738.', the next sentences are unsigned, and Buttmann's own footnote speaks only of Tzetzes. (EN: 'As Buttmann noted (in Dindorf's apparatus), the addition was written into P by a later hand, and the text up to …'.) The page's apparatus entry 444.23 drops the signature, which should be restored after '738.'; it also silently turns the misprint 'additamen-to' into 'additamenta'. The reverse slip occurs in two other notes: the references to the Suda, the Etymologicum Magnum and Orphic fr. 53 (n2e) and to Callimachus fr. 202 (n2f) are given as Dindorf's, but in the print both entries are signed BUTTM.",
+   "evidence": [
+    "Dindorf II 444, apparatus ad 23, and 445, ad 6 and 15: https://archive.org/download/scholiagraeodyss02homeuoft/page/n47.jpg and n48.jpg [checked]",
+    "Buttmann 1821, p. 331 n. 2: \"Sumptum hoc scholium usque ad vocem Αἰολίδαο e Tzetzae Comm. ad Lycophr. 738. unde variantes aliquas lectiones allevi\" (nothing on the hand); nn. 3 and 4 are the references to the Orphic fragment and to Callimachus [checked]"
+   ],
+   "fix_ru": "Приписка вписана в P поздней рукой (замечание Диндорфа), а текст до слов «Иокаста Эолида», как указал Буттман, взят из комментария Цеца к Ликофрону (738)",
+   "fix_en": "The addition was written into P by a later hand (Dindorf's remark), and the text up to 'Iocastus son of Aeolus' was taken, as Buttmann noted, from Tzetzes' commentary on Lycophron (738)",
+   "confidence": "high",
+   "second_pass": "modified"
+  },
+  {
+   "id": "F14",
+   "unit": "s2.4",
+   "where": "note n2d",
+   "severity": "minor",
+   "kind": "editor",
+   "category": "omission",
+   "original": "ὢν μὲν ἀστρονομικώτατος … ἐφρόντισε μᾶλλον εἰδέναι περὶ τῶν ἀνέμων",
+   "quote": "Толкование рационалистическое: у Гомера Эол — поставленный Зевсом распорядитель ветров (ταμίης ἀνέμων, 10.21), здесь — знаток погоды.",
+   "problem": "The note compares Diodorus and Polybius, in whom Aeolus reads the volcano's fire or the currents, but leaves out the text that has exactly this explanation, Aeolus the astronomer who told Odysseus at which risings the winds would blow: Palaephatus 17. Scheer cites it in the margin of this very passage of Tzetzes. The same chapter also rationalises the bronze wall and puts it round the city, so it bears on note n4b too, where the shift from island to city is discussed as a feature of the scholia.",
+   "evidence": [
+    "Palaephatus 17 (18), ed. Festa (Leipzig 1902) p. 25: \"εἰκὸς δὲ ἀστρολόγον γενόμενον Αἴολον φράσαι Ὀδυσσεῖ τοὺς χρόνους καὶ καθ’ ἃς ἐπιτολὰς ἄνεμοί τινες πνευσοῦνται. φασὶ δὲ ὅτι καὶ χαλκοῦν τεῖχος τῇ πόλει αὐτοῦ περιεβέβλητο, ὅπερ ἐστὶ ψεῦδος· ὁπλίτας γὰρ εἶχε τὴν πόλιν αὐτοῦ φυλάττοντας\" [checked]",
+    "Scheer II 237, margin to lines 7-8: \"*sch. DP 461 Palaeph. 18\": https://archive.org/download/lycophronisalexa02lycouoft/page/n306.jpg [checked]"
+   ],
+   "fix_ru": "Толкование рационалистическое: у Гомера Эол — поставленный Зевсом распорядитель ветров (ταμίης ἀνέμων, 10.21), здесь — знаток погоды. Ближайшая параллель — Палефат (17): Эол, вероятно, был астрономом (ἀστρολόγον) и сказал Одиссею, в какие сроки и при каких восходах подуют ветры; там же «медная стена» вокруг города Эола объяснена его стражей-гоплитами (ср. примеч. π).",
+   "fix_en": "The reading is rationalising: in Homer, Aeolus is the steward of the winds appointed by Zeus (ταμίης ἀνέμων, 10.21); here he is a weather expert. The closest parallel is Palaephatus 17: Aeolus was probably an astronomer (ἀστρολόγον) and told Odysseus at what times and at which risings the winds would blow; the same chapter explains the 'bronze wall' round Aeolus' city as his guard of hoplites (cf. note π).",
+   "confidence": "high",
+   "second_pass": "modified"
+  },
+  {
+   "id": "F15",
+   "unit": "s2.4",
+   "where": "note n2f",
+   "severity": "minor",
+   "kind": "editor",
+   "category": "omission",
+   "original": "ὡς ἐάν τις δελφῖνα ποιήσῃ ἀσκὸν, ἐκδείρας αὐτὸν",
+   "quote": "— тот же глагол стоит здесь о дельфине.",
+   "problem": "The note explains the dolphin recipe only by a verbal echo of the ox-hide bag in Od. 10.19. It does not mention that Aeolus' own bag was said to be a dolphin's skin: Eustathius reports this of those who explained the bag as sorcery. That is what connects the recipe with Aeolus and explains the next sentence of the scholion ('perhaps this Aeolus too was a great master of magic').",
+   "evidence": [
+    "Eustathius 1645.58-60, ed. Stallbaum I 365.2-4: \"γοητείαν τινὰ ὑπονοήσαντες εἶναι. παρ’ οἷς καὶ ᾄδεται ὁ ῥηθεὶς τοῦ Αἰόλου ἀσκὸς δελφῖνος εἶναι δέρμα\"; again 365.18-19: \"δελφῖνός τε γὰρ ὁ ῥηθεὶς ἀσκὸς τετελεσμένος εἴτουν γεγοητευμένος\": https://archive.org/download/commentariiadhom01eust/page/n374.jpg [checked]",
+    "Scheer II 237, margin to line 21: \"? (Eust. Od. I 365 4. 18)\" [checked]"
+   ],
+   "fix_ru": "— тот же глагол стоит здесь о дельфине. Евстафий (1645.58–60) сообщает, что у толковавших мех как колдовство (γοητείαν) и сам мех Эола считался кожей дельфина.",
+   "fix_en": "the same verb is used here of the dolphin. Eustathius (1645.58–60) reports that those who explained the bag as sorcery (γοητείαν) held that Aeolus' bag itself was a dolphin's skin.",
+   "confidence": "high",
+   "second_pass": "confirmed"
+  },
+  {
+   "id": "F16",
+   "unit": "s2.4",
+   "where": "note n2f",
+   "severity": "minor",
+   "kind": "editor",
+   "category": "reference",
+   "original": "Ῥήγιον ἄστυ λιπὼν Ἰοκάστου Αἰολίδαο",
+   "quote": "Стих Каллимаха Диндорф приводит как фр. 202 по старой нумерации",
+   "problem": "For Pindar, Hesiod, Acusilaus and Orpheus the notes give the modern fragment number, for Callimachus only the old one (EN: 'Dindorf cites the line of Callimachus as fr. 202 in the old numbering'). The modern number appears to be fr. 618 Pfeiffer. It has to be confirmed in Pfeiffer before printing: the edition could not be opened, and the database consulted names the fragment for the founding of Rhegium by Iocastus without quoting the verse.",
+   "evidence": [
+    "MANTO (University of New Hampshire), entry \"Rhegion (Italy)\": founded by Iocastos son of Aiolos; ancient sources include \"Callimachus fr. 618 Pfeiffer\" [checked]",
+    "Dindorf II 445, apparatus ad 15: \"Vid. fr. 202. ex hoc Tzetzæ loco et ad Lycophr. 45. BUTTM.\" [checked]",
+    "Callimachus fr. 618 Pfeiffer [from memory]"
+   ],
+   "fix_ru": "Стих Каллимаха — фр. 618 Pfeiffer; Буттман (в аппарате Диндорфа) приводит его как фр. 202 по старой нумерации",
+   "fix_en": "The line of Callimachus is fr. 618 Pfeiffer; Buttmann (in Dindorf's apparatus) cites it as fr. 202 in the old numbering",
+   "confidence": "medium",
+   "second_pass": "modified"
+  },
+  {
+   "id": "F17",
+   "unit": "s3.1",
+   "where": "both",
+   "severity": "minor",
+   "kind": "editor",
+   "category": "mistranslation",
+   "original": "ἔνιοι μὲν τὴν ἐμπλεομένην, οἷον τὴν ἐν πλεομένοις τόποις κειμένην νῆσον",
+   "quote": "Некоторые [понимают] «куда плавают», то есть остров, лежащий в судоходных местах",
+   "problem": "ἐμπλεομένη is 'sailed in / amid', which is why the scholion explains it by ἐν πλεομένοις τόποις. 'Куда плавают' / 'sailed to' is rather the sense of another gloss, προσπλεομένη ὑπ’ ἀνθρώπων, which the same scholion quotes further on as a separate opinion; in translation the two fall together. The explanation that follows ('то есть …') limits the damage, so this is a question for the editor. English words to be replaced: 'Some [take it as] 'sailed to', that is, an island lying in waters where ships sail'.",
+   "evidence": [
+    "LSJ s.v. ἐμπλέω: \"sail in\"; \"Pass., of the sea, πελάγη ναυσὶν ἐμπλεόμενα\"; s.v. προσπλέω: \"sail towards\" (Perseus) [checked]",
+    "Eustathius 1644, ed. Stallbaum I 363, keeps the two apart: \"ἡ κειμένη ἐν πλεομένοις τόποις …· κατ’ ἄλλους δὲ φράσαι, ἡ προσπλεομένη ὑπ’ ἀνθρώπων\": https://archive.org/download/commentariiadhom01eust/page/n372.jpg [checked]"
+   ],
+   "fix_ru": "Некоторые [понимают] «на путях, где плавают», то есть остров, лежащий в судоходных местах",
+   "fix_en": "Some [take it as] 'in the path of ships', that is, an island lying in waters where ships sail",
+   "confidence": "medium",
+   "second_pass": "confirmed"
+  },
+  {
+   "id": "F18",
+   "unit": "s3.2",
+   "where": "en",
+   "severity": "minor",
+   "kind": "error",
+   "category": "mistranslation",
+   "original": "ὁ δὲ Ἀρίσταρχος περιφορητῇ·",
+   "quote": "Aristarchus, however, [reads] 'carried about'",
+   "problem": "The supplied verb misleads. Of an Alexandrian critic 'Aristarchus reads X' means that he had a different reading in the text of Homer. Here he keeps πλωτῇ and explains it by περιφορητῇ. In s3.1 the English rightly has '[takes]', and the Russian of s3.2 has no such verb.",
+   "evidence": [
+    "Dindorf II 445.25-26: \"ὁ δὲ Ἀρίσταρχος πλωτῇ ἀντὶ τοῦ φορητῇ, οἷον περιφερομένῃ\" [checked]",
+    "Eustathius 1644, ed. Stallbaum I 363: \"Ἀρίσταρχος δέ φασι πλωτὴν λέγει φορητὴν\"; \"οἱ μὲν περὶ Ἀρίσταρχον φασὶν οἰκειότερον εἶναι οὕτω νοεῖν\" ('to understand it so') [checked]"
+   ],
+   "fix_ru": "",
+   "fix_en": "Aristarchus, however, [explains it as] 'carried about'",
+   "confidence": "high",
+   "second_pass": "confirmed"
+  },
+  {
+   "id": "F19",
+   "unit": "s3.3",
+   "where": "note n3d",
+   "severity": "minor",
+   "kind": "error",
+   "category": "note-fact",
+   "original": "ἵνα μὴ ζητῶμεν πῶς κεῖται",
+   "quote": "«рассказывает чудо, чтобы мы не допытывались», где лежит остров, — близко к взгляду, отражённому в Σ 10.1 (примеч. γ)",
+   "problem": "T says πῶς κεῖται, 'how it lies', and the page translates it so in s3.3 ('как [остров] расположен', 'how it is situated'). The note puts 'where' in place of 'how', just outside the quotation marks (EN: 'tells a marvel so that we should not inquire' where the island lies, is close to the view reflected in Σ 10.1), and the parallel with note γ (ποῦ … κείμεναι, 'where they lie') rests on this word. The comparison may stay, but the difference has to be stated.",
+   "evidence": [
+    "Dindorf II 446.12: \"καὶ ἴσως τερατεύεται, ἵνα μὴ ζητῶμεν πῶς κεῖται\" [checked]",
+    "Dindorf II 443.22-25: \"ποῦ δέ εἰσιν αὗται ἢ ποῦ κείμεναι οὐκέτι διασαφεῖ\" [checked]"
+   ],
+   "fix_ru": "«рассказывает чудо, чтобы мы не допытывались, как [остров] расположен» (πῶς κεῖται), — сопоставимо с взглядом, отражённым в Σ 10.1 (примеч. γ), хотя там речь о том, где (ποῦ) лежат эти места",
+   "fix_en": "'tells a marvel so that we should not inquire how it is situated' (πῶς κεῖται), may be compared with the view reflected in Σ 10.1 (note γ), though there the question is where (ποῦ) the places lie",
+   "confidence": "high",
+   "second_pass": "confirmed"
+  },
+  {
+   "id": "F20",
+   "unit": "s4.1",
+   "where": "note n4a",
+   "severity": "minor",
+   "kind": "editor",
+   "category": "reference",
+   "original": "διὰ τὴν περὶ αὐτὸ λειότητα",
+   "quote": "Независимый перевод понимает так: «из-за гладкости её поверхности со всех сторон».",
+   "problem": "The note does not say what 'the independent translation' (EN: 'The independent translation reads 'because its surface is smooth all around'') is: no author, no edition, nothing in the source line. The reader cannot check it, and it carries no authority. Eustathius on the same line comes close to the second of the two readings and would serve the reader better.",
+   "evidence": [
+    "The source line of the note names only Dindorf II 446.15-16 and Od. 10.4 [checked]",
+    "Eustathius 1644, ed. Stallbaum I 362: \"καὶ ἴσως τοῦτό ἐστι τὸ χάλκεον τεῖχος, πέτρα δηλαδὴ λεία καὶ δυσανάβατος, περιβόλου δίκην τὴν νῆσον περιθέουσα\": https://archive.org/download/commentariiadhom01eust/page/n371.jpg [checked]"
+   ],
+   "fix_ru": "Ко второму пониманию близок Евстафий (с. 1644): «может быть, это и есть медная стена, то есть гладкая и труднодоступная скала, обегающая остров наподобие ограды».",
+   "fix_en": "Eustathius (p. 1644) comes close to the second: 'perhaps this is the bronze wall, namely a rock, smooth and hard to climb, running round the island like an enclosure'.",
+   "confidence": "high",
+   "second_pass": "modified"
+  },
+  {
+   "id": "F21",
+   "unit": "s2.1",
+   "where": "apparatus",
+   "severity": "minor",
+   "kind": "error",
+   "category": "original-text",
+   "original": "αἴολος. ἄλλος δέ ἐστιν ὁ ἕλληνος παῖς (444.15, apparatus)",
+   "quote": "αἰόλος. ἄλλος δέ ἐστιν ὁ ἕλληνος παῖς",
+   "problem": "A reading of the apparatus is miscopied. The print has αἴολος, the name (accent and breathing on the iota, nothing on the omicron), not αἰόλος, which is the accent of the adjective. The translation is not affected, but the entry quotes the wording of H and Q.",
+   "evidence": [
+    "Dindorf II 444, apparatus ad 15, enlarged: https://archive.org/download/scholiagraeodyss02homeuoft/page/n47.jpg [checked]"
+   ],
+   "fix_ru": "αἴολος. ἄλλος δέ ἐστιν ὁ ἕλληνος παῖς",
+   "fix_en": "",
+   "confidence": "high",
+   "second_pass": "added"
+  }
+ ],
+ "notes": [
+  {
+   "id": "n1a",
+   "verdict": "verified",
+   "sources_opened": [
+    "Dindorf II 443, 444, 449 with apparatus (page images)",
+    "Strabo 6.2.11",
+    "Pliny, NH 3.94",
+    "Eustathius 1644 (Stallbaum I 362, page image)",
+    "Schol. Apoll. Rhod. 3.42"
+   ],
+   "comment": "All references right; the interpretation is marked as probable. The contrary parallel in Eustathius is missing: F05."
+  },
+  {
+   "id": "n1b",
+   "verdict": "overstated",
+   "sources_opened": [
+    "Diodorus 5.7.1 (English translation)",
+    "Strabo 6.2.10-11 (Greek)",
+    "Pliny, NH 3.92-94",
+    "Livius.org",
+    "Ptolemy 3.4.8 Müller (page images)",
+    "Pleiades 452336 and 452324"
+   ],
+   "comment": "Lists, forms and modern names are right (Strabo 6.2.11 also has Ericodes and Phoenicodes, in a quotation from the Chorographer). The last statement is unsourced and incomplete: F06."
+  },
+  {
+   "id": "n1c",
+   "verdict": "verified",
+   "sources_opened": [
+    "LSJ and Pape s.v. ἐκτοπίζω",
+    "Strabo 3.4.19",
+    "Dindorf II 443.22-25 with apparatus (page image)",
+    "Eustathius 1644.39 (page image)"
+   ],
+   "comment": "All claims confirmed; Lehrs and Sengebusch only through Pape, as the note says."
+  },
+  {
+   "id": "n1d",
+   "verdict": "overstated",
+   "sources_opened": [
+    "Thucydides 6.2.1 (Greek)",
+    "Strabo 1.2.9 and 1.2.15",
+    "Dindorf II 453-454 (page images)"
+   ],
+   "comment": "Only the English sentence on Thucydides is too strong: F07. The Russian and all other claims are right."
+  },
+  {
+   "id": "n2a",
+   "verdict": "verified",
+   "sources_opened": [
+    "Dindorf II 444 with apparatus (page image)",
+    "Buttmann 1821, p. 331 (page image)",
+    "Eustathius 1644 (page image)",
+    "Apollodorus 1.7.2-3",
+    "Aeschylus, PV 555-560",
+    "Hesiod, Op. 57",
+    "Schol. Apoll. Rhod. 3.1086 (Wellauer II 144, page image)"
+   ],
+   "comment": "Everything said about manuscripts and conjectures agrees with the print. Fragment numbers not checked in the editions, as the note itself says. The contrary testimony on Hesiod is missing: F10."
+  },
+  {
+   "id": "n2b",
+   "verdict": "verified",
+   "sources_opened": [
+    "Lloyd-Jones, ZPE 87 (1991) 297-300, at 298",
+    "Diodorus 4.67.3-6 and 5.7.6-7",
+    "Dindorf II 444, apparatus ad 20 (page image)"
+   ],
+   "comment": "Accurate; Jacoby only through Lloyd-Jones, as the source line says. Diodorus 5.7.6-7, which sides with Homer, is missing: F11."
+  },
+  {
+   "id": "n2c",
+   "verdict": "verified",
+   "sources_opened": [
+    "Od. 10.2, 10.36",
+    "LSJ s.v. φυλάσσω B.3, B.6, B.7",
+    "Dindorf II 444, apparatus ad 20 (page image)"
+   ],
+   "comment": "All claims confirmed."
+  },
+  {
+   "id": "n2d",
+   "verdict": "partly wrong",
+   "sources_opened": [
+    "Dindorf II 444-445 with apparatus (page images)",
+    "Buttmann 1821, pp. 331-332 (page images)",
+    "Tzetzes on Lycophron 738-739, ed. Müller II 762-764 and ed. Scheer II 237-238 (page images)",
+    "Od. 10.21",
+    "Diodorus 5.7.7",
+    "Strabo 1.2.15",
+    "Palaephatus 17, ed. Festa p. 25 (page image)"
+   ],
+   "comment": "F01 (the closing narrative is Tzetzes on Lyc. 739), F13 (the later hand is Dindorf's remark), F14 (Palaephatus). The rest is right."
+  },
+  {
+   "id": "n2e",
+   "verdict": "partly wrong",
+   "sources_opened": [
+    "Suda τ 1023 (Suda On Line)",
+    "Dindorf II 445, apparatus ad 6 (page image)",
+    "Buttmann 1821, p. 331 n. 3 (page image)"
+   ],
+   "comment": "Only the attribution of the references, which are Buttmann's: F13. Names, quotation and numbers agree with the Suda On Line; Kern, Jacoby and the Etymologicum Magnum were not opened."
+  },
+  {
+   "id": "n2f",
+   "verdict": "partly wrong",
+   "sources_opened": [
+    "Od. 10.19",
+    "Diodorus 5.8.1",
+    "Dindorf II 445, apparatus ad 15 (page image)",
+    "Tzetzes on Lycophron 45",
+    "Eustathius 1645-1646 (Stallbaum I 365, page image)",
+    "MANTO, entry Rhegion"
+   ],
+   "comment": "Only the attribution of fr. 202, which is Buttmann's: F13. Omissions: F15, F16."
+  },
+  {
+   "id": "n2g",
+   "verdict": "verified",
+   "sources_opened": [
+    "Od. 10.28-55",
+    "Tzetzes on Lycophron 739, ed. Müller II 763-764 (page images)"
+   ],
+   "comment": "All line references right. The immediate source, Tzetzes on Lyc. 739, should be named here too: F01."
+  },
+  {
+   "id": "n3a",
+   "verdict": "verified",
+   "sources_opened": [
+    "Strabo 10.5.2 (Greek and English)",
+    "Dindorf II 446, apparatus ad 2-3 (page image)"
+   ],
+   "comment": "Right; 'from the sea floor' is a free paraphrase of Pindar's 'from the roots of the earth' and is acceptable. The number 33d Snell-Maehler was not checked in the edition."
+  },
+  {
+   "id": "n3b",
+   "verdict": "verified",
+   "sources_opened": [
+    "Od. 10.54-60",
+    "Eustathius 1644 (Stallbaum I 363, page image)"
+   ],
+   "comment": "Right."
+  },
+  {
+   "id": "n3c",
+   "verdict": "partly wrong",
+   "sources_opened": [
+    "Dindorf II 445-446 with apparatus (page images)",
+    "Eustathius 1644.50-53 (Stallbaum I 363, page image)"
+   ],
+   "comment": "F02: the variant and the earthquakes belong to the first scholion. The explanation of the scholion itself is right."
+  },
+  {
+   "id": "n3d",
+   "verdict": "partly wrong",
+   "sources_opened": [
+    "LSJ s.v. ἀμιχθαλόεις",
+    "Il. 24.753",
+    "Dindorf II 443 and 446 (page images)"
+   ],
+   "comment": "F19: 'how it lies' has become 'where'. The lexical part is right."
+  },
+  {
+   "id": "n4a",
+   "verdict": "unverifiable",
+   "sources_opened": [
+    "Dindorf II 446.15-16 (page image)",
+    "Od. 10.4",
+    "Eustathius 1644 (Stallbaum I 362, page image)"
+   ],
+   "comment": "The two readings are both possible and correctly described; 'the independent translation' cannot be checked, because no source is given: F20."
+  },
+  {
+   "id": "n4b",
+   "verdict": "partly wrong",
+   "sources_opened": [
+    "Od. 10.3-4, 10.13",
+    "Dindorf II 446.15-19 (page image)",
+    "Palaephatus 17, ed. Festa p. 25 (page image)"
+   ],
+   "comment": "F03 (line 4 has a verb); see also F14. The rest is right."
+  }
+ ],
+ "introduction": [],
+ "contamination": "No published page, repository, earlier review or its wording was opened or searched for. The session of the second-pass reviewer had some material loaded automatically: an index of short general notes on the library and its working method, and a list of changed files with the titles of recent commits. Nothing in it concerned this text or its review, and it was not used. The two first readers recorded no contamination in their files.",
+ "summary": "The translation of these scholia is good. Collation with the page images of Dindorf shows a reliable Greek text: two accents apart (one of them a silent correction of a misprint), no difference was found in the fourteen parts. No critical error was found, and no unit of the translation has an error of construction that turns the sense round. The three major findings are all in the notes. First (F01), the label of s2.5 and note n2d pass on Buttmann's opinion that the closing narrative about the bag comes from another source, whereas it is almost word for word Tzetzes' next note, on Lycophron 739. Second (F02), note n3c attributes to the second Q scholion a variant and an addition of Eustathius that belong to the first. Third (F03), note n4b says that lines 3-4 of Homer have no verb, although ἀναδέδρομε stands in line 4. The minor findings in the translation concern single words: λόγῳ, μᾶλλον, ἐμπλεομένη, the English 'reads' of Aristarchus and an ungrammatical phrase in the Russian of Od. 10.3. What recurs in the notes is second-hand reporting: Eustathius was used only through Dindorf's apparatus, and remarks of Buttmann and Dindorf are confused. Reading Eustathius on Od. 10.1-4 directly would settle several notes at once (F02, F05, F15, F20), and Palaephatus 17 is the missing parallel for the rationalising Aeolus. An editor should look first at F01, F02 and F03, then at the notes marked 'partly wrong'. Not checked: Pontani's edition, the fragment numbers of Merkelbach-West, Jacoby, Kern, Snell-Maehler and Pfeiffer in the editions themselves, the Etymologicum Magnum, Lehrs and Sengebusch, the Barrington Atlas (known here through Pleiades) and the manuscripts."
+}

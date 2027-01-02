@@ -17,6 +17,10 @@ import sys
 from pathlib import Path
 
 sys.stdout.reconfigure(encoding="utf-8")
+# This script builds the page data up to version 0.2. Later versions are made on top of odyssey-10.json
+# by research/reviews/2026-12/apply.py and publish.py, so a plain run would undo them.
+if "--up-to-0.2" not in sys.argv:
+    sys.exit("odyssey-10.json is newer than version 0.2; see research/reviews/2026-12/README.md")
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
 OUT = ROOT / "src" / "_data" / "scholia" / "odyssey-10.json"

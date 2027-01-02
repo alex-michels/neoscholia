@@ -5,8 +5,8 @@
    "label": "Эпитома Цахера, кн. I",
    "href": "zacher-1.html",
    "type": "reader",
-   "version": "0.3",
-   "count": 757
+   "version": "0.4",
+   "count": 771
   },
   {
    "id": "study-laestrygonians",
@@ -21,8 +21,8 @@
    "label": "Схолии к «Одиссее» X",
    "href": "odyssey-10.html",
    "type": "reader",
-   "version": "0.2",
-   "count": 229
+   "version": "0.3",
+   "count": 242
   },
   {
    "id": "synopsis-musicae",
@@ -1477,13 +1477,17 @@
        "text": "Эпитома Цахера, кн. I",
        "links": [
         {
+         "href": "zacher-1.html#n25",
+         "label": "прим. 25"
+        },
+        {
          "href": "zacher-1.html#n45",
          "label": "прим. 45"
         }
        ]
       }
      ],
-     "n": 1,
+     "n": 2,
      "sources": "zacher-1",
      "letter": "А"
     },
@@ -3436,10 +3440,6 @@
          "label": "Σ Од. 10.1"
         },
         {
-         "href": "odyssey-10.html#n1c",
-         "label": "прим. γ"
-        },
-        {
          "href": "odyssey-10.html#n1d",
          "label": "прим. δ"
         }
@@ -3456,7 +3456,7 @@
        ]
       }
      ],
-     "n": 5,
+     "n": 4,
      "sources": "laestrygonians-dossier odyssey-10 study-laestrygonians",
      "letter": "К"
     },
@@ -4836,6 +4836,10 @@
         {
          "href": "zacher-1.html#n44",
          "label": "прим. 44"
+        },
+        {
+         "href": "zacher-1.html#process",
+         "label": "подготовка текста"
         }
        ]
       },
@@ -4966,7 +4970,7 @@
        ]
       }
      ],
-     "n": 51,
+     "n": 52,
      "sources": "dissertation zacher-1",
      "letter": "О"
     },
@@ -7180,6 +7184,10 @@
        "text": "Эпитома Цахера, кн. I",
        "links": [
         {
+         "href": "zacher-1.html#n25",
+         "label": "прим. 25"
+        },
+        {
          "href": "zacher-1.html#n45",
          "label": "прим. 45"
         }
@@ -7228,7 +7236,7 @@
        ]
       }
      ],
-     "n": 7,
+     "n": 8,
      "sources": "dissertation laestrygonians-dossier study-laestrygonians zacher-1",
      "letter": "А"
     },
@@ -8695,6 +8703,10 @@
         {
          "href": "zacher-1.html#c39",
          "label": "I.39"
+        },
+        {
+         "href": "zacher-1.html#n60",
+         "label": "прим. 60"
         }
        ]
       },
@@ -8721,7 +8733,7 @@
        ]
       }
      ],
-     "n": 5,
+     "n": 6,
      "sources": "dissertation zacher-1",
      "letter": "К"
     },
@@ -9571,6 +9583,16 @@
      "pleiades": "608104479",
      "refs": [
       {
+       "id": "zacher-1",
+       "text": "Эпитома Цахера, кн. I",
+       "links": [
+        {
+         "href": "zacher-1.html#n60",
+         "label": "прим. 60"
+        }
+       ]
+      },
+      {
        "id": "study-laestrygonians",
        "text": "«Пергам против Александрии?»",
        "links": [
@@ -9715,8 +9737,8 @@
        ]
       }
      ],
-     "n": 30,
-     "sources": "dissertation laestrygonians-dossier odyssey-10 study-laestrygonians",
+     "n": 31,
+     "sources": "dissertation laestrygonians-dossier odyssey-10 study-laestrygonians zacher-1",
      "letter": "О"
     },
     {
@@ -9738,6 +9760,10 @@
          "label": "введение"
         },
         {
+         "href": "zacher-1.html#n33",
+         "label": "прим. 33"
+        },
+        {
          "href": "zacher-1.html#n34",
          "label": "прим. 34"
         },
@@ -9748,7 +9774,7 @@
        ]
       }
      ],
-     "n": 3,
+     "n": 4,
      "sources": "zacher-1",
      "letter": "О"
     },
@@ -10035,11 +10061,15 @@
         {
          "href": "zacher-1.html#c18",
          "label": "I.18"
+        },
+        {
+         "href": "zacher-1.html#n33",
+         "label": "прим. 33"
         }
        ]
       }
      ],
-     "n": 1,
+     "n": 2,
      "sources": "zacher-1",
      "letter": "П"
     },
@@ -10221,6 +10251,10 @@
         {
          "href": "odyssey-10.html#n1a",
          "label": "прим. α"
+        },
+        {
+         "href": "odyssey-10.html#n2a",
+         "label": "прим. ε"
         }
        ]
       },
@@ -10243,7 +10277,7 @@
        ]
       }
      ],
-     "n": 6,
+     "n": 7,
      "sources": "laestrygonians-dossier odyssey-10 study-laestrygonians",
      "letter": "Р"
     },
@@ -10925,10 +10959,6 @@
          "label": "Σ Од. 10.1"
         },
         {
-         "href": "odyssey-10.html#n1c",
-         "label": "прим. γ"
-        },
-        {
          "href": "odyssey-10.html#n1d",
          "label": "прим. δ"
         }
@@ -10945,7 +10975,7 @@
        ]
       }
      ],
-     "n": 5,
+     "n": 4,
      "sources": "laestrygonians-dossier odyssey-10 study-laestrygonians",
      "letter": "С"
     },
@@ -11843,10 +11873,6 @@
          "label": "прим. β"
         },
         {
-         "href": "odyssey-10.html#n1c",
-         "label": "прим. γ"
-        },
-        {
          "href": "odyssey-10.html#n2b",
          "label": "прим. ϛ"
         },
@@ -11871,7 +11897,7 @@
        ]
       }
      ],
-     "n": 9,
+     "n": 8,
      "sources": "laestrygonians-dossier odyssey-10 study-laestrygonians",
      "letter": "Э"
     },
@@ -13182,6 +13208,43 @@
       }
      ],
      "work_sources": "dissertation zacher-1",
+     "letter": "А"
+    },
+    {
+     "id": "artemidorus",
+     "ru": "Артемидор Далдианский",
+     "en": "Artemidorus of Daldis",
+     "orig": "Ἀρτεμίδωρος ὁ Δαλδιανός; Artemidorus Daldianus",
+     "kind": "author",
+     "gloss_ru": "греческий толкователь снов II в., автор «Сонника»",
+     "wikidata": "",
+     "pleiades": "",
+     "refs": [
+      {
+       "id": "zacher-1",
+       "text": "Эпитома Цахера, кн. I",
+       "links": [
+        {
+         "href": "zacher-1.html#n53",
+         "label": "прим. 53"
+        },
+        {
+         "href": "zacher-1.html#process",
+         "label": "подготовка текста"
+        }
+       ]
+      }
+     ],
+     "n": 2,
+     "sources": "zacher-1",
+     "works": [
+      {
+       "id": "artem-oneir",
+       "ru": "Сонник",
+       "sources": "zacher-1"
+      }
+     ],
+     "work_sources": "zacher-1",
      "letter": "А"
     },
     {
@@ -14593,6 +14656,10 @@
         {
          "href": "zacher-1.html#n42",
          "label": "прим. 42"
+        },
+        {
+         "href": "zacher-1.html#n60",
+         "label": "прим. 60"
         }
        ]
       },
@@ -14645,7 +14712,7 @@
        ]
       }
      ],
-     "n": 10,
+     "n": 11,
      "sources": "dissertation synopsis-musicae zacher-1",
      "works": [
       {
@@ -15675,6 +15742,10 @@
          "label": "прим. ε"
         },
         {
+         "href": "odyssey-10.html#n2f",
+         "label": "прим. ι"
+        },
+        {
          "href": "odyssey-10.html#n3c",
          "label": "прим. ν"
         }
@@ -15733,7 +15804,7 @@
        ]
       }
      ],
-     "n": 24,
+     "n": 25,
      "sources": "laestrygonians-dossier odyssey-10 study-laestrygonians synopsis-musicae",
      "works": [
       {
@@ -17185,6 +17256,39 @@
      "letter": "П"
     },
     {
+     "id": "palaephatus",
+     "ru": "Палефат",
+     "en": "Palaephatus",
+     "orig": "Παλαίφατος",
+     "kind": "author",
+     "gloss_ru": "автор рационалистических толкований мифов («О невероятном»)",
+     "wikidata": "Q580565",
+     "pleiades": "",
+     "refs": [
+      {
+       "id": "odyssey-10",
+       "text": "Схолии к «Одиссее» X",
+       "links": [
+        {
+         "href": "odyssey-10.html#n2d",
+         "label": "прим. η"
+        }
+       ]
+      }
+     ],
+     "n": 1,
+     "sources": "odyssey-10",
+     "works": [
+      {
+       "id": "palaeph-incred",
+       "ru": "О невероятном",
+       "sources": "odyssey-10"
+      }
+     ],
+     "work_sources": "odyssey-10",
+     "letter": "П"
+    },
+    {
      "id": "petronius",
      "ru": "Петроний",
      "en": "",
@@ -18068,6 +18172,16 @@
        ]
       },
       {
+       "id": "odyssey-10",
+       "text": "Схолии к «Одиссее» X",
+       "links": [
+        {
+         "href": "odyssey-10.html#n1b",
+         "label": "прим. β"
+        }
+       ]
+      },
+      {
        "id": "synopsis-musicae",
        "text": "Синопсис Музыки",
        "links": [
@@ -18144,8 +18258,8 @@
        ]
       }
      ],
-     "n": 15,
-     "sources": "dissertation laestrygonians-dossier study-laestrygonians synopsis-musicae synopsis-musicae-latin",
+     "n": 16,
+     "sources": "dissertation laestrygonians-dossier odyssey-10 study-laestrygonians synopsis-musicae synopsis-musicae-latin",
      "works": [
       {
        "id": "ptol-alm",
@@ -18158,12 +18272,17 @@
        "sources": "synopsis-musicae synopsis-musicae-latin"
       },
       {
+       "id": "ptol-geogr",
+       "ru": "География",
+       "sources": "odyssey-10"
+      },
+      {
        "id": "ptol-geog",
        "ru": "География",
        "sources": "dissertation"
       }
      ],
-     "work_sources": "dissertation laestrygonians-dossier study-laestrygonians synopsis-musicae synopsis-musicae-latin",
+     "work_sources": "dissertation laestrygonians-dossier odyssey-10 study-laestrygonians synopsis-musicae synopsis-musicae-latin",
      "letter": "П"
     },
     {
@@ -19948,6 +20067,10 @@
          "label": "прим. 40"
         },
         {
+         "href": "zacher-1.html#n43",
+         "label": "прим. 43"
+        },
+        {
          "href": "zacher-1.html#n45",
          "label": "прим. 45"
         },
@@ -19998,7 +20121,7 @@
        ]
       }
      ],
-     "n": 32,
+     "n": 33,
      "sources": "zacher-1",
      "works": [
       {
@@ -20241,6 +20364,10 @@
          "label": "прим. 41"
         },
         {
+         "href": "zacher-1.html#n42",
+         "label": "прим. 42"
+        },
+        {
          "href": "zacher-1.html#n43",
          "label": "прим. 43"
         },
@@ -20381,7 +20508,7 @@
        ]
       }
      ],
-     "n": 66,
+     "n": 67,
      "sources": "dissertation zacher-1",
      "works": [
       {
@@ -20482,7 +20609,7 @@
      "letter": "Я"
     }
    ],
-   "count": 123,
+   "count": 125,
    "sample": "Эли Вине, Гвильельм Ксиландр, Теон Смирнский…",
    "letters": [
     "А",
@@ -21355,6 +21482,37 @@
      ],
      "n": 16,
      "sources": "dissertation zacher-1",
+     "letter": "А"
+    },
+    {
+     "id": "artem-oneir",
+     "ru": "Сонник",
+     "en": "Oneirocritica",
+     "orig": "Ὀνειροκριτικά",
+     "abbr": "Artem.",
+     "wikidata": "",
+     "author": "Артемидор Далдианский",
+     "author_id": "artemidorus",
+     "loci": [
+      {
+       "locus": "4.24",
+       "refs": [
+        {
+         "id": "zacher-1",
+         "text": "Эпитома Цахера, кн. I",
+         "links": [
+          {
+           "href": "zacher-1.html#n53",
+           "label": "прим. 53"
+          }
+         ]
+        }
+       ],
+       "sources": "zacher-1"
+      }
+     ],
+     "n": 1,
+     "sources": "zacher-1",
      "letter": "А"
     },
     {
@@ -22695,6 +22853,22 @@
        "sources": "synopsis-musicae"
       },
       {
+       "locus": "3.93",
+       "refs": [
+        {
+         "id": "zacher-1",
+         "text": "Эпитома Цахера, кн. I",
+         "links": [
+          {
+           "href": "zacher-1.html#n60",
+           "label": "прим. 60"
+          }
+         ]
+        }
+       ],
+       "sources": "zacher-1"
+      },
+      {
        "locus": "6.48",
        "refs": [
         {
@@ -22711,7 +22885,7 @@
        "sources": "zacher-1"
       }
      ],
-     "n": 8,
+     "n": 9,
      "sources": "dissertation synopsis-musicae zacher-1",
      "letter": "Г"
     },
@@ -23184,6 +23358,22 @@
        "sources": "study-laestrygonians laestrygonians-dossier"
       },
       {
+       "locus": "9.106",
+       "refs": [
+        {
+         "id": "odyssey-10",
+         "text": "Схолии к «Одиссее» X",
+         "links": [
+          {
+           "href": "odyssey-10.html#s1",
+           "label": "Σ Од. 10.1"
+          }
+         ]
+        }
+       ],
+       "sources": "odyssey-10"
+      },
+      {
        "locus": "9.473",
        "refs": [
         {
@@ -23359,6 +23549,22 @@
       },
       {
        "locus": "10.32",
+       "refs": [
+        {
+         "id": "odyssey-10",
+         "text": "Схолии к «Одиссее» X",
+         "links": [
+          {
+           "href": "odyssey-10.html#n2g",
+           "label": "прим. κ"
+          }
+         ]
+        }
+       ],
+       "sources": "odyssey-10"
+      },
+      {
+       "locus": "10.35–45",
        "refs": [
         {
          "id": "odyssey-10",
@@ -23702,7 +23908,7 @@
        "sources": "study-laestrygonians"
       }
      ],
-     "n": 61,
+     "n": 63,
      "sources": "dissertation laestrygonians-dossier odyssey-10 study-laestrygonians",
      "letter": "Г"
     },
@@ -23955,6 +24161,22 @@
        "sources": "odyssey-10"
       },
       {
+       "locus": "5.7.6–7",
+       "refs": [
+        {
+         "id": "odyssey-10",
+         "text": "Схолии к «Одиссее» X",
+         "links": [
+          {
+           "href": "odyssey-10.html#n2b",
+           "label": "прим. ϛ"
+          }
+         ]
+        }
+       ],
+       "sources": "odyssey-10"
+      },
+      {
        "locus": "5.7.7",
        "refs": [
         {
@@ -24035,7 +24257,7 @@
        "sources": "zacher-1"
       }
      ],
-     "n": 14,
+     "n": 15,
      "sources": "dissertation odyssey-10 zacher-1",
      "letter": "Д"
     },
@@ -24288,7 +24510,7 @@
      "author_id": "eustathius",
      "loci": [
       {
-       "locus": "1644.52",
+       "locus": "1644.50–55",
        "refs": [
         {
          "id": "odyssey-10",
@@ -24297,6 +24519,22 @@
           {
            "href": "odyssey-10.html#n3c",
            "label": "прим. ν"
+          }
+         ]
+        }
+       ],
+       "sources": "odyssey-10"
+      },
+      {
+       "locus": "1645.58–60",
+       "refs": [
+        {
+         "id": "odyssey-10",
+         "text": "Схолии к «Одиссее» X",
+         "links": [
+          {
+           "href": "odyssey-10.html#n2f",
+           "label": "прим. ι"
           }
          ]
         }
@@ -24456,7 +24694,7 @@
        "sources": "laestrygonians-dossier"
       }
      ],
-     "n": 15,
+     "n": 16,
      "sources": "laestrygonians-dossier odyssey-10 study-laestrygonians",
      "letter": "Е"
     },
@@ -24471,7 +24709,7 @@
      "author_id": "callimachus",
      "loci": [
       {
-       "locus": "202 (старая нумерация)",
+       "locus": "618 Pf. (202 старой нумерации)",
        "refs": [
         {
          "id": "odyssey-10",
@@ -25377,6 +25615,37 @@
      ],
      "n": 1,
      "sources": "zacher-1",
+     "letter": "П"
+    },
+    {
+     "id": "palaeph-incred",
+     "ru": "О невероятном",
+     "en": "On Unbelievable Tales",
+     "orig": "Περὶ ἀπίστων",
+     "abbr": "Palaeph.",
+     "wikidata": "",
+     "author": "Палефат",
+     "author_id": "palaephatus",
+     "loci": [
+      {
+       "locus": "17",
+       "refs": [
+        {
+         "id": "odyssey-10",
+         "text": "Схолии к «Одиссее» X",
+         "links": [
+          {
+           "href": "odyssey-10.html#n2d",
+           "label": "прим. η"
+          }
+         ]
+        }
+       ],
+       "sources": "odyssey-10"
+      }
+     ],
+     "n": 1,
+     "sources": "odyssey-10",
      "letter": "П"
     },
     {
@@ -27993,6 +28262,37 @@
      "letter": "П"
     },
     {
+     "id": "ptol-geogr",
+     "ru": "География",
+     "en": "Geography",
+     "orig": "Γεωγραφικὴ ὑφήγησις",
+     "abbr": "Ptol. Geogr.",
+     "wikidata": "",
+     "author": "Птолемей, Клавдий",
+     "author_id": "claudius-ptolemy",
+     "loci": [
+      {
+       "locus": "3.4.8",
+       "refs": [
+        {
+         "id": "odyssey-10",
+         "text": "Схолии к «Одиссее» X",
+         "links": [
+          {
+           "href": "odyssey-10.html#n1b",
+           "label": "прим. β"
+          }
+         ]
+        }
+       ],
+       "sources": "odyssey-10"
+      }
+     ],
+     "n": 1,
+     "sources": "odyssey-10",
+     "letter": "П"
+    },
+    {
      "id": "ptol-geog",
      "ru": "География",
      "en": "",
@@ -28590,6 +28890,10 @@
           {
            "href": "odyssey-10.html#n1c",
            "label": "прим. γ"
+          },
+          {
+           "href": "odyssey-10.html#s1",
+           "label": "Σ Од. 10.1"
           }
          ]
         }
@@ -28702,6 +29006,22 @@
           {
            "href": "odyssey-10.html#s4",
            "label": "Σ Од. 10.4"
+          }
+         ]
+        }
+       ],
+       "sources": "odyssey-10"
+      },
+      {
+       "locus": "10.32",
+       "refs": [
+        {
+         "id": "odyssey-10",
+         "text": "Схолии к «Одиссее» X",
+         "links": [
+          {
+           "href": "odyssey-10.html#n2g",
+           "label": "прим. κ"
           }
          ]
         }
@@ -29083,8 +29403,55 @@
        "sources": "study-laestrygonians laestrygonians-dossier"
       }
      ],
-     "n": 75,
+     "n": 77,
      "sources": "laestrygonians-dossier odyssey-10 study-laestrygonians",
+     "letter": "С"
+    },
+    {
+     "id": "schol-ap-rhod",
+     "ru": "Схолии к Аполлонию Родосскому",
+     "en": "Scholia on Apollonius Rhodius",
+     "orig": "Scholia in Apollonium Rhodium",
+     "abbr": "schol. Ap. Rhod.",
+     "wikidata": "",
+     "author": "",
+     "author_id": "",
+     "loci": [
+      {
+       "locus": "3.42",
+       "refs": [
+        {
+         "id": "odyssey-10",
+         "text": "Схолии к «Одиссее» X",
+         "links": [
+          {
+           "href": "odyssey-10.html#n1a",
+           "label": "прим. α"
+          }
+         ]
+        }
+       ],
+       "sources": "odyssey-10"
+      },
+      {
+       "locus": "3.1086",
+       "refs": [
+        {
+         "id": "odyssey-10",
+         "text": "Схолии к «Одиссее» X",
+         "links": [
+          {
+           "href": "odyssey-10.html#n2a",
+           "label": "прим. ε"
+          }
+         ]
+        }
+       ],
+       "sources": "odyssey-10"
+      }
+     ],
+     "n": 2,
+     "sources": "odyssey-10",
      "letter": "С"
     },
     {
@@ -30950,9 +31317,29 @@
         }
        ],
        "sources": "odyssey-10"
+      },
+      {
+       "locus": "739",
+       "refs": [
+        {
+         "id": "odyssey-10",
+         "text": "Схолии к «Одиссее» X",
+         "links": [
+          {
+           "href": "odyssey-10.html#s2",
+           "label": "Σ Од. 10.2"
+          },
+          {
+           "href": "odyssey-10.html#n2d",
+           "label": "прим. η"
+          }
+         ]
+        }
+       ],
+       "sources": "odyssey-10"
       }
      ],
-     "n": 3,
+     "n": 5,
      "sources": "odyssey-10",
      "letter": "Ц"
     },
@@ -32112,8 +32499,8 @@
      "letter": "Я"
     }
    ],
-   "count": 110,
-   "sample": "Роман об Александре, редакция α, Деяния Александра Македонского, Роман об Александре…",
+   "count": 114,
+   "sample": "Роман об Александре, редакция α, Деяния Александра Македонского, Схолии к «Одиссее»…",
    "letters": [
     "А",
     "Б",

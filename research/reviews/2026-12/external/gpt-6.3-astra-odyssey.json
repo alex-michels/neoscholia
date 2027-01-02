@@ -1,0 +1,691 @@
+{
+  "reviewer": {
+    "model": "GPT-6",
+    "provider": "OpenAI",
+    "date": "2026-12-31",
+    "web_access": true,
+    "subagents": "One independent reader joined in Stage 4, challenged all provisional findings against the sources, checked the additional name correction and reread the entire text. This reader spotted the accent at 444.5. I verified it on the image. No part of Stage 1 was delegated."
+  },
+  "units": [
+    {
+      "id": "10.1",
+      "ru": "ok",
+      "en": "ok",
+      "own_reading_differs": "I expressed the connective δ’ with ‘And’. Both versions leave this narrative transition implicit, which works at the start of the excerpt."
+    },
+    {
+      "id": "10.2",
+      "ru": "ok",
+      "en": "ok",
+      "own_reading_differs": "I expanded the patronymic as in the English. Russian keeps it in Greek form. Both are defensible."
+    },
+    {
+      "id": "10.3",
+      "ru": "F01",
+      "en": "ok",
+      "own_reading_differs": "I used ‘around the whole of it’. English ‘all round it’ works. Russian needs a genitive or a verb of encircling."
+    },
+    {
+      "id": "10.4",
+      "ru": "ok",
+      "en": "ok",
+      "own_reading_differs": "My ‘rock face’ and ‘rises sheer’ made the setting explicit. Both versions convey the smoothness and rise of the rock. Greek χάλκεον allows the Russian ‘медная’ and English ‘of bronze’."
+    },
+    {
+      "id": "s1.1",
+      "ru": "ok",
+      "en": "ok",
+      "own_reading_differs": "I took Aeole and Strongyle in apposition too. This fits seven without settling the textual problem."
+    },
+    {
+      "id": "s1.2",
+      "ru": "ok",
+      "en": "ok",
+      "own_reading_differs": "I used ‘identify’ for the double accusatives. Russian makes the Homeric names predicates and English phrases the naming in reverse. The identifications are the same, and Eustathius also speaks of the Cyclopes being called Leontines. The geographical sense of ‘far-removed’ is supported."
+    },
+    {
+      "id": "s1.3",
+      "ru": "ok",
+      "en": "ok",
+      "own_reading_differs": "The ellipsis and the forms in -οῦσσα agree. My first pass also read ἕξ. Enlarging the type confirms the printed grave in ἓξ, with no change in sense."
+    },
+    {
+      "id": "s2.1",
+      "ru": "F05",
+      "en": "F05",
+      "own_reading_differs": "I construed the last pair of genitives as naming Deucalion’s parents. This accounts more directly for Welcker’s καί, though the marriage is attested. Both versions convey the distinction between γόνῳ and λόγῳ, as ‘by birth’ and ‘by name’ can contrast real and nominal sonship."
+    },
+    {
+      "id": "s2.2",
+      "ru": "ok",
+      "en": "ok",
+      "own_reading_differs": "My reading agrees with both translations on the positive sense of φυλάσσει and the reference of τὸν ἐκ Ποσειδῶνος to the third Aeolus. ‘Strictly’ emphasises adherence."
+    },
+    {
+      "id": "s2.3",
+      "ru": "ok",
+      "en": "ok",
+      "own_reading_differs": ""
+    },
+    {
+      "id": "s2.4",
+      "ru": "ok",
+      "en": "ok",
+      "own_reading_differs": "I left μέχρι τοῦδε open, took the bound winds as the understood object of δοῦναι and gave φορόν its nautical sense. A temporal limit and the bag as the gift are reasonable. ‘Carry him on’ preserves the function of a fair wind. The particle μέν has no clear answering δέ. The note records the competing βασιλεύς. The versions preserve the change to first person."
+    },
+    {
+      "id": "s2.5",
+      "ru": "ok",
+      "en": "ok",
+      "own_reading_differs": "I took ἀντιπνόως of a contrary blast. Both versions make sense in describing the return voyage. My rendering and both translations take πούς to mean ‘sheet’, a defensible but disputed nautical sense."
+    },
+    {
+      "id": "s3.1",
+      "ru": "F10",
+      "en": "F10",
+      "own_reading_differs": "I distinguished a location in sailed waters from an island people sail up to. The explanatory clause partly preserves this distinction. ‘As an epithet of Aeolia’ is a viable reading of the elliptical alternative."
+    },
+    {
+      "id": "s3.2",
+      "ru": "ok",
+      "en": "F12",
+      "own_reading_differs": "My ‘takes it as’ makes the interpretation explicit. English ‘reads’ can have this meaning but is ambiguous here. Both translations allow the relative clause to refer to the islands."
+    },
+    {
+      "id": "s3.3",
+      "ru": "ok",
+      "en": "ok",
+      "own_reading_differs": "I used ‘sailed upon’ for πλεομένην. With an island as object the versions’ ‘sailed to’ is a possible contextual paraphrase here. T lacks the explicit contrast of s3.1. ‘[Visited] before’ and a contextual ‘unapproachable’ are defensible."
+    },
+    {
+      "id": "s4.1",
+      "ru": "ok",
+      "en": "ok",
+      "own_reading_differs": ""
+    },
+    {
+      "id": "s4.2",
+      "ru": "ok",
+      "en": "ok",
+      "own_reading_differs": ""
+    },
+    {
+      "id": "s4.3",
+      "ru": "ok",
+      "en": "ok",
+      "own_reading_differs": "I used ‘serving as’ in light of the preceding gloss. With δίκην the specific point is resemblance. Both translations preserve it."
+    }
+  ],
+  "collation": [
+    {
+      "unit": "10.1",
+      "file": "Αἰολίην",
+      "print": "“Αἰολίην",
+      "page_line": "Murray I 344, Od. 10.1 [checked] (opening speech mark only)",
+      "image": "https://archive.org/download/odyssey01home/page/n363.jpg",
+      "certainty": "high"
+    },
+    {
+      "unit": "s1.1",
+      "file": "ζ΄",
+      "print": "ζʹ",
+      "page_line": "Dindorf II 443.26 [checked] (numeral sign, typographic only)",
+      "image": "https://archive.org/download/scholiagraeodyss02homeuoft/page/n46.jpg",
+      "certainty": "high"
+    },
+    {
+      "unit": "s1.3",
+      "file": "λοιπὰς ἕξ,",
+      "print": "λοιπὰς ἓξ,",
+      "page_line": "Dindorf II 444.5 [checked] (grave, compare ὃς and ἕτερος at 444.22). Goodell §15a [checked] ‘Before a comma usage varies.’ https://dcc.dickinson.edu/grammar/goodell/accents-and-accentuation",
+      "image": "https://archive.org/download/scholiagraeodyss02homeuoft/page/n47.jpg",
+      "certainty": "high"
+    },
+    {
+      "unit": "s2.4",
+      "file": "«Ῥήγιον ἄστυ λιπὼν Ἰοκάστου Αἰολίδαο.»",
+      "print": "“Ῥήγιον ἄστυ λιπὼν Ἰοκάστου Αἰολίδαο.”",
+      "page_line": "Dindorf II 445.16 [checked] (quotation signs only)",
+      "image": "https://archive.org/download/scholiagraeodyss02homeuoft/page/n48.jpg",
+      "certainty": "high"
+    },
+    {
+      "unit": "s3.1",
+      "file": "«ἦν γὰρ τὸ πάροιθε φορητὰ κυμάτεσσι Δᾶλος παντοδαπῶν τ’ ἀνέμων ῥιπαῖς.»",
+      "print": "“ἦν γὰρ τὸ πάροιθε φορητὰ κυμάτεσσι Δᾶλος παντοδαπῶν τ’ ἀνέμων ῥιπαῖς.”",
+      "page_line": "Dindorf II 446.2–3 [checked] (quotation signs only)",
+      "image": "https://archive.org/download/scholiagraeodyss02homeuoft/page/n49.jpg",
+      "certainty": "high"
+    }
+  ],
+  "findings": [
+    {
+      "id": "F01",
+      "unit": "10.3",
+      "where": "ru",
+      "severity": "major",
+      "kind": "error",
+      "category": "language-ru",
+      "original": "πᾶσαν δέ τέ μιν πέρι τεῖχος",
+      "quote": "весь его кругом — стена",
+      "problem": "The Greek postposition governs the accusative πᾶσαν … μιν. As a Russian preposition, кругом requires the genitive. If кругом is adverbial here, the accusative весь его is left without a governing verb. The nominal clause extends into 10.4. The English construction is sound.",
+      "evidence": [
+        "Murray I 344, Od. 10.3–4 [checked] πᾶσαν … μιν πέρι τεῖχος https://archive.org/download/odyssey01home/page/n363.jpg",
+        "Dindorf II 446.17 [checked] λείπει τὸ ἐστίν https://archive.org/download/scholiagraeodyss02homeuoft/page/n49.jpg",
+        "Kuznetsov, Bolshoi tolkovyi slovar, кругом, preposition [checked] «кого-чего», «Окопы шли кругом города» https://gramota.ru/meta/krugom_2401.h3",
+        "Ibid., кругом, adverb [checked] «Обойти здание кругом» https://gramota.ru/meta/krugom_2401.h2",
+        "Dickinson College Commentaries on Odyssey 10.3 [checked] πᾶσαν … μιν πέρι, “all around it”, anastrophe https://dcc.dickinson.edu/homer-odyssey/x-1-45"
+      ],
+      "fix_ru": "вокруг всего острова — стена",
+      "fix_en": "",
+      "confidence": "high",
+      "second_pass": "confirmed"
+    },
+    {
+      "id": "F02",
+      "unit": "s1.1",
+      "where": "apparatus",
+      "severity": "major",
+      "kind": "editor",
+      "category": "omission",
+      "original": "διὸ τοὺς τόπους ἁπλῶς λέγει … Αἰολίην ῥ’ ἐς νῆσον (κ, 1.) … πληθυντικοῖς δὲ ῥήμασι κέχρηται διὰ τὴν τῶν ἑταίρων συμπαρουσίαν.",
+      "quote": "Рядом, не переведено: 443.22–25 — схолия Q к 9.564, перенесённая сюда Буттманом (см. примеч. γ).",
+      "problem": "The stated range starts at 443.26 and the omission is disclosed. The promise to include every scholion on 10.1–4 arguably extends to the fragment on 10.1 printed below the rule, before the numeral 1. Its placement at 9.564 is that of Q. Buttmann assigns it to 10.1 while still printing it under 9.564. Dindorf relocates it. Note n1c gives the geographical point only, omitting the explanation of the plural (compare ἀφικόμεθ’). Supply it before s1.1 or explicitly limit the coverage to the numbered entries.",
+      "evidence": [
+        "Dindorf II 443.22–25 and apparatus [checked] huc rettulit Buttmannus … fragmentum … intactum reliqui διό. The quotation at 443.23 has ῥ’, the lemma at 443.26 δ’. https://archive.org/download/scholiagraeodyss02homeuoft/page/n46.jpg",
+        "Buttmann, 329 on 9.564 and Addenda 576 on 10.1 [checked] immo ad κ, 1 … perperam ascriptum ad ι, 564 https://archive.org/download/scholiaantiquain00maia/page/n346.jpg https://archive.org/download/scholiaantiquain00maia/page/n593.jpg",
+        "Odyssey 9.106–107, 9.564 and 10.1 [checked] Κυκλώπων δʼ ἐς γαῖαν … ἱκόμεθʼ, ἑξῆς δʼ ἑζόμενοι, Αἰολίην δ’ ἐς νῆσον ἀφικόμεθ’ https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0012/tlg002/tlg0012.tlg002.perseus-grc2.xml https://archive.org/download/odyssey01home/page/n363.jpg"
+      ],
+      "fix_ru": "Перед первой нумерованной схолией (443.22–25). В Q фрагмент записан при IX, 564. Буттман отнёс его к X, 1, Диндорф поместил здесь. «Поэтому он просто называет места — „в землю киклопов“ (IX, 106), „на Эолийский остров“ (X, 1), а где они находятся или где лежат, уже не поясняет. Глаголы же употребил во множественном числе, потому что с ним были товарищи».",
+      "fix_en": "Before the first numbered scholion (443.22–25, Q, entered at 9.564, assigned by Buttmann to 10.1 and printed here by Dindorf). “Hence he simply names the places, ‘to the land of the Cyclopes’ (9.106), ‘to the Aeolian island’ (10.1), and gives no further indication of where they are or where they lie. He used verbs in the plural because the companions were with him.”",
+      "confidence": "high",
+      "second_pass": "confirmed"
+    },
+    {
+      "id": "F03",
+      "unit": "s1.1",
+      "where": "note n1a",
+      "severity": "minor",
+      "kind": "error",
+      "category": "reference",
+      "original": "Αἰολίαι νῆσοι πρὸς τῇ Σικελίᾳ ζ΄, Αἰόλη ἡ κατὰ τὸν πορθμὸν Στρογγύλη",
+      "quote": "Буттман сопоставляет с. 444.4 (список V) и 449.3 Диндорфа и схолии к Аполлонию Родосскому 3.42.",
+      "problem": "Dindorf prints BUTTM. at the end of the entry, but Buttmann’s own note refers only to the next scholion and the Apollonius scholia. The further comparison with T at 449.3–5 is in Dindorf's expanded cross-reference. Its evidential weight is also limited since Dindorf supplied Didyme there from V.",
+      "evidence": [
+        "Buttmann, Scholia antiqua, 330, on 10.1 [checked] Cf. schol. sq. et Schol. Apollon. 3, 42. https://archive.org/download/scholiaantiquain00maia/page/n347.jpg",
+        "Dindorf II 443.26, apparatus [checked] Cf. p. 444, 4. 449, 3. et schol. Apoll. Rh. 3, 42. BUTTM. https://archive.org/download/scholiagraeodyss02homeuoft/page/n46.jpg",
+        "Dindorf II 444.4–6, 449.3–5 and appendix 780 on 449.4 [checked] Διδύμην om. T. utrobique. Supplevi ex p. 444, 5. https://archive.org/download/scholiagraeodyss02homeuoft/page/n47.jpg https://archive.org/download/scholiagraeodyss02homeuoft/page/n52.jpg https://archive.org/download/scholiagraeodyss02homeuoft/page/n383.jpg",
+        "Published English, note n1a [checked] “Buttmann compares Dindorf pp. 444.4 (the V list) and 449.3 and the scholia on Apollonius Rhodius 3.42.”"
+      ],
+      "fix_ru": "Буттман отсылает к следующей схолии (список V у Диндорфа, II, 444.4–6) и к схолиям на Аполлония Родосского 3.42. В аппарате Диндорфа есть также ссылка на список T (449.3–5), где Дидима восстановлена по V (приложение, с. 780).",
+      "fix_en": "Buttmann refers to the following scholion (the V list in Dindorf II 444.4–6) and to the scholia on Apollonius Rhodius 3.42. Dindorf’s apparatus also cites the T list (449.3–5), where he supplied Didyme from V (appendix, p. 780).",
+      "confidence": "high",
+      "second_pass": "confirmed"
+    },
+    {
+      "id": "F04",
+      "unit": "s1.2",
+      "where": "note n1c",
+      "severity": "minor",
+      "kind": "error",
+      "category": "name-term",
+      "original": "ἐκτετοπισμένην",
+      "quote": "По словарю Пape",
+      "problem": "Only the first character of the name is Cyrillic. Latin p resembles Cyrillic р, so the resulting form looks like Паре and will not match a search for Папе or Pape. The lexicographical attribution itself is correct.",
+      "evidence": [
+        "Note n1c, Russian compared with English [checked] U+041F U+0061 U+0070 U+0065 versus the English Pape.",
+        "Pape, Handwörterbuch, publisher’s notice and 782, ἐκ-τοπίζω [checked] https://archive.org/download/handwrterbuchde00papegoog/page/n9.jpg https://archive.org/download/handwrterbuchde00papegoog/page/n93.jpg",
+        "A. I. Solopov, Moscow State University, discussion of dictionaries of ancient names [checked] «В. Папе» https://www.philol.msu.ru/~classic/doc/solopov-a-i.pdf#page=7"
+      ],
+      "fix_ru": "По словарю Папе",
+      "fix_en": "",
+      "confidence": "high",
+      "second_pass": "added"
+    },
+    {
+      "id": "F05",
+      "unit": "s2.1",
+      "where": "both",
+      "severity": "major",
+      "kind": "editor",
+      "category": "construal",
+      "original": "Προμηθέως μὲν ἦν υἱὸς, μητρὸς δὲ … ὡς δὲ Ἀκουσίλαος Ἡσιόνης τῆς Ὠκεανοῦ καὶ Προμηθέως",
+      "quote": "по Гесиоду — Проноя, по Акусилаю — Гесиона, дочь Океана и [жена] Прометея.",
+      "problem": "The marriage is attested and the translators signal the supplement. Welcker himself calls Hesione the wife of Prometheus, inferring this from Deucalion’s parentage. His καί allows the two genitives Ἡσιόνης … καὶ Προμηθέως to depend together on the earlier υἱός, with τῆς Ὠκεανοῦ modifying Hesione alone. Making Prometheus a second attribute of Hesione requires a new relational noun and conceals the resumption of the father. Prefer the coordinated parentage or explain the choice.",
+      "evidence": [
+        "Dindorf II 444.8–11 and apparatus [checked] καὶ Π. Welckerus pro τοῦ Π. https://archive.org/download/scholiagraeodyss02homeuoft/page/n47.jpg",
+        "Welcker, Die Aeschylische Trilogie, 12 and n. 14 [checked] als Weib des Prometheus … indem er von diesem Paar den Deukalion herleitet, καὶ (statt τοῦ) Προμηθέως https://archive.org/download/dieaeschylische00welcgoog/page/n29.jpg",
+        "Prometheus Bound 555–560 [checked] Ἡσιόναν … δάμαρτα κοινόλεκτρον https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0085.tlg003.perseus-grc2/card:552/",
+        "E. Bianchelli, University of Georgia, sources for Gantz, p. 164 [checked] Akousilaos 2 F 34, ‘son of Hesione, daughter of Okeanos, and of Prometheus’. Under Hesiod fr. 4 M–W the last genitive is marked for deletion. https://open.online.uga.edu/gantzmythsources/chapter/p-164-2/",
+        "Published English, s2.1 [checked] “according to Hesiod Pronoe, according to Acusilaus Hesione, daughter of Oceanus and [wife] of Prometheus.”"
+      ],
+      "fix_ru": "по Гесиоду — Проноя. По Акусилаю, [Девкалион был сыном] Гесионы, дочери Океана, и Прометея.",
+      "fix_en": "according to Hesiod, Pronoe. According to Acusilaus, [Deucalion was the son] of Hesione, daughter of Oceanus, and of Prometheus.",
+      "confidence": "medium",
+      "second_pass": "modified"
+    },
+    {
+      "id": "F06",
+      "unit": "s2.4",
+      "where": "apparatus",
+      "severity": "major",
+      "kind": "error",
+      "category": "omission",
+      "original": "[Αἴολος ὁ Ἱππότου … Ἰοκάστου Αἰολίδαο.",
+      "quote": "ad Lycophr. 738. Duo similia additamenta notabimus infra ad 305.",
+      "problem": "The omission of BUTTM. removes an attribution boundary. In this entry Buttmann identifies the excerpt ending in Αἰολίδαο. Dindorf then refers to verse 305 and calls the hand later. In his own note at 10.305 (346 n. 3, reproduced in Dindorf II at 467.26), Buttmann links the distinct hand of those two additions to this one. The printed ending additamen-to is an evident typo, sensibly normalized to additamenta.",
+      "evidence": [
+        "Dindorf II, apparatus at 444.23 [checked] ad Lycophr. 738. BUTTM. Duo similia … a manu recentiore https://archive.org/download/scholiagraeodyss02homeuoft/page/n47.jpg",
+        "Buttmann, Scholia antiqua, 331 n. 2 [checked] usque ad vocem Αἰολίδαο https://archive.org/download/scholiaantiquain00maia/page/n348.jpg",
+        "Dindorf I, preface xii [checked] a manu recentiore … ad Κ, 2 https://archive.org/download/scholiagraeodyss01homeuoft/page/n15.jpg",
+        "Dindorf II 467.26, apparatus [checked] a manu longe diversa … sed eadem quæ pannum illum Tzetzæ … ad κ, 2. BUTTM. https://archive.org/download/scholiagraeodyss02homeuoft/page/n70.jpg",
+        "Buttmann, 346 n. 3 [checked] sed eadem quae pannum illum Tzetzae, quem dedi ad κ, 2 https://archive.org/download/scholiaantiquain00maia/page/n363.jpg"
+      ],
+      "fix_ru": "ad Lycophr. 738. BUTTM. Duo similia additamenta notabimus infra ad 305.",
+      "fix_en": "",
+      "confidence": "high",
+      "second_pass": "modified"
+    },
+    {
+      "id": "F07",
+      "unit": "s2.5",
+      "where": "note n2d",
+      "severity": "major",
+      "kind": "error",
+      "category": "omission",
+      "original": "ὁ γὰρ Ὀδυσσεὺς … ἐννέα νυχθήμερα … ὡς ἀεὶ τὸν πόδα τῆς νηὸς ἔχων … ἀντιπνόως ταραξάντων τὸ πέλαγος",
+      "quote": "По замечанию Буттмана (в аппарате Диндорфа), приписка вписана в P поздней рукой, а текст до слов «Иокаста Эолида» взят из комментария Цеца к Ликофрону (738); поэтому «я» в словах «Я же принимаю и мех» — голос Цеца. Где в P «ὢν μέν», у Цеца «ὢν βασιλεύς» («будучи царём»). Рассказ, начинающийся словами «Ведь Одиссей…», Буттман считает выдержкой из другого источника, относящейся к содержанию всей песни; Диндорф печатает обе части в одних скобках.",
+      "problem": "Buttmann says aliunde excerpta, ‘excerpted from elsewhere’. The English reflects his words. The Russian note and heading of s2.5 specify a different source, although another place in the same commentary would fit his Latin. In fact the very next scholion on Lycophron (739) follows the same Callimachus quotation with almost this entire narrative, down to the explanation of Odysseus’ fatigue. Differences at the end preclude treating the texts as identical. The claim about the later hand in the first sentence belongs to Dindorf in this apparatus (F06).",
+      "evidence": [
+        "Buttmann, 331 n. 2 and 332 n. 1 [checked] aliunde excerpta et ab hoc scholio aliena https://archive.org/download/scholiaantiquain00maia/page/n348.jpg https://archive.org/download/scholiaantiquain00maia/page/n349.jpg",
+        "Dindorf II 444.23 and 445.16–23, including apparatus [checked] BUTTM. Duo similia … a manu recentiore https://archive.org/download/scholiagraeodyss02homeuoft/page/n47.jpg https://archive.org/download/scholiagraeodyss02homeuoft/page/n48.jpg",
+        "Tzetzes on Lycophron 738–739, Müller II 763–764 and 763 n. 9 [checked] 739. … Ὁ γὰρ Ὀδυσσεὺς … ἐννέα νυχθήμερα … ἀντιπνόως ταραξάντων τὸ πέλαγος. The variant πάλιν εἰς τ. Αἰολίαν is closer to P but continues with the plural ὑπέστρεψαν ἄκοντες https://archive.org/download/isaakioukaiioann02tzetuoft/page/n258.jpg https://archive.org/download/isaakioukaiioann02tzetuoft/page/n259.jpg",
+        "Scholia on Lycophron, Scheer II 237.20–238.6 [checked] ἐγὼ δὲ καὶ τὸν ἀσκὸν δέχομαι at 738, ὡς ἀεὶ τὸν πόδα τῆς νηὸς ἔχων and ὑπέστρεψεν … φερόμενος at 739, against ἀνεπόρευσεν … φορούμενος in Dindorf https://archive.org/download/lycophronisalexa02lycouoft/page/n306.jpg https://archive.org/download/lycophronisalexa02lycouoft/page/n307.jpg",
+        "Heidelberg, Cod. Pal. graec. 45, f. 81r, outer margin [checked] Αἰολίδαο followed by ὁ γὰρ Ὀδυσσεύς, continuing to φορούμενος https://digi.ub.uni-heidelberg.de/diglitData/image/cpgraec45/3/081r.jpg",
+        "Lewis and Short, aliunde [checked] “From another place, person, or thing” https://raw.githubusercontent.com/PerseusDL/lexica/master/CTS_XML_TEI/perseus/pdllex/lat/ls/lat.ls.perseus-eng1.xml",
+        "Published English, note n2d [checked] “As Buttmann noted (in Dindorf's apparatus), the addition was written into P by a later hand, and the text up to 'Iocastus son of Aeolus' was taken from Tzetzes' commentary on Lycophron (738); the 'I' of 'I, for my part, accept the bag' is therefore Tzetzes. Where P has ὢν μέν, Tzetzes has ὢν βασιλεύς ('being king'). The narrative beginning 'For Odysseus…' Buttmann regards as excerpted from elsewhere and belonging to the argument of the whole book; Dindorf prints both parts within one bracket.”"
+      ],
+      "fix_ru": "По Диндорфу, приписку внесла в P более поздняя рука. Буттман возводит текст до слов «Иокаста Эолида» к комментарию Цеца на Ликофрона, 738. Оттуда и первое лицо в словах «Я же принимаю и [рассказ о] мехе». В P стоит ὢν μέν, у Цеца — ὢν βασιλεύς («будучи царём»). Продолжение «Ведь Одиссей…» Буттман считал заимствованным из другого места и относил к изложению содержания песни. Почти тот же рассказ читается в комментарии к следующему стиху Ликофрона, 739. В конце у Цеца ὑπέστρεψεν … φερόμενος, в P — ἀνεπόρευσεν … φορούμενος. Диндорф заключил обе части в общие скобки.",
+      "fix_en": "Dindorf attributes the addition in P to a later hand. Buttmann traces the text through “Iocastus son of Aeolus” to Tzetzes on Lycophron 738. This accounts for the first person in “I, for my part, accept the bag as well.” P has ὢν μέν, Tzetzes ὢν βασιλεύς (“being king”). Buttmann thought the sequel beginning “For Odysseus…” came from elsewhere and belonged to the summary of the book. Almost the same narrative follows immediately in the commentary on Lycophron 739, with ὑπέστρεψεν … φερόμενος at the end where P has ἀνεπόρευσεν … φορούμενος. Dindorf encloses both parts in a single pair of brackets.",
+      "confidence": "high",
+      "second_pass": "modified"
+    },
+    {
+      "id": "F08",
+      "unit": "s2.5",
+      "where": "note n2g",
+      "severity": "minor",
+      "kind": "error",
+      "category": "reference",
+      "original": "οἱ φίλοι δὲ τούτου λύουσι τὸν ἀσκὸν χρυσίον νομίσαντες ἔχειν.",
+      "quote": "подозрение спутников, что в мехе золото и серебро (35)",
+      "problem": "Line 35 gives the metals and the homeward journey. The speech at 44–45 expressly locates the metals in the bag. The scholion abridges this to gold. The note describes Homer and should cite both passages.",
+      "evidence": [
+        "Murray I 346, Od. 10.35–36 and 44–45 [checked] χρυσόν τε καὶ ἄργυρον οἴκαδ’ ἄγεσθαι … χρυσός τε καὶ ἄργυρος ἀσκῷ ἔνεστιν https://archive.org/download/odyssey01home/page/n365.jpg",
+        "Dindorf II 445.20–21 and 450.25–26 [checked] χρυσίον vs Q quoting ἀσκῷ ἔνεστιν https://archive.org/download/scholiagraeodyss02homeuoft/page/n48.jpg https://archive.org/download/scholiagraeodyss02homeuoft/page/n53.jpg",
+        "Published English, note n2g [checked] “the companions' suspicion that the bag held gold and silver (35)”"
+      ],
+      "fix_ru": "подозрение спутников, что в мехе золото и серебро (35–36, особенно 44–45)",
+      "fix_en": "the companions' suspicion that the bag held gold and silver (35–36, especially 44–45)",
+      "confidence": "high",
+      "second_pass": "modified"
+    },
+    {
+      "id": "F09",
+      "unit": "s2.5",
+      "where": "note n2g",
+      "severity": "minor",
+      "kind": "editor",
+      "category": "note-fact",
+      "original": "ὡς ἀεὶ τὸν πόδα τῆς νηὸς ἔχων",
+      "quote": "«Шкот» (πούς) — гомеровский морской термин из того же места, а не отступление от Гомера.",
+      "problem": "The verbal echo is exact. The identification of the gear is disputed in the scholia on this very verse. Q and V offer a rope for turning the yard or a steering oar. H explicitly understands steering. Murray’s ‘sheet’ is defensible, but should be distinguished from the secure fact that both texts have πούς.",
+      "evidence": [
+        "Dindorf II 449.28–31 on Od. 10.32 [checked] τὸν μεταγωγὸν τοῦ κέρατος κάλων· ἢ τὸ πηδάλιον Q.V., τὸ πηδάλιον ἐνεχείρισα H. https://archive.org/download/scholiagraeodyss02homeuoft/page/n52.jpg",
+        "Murray I 346–347 [checked] πόδα νηὸς ἐνώμων, ‘the sheet of the ship’ https://archive.org/download/odyssey01home/page/n365.jpg https://archive.org/download/odyssey01home/page/n366.jpg",
+        "LSJ, πούς, nautical senses [checked] ‘sheets’ at Od. 5.260, ‘perh. of the rudder or steering-paddle’ at 10.32 https://atlas.perseus.tufts.edu/dictionaries/entry/urn:cite2:scaife-viewer:dictionaries.v1:lsj-n86108/ https://raw.githubusercontent.com/PerseusDL/lexica/master/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng17.xml",
+        "Dickinson College Commentaries on Odyssey 10.32 [checked] “mainsheet” https://dcc.dickinson.edu/homer-odyssey/x-1-45",
+        "Published English, note n2g [checked] “'Sheet' (πούς) is Homer's own nautical term in this passage, not a departure from Homer.”"
+      ],
+      "fix_ru": "В схолии повторено гомеровское πούς. Здесь принято «шкот», как у Мюррея. В схолиях к 10.32 предлагаются канат для поворота рея и рулевое весло (Диндорф II, 449.28–31).",
+      "fix_en": "The scholion repeats Homer’s πούς. The rendering ‘sheet’ agrees with Murray’s. The scholia on 10.32 suggest a rope for turning the yard or a steering oar (Dindorf II 449.28–31).",
+      "confidence": "high",
+      "second_pass": "modified"
+    },
+    {
+      "id": "F10",
+      "unit": "s3.1",
+      "where": "both",
+      "severity": "minor",
+      "kind": "editor",
+      "category": "construal",
+      "original": "τὴν ἐμπλεομένην, οἷον τὴν ἐν πλεομένοις τόποις κειμένην νῆσον … προσπλεομένῃ ὑπ’ ἀνθρώπων",
+      "quote": "Некоторые [понимают] «куда плавают»",
+      "problem": "Both versions make the island the destination. The scholiast first explains ἐμπλεομένην by where the island lies. He reserves a verb of approach for the later προσπλεομένῃ. Eustathius expressly distinguishes these views. The immediate paraphrase in each translation partly repairs the loss. Preserve the distinction without implying a particular route or a landing.",
+      "evidence": [
+        "Dindorf II 445.24–25 and 446.4 [checked] ἐν πλεομένοις τόποις vs προσπλεομένῃ https://archive.org/download/scholiagraeodyss02homeuoft/page/n48.jpg https://archive.org/download/scholiagraeodyss02homeuoft/page/n49.jpg",
+        "Eustathius 1644.48–50, Stallbaum I 363 [checked] ἡ κειμένη ἐν πλεομένοις τόποις … κατ’ ἄλλους … ἡ προσπλεομένη ὑπ’ ἀνθρώπων https://archive.org/download/commentariiadhom01eust/page/n372.jpg",
+        "LSJ, ἐμπλέω 3 and προσπλέω [checked] πελάγη ναυσὶν ἐμπλεόμενα, “sail towards or against” https://atlas.perseus.tufts.edu/dictionaries/entry/urn:cite2:scaife-viewer:dictionaries.v1:lsj-n34397/ https://atlas.perseus.tufts.edu/dictionaries/entry/urn:cite2:scaife-viewer:dictionaries.v1:lsj-n89969/",
+        "Published English, s3.1 [checked] “Some [take it as] 'sailed to'”"
+      ],
+      "fix_ru": "Некоторые [понимают] «[остров], в водах которого ходят суда»",
+      "fix_en": "Some [take it as] '[an island] in whose waters ships sail'",
+      "confidence": "medium",
+      "second_pass": "modified"
+    },
+    {
+      "id": "F11",
+      "unit": "s3.2",
+      "where": "note n3c",
+      "severity": "major",
+      "kind": "error",
+      "category": "reference",
+      "original": "φορητῇ, οἷον περιφερομένῃ … ὁ δὲ Ἀρίσταρχος περιφορητῇ· οἰκειότερον γάρ φησι μὴ ἐρριζῶσθαι τῶν ἀνέμων νῆσον.",
+      "quote": "Евстафий пересказывает эту схолию с небольшими изменениями; вместо «перемещающемся» (περιφερομένῃ) он говорит παραφερομένην и добавляет: «то ли от непрерывных землетрясений, то ли как-то иначе» (ἢ συνεχείᾳ σεισμῶν ἢ ἄλλως ὁπωσοῦν).",
+      "problem": "Two apparatus entries are conflated. The second Q scholion has περιφορητῇ. Dindorf’s comparison of περιφερομένῃ with παραφερομένην and the earthquakes belongs to 445.26 in the preceding composite scholion. At 446.7 he separately notes Eustathius’ reuse of the Q scholion. Eustathius interweaves both explanations. The Greek quotation itself is sound.",
+      "evidence": [
+        "Dindorf II 445.26 [checked] φορητῇ, οἷον περιφερομένῃ https://archive.org/download/scholiagraeodyss02homeuoft/page/n48.jpg",
+        "Dindorf II 446.7–10, apparatus to 445.26 and 446.7 [checked] περιφορητῇ and Hoc quoque scholion … excerpsit Eustathius https://archive.org/download/scholiagraeodyss02homeuoft/page/n49.jpg",
+        "Eustathius 1644.50–56, Stallbaum I 363 [checked] ἡ περιπλεομένη κύκλῳ … παραφερομένην ἢ συνεχείᾳ σεισμῶν ἢ ἄλλως ὁπωσοῦν … μὴ ἐρριζῶσθαι https://archive.org/download/commentariiadhom01eust/page/n372.jpg",
+        "Published English, note n3c [checked] “Eustathius reproduces this scholion with slight changes; for 'moving about' (περιφερομένῃ) he has παραφερομένην and adds 'either through continual earthquakes or in some other way' (ἢ συνεχείᾳ σεισμῶν ἢ ἄλλως ὁπωσοῦν).”"
+      ],
+      "fix_ru": "Евстафий (1644.50–56) говорит и о возможности обогнуть остров, и о том, что остров ветров не должен иметь корней. Во второй схолии Q у Аристарха стоит περιφορητῇ. С περιφερομένῃ предыдущей схолии (445.26) Диндорф сопоставляет παραφερομένην у Евстафия с пояснением «то ли от непрерывных землетрясений, то ли как-то иначе» (ἢ συνεχείᾳ σεισμῶν ἢ ἄλλως ὁπωσοῦν).",
+      "fix_en": "Eustathius (1644.50–56) includes both circumnavigation and the absence of roots. In the second Q scholion Aristarchus’ gloss is περιφορητῇ. Dindorf compares περιφερομένῃ in the preceding scholion (445.26) with Eustathius’ παραφερομένην and his qualification ‘either through continual earthquakes or in some other way’ (ἢ συνεχείᾳ σεισμῶν ἢ ἄλλως ὁπωσοῦν).",
+      "confidence": "high",
+      "second_pass": "confirmed"
+    },
+    {
+      "id": "F12",
+      "unit": "s3.2",
+      "where": "en",
+      "severity": "minor",
+      "kind": "editor",
+      "category": "language-en",
+      "original": "ὁ δὲ Ἀρίσταρχος περιφορητῇ",
+      "quote": "Aristarchus, however, [reads] 'carried about'",
+      "problem": "In this discussion of textual variants, ‘reads’ followed by a quotation could suggest that Aristarchus proposed different wording in Homer. It can also mean ‘interprets’. Here the parallel account explicitly glosses πλωτῇ with φορητῇ. Make the interpretive sense as clear as in s3.1.",
+      "evidence": [
+        "Dindorf II 445.26 and 446.9–10 [checked] πλωτῇ ἀντὶ τοῦ φορητῇ … ὁ δὲ Ἀρίσταρχος περιφορητῇ https://archive.org/download/scholiagraeodyss02homeuoft/page/n48.jpg https://archive.org/download/scholiagraeodyss02homeuoft/page/n49.jpg",
+        "Eustathius 1644.51, Stallbaum I 363 [checked] Ἀρίσταρχος δέ φασι πλωτὴν λέγει φορητήν https://archive.org/download/commentariiadhom01eust/page/n372.jpg",
+        "LSJ, πλωτός, opening [checked] “as expld. by Aristarch. ap. Eust.” https://atlas.perseus.tufts.edu/dictionaries/entry/urn:cite2:scaife-viewer:dictionaries.v1:lsj-n84031/"
+      ],
+      "fix_ru": "",
+      "fix_en": "Aristarchus, however, [takes it to mean] 'carried about'",
+      "confidence": "medium",
+      "second_pass": "modified"
+    },
+    {
+      "id": "F13",
+      "unit": "s4.1",
+      "where": "note n4a",
+      "severity": "minor",
+      "kind": "editor",
+      "category": "reference",
+      "original": "διὰ τὴν περὶ αὐτὸ λειότητα",
+      "quote": "Независимый перевод понимает так: «из-за гладкости её поверхности со всех сторон».",
+      "problem": "The note quotes an unidentified second translation as evidence for one rendering. The source information gives only Dindorf and Homer. Both were checked and neither identifies this version. The gloss can be defended without an unattributed quotation. Cite its provenance if available, or present the words as a possible paraphrase.",
+      "evidence": [
+        "Note n4a, attribution and source field [checked] “Dindorf II 446.15–16 (V)” and “Hom. Od. 10.4.” No second version is identified.",
+        "Dindorf II 446.15–19 [checked] διὰ τὴν περὶ αὐτὸ λειότητα, followed by two explanations based on a rock https://archive.org/download/scholiagraeodyss02homeuoft/page/n49.jpg",
+        "Odyssey 10.3–4, Murray I 344 [checked] τεῖχος … λισσὴ δ’ ἀναδέδρομε πέτρη https://archive.org/download/odyssey01home/page/n363.jpg",
+        "Published English, note n4a [checked] “The independent translation reads 'because its surface is smooth all around'.”"
+      ],
+      "fix_ru": "При первом понимании можно перевести «потому что её поверхность со всех сторон гладкая».",
+      "fix_en": "On the first interpretation one could translate 'because its surface is smooth all around'.",
+      "confidence": "high",
+      "second_pass": "confirmed"
+    },
+    {
+      "id": "F14",
+      "unit": "s4.2",
+      "where": "note n4b",
+      "severity": "critical",
+      "kind": "error",
+      "category": "note-fact",
+      "original": "πᾶσαν δέ τέ μιν πέρι τεῖχος χάλκεον ἄρρηκτον, λισσὴ δ’ ἀναδέδρομε πέτρη. λείπει τὸ ἐστίν.",
+      "quote": "в ст. 3–4 нет глагола («весь его кругом — стена медная, несокрушимая»), и схолиаст восполняет «есть».",
+      "problem": "The statement is false for the two lines as a whole. The quotation makes the intended clause clear and both versions translate the verb that follows. ἀναδέδρομε is the third person singular perfect of ἀνατρέχω, with πέτρη as subject. Only the clause about τεῖχος leaves ἐστίν unexpressed. The rest of the note correctly distinguishes the island from the city.",
+      "evidence": [
+        "Murray I 344, Od. 10.3–4 [checked] λισσὴ δ’ ἀναδέδρομε πέτρη https://archive.org/download/odyssey01home/page/n363.jpg",
+        "Dindorf II 446.17 [checked] χάλκεον ἄρρηκτον] λείπει τὸ ἐστίν https://archive.org/download/scholiagraeodyss02homeuoft/page/n49.jpg",
+        "LSJ, ἀνατρέχω [checked] same verb and subject at Od. 5.412, ‘the rock ran sheer up’ https://atlas.perseus.tufts.edu/dictionaries/entry/urn:cite2:scaife-viewer:dictionaries.v1:lsj-n7649/",
+        "Dickinson College Commentaries on Odyssey 10.4 [checked] ἀναδέδρομε, “3rd sing. pf. act. indic.” https://dcc.dickinson.edu/homer-odyssey/x-1-45",
+        "Odyssey 5.412 [checked] λισσὴ δʼ ἀναδέδρομε πέτρη https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0012/tlg002/tlg0012.tlg002.perseus-grc2.xml",
+        "Published English, note n4b [checked] “lines 3–4 have no verb ('all round it a wall of bronze, unbreakable'), and the scholiast supplies 'is'.”"
+      ],
+      "fix_ru": "в предложении о стене (ст. 3–4, «вокруг всего острова — стена медная, несокрушимая») пропущена связка «есть», которую восполняет схолиаст.",
+      "fix_en": "in the clause about the wall in lines 3–4 (‘all round it a wall of bronze, unbreakable’), the scholiast supplies the unexpressed copula ‘is’.",
+      "confidence": "high",
+      "second_pass": "confirmed"
+    }
+  ],
+  "notes": [
+    {
+      "id": "n1a",
+      "verdict": "partly wrong",
+      "sources_opened": [
+        "Dindorf II 443.26–28 and apparatus [checked] https://archive.org/download/scholiagraeodyss02homeuoft/page/n46.jpg",
+        "Dindorf II 444.4–7, 449.3–5, appendix 780 [checked] https://archive.org/download/scholiagraeodyss02homeuoft/page/n47.jpg https://archive.org/download/scholiagraeodyss02homeuoft/page/n52.jpg https://archive.org/download/scholiagraeodyss02homeuoft/page/n383.jpg",
+        "Buttmann 330 [checked] https://archive.org/download/scholiaantiquain00maia/page/n347.jpg",
+        "Schol. Ap. Rh. 3.42 ff., 222 and 3.41–43, 532 [checked] https://archive.org/download/bub_gb_oBI-AAAAcAAJ/page/n255.jpg https://archive.org/download/bub_gb_oBI-AAAAcAAJ/page/n567.jpg",
+        "Strabo 6.2.11 [checked] https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/6B*.html",
+        "Eustathius 1644, Stallbaum I 362 [checked] https://archive.org/download/commentariiadhom01eust/page/n371.jpg"
+      ],
+      "comment": "The count and punctuation support taking Aeole with Strongyle. Strabo says that Aeolus lived there. He supplies no second name. Apollonius’ scholia list seven including Euonymus. Separate the two editors’ references (F03)."
+    },
+    {
+      "id": "n1b",
+      "verdict": "verified",
+      "sources_opened": [
+        "Diodorus 5.7.1, Greek [checked] https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0060/tlg001/tlg0060.tlg001.perseus-grc5.xml",
+        "Diodorus 5.7.1 and n. on Hiera [checked] https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/5A*.html",
+        "Strabo 6.2.10–11, Greek [checked] https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0099/tlg001/tlg0099.tlg001.perseus-grc2.xml",
+        "Strabo 6.2.10–11, Jones, notes 152–156 and Thayer on Filicudi [checked] https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/6B*.html",
+        "Pliny, NH 3.92–94, Latin [checked] https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Pliny_the_Elder/3*.html",
+        "Dindorf II 443.26–28, 444.4–6 [checked] https://archive.org/download/scholiagraeodyss02homeuoft/page/n46.jpg https://archive.org/download/scholiagraeodyss02homeuoft/page/n47.jpg",
+        "Eustathius 1644, Stallbaum I 362 [checked] https://archive.org/download/commentariiadhom01eust/page/n371.jpg",
+        "Ptolemy, Geography 3.4, C. Müller I.1, 408–409 and commentary [checked] separate entries for Ἱκεσία νῆσος and Εὐώνυμος νῆσος. Multiple possible sites for the former. https://archive.org/download/bub_gb_i_JfAAAAMAAJ/page/n427.jpg https://archive.org/download/bub_gb_i_JfAAAAMAAJ/page/n428.jpg"
+      ],
+      "comment": "Both pairs of forms and the five modern identifications are supported by the ancient lists and scholarly annotations. ‘In its place’ describes the make-up of the lists. Ptolemy distinguishes the two names, and Müller discusses several possible identifications of Hicesia."
+    },
+    {
+      "id": "n1c",
+      "verdict": "partly wrong",
+      "sources_opened": [
+        "Dindorf II 443.22–29 and apparatus [checked] https://archive.org/download/scholiagraeodyss02homeuoft/page/n46.jpg",
+        "LSJ, ἐκτοπίζω [checked] https://atlas.perseus.tufts.edu/dictionaries/entry/urn:cite2:scaife-viewer:dictionaries.v1:lsj-n33045/",
+        "Strabo 3.4.19 [checked] ὅσα δὲ καὶ βάρβαρα καὶ ἐκτετοπισμένα https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0099/tlg001/tlg0099.tlg001.perseus-grc2.xml https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/3D*.html",
+        "Pape, ἐκ-τοπίζω, 782 [checked] https://archive.org/download/handwrterbuchde00papegoog/page/n93.jpg",
+        "Lehrs, De Aristarchi studiis Homericis, ed. 2, 244–249, esp. 247 [checked] https://archive.org/download/bub_gb_9T1CAAAAIAAJ/page/n258.jpg",
+        "Sengebusch, Homerica dissertatio prior, 42–43 [checked] https://archive.org/download/bub_gb_0UgVAAAAQAAJ/page/n44.jpg https://archive.org/download/bub_gb_0UgVAAAAQAAJ/page/n45.jpg",
+        "Buttmann, 329 and Addenda 576 [checked] immo ad κ, 1 and Scholium aliud ad hunc versum vide perperam ascriptum ad ι, 564 https://archive.org/download/scholiaantiquain00maia/page/n346.jpg https://archive.org/download/scholiaantiquain00maia/page/n593.jpg",
+        "A. I. Solopov, Moscow State University, discussion of dictionaries of ancient names [checked] «В. Папе» https://www.philol.msu.ru/~classic/doc/solopov-a-i.pdf#page=7"
+      ],
+      "comment": "The lexical range, the Strabo passage and Pape’s two references check out. Lehrs cites ἐν ἐκτετοπισμένοις τόποις ἀορίστοις. Sengebusch discusses Eratosthenes’ position. Buttmann reassigned the scholion to 10.1 but printed it under 9.564. Dindorf placed it here. See F02. Correct the mixed-script spelling (F04)."
+    },
+    {
+      "id": "n1d",
+      "verdict": "verified",
+      "sources_opened": [
+        "Thucydides 6.2.1 [checked] https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0003/tlg001/tlg0003.tlg001.perseus-grc2.xml",
+        "Strabo 1.2.9, 15, Greek and Jones [checked] https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0099/tlg001/tlg0099.tlg001.perseus-grc2.xml https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/1B1*.html",
+        "Dindorf II 453.29–454.8 and apparatus on 454.1 [checked] https://archive.org/download/scholiagraeodyss02homeuoft/page/n56.jpg https://archive.org/download/scholiagraeodyss02homeuoft/page/n57.jpg",
+        "Lehrs, ed. 2, 247–248 [checked] https://archive.org/download/bub_gb_9T1CAAAAIAAJ/page/n258.jpg https://archive.org/download/bub_gb_9T1CAAAAIAAJ/page/n259.jpg",
+        "Sengebusch, I, 42–43 [checked] https://archive.org/download/bub_gb_0UgVAAAAQAAJ/page/n44.jpg https://archive.org/download/bub_gb_0UgVAAAAQAAJ/page/n45.jpg",
+        "Eustathius 1644.40–42, Stallbaum I 362 [checked] τοὺς Κύκλωπας οἴδασι Λεοντίνους κεκλημένους https://archive.org/download/commentariiadhom01eust/page/n371.jpg",
+        "Goodell §534, double accusative [checked] https://dcc.dickinson.edu/grammar/goodell/accusative"
+      ],
+      "comment": "Both versions identify the Sicilian account as a tradition. Thucydides says λέγονται, Strabo φασι. H and V do assign Leontine territory to the Laestrygonians, with χώραν, ἐν ᾗ γεννᾶσθαι missing in H. Strabo reports the cobbler remark in Polybius’ criticism of Eratosthenes."
+    },
+    {
+      "id": "n2a",
+      "verdict": "verified",
+      "sources_opened": [
+        "Dindorf II 444.8–17 and apparatus [checked] https://archive.org/download/scholiagraeodyss02homeuoft/page/n47.jpg",
+        "Welcker, Die Aeschylische Trilogie, 12 and n. 14 [checked] https://archive.org/download/dieaeschylische00welcgoog/page/n29.jpg",
+        "Buttmann, 330 n. 2, 331 n. 1, Addenda 576, κ 2 [checked] https://archive.org/download/scholiaantiquain00maia/page/n347.jpg https://archive.org/download/scholiaantiquain00maia/page/n348.jpg https://archive.org/download/scholiaantiquain00maia/page/n593.jpg",
+        "Eustathius 1644.6–11, Stallbaum I 362 [checked] https://archive.org/download/commentariiadhom01eust/page/n371.jpg",
+        "Prometheus Bound 555–560 [checked] Ἡσιόναν … δάμαρτα κοινόλεκτρον https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0085.tlg003.perseus-grc2/card:552/",
+        "Hesiod, Works and Days 57 [checked] ἀντὶ πυρὸς δώσω κακόν https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0020/tlg002/tlg0020.tlg002.perseus-grc2.xml",
+        "[Apollodorus], Library 1.7.2–3 [checked] https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-grc2.xml",
+        "University of Georgia, E. Bianchelli, sources for Gantz 164, Akousilaos 2 F 34 and Hesiod fr. 4 M–W [checked] https://open.online.uga.edu/gantzmythsources/chapter/p-164-2/ https://open.online.uga.edu/gantzmythsources/chapter/mw-fragmenta-hesiodea/ https://open.online.uga.edu/gantzmythsources/chapter/fgrh-die-fragmente-der-griechischen-historiker-1/"
+      ],
+      "comment": "The corrections and the three genealogical parallels check out. Both fragment numbers were checked indirectly in the Georgia collection. The Hesiod entry gives Pryneia where Dindorf has Pronoe. For the construction of Welcker’s text see F05."
+    },
+    {
+      "id": "n2b",
+      "verdict": "verified",
+      "sources_opened": [
+        "K. Dowden, Oxford Classical Dictionary, Asclepiades (1), publisher’s extract [checked] “4th cent. bce”, “Tragodumena (FGrH12)” https://academic.oup.com/edited-volume/61673/chapter-abstract/548525274",
+        "H. Lloyd-Jones, ZPE 87 (1991), 297–300, esp. 298–299 [checked] “Σ Q adds that according to Asklepiades of Tragilos (FGrHist 12 F 26)” https://www.uni-koeln.de/phil-fak/ifa/zpe/downloads/1991/087pdf/087297.pdf",
+        "Diodorus 4.67.3–6, Greek and English [checked] https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0060/tlg001/tlg0060.tlg001.perseus-grc5.xml https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/4D*.html",
+        "Odyssey 10.2, 36, Murray I 344, 346 [checked] https://archive.org/download/odyssey01home/page/n363.jpg https://archive.org/download/odyssey01home/page/n365.jpg",
+        "Dindorf II 444.17–21 [checked] https://archive.org/download/scholiagraeodyss02homeuoft/page/n47.jpg",
+        "Buttmann 331 [checked] (ins. τὸν Ὀδυσσέα ἐλθεῖν) https://archive.org/download/scholiaantiquain00maia/page/n348.jpg",
+        "Eustathius 1644, Stallbaum I 362 [checked] ἐπὶ τὸν τρίτον τοῦτόν … τὸν Ὀδυσσέα ἐλθεῖν https://archive.org/download/commentariiadhom01eust/page/n371.jpg"
+      ],
+      "comment": "Lloyd-Jones expressly reports Jacoby’s comparison, including the Euripidean alternative. Diodorus gives the first generation in §3, the twins in §4 and Lipara in §6. The supplement has support in Eustathius. Jacoby was checked through Lloyd-Jones."
+    },
+    {
+      "id": "n2c",
+      "verdict": "verified",
+      "sources_opened": [
+        "Odyssey 10.2 and 36, Murray I 344, 346 [checked] Ἱπποτάδης, Αἰόλου μεγαλήτορος Ἱπποτάδαο https://archive.org/download/odyssey01home/page/n363.jpg https://archive.org/download/odyssey01home/page/n365.jpg",
+        "Dindorf II 444.17–21 and apparatus [checked] τὸ] τῷ Q. https://archive.org/download/scholiagraeodyss02homeuoft/page/n47.jpg",
+        "Buttmann 331 [checked] τῷ (sic) https://archive.org/download/scholiaantiquain00maia/page/n348.jpg",
+        "LSJ, φυλάσσω B.3, 6, 7, C [checked] “maintain, hold fast to a view”, “beware of, avoid” https://atlas.perseus.tufts.edu/dictionaries/entry/urn:cite2:scaife-viewer:dictionaries.v1:lsj-n112559/",
+        "Eustathius 1644, Stallbaum I 362 [checked] https://archive.org/download/commentariiadhom01eust/page/n371.jpg"
+      ],
+      "comment": "The positive reading of the active is well motivated in context. Homer uses a patronymic. The phrase ἐξ Ἱππότου is the scholiast’s paraphrase. The gloss on the dative is a possible reconstruction, with the missing object marked. LSJ B.7 gives one example and no frequency count."
+    },
+    {
+      "id": "n2d",
+      "verdict": "partly wrong",
+      "sources_opened": [
+        "Buttmann, 331 n. 2 and 332 n. 1 [checked] aliunde excerpta et ab hoc scholio aliena https://archive.org/download/scholiaantiquain00maia/page/n348.jpg https://archive.org/download/scholiaantiquain00maia/page/n349.jpg",
+        "Dindorf II 444.23 and 445.16–23, including apparatus [checked] BUTTM. Duo similia … a manu recentiore https://archive.org/download/scholiagraeodyss02homeuoft/page/n47.jpg https://archive.org/download/scholiagraeodyss02homeuoft/page/n48.jpg",
+        "Tzetzes on Lycophron 738–739, Müller II 763–764 and 763 n. 9 [checked] 739. … Ὁ γὰρ Ὀδυσσεὺς … ἐννέα νυχθήμερα … ἀντιπνόως ταραξάντων τὸ πέλαγος. The variant πάλιν εἰς τ. Αἰολίαν is closer to P but continues with the plural ὑπέστρεψαν ἄκοντες https://archive.org/download/isaakioukaiioann02tzetuoft/page/n258.jpg https://archive.org/download/isaakioukaiioann02tzetuoft/page/n259.jpg",
+        "Scholia on Lycophron, Scheer II 237.20–238.6 [checked] ἐγὼ δὲ καὶ τὸν ἀσκὸν δέχομαι at 738, ὡς ἀεὶ τὸν πόδα τῆς νηὸς ἔχων and ὑπέστρεψεν … φερόμενος at 739, against ἀνεπόρευσεν … φορούμενος in Dindorf https://archive.org/download/lycophronisalexa02lycouoft/page/n306.jpg https://archive.org/download/lycophronisalexa02lycouoft/page/n307.jpg",
+        "Dindorf I xii and II 467.26 [checked] https://archive.org/download/scholiagraeodyss01homeuoft/page/n15.jpg https://archive.org/download/scholiagraeodyss02homeuoft/page/n70.jpg",
+        "Müller II 761–762 [checked] ὢν βασιλεύς https://archive.org/download/isaakioukaiioann02tzetuoft/page/n256.jpg https://archive.org/download/isaakioukaiioann02tzetuoft/page/n257.jpg",
+        "Odyssey 10.19–23, Murray I 344 [checked] ταμίην ἀνέμων https://archive.org/download/odyssey01home/page/n363.jpg",
+        "Diodorus 5.7.7 and Oldfather n. 26 [checked] https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0060/tlg001/tlg0060.tlg001.perseus-grc5.xml https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/5A*.html",
+        "Polybius in Strabo 1.2.15, Greek and Jones [checked] https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0099/tlg001/tlg0099.tlg001.perseus-grc2.xml https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/1B1*.html",
+        "Heidelberg, Cod. Pal. graec. 45, 80v–81r, left, lower, upper and right margins [checked] Callimachus followed by ὁ γὰρ Ὀδυσσεύς https://digi.ub.uni-heidelberg.de/diglitData/image/cpgraec45/3/080v.jpg https://digi.ub.uni-heidelberg.de/diglitData/image/cpgraec45/3/081r.jpg",
+        "Scheer II, Siglorum tabula [checked] T Tzetza https://archive.org/download/lycophronisalexa02lycouoft/page/n66.jpg",
+        "Lewis and Short, aliunde [checked] “From another place, person, or thing” https://raw.githubusercontent.com/PerseusDL/lexica/master/CTS_XML_TEI/perseus/pdllex/lat/ls/lat.ls.perseus-eng1.xml"
+      ],
+      "comment": "See F06 and F07. The first person, βασιλεύς, the brackets, Zeus’ appointment and the ancient rationalisations are supported. Diodorus mentions fire. The volcanic setting is contextual. ‘Course’ follows Jones."
+    },
+    {
+      "id": "n2e",
+      "verdict": "verified",
+      "sources_opened": [
+        "Suda τ 1023, SOL, text, translation and notes 1 and 4 [checked] https://www.cs.uky.edu/~raphael/sol/sol-entries/tau/1023",
+        "Kern, Orphicorum fragmenta 318, 325–326, esp. nn. 3–5 [checked] Πρωτοκρέοντα … Πρωτοκλέοντα Suid. https://archive.org/download/orphicorumfragme00orphuoft/page/n340.jpg https://archive.org/download/orphicorumfragme00orphuoft/page/n341.jpg",
+        "Etymologicum Magnum, Τριτοπάτορες, 768.1 (marginal pagination) [checked] https://archive.org/download/etymologikontome00etymuoft/page/n367.jpg",
+        "Hermann, Orphica, 501, fr. LIII [checked] https://archive.org/download/orphica00unkngoog/page/n589.jpg",
+        "Dindorf II 445.6 and apparatus [checked] https://archive.org/download/scholiagraeodyss02homeuoft/page/n48.jpg",
+        "Buttmann, 331 n. 3 [checked] https://archive.org/download/scholiaantiquain00maia/page/n348.jpg",
+        "Scholia on Lycophron 738, Scheer II 237.13–15 [checked] https://archive.org/download/lycophronisalexa02lycouoft/page/n306.jpg"
+      ],
+      "comment": "The two sets of names are properly distinguished. Protokleon is the Suda’s reading. Kern actually prints Protokreon, noting Protokleon in the apparatus. Demon’s number is confirmed via SOL."
+    },
+    {
+      "id": "n2f",
+      "verdict": "verified",
+      "sources_opened": [
+        "Odyssey 10.19, Murray I 344–345, including the note on age [checked] https://archive.org/download/odyssey01home/page/n363.jpg https://archive.org/download/odyssey01home/page/n364.jpg",
+        "Dindorf II 445.11–16, apparatus at 15, and 448.13 on ἐννεώροιο [checked] ἐνναετοῦς https://archive.org/download/scholiagraeodyss02homeuoft/page/n48.jpg https://archive.org/download/scholiagraeodyss02homeuoft/page/n51.jpg",
+        "LSJ, ἐννέωρος [checked] https://atlas.perseus.tufts.edu/dictionaries/entry/urn:cite2:scaife-viewer:dictionaries.v1:lsj-n35850/",
+        "Diodorus 5.8.1 [checked] https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0060/tlg001/tlg0060.tlg001.perseus-grc5.xml https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/5A*.html",
+        "Callimachus, Fragmenta, 387, CCII [checked] https://archive.org/download/bub_gb_7wGqGnsqZ7IC/page/n431.jpg",
+        "Müller I 339–342, II 763 n. 18 [checked] vid. ad v. 45 https://archive.org/download/isaakioukaiioann01tzetuoft/page/n430.jpg https://archive.org/download/isaakioukaiioann01tzetuoft/page/n431.jpg https://archive.org/download/isaakioukaiioann01tzetuoft/page/n432.jpg https://archive.org/download/isaakioukaiioann01tzetuoft/page/n433.jpg https://archive.org/download/isaakioukaiioann02tzetuoft/page/n258.jpg",
+        "Scheer II 34–35, 237 [checked] on Lycophron 46 and 738 https://archive.org/download/lycophronisalexa02lycouoft/page/n103.jpg https://archive.org/download/lycophronisalexa02lycouoft/page/n104.jpg https://archive.org/download/lycophronisalexa02lycouoft/page/n306.jpg"
+      ],
+      "comment": "The verb and Iocastus’ territory match. ‘Nine-year-old’ has explicit ancient support, though not the only interpretation. The other quotation is under 45 in Müller, 46 in Scheer. CCII is the old number."
+    },
+    {
+      "id": "n2g",
+      "verdict": "partly wrong",
+      "sources_opened": [
+        "Murray I 346, Od. 10.28–48 [checked] https://archive.org/download/odyssey01home/page/n365.jpg",
+        "Murray I 347, English [checked] https://archive.org/download/odyssey01home/page/n366.jpg",
+        "Murray I 348, Od. 10.54–60 [checked] https://archive.org/download/odyssey01home/page/n367.jpg",
+        "Dindorf II 445.16–23 [checked] https://archive.org/download/scholiagraeodyss02homeuoft/page/n48.jpg",
+        "Dindorf II 449.21–31, 450.6–12, 25–28 [checked] https://archive.org/download/scholiagraeodyss02homeuoft/page/n52.jpg https://archive.org/download/scholiagraeodyss02homeuoft/page/n53.jpg",
+        "LSJ, πούς, nautical senses [checked] ‘sheets’ at Od. 5.260, ‘perh. of the rudder or steering-paddle’ at 10.32 https://atlas.perseus.tufts.edu/dictionaries/entry/urn:cite2:scaife-viewer:dictionaries.v1:lsj-n86108/ https://raw.githubusercontent.com/PerseusDL/lexica/master/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng17.xml",
+        "Dickinson College Commentaries on Odyssey 10.32 [checked] “mainsheet” https://dcc.dickinson.edu/homer-odyssey/x-1-45"
+      ],
+      "comment": "The timing, fires, sleep and storm are accurate. Distinguish the word from the disputed implement (F09) and add 44–45 to 35 (F08)."
+    },
+    {
+      "id": "n3a",
+      "verdict": "verified",
+      "sources_opened": [
+        "Dindorf II 446.1–4 and apparatus, appendix 779 [checked] https://archive.org/download/scholiagraeodyss02homeuoft/page/n49.jpg https://archive.org/download/scholiagraeodyss02homeuoft/page/n382.jpg",
+        "Strabo 10.5.2, C485, Greek and Jones [checked] τέσσαρες ὀρθαὶ πρέμνων ἀπώρουσαν χθονίων … κίονες https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0099/tlg001/tlg0099.tlg001.perseus-grc2.xml https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/10E*.html",
+        "Boeckh, Pindar, II.2, 586–587, fr. 58 [checked] Δᾶλος … addidit Scholiastes, idque metro repugnans https://archive.org/download/p2pindaroutasozo02pinduoft/page/n593.jpg https://archive.org/download/p2pindaroutasozo02pinduoft/page/n594.jpg",
+        "Slater, Lexicon to Pindar, ῥιπά, fr. 33d.3 [checked] https://atlas.perseus.tufts.edu/dictionaries/entry/urn:cite2:scaife-viewer:dictionaries.atlas_v1:pindar-slater-n4362/",
+        "E. E. Prodi on the association of frr. 33c and 33d [checked] https://ora.ox.ac.uk/objects/uuid%3A52db35aa-dd48-4800-948b-6fa91f96dc60/files/m3ce14ea266d97602825fc8fb8f902682#page=19",
+        "G. S. Kirk (ed.), The Iliad, ch. 3, “Aristarchus and the scholia” [checked] https://www.cambridge.org/core/books/abs/iliad-a-commentary/aristarchus-and-the-scholia/4268131AF6B71EBA3289C0FC7A6A1774"
+      ],
+      "comment": "The numbers correspond, with 33d checked via Slater and Prodi. Δᾶλος is absent inside the Pindar quotation in Strabo. Its origin in what preceded is Dindorf’s inference. ‘Sea floor’ is contextual for ‘from the roots of the earth’. The date fits."
+    },
+    {
+      "id": "n3b",
+      "verdict": "verified",
+      "sources_opened": [
+        "Murray I 348, Od. 10.54–60 [checked] https://archive.org/download/odyssey01home/page/n367.jpg",
+        "Dindorf II 446.4–6 [checked] https://archive.org/download/scholiagraeodyss02homeuoft/page/n49.jpg",
+        "Eustathius 1644, Stallbaum I 363 on 10.3 [checked] https://archive.org/download/commentariiadhom01eust/page/n372.jpg"
+      ],
+      "comment": "αὖτις ἐπ’ Αἰολίην νῆσον at 55 and βῆν εἰς Αἰόλου κλυτὰ δώματα at 60 support the narrative. The inference is the scholiast’s. Eustathius objects that the winds could find their own home."
+    },
+    {
+      "id": "n3c",
+      "verdict": "partly wrong",
+      "sources_opened": [
+        "Dindorf II 445.24–26 [checked] https://archive.org/download/scholiagraeodyss02homeuoft/page/n48.jpg",
+        "Dindorf II 446.7–10 and apparatus [checked] https://archive.org/download/scholiagraeodyss02homeuoft/page/n49.jpg",
+        "Eustathius 1644.48–56, Stallbaum I 363 [checked] https://archive.org/download/commentariiadhom01eust/page/n372.jpg"
+      ],
+      "comment": "The circumnavigation argument and earthquake quotation are accurate, but the variant belongs under 445.26 (F11)."
+    },
+    {
+      "id": "n3d",
+      "verdict": "verified",
+      "sources_opened": [
+        "Dindorf II 446.11–14 and 443.22–25 [checked] https://archive.org/download/scholiagraeodyss02homeuoft/page/n49.jpg https://archive.org/download/scholiagraeodyss02homeuoft/page/n46.jpg",
+        "Perseus, Il. 24.752–754, Greek [checked] https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0012/tlg001/tlg0012.tlg001.perseus-grc2.xml",
+        "LSJ, ἀμιχθαλόεις [checked] https://atlas.perseus.tufts.edu/dictionaries/entry/urn:cite2:scaife-viewer:dictionaries.v1:lsj-n5308/"
+      ],
+      "comment": "Λῆμνον ἀμιχθαλόεσσαν is at 24.753. Both lexical alternatives are real. ‘Unapproachable’ is a contextual inference from προσορμιστήν. The parallel with n1c is properly presented as an analogy."
+    },
+    {
+      "id": "n4a",
+      "verdict": "unverifiable",
+      "sources_opened": [
+        "Dindorf II 446.15–19 [checked] https://archive.org/download/scholiagraeodyss02homeuoft/page/n49.jpg",
+        "Murray I 344, Od. 10.3–4, 13 [checked] https://archive.org/download/odyssey01home/page/n363.jpg",
+        "LSJ, περί [checked] https://atlas.perseus.tufts.edu/dictionaries/entry/urn:cite2:scaife-viewer:dictionaries.v1:lsj-n81017/"
+      ],
+      "comment": "The neuter refers to τεῖχος. A smooth surface all around is immediate. A surrounding rock is inferred from 10.4 and the adjacent glosses. Neither the supplied text nor the cited sources identify the ‘independent translation’ or substantiate its wording. See F13."
+    },
+    {
+      "id": "n4b",
+      "verdict": "partly wrong",
+      "sources_opened": [
+        "Dindorf II 446.15–19 [checked] https://archive.org/download/scholiagraeodyss02homeuoft/page/n49.jpg",
+        "Murray I 344, Od. 10.3–4, 13 [checked] https://archive.org/download/odyssey01home/page/n363.jpg",
+        "LSJ, ἀνατρέχω [checked] https://atlas.perseus.tufts.edu/dictionaries/entry/urn:cite2:scaife-viewer:dictionaries.v1:lsj-n7649/",
+        "Dickinson College Commentaries on Odyssey 10.3–4 [checked] https://dcc.dickinson.edu/homer-odyssey/x-1-45",
+        "LSJ, ἐπέχω [checked] δίκην ἐπέχειν ἡμᾶς φυτῶν, ὕλης ἐ. τάξιν https://atlas.perseus.tufts.edu/dictionaries/entry/urn:cite2:scaife-viewer:dictionaries.v1:lsj-n38801/"
+      ],
+      "comment": "The missing copula is local (F14). The change from island to city, πόλιν at 10.13, the B Q and T attributions and the distinction between τάξιν and δίκην check out."
+    }
+  ],
+  "introduction": [],
+  "contamination": "none",
+  "summary": "Both translations generally preserve the sequence, shifts of speaker and alternative interpretations of the scholia. The full rereading of all 18 units yielded no further major or critical findings. Of the 17 notes, ten are verified, six are partly wrong and one contains an unverifiable attribution. The first correction belongs in note n4b (F14), where the statement that two whole lines lack a verb is false even though the quotation shows the intended scope. Only the wall clause lacks its copula, and the Russian rendering of that clause also needs a different case construction (F01). The Greek collation revealed a grave where the transcription has an acute before a comma in s1.3, with no change of meaning. The claim of complete coverage warrants a decision about the unnumbered Q fragment before the first lemma (F02). At two points the notes give Buttmann credit for details supplied in Dindorf’s apparatus (F03, F06). The continuation in P has a close parallel under Lycophron 739, immediately after the acknowledged source under 738 (F07). Note n3c combines two separate comparisons with Eustathius (F11). These mistakes recur where a reader needs to distinguish adjacent scholia or different editorial voices. The attachment of the genitive of Prometheus and the nautical sense of πούς deserve editorial judgment (F05, F09). The modern fragment numbers for Hesiod, Acusilaus, Asclepiades, Demon and Pindar were checked through scholarly sources cited in the notes, without direct inspection of the relevant modern editions. I could not consult Pontani’s text for Book 10 or identify the second translation cited in n4a (F13)."
+}
